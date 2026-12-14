@@ -1,0 +1,689 @@
+{
+  "schema_version": "3.0.0",
+  "id": "M03",
+  "world_id": "matheoria",
+  "title": {
+    "fr": "Capacités",
+    "en": "Capacities",
+    "ar": "السعات"
+  },
+  "status": "reference",
+  "duration_minutes": 8,
+  "objectives": [
+    {
+      "fr": "Convertir les capacités",
+      "en": "Convert capacities",
+      "ar": "تحويل السعات"
+    }
+  ],
+  "skills": [
+    {
+      "id": "m03_convert",
+      "label": {
+        "fr": "Convertir les capacités",
+        "en": "Convert capacities",
+        "ar": "تحويل السعات"
+      },
+      "essential": true
+    }
+  ],
+  "intro": {
+    "fr": "Le jardin magique manque d’eau. Remplis les récipients.",
+    "en": "The magic garden needs water. Fill the containers.",
+    "ar": "تحتاج الحديقة السحرية إلى الماء. املأ الأوعية."
+  },
+  "examples": [
+    {
+      "question": {
+        "fr": "Observe cet exemple guidé.",
+        "en": "Follow this worked example.",
+        "ar": "تابع هذا المثال الموجه."
+      },
+      "solution": {
+        "fr": "Une bouteille contient 2 L.\n2 × 100 = 200 cL\n2 × 1000 = 2000 mL",
+        "en": "A bottle holds 2 L.\n2 × 100 = 200 cL\n2 × 1000 = 2000 mL",
+        "ar": "تسع القارورة 2 L.\n2 × 100 = 200 cL\n2 × 1000 = 2000 mL"
+      }
+    }
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "label": {
+        "fr": "Facile",
+        "en": "Easy",
+        "ar": "سهل"
+      },
+      "exercises": [
+        {
+          "skill_id": "m03_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "2",
+            "from_unit": "L",
+            "to_unit": "cL",
+            "dimension": "capacity"
+          },
+          "question": {
+            "fr": "Convertis 2 L en cL.",
+            "en": "Convert 2 L to cL.",
+            "ar": "حول 2 L إلى cL."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "200"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "2 L = 200 cL",
+            "en": "2 L = 200 cL",
+            "ar": "2 L = 200 cL"
+          },
+          "source": "reference",
+          "id": "m03_e01",
+          "level": 1
+        },
+        {
+          "skill_id": "m03_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "3",
+            "from_unit": "L",
+            "to_unit": "mL",
+            "dimension": "capacity"
+          },
+          "question": {
+            "fr": "Convertis 3 L en mL.",
+            "en": "Convert 3 L to mL.",
+            "ar": "حول 3 L إلى mL."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "3000"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "3 L = 3000 mL",
+            "en": "3 L = 3000 mL",
+            "ar": "3 L = 3000 mL"
+          },
+          "source": "reference",
+          "id": "m03_e02",
+          "level": 1
+        },
+        {
+          "skill_id": "m03_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "4",
+            "from_unit": "dL",
+            "to_unit": "cL",
+            "dimension": "capacity"
+          },
+          "question": {
+            "fr": "Convertis 4 dL en cL.",
+            "en": "Convert 4 dL to cL.",
+            "ar": "حول 4 dL إلى cL."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "40"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "4 dL = 40 cL",
+            "en": "4 dL = 40 cL",
+            "ar": "4 dL = 40 cL"
+          },
+          "source": "reference",
+          "id": "m03_e03",
+          "level": 1
+        },
+        {
+          "skill_id": "m03_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "8",
+            "from_unit": "cL",
+            "to_unit": "mL",
+            "dimension": "capacity"
+          },
+          "question": {
+            "fr": "Convertis 8 cL en mL.",
+            "en": "Convert 8 cL to mL.",
+            "ar": "حول 8 cL إلى mL."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "80"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "8 cL = 80 mL",
+            "en": "8 cL = 80 mL",
+            "ar": "8 cL = 80 mL"
+          },
+          "source": "reference",
+          "id": "m03_e04",
+          "level": 1
+        },
+        {
+          "skill_id": "m03_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "6",
+            "from_unit": "L",
+            "to_unit": "dL",
+            "dimension": "capacity"
+          },
+          "question": {
+            "fr": "Convertis 6 L en dL.",
+            "en": "Convert 6 L to dL.",
+            "ar": "حول 6 L إلى dL."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "60"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "6 L = 60 dL",
+            "en": "6 L = 60 dL",
+            "ar": "6 L = 60 dL"
+          },
+          "source": "reference",
+          "id": "m03_e05",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "label": {
+        "fr": "Intermédiaire",
+        "en": "Intermediate",
+        "ar": "متوسط"
+      },
+      "exercises": [
+        {
+          "skill_id": "m03_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "400",
+            "from_unit": "cL",
+            "to_unit": "L",
+            "dimension": "capacity"
+          },
+          "question": {
+            "fr": "Convertis 400 cL en L.",
+            "en": "Convert 400 cL to L.",
+            "ar": "حول 400 cL إلى L."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "4"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "400 cL = 4 L",
+            "en": "400 cL = 4 L",
+            "ar": "400 cL = 4 L"
+          },
+          "source": "reference",
+          "id": "m03_e06",
+          "level": 2
+        },
+        {
+          "skill_id": "m03_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "7000",
+            "from_unit": "mL",
+            "to_unit": "L",
+            "dimension": "capacity"
+          },
+          "question": {
+            "fr": "Convertis 7000 mL en L.",
+            "en": "Convert 7000 mL to L.",
+            "ar": "حول 7000 mL إلى L."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "7"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "7000 mL = 7 L",
+            "en": "7000 mL = 7 L",
+            "ar": "7000 mL = 7 L"
+          },
+          "source": "reference",
+          "id": "m03_e07",
+          "level": 2
+        },
+        {
+          "skill_id": "m03_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "90",
+            "from_unit": "cL",
+            "to_unit": "dL",
+            "dimension": "capacity"
+          },
+          "question": {
+            "fr": "Convertis 90 cL en dL.",
+            "en": "Convert 90 cL to dL.",
+            "ar": "حول 90 cL إلى dL."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "9"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "90 cL = 9 dL",
+            "en": "90 cL = 9 dL",
+            "ar": "90 cL = 9 dL"
+          },
+          "source": "reference",
+          "id": "m03_e08",
+          "level": 2
+        },
+        {
+          "skill_id": "m03_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "12",
+            "from_unit": "dL",
+            "to_unit": "mL",
+            "dimension": "capacity"
+          },
+          "question": {
+            "fr": "Convertis 12 dL en mL.",
+            "en": "Convert 12 dL to mL.",
+            "ar": "حول 12 dL إلى mL."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "1200"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "12 dL = 1200 mL",
+            "en": "12 dL = 1200 mL",
+            "ar": "12 dL = 1200 mL"
+          },
+          "source": "reference",
+          "id": "m03_e09",
+          "level": 2
+        },
+        {
+          "skill_id": "m03_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "200",
+            "from_unit": "mL",
+            "to_unit": "cL",
+            "dimension": "capacity"
+          },
+          "question": {
+            "fr": "Convertis 200 mL en cL.",
+            "en": "Convert 200 mL to cL.",
+            "ar": "حول 200 mL إلى cL."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "20"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "200 mL = 20 cL",
+            "en": "200 mL = 20 cL",
+            "ar": "200 mL = 20 cL"
+          },
+          "source": "reference",
+          "id": "m03_e10",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "label": {
+        "fr": "Avancé",
+        "en": "Advanced",
+        "ar": "متقدم"
+      },
+      "exercises": [
+        {
+          "skill_id": "m03_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "35",
+            "from_unit": "L",
+            "to_unit": "mL",
+            "dimension": "capacity"
+          },
+          "question": {
+            "fr": "Convertis 35 L en mL.",
+            "en": "Convert 35 L to mL.",
+            "ar": "حول 35 L إلى mL."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "35000"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "35 L = 35000 mL",
+            "en": "35 L = 35000 mL",
+            "ar": "35 L = 35000 mL"
+          },
+          "source": "reference",
+          "id": "m03_e11",
+          "level": 3
+        },
+        {
+          "skill_id": "m03_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "28000",
+            "from_unit": "mL",
+            "to_unit": "L",
+            "dimension": "capacity"
+          },
+          "question": {
+            "fr": "Convertis 28000 mL en L.",
+            "en": "Convert 28000 mL to L.",
+            "ar": "حول 28000 mL إلى L."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "28"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "28000 mL = 28 L",
+            "en": "28000 mL = 28 L",
+            "ar": "28000 mL = 28 L"
+          },
+          "source": "reference",
+          "id": "m03_e12",
+          "level": 3
+        },
+        {
+          "skill_id": "m03_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "450",
+            "from_unit": "dL",
+            "to_unit": "L",
+            "dimension": "capacity"
+          },
+          "question": {
+            "fr": "Convertis 450 dL en L.",
+            "en": "Convert 450 dL to L.",
+            "ar": "حول 450 dL إلى L."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "45"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "450 dL = 45 L",
+            "en": "450 dL = 45 L",
+            "ar": "450 dL = 45 L"
+          },
+          "source": "reference",
+          "id": "m03_e13",
+          "level": 3
+        },
+        {
+          "skill_id": "m03_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "630",
+            "from_unit": "cL",
+            "to_unit": "mL",
+            "dimension": "capacity"
+          },
+          "question": {
+            "fr": "Convertis 630 cL en mL.",
+            "en": "Convert 630 cL to mL.",
+            "ar": "حول 630 cL إلى mL."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "6300"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "630 cL = 6300 mL",
+            "en": "630 cL = 6300 mL",
+            "ar": "630 cL = 6300 mL"
+          },
+          "source": "reference",
+          "id": "m03_e14",
+          "level": 3
+        },
+        {
+          "skill_id": "m03_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "1250",
+            "from_unit": "cL",
+            "to_unit": "dL",
+            "dimension": "capacity"
+          },
+          "question": {
+            "fr": "Convertis 1250 cL en dL.",
+            "en": "Convert 1250 cL to dL.",
+            "ar": "حول 1250 cL إلى dL."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "125"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "1250 cL = 125 dL",
+            "en": "1250 cL = 125 dL",
+            "ar": "1250 cL = 125 dL"
+          },
+          "source": "reference",
+          "id": "m03_e15",
+          "level": 3
+        }
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "skill_id": "m03_convert",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "1 L = ? mL",
+        "en": "1 L = ? mL",
+        "ar": "1 L = ? mL"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "10",
+            "en": "10",
+            "ar": "10"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "100",
+            "en": "100",
+            "ar": "100"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "fr": "1000",
+            "en": "1000",
+            "ar": "1000"
+          }
+        }
+      ],
+      "correct_choice_id": "c",
+      "remediation": {
+        "fr": "1 L = 1000 mL",
+        "en": "1 L = 1000 mL",
+        "ar": "1 L = 1000 mL"
+      }
+    }
+  ],
+  "bonus": {
+    "id": "bonus_m03",
+    "title": {
+      "fr": "Le jardin assoiffé",
+      "en": "Thirsty garden",
+      "ar": "الحديقة العطشى"
+    },
+    "instructions": {
+      "fr": "Résous les deux énigmes pour aider le monde et débloquer ta récompense.",
+      "en": "Solve both puzzles to help the world and unlock your reward.",
+      "ar": "حل اللغزين لمساعدة العالم وفتح مكافأتك."
+    },
+    "exercises": [
+      {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "96000",
+          "from_unit": "mL",
+          "to_unit": "L",
+          "dimension": "capacity"
+        },
+        "question": {
+          "fr": "Convertis 96000 mL en L.",
+          "en": "Convert 96000 mL to L.",
+          "ar": "حول 96000 mL إلى L."
+        },
+        "answer": {
+          "type": "integer",
+          "value": "96"
+        },
+        "hint": {
+          "fr": "Utilise le facteur exact entre les deux unités.",
+          "en": "Use the exact factor between the two units.",
+          "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+        },
+        "explanation": {
+          "fr": "96000 mL = 96 L",
+          "en": "96000 mL = 96 L",
+          "ar": "96000 mL = 96 L"
+        },
+        "source": "reference",
+        "id": "m03_e16",
+        "level": 3
+      },
+      {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "47",
+          "from_unit": "L",
+          "to_unit": "cL",
+          "dimension": "capacity"
+        },
+        "question": {
+          "fr": "Convertis 47 L en cL.",
+          "en": "Convert 47 L to cL.",
+          "ar": "حول 47 L إلى cL."
+        },
+        "answer": {
+          "type": "integer",
+          "value": "4700"
+        },
+        "hint": {
+          "fr": "Utilise le facteur exact entre les deux unités.",
+          "en": "Use the exact factor between the two units.",
+          "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+        },
+        "explanation": {
+          "fr": "47 L = 4700 cL",
+          "en": "47 L = 4700 cL",
+          "ar": "47 L = 4700 cL"
+        },
+        "source": "reference",
+        "id": "m03_e17",
+        "level": 3
+      }
+    ],
+    "reward_id": "reward_m03",
+    "reward_name": {
+      "fr": "Cristal des capacités",
+      "en": "Capacity crystal",
+      "ar": "بلورة السعات"
+    }
+  }
+}

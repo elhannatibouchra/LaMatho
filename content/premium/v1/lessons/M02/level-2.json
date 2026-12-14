@@ -1,0 +1,569 @@
+{
+  "schema_version": "premium-1",
+  "course_id": "M02",
+  "level": 2,
+  "concepts": [
+    {
+      "id": "2.0",
+      "title": {
+        "fr": "Mesurer des masses",
+        "en": "Measure masses",
+        "ar": "قياس الكتل"
+      },
+      "introduction": {
+        "fr": "La masse dit combien de matière contient un objet. On utilise une balance. 1 kg = 1000 g et 1 g = 1000 mg. Le kg sert par exemple pour un sac de farine, le g pour une petite quantité et le mg pour une quantité minuscule.",
+        "en": "Mass tells how much matter an object contains. We use a scale. 1 kg = 1000 g and 1 g = 1000 mg. Kilograms suit a bag of flour, grams small amounts and milligrams tiny amounts.",
+        "ar": "الكتلة تبيّن كمية المادة في الجسم. نستعمل ميزانًا. 1 kg = 1000 g و1 g = 1000 mg. الكيلوغرام لكيس دقيق مثلًا والغرام لكمية صغيرة والميليغرام لكمية ضئيلة."
+      },
+      "problem": {
+        "fr": "Convertis 2 kg en g.",
+        "en": "Convert 2 kg to g.",
+        "ar": "حوّل 2 kg إلى g."
+      },
+      "skill_id": "m02_convert",
+      "operation": "unit_convert",
+      "variant": "unit_convert_kg_g",
+      "stages": [
+        {
+          "text": {
+            "fr": "La masse dit combien de matière contient un objet. On utilise une balance. 1 kg = 1000 g et 1 g = 1000 mg. Le kg sert par exemple pour un sac de farine, le g pour une petite quantité et le mg pour une quantité minuscule.",
+            "en": "Mass tells how much matter an object contains. We use a scale. 1 kg = 1000 g and 1 g = 1000 mg. Kilograms suit a bag of flour, grams small amounts and milligrams tiny amounts.",
+            "ar": "الكتلة تبيّن كمية المادة في الجسم. نستعمل ميزانًا. 1 kg = 1000 g و1 g = 1000 mg. الكيلوغرام لكيس دقيق مثلًا والغرام لكمية صغيرة والميليغرام لكمية ضئيلة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m02_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "kg",
+                "to_unit": "g",
+                "dimension": "mass"
+              }
+            },
+            "units": [
+              "kg",
+              "g",
+              "mg"
+            ],
+            "from": "kg",
+            "to": "g"
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité kg contient 1000 unités g. Pour passer de kg à g, multiplie par 1000. La quantité mesurée ne change pas.",
+            "en": "One kg unit contains 1000 g units. To go from kg to g, multiply by 1000. The measured amount stays the same.",
+            "ar": "وحدة kg تحتوي على 1000 وحدات g. للانتقال من kg إلى g اضرب على 1000. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m02_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "kg",
+                "to_unit": "g",
+                "dimension": "mass"
+              }
+            },
+            "units": [
+              "kg",
+              "g",
+              "mg"
+            ],
+            "from": "kg",
+            "to": "g",
+            "factor": 1000,
+            "value_before": 2,
+            "value_after": 2000
+          },
+          "equation": "2 kg → 2000 g",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m02_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "kg",
+                "to_unit": "g",
+                "dimension": "mass"
+              }
+            },
+            "units": [
+              "kg",
+              "g",
+              "mg"
+            ],
+            "from": "kg",
+            "to": "g"
+          },
+          "equation": "2 kg = 2000 g"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Convertis 3 kg en g.",
+          "en": "Convert 3 kg to g.",
+          "ar": "حوّل 3 kg إلى g."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "unit_path",
+          "from": "kg",
+          "to": "g",
+          "amount": "3"
+        }
+      },
+      "recap": {
+        "fr": "Reconstruis une masse de 1 kg avec des groupes de grammes.",
+        "en": "Rebuild 1 kg with groups of grams.",
+        "ar": "كوّن كتلة 1 kg بمجموعات من الغرامات."
+      },
+      "learning_outcome": {
+        "fr": "Mesurer des masses",
+        "en": "Measure masses",
+        "ar": "قياس الكتل"
+      },
+      "review_status": "draft",
+      "label": "kg → g"
+    },
+    {
+      "id": "2.1",
+      "title": {
+        "fr": "Mesurer des masses",
+        "en": "Measure masses",
+        "ar": "قياس الكتل"
+      },
+      "introduction": {
+        "fr": "La masse dit combien de matière contient un objet. On utilise une balance. 1 kg = 1000 g et 1 g = 1000 mg. Le kg sert par exemple pour un sac de farine, le g pour une petite quantité et le mg pour une quantité minuscule.",
+        "en": "Mass tells how much matter an object contains. We use a scale. 1 kg = 1000 g and 1 g = 1000 mg. Kilograms suit a bag of flour, grams small amounts and milligrams tiny amounts.",
+        "ar": "الكتلة تبيّن كمية المادة في الجسم. نستعمل ميزانًا. 1 kg = 1000 g و1 g = 1000 mg. الكيلوغرام لكيس دقيق مثلًا والغرام لكمية صغيرة والميليغرام لكمية ضئيلة."
+      },
+      "problem": {
+        "fr": "Convertis 2 g en mg.",
+        "en": "Convert 2 g to mg.",
+        "ar": "حوّل 2 g إلى mg."
+      },
+      "skill_id": "m02_convert",
+      "operation": "unit_convert",
+      "variant": "unit_convert_g_mg",
+      "stages": [
+        {
+          "text": {
+            "fr": "La masse dit combien de matière contient un objet. On utilise une balance. 1 kg = 1000 g et 1 g = 1000 mg. Le kg sert par exemple pour un sac de farine, le g pour une petite quantité et le mg pour une quantité minuscule.",
+            "en": "Mass tells how much matter an object contains. We use a scale. 1 kg = 1000 g and 1 g = 1000 mg. Kilograms suit a bag of flour, grams small amounts and milligrams tiny amounts.",
+            "ar": "الكتلة تبيّن كمية المادة في الجسم. نستعمل ميزانًا. 1 kg = 1000 g و1 g = 1000 mg. الكيلوغرام لكيس دقيق مثلًا والغرام لكمية صغيرة والميليغرام لكمية ضئيلة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m02_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "g",
+                "to_unit": "mg",
+                "dimension": "mass"
+              }
+            },
+            "units": [
+              "kg",
+              "g",
+              "mg"
+            ],
+            "from": "g",
+            "to": "mg"
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité g contient 1000 unités mg. Pour passer de g à mg, multiplie par 1000. La quantité mesurée ne change pas.",
+            "en": "One g unit contains 1000 mg units. To go from g to mg, multiply by 1000. The measured amount stays the same.",
+            "ar": "وحدة g تحتوي على 1000 وحدات mg. للانتقال من g إلى mg اضرب على 1000. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m02_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "g",
+                "to_unit": "mg",
+                "dimension": "mass"
+              }
+            },
+            "units": [
+              "kg",
+              "g",
+              "mg"
+            ],
+            "from": "g",
+            "to": "mg",
+            "factor": 1000,
+            "value_before": 2,
+            "value_after": 2000
+          },
+          "equation": "2 g → 2000 mg",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m02_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "g",
+                "to_unit": "mg",
+                "dimension": "mass"
+              }
+            },
+            "units": [
+              "kg",
+              "g",
+              "mg"
+            ],
+            "from": "g",
+            "to": "mg"
+          },
+          "equation": "2 g = 2000 mg"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Convertis 3 g en mg.",
+          "en": "Convert 3 g to mg.",
+          "ar": "حوّل 3 g إلى mg."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "unit_path",
+          "from": "g",
+          "to": "mg",
+          "amount": "3"
+        }
+      },
+      "recap": {
+        "fr": "Reconstruis une masse de 1 kg avec des groupes de grammes.",
+        "en": "Rebuild 1 kg with groups of grams.",
+        "ar": "كوّن كتلة 1 kg بمجموعات من الغرامات."
+      },
+      "learning_outcome": {
+        "fr": "Mesurer des masses",
+        "en": "Measure masses",
+        "ar": "قياس الكتل"
+      },
+      "review_status": "draft",
+      "label": "g → mg"
+    },
+    {
+      "id": "2.2",
+      "title": {
+        "fr": "Mesurer des masses",
+        "en": "Measure masses",
+        "ar": "قياس الكتل"
+      },
+      "introduction": {
+        "fr": "La masse dit combien de matière contient un objet. On utilise une balance. 1 kg = 1000 g et 1 g = 1000 mg. Le kg sert par exemple pour un sac de farine, le g pour une petite quantité et le mg pour une quantité minuscule.",
+        "en": "Mass tells how much matter an object contains. We use a scale. 1 kg = 1000 g and 1 g = 1000 mg. Kilograms suit a bag of flour, grams small amounts and milligrams tiny amounts.",
+        "ar": "الكتلة تبيّن كمية المادة في الجسم. نستعمل ميزانًا. 1 kg = 1000 g و1 g = 1000 mg. الكيلوغرام لكيس دقيق مثلًا والغرام لكمية صغيرة والميليغرام لكمية ضئيلة."
+      },
+      "problem": {
+        "fr": "Convertis 2000 g en kg.",
+        "en": "Convert 2000 g to kg.",
+        "ar": "حوّل 2000 g إلى kg."
+      },
+      "skill_id": "m02_convert",
+      "operation": "unit_convert",
+      "variant": "unit_convert_g_kg",
+      "stages": [
+        {
+          "text": {
+            "fr": "La masse dit combien de matière contient un objet. On utilise une balance. 1 kg = 1000 g et 1 g = 1000 mg. Le kg sert par exemple pour un sac de farine, le g pour une petite quantité et le mg pour une quantité minuscule.",
+            "en": "Mass tells how much matter an object contains. We use a scale. 1 kg = 1000 g and 1 g = 1000 mg. Kilograms suit a bag of flour, grams small amounts and milligrams tiny amounts.",
+            "ar": "الكتلة تبيّن كمية المادة في الجسم. نستعمل ميزانًا. 1 kg = 1000 g و1 g = 1000 mg. الكيلوغرام لكيس دقيق مثلًا والغرام لكمية صغيرة والميليغرام لكمية ضئيلة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m02_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2000",
+                "from_unit": "g",
+                "to_unit": "kg",
+                "dimension": "mass"
+              }
+            },
+            "units": [
+              "kg",
+              "g",
+              "mg"
+            ],
+            "from": "g",
+            "to": "kg"
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité kg contient 1000 unités g. Pour passer de g à kg, divise par 1000. La quantité mesurée ne change pas.",
+            "en": "One kg unit contains 1000 g units. To go from g to kg, divide by 1000. The measured amount stays the same.",
+            "ar": "وحدة kg تحتوي على 1000 وحدات g. للانتقال من g إلى kg اقسم على 1000. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m02_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2000",
+                "from_unit": "g",
+                "to_unit": "kg",
+                "dimension": "mass"
+              }
+            },
+            "units": [
+              "kg",
+              "g",
+              "mg"
+            ],
+            "from": "g",
+            "to": "kg",
+            "factor": 1000,
+            "value_before": 2000,
+            "value_after": 2
+          },
+          "equation": "2000 g → 2 kg",
+          "action": {
+            "kind": "move_unit",
+            "direction": -1
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m02_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2000",
+                "from_unit": "g",
+                "to_unit": "kg",
+                "dimension": "mass"
+              }
+            },
+            "units": [
+              "kg",
+              "g",
+              "mg"
+            ],
+            "from": "g",
+            "to": "kg"
+          },
+          "equation": "2000 g = 2 kg"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Convertis 3000 g en kg.",
+          "en": "Convert 3000 g to kg.",
+          "ar": "حوّل 3000 g إلى kg."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "unit_path",
+          "from": "g",
+          "to": "kg",
+          "amount": "3000"
+        }
+      },
+      "recap": {
+        "fr": "Reconstruis une masse de 1 kg avec des groupes de grammes.",
+        "en": "Rebuild 1 kg with groups of grams.",
+        "ar": "كوّن كتلة 1 kg بمجموعات من الغرامات."
+      },
+      "learning_outcome": {
+        "fr": "Mesurer des masses",
+        "en": "Measure masses",
+        "ar": "قياس الكتل"
+      },
+      "review_status": "draft",
+      "label": "g → kg"
+    },
+    {
+      "id": "2.3",
+      "title": {
+        "fr": "Mesurer des masses",
+        "en": "Measure masses",
+        "ar": "قياس الكتل"
+      },
+      "introduction": {
+        "fr": "La masse dit combien de matière contient un objet. On utilise une balance. 1 kg = 1000 g et 1 g = 1000 mg. Le kg sert par exemple pour un sac de farine, le g pour une petite quantité et le mg pour une quantité minuscule.",
+        "en": "Mass tells how much matter an object contains. We use a scale. 1 kg = 1000 g and 1 g = 1000 mg. Kilograms suit a bag of flour, grams small amounts and milligrams tiny amounts.",
+        "ar": "الكتلة تبيّن كمية المادة في الجسم. نستعمل ميزانًا. 1 kg = 1000 g و1 g = 1000 mg. الكيلوغرام لكيس دقيق مثلًا والغرام لكمية صغيرة والميليغرام لكمية ضئيلة."
+      },
+      "problem": {
+        "fr": "Convertis 2000 mg en g.",
+        "en": "Convert 2000 mg to g.",
+        "ar": "حوّل 2000 mg إلى g."
+      },
+      "skill_id": "m02_convert",
+      "operation": "unit_convert",
+      "variant": "unit_convert_mg_g",
+      "stages": [
+        {
+          "text": {
+            "fr": "La masse dit combien de matière contient un objet. On utilise une balance. 1 kg = 1000 g et 1 g = 1000 mg. Le kg sert par exemple pour un sac de farine, le g pour une petite quantité et le mg pour une quantité minuscule.",
+            "en": "Mass tells how much matter an object contains. We use a scale. 1 kg = 1000 g and 1 g = 1000 mg. Kilograms suit a bag of flour, grams small amounts and milligrams tiny amounts.",
+            "ar": "الكتلة تبيّن كمية المادة في الجسم. نستعمل ميزانًا. 1 kg = 1000 g و1 g = 1000 mg. الكيلوغرام لكيس دقيق مثلًا والغرام لكمية صغيرة والميليغرام لكمية ضئيلة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m02_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2000",
+                "from_unit": "mg",
+                "to_unit": "g",
+                "dimension": "mass"
+              }
+            },
+            "units": [
+              "kg",
+              "g",
+              "mg"
+            ],
+            "from": "mg",
+            "to": "g"
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité g contient 1000 unités mg. Pour passer de mg à g, divise par 1000. La quantité mesurée ne change pas.",
+            "en": "One g unit contains 1000 mg units. To go from mg to g, divide by 1000. The measured amount stays the same.",
+            "ar": "وحدة g تحتوي على 1000 وحدات mg. للانتقال من mg إلى g اقسم على 1000. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m02_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2000",
+                "from_unit": "mg",
+                "to_unit": "g",
+                "dimension": "mass"
+              }
+            },
+            "units": [
+              "kg",
+              "g",
+              "mg"
+            ],
+            "from": "mg",
+            "to": "g",
+            "factor": 1000,
+            "value_before": 2000,
+            "value_after": 2
+          },
+          "equation": "2000 mg → 2 g",
+          "action": {
+            "kind": "move_unit",
+            "direction": -1
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m02_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2000",
+                "from_unit": "mg",
+                "to_unit": "g",
+                "dimension": "mass"
+              }
+            },
+            "units": [
+              "kg",
+              "g",
+              "mg"
+            ],
+            "from": "mg",
+            "to": "g"
+          },
+          "equation": "2000 mg = 2 g"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Convertis 3000 mg en g.",
+          "en": "Convert 3000 mg to g.",
+          "ar": "حوّل 3000 mg إلى g."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "unit_path",
+          "from": "mg",
+          "to": "g",
+          "amount": "3000"
+        }
+      },
+      "recap": {
+        "fr": "Reconstruis une masse de 1 kg avec des groupes de grammes.",
+        "en": "Rebuild 1 kg with groups of grams.",
+        "ar": "كوّن كتلة 1 kg بمجموعات من الغرامات."
+      },
+      "learning_outcome": {
+        "fr": "Mesurer des masses",
+        "en": "Measure masses",
+        "ar": "قياس الكتل"
+      },
+      "review_status": "draft",
+      "label": "mg → g"
+    }
+  ],
+  "units": {},
+  "review_status": "draft"
+}

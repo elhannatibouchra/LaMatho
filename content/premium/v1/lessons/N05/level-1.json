@@ -1,0 +1,1466 @@
+{
+  "schema_version": "premium-1",
+  "course_id": "N05",
+  "level": 1,
+  "concepts": [
+    {
+      "id": "1.0",
+      "title": {
+        "fr": "Comparer des décimaux",
+        "en": "Compare decimals",
+        "ar": "مقارنة الأعداد العشرية"
+      },
+      "introduction": {
+        "fr": "La virgule sépare les unités entières des petites parts. 1 dixième vaut 1/10 et 1 centième vaut 1/100. Ajouter un 0 à la fin de la partie décimale ne change pas la valeur.",
+        "en": "The decimal point separates whole units from smaller parts. 1 tenth is 1/10 and 1 hundredth is 1/100. Adding a trailing decimal 0 does not change value.",
+        "ar": "تفصل الفاصلة العشرية الوحدات الصحيحة عن الأجزاء الصغيرة. العشر يساوي 1/10 والجزء من مئة يساوي 1/100. إضافة 0 في نهاية الجزء العشري لا تغيّر القيمة."
+      },
+      "problem": {
+        "fr": "Compare 2.5 et 2.3. Choisis le signe.",
+        "en": "Compare 2.5 and 2.3. Choose the sign.",
+        "ar": "قارن 2.5 و2.3. اختر الرمز."
+      },
+      "skill_id": "n05_compare",
+      "operation": "compare_decimal",
+      "variant": "compare_decimal",
+      "stages": [
+        {
+          "text": {
+            "fr": "La virgule sépare les unités entières des petites parts. 1 dixième vaut 1/10 et 1 centième vaut 1/100. Ajouter un 0 à la fin de la partie décimale ne change pas la valeur.",
+            "en": "The decimal point separates whole units from smaller parts. 1 tenth is 1/10 and 1 hundredth is 1/100. Adding a trailing decimal 0 does not change value.",
+            "ar": "تفصل الفاصلة العشرية الوحدات الصحيحة عن الأجزاء الصغيرة. العشر يساوي 1/10 والجزء من مئة يساوي 1/100. إضافة 0 في نهاية الجزء العشري لا تغيّر القيمة."
+          },
+          "visual": {
+            "kind": "hundred_grid",
+            "spec": {
+              "skill_id": "n05_compare",
+              "operation": "compare_decimal",
+              "params": {
+                "a": "2.5",
+                "b": "2.3"
+              }
+            },
+            "values": [
+              "2.5",
+              "2.3"
+            ],
+            "hundredths": [
+              250,
+              230
+            ]
+          }
+        },
+        {
+          "text": {
+            "fr": "Aligne les virgules et complète à droite avec des zéros. Compare d’abord les unités entières, puis les dixièmes et centièmes.",
+            "en": "Align decimal points and add zeros on the right. Compare whole units first, then tenths and hundredths.",
+            "ar": "حاذ الفواصل وأكمل بالأصفار يمينًا. قارن الوحدات أولًا ثم الأعشار والأجزاء من مئة."
+          },
+          "visual": {
+            "kind": "decimal_columns",
+            "spec": {
+              "skill_id": "n05_compare",
+              "operation": "compare_decimal",
+              "params": {
+                "a": "2.5",
+                "b": "2.3"
+              }
+            },
+            "values": [
+              "2.5",
+              "2.3"
+            ],
+            "hundredths": [
+              250,
+              230
+            ]
+          },
+          "equation": "2.50 ? 2.30"
+        },
+        {
+          "text": {
+            "fr": "Vérifie le signe en comparant les quantités de centièmes.",
+            "en": "Check the sign by comparing counts of hundredths.",
+            "ar": "تحقّق من الرمز بمقارنة عدد الأجزاء من مئة."
+          },
+          "visual": {
+            "kind": "hundred_grid",
+            "spec": {
+              "skill_id": "n05_compare",
+              "operation": "compare_decimal",
+              "params": {
+                "a": "2.5",
+                "b": "2.3"
+              }
+            },
+            "values": [
+              "2.5",
+              "2.3"
+            ],
+            "hundredths": [
+              250,
+              230
+            ]
+          },
+          "equation": "2.50 > 2.30"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Compare 4.2 et 4.20. Choisis le signe.",
+          "en": "Compare 4.2 and 4.20. Choose the sign.",
+          "ar": "قارن 4.2 و4.20. اختر الرمز."
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "<",
+            "label": {
+              "fr": "<",
+              "en": "<",
+              "ar": "<"
+            }
+          },
+          {
+            "id": "=",
+            "label": {
+              "fr": "=",
+              "en": "=",
+              "ar": "="
+            }
+          },
+          {
+            "id": ">",
+            "label": {
+              "fr": ">",
+              "en": ">",
+              "ar": ">"
+            }
+          }
+        ],
+        "interaction": {
+          "kind": "decimal_columns",
+          "values": [
+            "4.2",
+            "4.20"
+          ]
+        }
+      },
+      "recap": {
+        "fr": "Ajoute un zéro final, puis compare colonne par colonne.",
+        "en": "Add a trailing zero, then compare column by column.",
+        "ar": "أضف صفرًا في النهاية ثم قارن منزلة بمنزلة."
+      },
+      "learning_outcome": {
+        "fr": "Comparer des décimaux",
+        "en": "Compare decimals",
+        "ar": "مقارنة الأعداد العشرية"
+      },
+      "review_status": "reference"
+    },
+    {
+      "id": "1.1",
+      "title": {
+        "fr": "Ajouter des nombres à virgule",
+        "en": "Add decimals",
+        "ar": "جمع الأعداد العشرية"
+      },
+      "introduction": {
+        "fr": "On peut réunir ou retirer des quantités avec des petites parts d’une unité. Pour le faire correctement, on place les dixièmes sous les dixièmes et les centièmes sous les centièmes.",
+        "en": "We can join or remove amounts with small parts of a unit. Put tenths under tenths and hundredths under hundredths.",
+        "ar": "يمكن جمع أو طرح كميات فيها أجزاء من الوحدة. نضع الأعشار تحت الأعشار والأجزاء من مئة تحت الأجزاء من مئة."
+      },
+      "problem": {
+        "fr": "Calcule 1.4 + 2.3.",
+        "en": "Work out 1.4 + 2.3.",
+        "ar": "احسب 1.4 + 2.3."
+      },
+      "skill_id": "n05_calculate",
+      "operation": "decimal_add",
+      "variant": "decimal_add",
+      "stages": [
+        {
+          "text": {
+            "fr": "Pose les nombres l’un sous l’autre. Aligne les virgules et les colonnes.",
+            "en": "Write numbers one under the other. Align decimal points and columns.",
+            "ar": "اكتب العددين أحدهما تحت الآخر وحاذ الفواصل والمنازل."
+          },
+          "visual": {
+            "kind": "decimal_columns",
+            "spec": {
+              "skill_id": "n05_calculate",
+              "operation": "decimal_add",
+              "params": {
+                "a": "1.4",
+                "b": "2.3"
+              }
+            },
+            "values": [
+              "1.4",
+              "2.3"
+            ],
+            "operation": "add",
+            "scale": 100,
+            "trace_version": 2,
+            "column_order": "right_to_left",
+            "states": [
+              {
+                "index": 0,
+                "place": 1,
+                "left_before": [
+                  0,
+                  4,
+                  1
+                ],
+                "left_after": [
+                  0,
+                  4,
+                  1
+                ],
+                "right": [
+                  0,
+                  3,
+                  2
+                ],
+                "x": 0,
+                "y": 0,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 0,
+                "result_digits": [
+                  0
+                ]
+              },
+              {
+                "index": 1,
+                "place": 10,
+                "left_before": [
+                  0,
+                  4,
+                  1
+                ],
+                "left_after": [
+                  0,
+                  4,
+                  1
+                ],
+                "right": [
+                  0,
+                  3,
+                  2
+                ],
+                "x": 4,
+                "y": 3,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 7,
+                "result_digits": [
+                  0,
+                  7
+                ]
+              },
+              {
+                "index": 2,
+                "place": 100,
+                "left_before": [
+                  0,
+                  4,
+                  1
+                ],
+                "left_after": [
+                  0,
+                  4,
+                  1
+                ],
+                "right": [
+                  0,
+                  3,
+                  2
+                ],
+                "x": 1,
+                "y": 2,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 3,
+                "result_digits": [
+                  0,
+                  7,
+                  3
+                ]
+              }
+            ],
+            "visible_step": -1
+          },
+          "equation": "1.4 + 2.3"
+        },
+        {
+          "text": {
+            "fr": "Dans les centièmes, additionne 0 et 0. Le résultat est 0. Écris-le dans cette colonne ; aucune nouvelle retenue.",
+            "en": "In the hundredths column, add 0 and 0. The result is 0. Write it in this column; no new carry.",
+            "ar": "في منزلة الأجزاء من مئة اجمع 0 و0. الناتج 0. اكتبه في هذه المنزلة دون احتفاظ جديد."
+          },
+          "visual": {
+            "kind": "decimal_columns",
+            "spec": {
+              "skill_id": "n05_calculate",
+              "operation": "decimal_add",
+              "params": {
+                "a": "1.4",
+                "b": "2.3"
+              }
+            },
+            "values": [
+              "1.4",
+              "2.3"
+            ],
+            "operation": "add",
+            "scale": 100,
+            "trace_version": 2,
+            "column_order": "right_to_left",
+            "states": [
+              {
+                "index": 0,
+                "place": 1,
+                "left_before": [
+                  0,
+                  4,
+                  1
+                ],
+                "left_after": [
+                  0,
+                  4,
+                  1
+                ],
+                "right": [
+                  0,
+                  3,
+                  2
+                ],
+                "x": 0,
+                "y": 0,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 0,
+                "result_digits": [
+                  0
+                ]
+              },
+              {
+                "index": 1,
+                "place": 10,
+                "left_before": [
+                  0,
+                  4,
+                  1
+                ],
+                "left_after": [
+                  0,
+                  4,
+                  1
+                ],
+                "right": [
+                  0,
+                  3,
+                  2
+                ],
+                "x": 4,
+                "y": 3,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 7,
+                "result_digits": [
+                  0,
+                  7
+                ]
+              },
+              {
+                "index": 2,
+                "place": 100,
+                "left_before": [
+                  0,
+                  4,
+                  1
+                ],
+                "left_after": [
+                  0,
+                  4,
+                  1
+                ],
+                "right": [
+                  0,
+                  3,
+                  2
+                ],
+                "x": 1,
+                "y": 2,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 3,
+                "result_digits": [
+                  0,
+                  7,
+                  3
+                ]
+              }
+            ],
+            "visible_step": 0
+          },
+          "equation": "0 + 0 = 0",
+          "action": {
+            "kind": "reveal_column",
+            "column": 0
+          }
+        },
+        {
+          "text": {
+            "fr": "Dans les dixièmes, additionne 4 et 3. Le résultat est 7. Écris-le dans cette colonne ; aucune nouvelle retenue.",
+            "en": "In the tenths column, add 4 and 3. The result is 7. Write it in this column; no new carry.",
+            "ar": "في منزلة الأعشار اجمع 4 و3. الناتج 7. اكتبه في هذه المنزلة دون احتفاظ جديد."
+          },
+          "visual": {
+            "kind": "decimal_columns",
+            "spec": {
+              "skill_id": "n05_calculate",
+              "operation": "decimal_add",
+              "params": {
+                "a": "1.4",
+                "b": "2.3"
+              }
+            },
+            "values": [
+              "1.4",
+              "2.3"
+            ],
+            "operation": "add",
+            "scale": 100,
+            "trace_version": 2,
+            "column_order": "right_to_left",
+            "states": [
+              {
+                "index": 0,
+                "place": 1,
+                "left_before": [
+                  0,
+                  4,
+                  1
+                ],
+                "left_after": [
+                  0,
+                  4,
+                  1
+                ],
+                "right": [
+                  0,
+                  3,
+                  2
+                ],
+                "x": 0,
+                "y": 0,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 0,
+                "result_digits": [
+                  0
+                ]
+              },
+              {
+                "index": 1,
+                "place": 10,
+                "left_before": [
+                  0,
+                  4,
+                  1
+                ],
+                "left_after": [
+                  0,
+                  4,
+                  1
+                ],
+                "right": [
+                  0,
+                  3,
+                  2
+                ],
+                "x": 4,
+                "y": 3,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 7,
+                "result_digits": [
+                  0,
+                  7
+                ]
+              },
+              {
+                "index": 2,
+                "place": 100,
+                "left_before": [
+                  0,
+                  4,
+                  1
+                ],
+                "left_after": [
+                  0,
+                  4,
+                  1
+                ],
+                "right": [
+                  0,
+                  3,
+                  2
+                ],
+                "x": 1,
+                "y": 2,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 3,
+                "result_digits": [
+                  0,
+                  7,
+                  3
+                ]
+              }
+            ],
+            "visible_step": 1
+          },
+          "equation": "4 + 3 = 7",
+          "action": {
+            "kind": "reveal_column",
+            "column": 1
+          }
+        },
+        {
+          "text": {
+            "fr": "Dans les unités, additionne 1 et 2. Le résultat est 3. Écris-le dans cette colonne ; aucune nouvelle retenue.",
+            "en": "In the ones column, add 1 and 2. The result is 3. Write it in this column; no new carry.",
+            "ar": "في منزلة الآحاد اجمع 1 و2. الناتج 3. اكتبه في هذه المنزلة دون احتفاظ جديد."
+          },
+          "visual": {
+            "kind": "decimal_columns",
+            "spec": {
+              "skill_id": "n05_calculate",
+              "operation": "decimal_add",
+              "params": {
+                "a": "1.4",
+                "b": "2.3"
+              }
+            },
+            "values": [
+              "1.4",
+              "2.3"
+            ],
+            "operation": "add",
+            "scale": 100,
+            "trace_version": 2,
+            "column_order": "right_to_left",
+            "states": [
+              {
+                "index": 0,
+                "place": 1,
+                "left_before": [
+                  0,
+                  4,
+                  1
+                ],
+                "left_after": [
+                  0,
+                  4,
+                  1
+                ],
+                "right": [
+                  0,
+                  3,
+                  2
+                ],
+                "x": 0,
+                "y": 0,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 0,
+                "result_digits": [
+                  0
+                ]
+              },
+              {
+                "index": 1,
+                "place": 10,
+                "left_before": [
+                  0,
+                  4,
+                  1
+                ],
+                "left_after": [
+                  0,
+                  4,
+                  1
+                ],
+                "right": [
+                  0,
+                  3,
+                  2
+                ],
+                "x": 4,
+                "y": 3,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 7,
+                "result_digits": [
+                  0,
+                  7
+                ]
+              },
+              {
+                "index": 2,
+                "place": 100,
+                "left_before": [
+                  0,
+                  4,
+                  1
+                ],
+                "left_after": [
+                  0,
+                  4,
+                  1
+                ],
+                "right": [
+                  0,
+                  3,
+                  2
+                ],
+                "x": 1,
+                "y": 2,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 3,
+                "result_digits": [
+                  0,
+                  7,
+                  3
+                ]
+              }
+            ],
+            "visible_step": 2
+          },
+          "equation": "1 + 2 = 3",
+          "action": {
+            "kind": "reveal_column",
+            "column": 2
+          }
+        },
+        {
+          "text": {
+            "fr": "Lis le résultat. Vérifie avec l’opération inverse : tu dois retrouver le nombre de départ.",
+            "en": "Read the result. Check using the inverse operation: you should get the starting number back.",
+            "ar": "اقرأ الناتج. تحقّق بالعملية العكسية: يجب استعادة العدد الأول."
+          },
+          "visual": {
+            "kind": "decimal_columns",
+            "spec": {
+              "skill_id": "n05_calculate",
+              "operation": "decimal_add",
+              "params": {
+                "a": "1.4",
+                "b": "2.3"
+              }
+            },
+            "values": [
+              "1.4",
+              "2.3"
+            ],
+            "operation": "add",
+            "scale": 100,
+            "trace_version": 2,
+            "column_order": "right_to_left",
+            "states": [
+              {
+                "index": 0,
+                "place": 1,
+                "left_before": [
+                  0,
+                  4,
+                  1
+                ],
+                "left_after": [
+                  0,
+                  4,
+                  1
+                ],
+                "right": [
+                  0,
+                  3,
+                  2
+                ],
+                "x": 0,
+                "y": 0,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 0,
+                "result_digits": [
+                  0
+                ]
+              },
+              {
+                "index": 1,
+                "place": 10,
+                "left_before": [
+                  0,
+                  4,
+                  1
+                ],
+                "left_after": [
+                  0,
+                  4,
+                  1
+                ],
+                "right": [
+                  0,
+                  3,
+                  2
+                ],
+                "x": 4,
+                "y": 3,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 7,
+                "result_digits": [
+                  0,
+                  7
+                ]
+              },
+              {
+                "index": 2,
+                "place": 100,
+                "left_before": [
+                  0,
+                  4,
+                  1
+                ],
+                "left_after": [
+                  0,
+                  4,
+                  1
+                ],
+                "right": [
+                  0,
+                  3,
+                  2
+                ],
+                "x": 1,
+                "y": 2,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 3,
+                "result_digits": [
+                  0,
+                  7,
+                  3
+                ]
+              }
+            ],
+            "visible_step": 3,
+            "result": "3.7",
+            "final_carry": 0
+          },
+          "equation": "1.4 + 2.3 = 3.7",
+          "verification": "3.7 − 2.3 = 1.4"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Calcule 2.7 + 1.5.",
+          "en": "Work out 2.7 + 1.5.",
+          "ar": "احسب 2.7 + 1.5."
+        },
+        "answer_type": "decimal",
+        "choices": [],
+        "interaction": {
+          "kind": "decimal_columns",
+          "values": [
+            "2.7",
+            "1.5"
+          ],
+          "operation": "decimal_add"
+        }
+      },
+      "recap": {
+        "fr": "Écris 2,50 puis aligne les colonnes avant de calculer.",
+        "en": "Write 2.50 and line up the columns before calculating.",
+        "ar": "اكتب 2.50 ثم حاذ المنازل قبل الحساب."
+      },
+      "learning_outcome": {
+        "fr": "Calculer avec la virgule",
+        "en": "Calculate with decimals",
+        "ar": "الحساب بالأعداد العشرية"
+      },
+      "review_status": "reference"
+    },
+    {
+      "id": "1.2",
+      "title": {
+        "fr": "Retirer des nombres à virgule",
+        "en": "Subtract decimals",
+        "ar": "طرح الأعداد العشرية"
+      },
+      "introduction": {
+        "fr": "On peut réunir ou retirer des quantités avec des petites parts d’une unité. Pour le faire correctement, on place les dixièmes sous les dixièmes et les centièmes sous les centièmes.",
+        "en": "We can join or remove amounts with small parts of a unit. Put tenths under tenths and hundredths under hundredths.",
+        "ar": "يمكن جمع أو طرح كميات فيها أجزاء من الوحدة. نضع الأعشار تحت الأعشار والأجزاء من مئة تحت الأجزاء من مئة."
+      },
+      "problem": {
+        "fr": "Calcule 5.8 − 2.6.",
+        "en": "Work out 5.8 − 2.6.",
+        "ar": "احسب 5.8 − 2.6."
+      },
+      "skill_id": "n05_calculate",
+      "operation": "decimal_subtract",
+      "variant": "decimal_subtract",
+      "stages": [
+        {
+          "text": {
+            "fr": "Pose les nombres l’un sous l’autre. Aligne les virgules et les colonnes.",
+            "en": "Write numbers one under the other. Align decimal points and columns.",
+            "ar": "اكتب العددين أحدهما تحت الآخر وحاذ الفواصل والمنازل."
+          },
+          "visual": {
+            "kind": "decimal_columns",
+            "spec": {
+              "skill_id": "n05_calculate",
+              "operation": "decimal_subtract",
+              "params": {
+                "a": "5.8",
+                "b": "2.6"
+              }
+            },
+            "values": [
+              "5.8",
+              "2.6"
+            ],
+            "operation": "subtract",
+            "scale": 100,
+            "trace_version": 2,
+            "column_order": "right_to_left",
+            "states": [
+              {
+                "index": 0,
+                "place": 1,
+                "left_before": [
+                  0,
+                  8,
+                  5
+                ],
+                "left_after": [
+                  0,
+                  8,
+                  5
+                ],
+                "right": [
+                  0,
+                  6,
+                  2
+                ],
+                "x": 0,
+                "y": 0,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 0,
+                "result_digits": [
+                  0
+                ]
+              },
+              {
+                "index": 1,
+                "place": 10,
+                "left_before": [
+                  0,
+                  8,
+                  5
+                ],
+                "left_after": [
+                  0,
+                  8,
+                  5
+                ],
+                "right": [
+                  0,
+                  6,
+                  2
+                ],
+                "x": 8,
+                "y": 6,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 2,
+                "result_digits": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "index": 2,
+                "place": 100,
+                "left_before": [
+                  0,
+                  8,
+                  5
+                ],
+                "left_after": [
+                  0,
+                  8,
+                  5
+                ],
+                "right": [
+                  0,
+                  6,
+                  2
+                ],
+                "x": 5,
+                "y": 2,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 3,
+                "result_digits": [
+                  0,
+                  2,
+                  3
+                ]
+              }
+            ],
+            "visible_step": -1
+          },
+          "equation": "5.8 − 2.6"
+        },
+        {
+          "text": {
+            "fr": "Dans les centièmes, retire 0 de 0. Il reste 0. Écris 0 dans cette colonne.",
+            "en": "In the hundredths column, take 0 from 0. That leaves 0. Write 0 in this column.",
+            "ar": "في منزلة الأجزاء من مئة اطرح 0 من 0. يبقى 0. اكتبه في هذه المنزلة."
+          },
+          "visual": {
+            "kind": "decimal_columns",
+            "spec": {
+              "skill_id": "n05_calculate",
+              "operation": "decimal_subtract",
+              "params": {
+                "a": "5.8",
+                "b": "2.6"
+              }
+            },
+            "values": [
+              "5.8",
+              "2.6"
+            ],
+            "operation": "subtract",
+            "scale": 100,
+            "trace_version": 2,
+            "column_order": "right_to_left",
+            "states": [
+              {
+                "index": 0,
+                "place": 1,
+                "left_before": [
+                  0,
+                  8,
+                  5
+                ],
+                "left_after": [
+                  0,
+                  8,
+                  5
+                ],
+                "right": [
+                  0,
+                  6,
+                  2
+                ],
+                "x": 0,
+                "y": 0,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 0,
+                "result_digits": [
+                  0
+                ]
+              },
+              {
+                "index": 1,
+                "place": 10,
+                "left_before": [
+                  0,
+                  8,
+                  5
+                ],
+                "left_after": [
+                  0,
+                  8,
+                  5
+                ],
+                "right": [
+                  0,
+                  6,
+                  2
+                ],
+                "x": 8,
+                "y": 6,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 2,
+                "result_digits": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "index": 2,
+                "place": 100,
+                "left_before": [
+                  0,
+                  8,
+                  5
+                ],
+                "left_after": [
+                  0,
+                  8,
+                  5
+                ],
+                "right": [
+                  0,
+                  6,
+                  2
+                ],
+                "x": 5,
+                "y": 2,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 3,
+                "result_digits": [
+                  0,
+                  2,
+                  3
+                ]
+              }
+            ],
+            "visible_step": 0
+          },
+          "equation": "0 − 0 = 0",
+          "action": {
+            "kind": "reveal_column",
+            "column": 0
+          }
+        },
+        {
+          "text": {
+            "fr": "Dans les dixièmes, retire 6 de 8. Il reste 2. Écris 2 dans cette colonne.",
+            "en": "In the tenths column, take 6 from 8. That leaves 2. Write 2 in this column.",
+            "ar": "في منزلة الأعشار اطرح 6 من 8. يبقى 2. اكتبه في هذه المنزلة."
+          },
+          "visual": {
+            "kind": "decimal_columns",
+            "spec": {
+              "skill_id": "n05_calculate",
+              "operation": "decimal_subtract",
+              "params": {
+                "a": "5.8",
+                "b": "2.6"
+              }
+            },
+            "values": [
+              "5.8",
+              "2.6"
+            ],
+            "operation": "subtract",
+            "scale": 100,
+            "trace_version": 2,
+            "column_order": "right_to_left",
+            "states": [
+              {
+                "index": 0,
+                "place": 1,
+                "left_before": [
+                  0,
+                  8,
+                  5
+                ],
+                "left_after": [
+                  0,
+                  8,
+                  5
+                ],
+                "right": [
+                  0,
+                  6,
+                  2
+                ],
+                "x": 0,
+                "y": 0,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 0,
+                "result_digits": [
+                  0
+                ]
+              },
+              {
+                "index": 1,
+                "place": 10,
+                "left_before": [
+                  0,
+                  8,
+                  5
+                ],
+                "left_after": [
+                  0,
+                  8,
+                  5
+                ],
+                "right": [
+                  0,
+                  6,
+                  2
+                ],
+                "x": 8,
+                "y": 6,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 2,
+                "result_digits": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "index": 2,
+                "place": 100,
+                "left_before": [
+                  0,
+                  8,
+                  5
+                ],
+                "left_after": [
+                  0,
+                  8,
+                  5
+                ],
+                "right": [
+                  0,
+                  6,
+                  2
+                ],
+                "x": 5,
+                "y": 2,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 3,
+                "result_digits": [
+                  0,
+                  2,
+                  3
+                ]
+              }
+            ],
+            "visible_step": 1
+          },
+          "equation": "8 − 6 = 2",
+          "action": {
+            "kind": "reveal_column",
+            "column": 1
+          }
+        },
+        {
+          "text": {
+            "fr": "Dans les unités, retire 2 de 5. Il reste 3. Écris 3 dans cette colonne.",
+            "en": "In the ones column, take 2 from 5. That leaves 3. Write 3 in this column.",
+            "ar": "في منزلة الآحاد اطرح 2 من 5. يبقى 3. اكتبه في هذه المنزلة."
+          },
+          "visual": {
+            "kind": "decimal_columns",
+            "spec": {
+              "skill_id": "n05_calculate",
+              "operation": "decimal_subtract",
+              "params": {
+                "a": "5.8",
+                "b": "2.6"
+              }
+            },
+            "values": [
+              "5.8",
+              "2.6"
+            ],
+            "operation": "subtract",
+            "scale": 100,
+            "trace_version": 2,
+            "column_order": "right_to_left",
+            "states": [
+              {
+                "index": 0,
+                "place": 1,
+                "left_before": [
+                  0,
+                  8,
+                  5
+                ],
+                "left_after": [
+                  0,
+                  8,
+                  5
+                ],
+                "right": [
+                  0,
+                  6,
+                  2
+                ],
+                "x": 0,
+                "y": 0,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 0,
+                "result_digits": [
+                  0
+                ]
+              },
+              {
+                "index": 1,
+                "place": 10,
+                "left_before": [
+                  0,
+                  8,
+                  5
+                ],
+                "left_after": [
+                  0,
+                  8,
+                  5
+                ],
+                "right": [
+                  0,
+                  6,
+                  2
+                ],
+                "x": 8,
+                "y": 6,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 2,
+                "result_digits": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "index": 2,
+                "place": 100,
+                "left_before": [
+                  0,
+                  8,
+                  5
+                ],
+                "left_after": [
+                  0,
+                  8,
+                  5
+                ],
+                "right": [
+                  0,
+                  6,
+                  2
+                ],
+                "x": 5,
+                "y": 2,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 3,
+                "result_digits": [
+                  0,
+                  2,
+                  3
+                ]
+              }
+            ],
+            "visible_step": 2
+          },
+          "equation": "5 − 2 = 3",
+          "action": {
+            "kind": "reveal_column",
+            "column": 2
+          }
+        },
+        {
+          "text": {
+            "fr": "Lis le résultat. Vérifie avec l’opération inverse : tu dois retrouver le nombre de départ.",
+            "en": "Read the result. Check using the inverse operation: you should get the starting number back.",
+            "ar": "اقرأ الناتج. تحقّق بالعملية العكسية: يجب استعادة العدد الأول."
+          },
+          "visual": {
+            "kind": "decimal_columns",
+            "spec": {
+              "skill_id": "n05_calculate",
+              "operation": "decimal_subtract",
+              "params": {
+                "a": "5.8",
+                "b": "2.6"
+              }
+            },
+            "values": [
+              "5.8",
+              "2.6"
+            ],
+            "operation": "subtract",
+            "scale": 100,
+            "trace_version": 2,
+            "column_order": "right_to_left",
+            "states": [
+              {
+                "index": 0,
+                "place": 1,
+                "left_before": [
+                  0,
+                  8,
+                  5
+                ],
+                "left_after": [
+                  0,
+                  8,
+                  5
+                ],
+                "right": [
+                  0,
+                  6,
+                  2
+                ],
+                "x": 0,
+                "y": 0,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 0,
+                "result_digits": [
+                  0
+                ]
+              },
+              {
+                "index": 1,
+                "place": 10,
+                "left_before": [
+                  0,
+                  8,
+                  5
+                ],
+                "left_after": [
+                  0,
+                  8,
+                  5
+                ],
+                "right": [
+                  0,
+                  6,
+                  2
+                ],
+                "x": 8,
+                "y": 6,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 2,
+                "result_digits": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "index": 2,
+                "place": 100,
+                "left_before": [
+                  0,
+                  8,
+                  5
+                ],
+                "left_after": [
+                  0,
+                  8,
+                  5
+                ],
+                "right": [
+                  0,
+                  6,
+                  2
+                ],
+                "x": 5,
+                "y": 2,
+                "carry_in": 0,
+                "carry_out": 0,
+                "transfers": [],
+                "digit": 3,
+                "result_digits": [
+                  0,
+                  2,
+                  3
+                ]
+              }
+            ],
+            "visible_step": 3,
+            "result": "3.2",
+            "final_carry": 0
+          },
+          "equation": "5.8 − 2.6 = 3.2",
+          "verification": "3.2 + 2.6 = 5.8"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Calcule 5.2 − 1.7.",
+          "en": "Work out 5.2 − 1.7.",
+          "ar": "احسب 5.2 − 1.7."
+        },
+        "answer_type": "decimal",
+        "choices": [],
+        "interaction": {
+          "kind": "decimal_columns",
+          "values": [
+            "5.2",
+            "1.7"
+          ],
+          "operation": "decimal_subtract"
+        }
+      },
+      "recap": {
+        "fr": "Écris 2,50 puis aligne les colonnes avant de calculer.",
+        "en": "Write 2.50 and line up the columns before calculating.",
+        "ar": "اكتب 2.50 ثم حاذ المنازل قبل الحساب."
+      },
+      "learning_outcome": {
+        "fr": "Calculer avec la virgule",
+        "en": "Calculate with decimals",
+        "ar": "الحساب بالأعداد العشرية"
+      },
+      "review_status": "reference"
+    }
+  ],
+  "units": {},
+  "review_status": "reference"
+}

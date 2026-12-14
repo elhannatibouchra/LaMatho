@@ -1,0 +1,821 @@
+{
+  "schema_version": "3.0.0",
+  "id": "G02",
+  "world_id": "geometria",
+  "title": {
+    "fr": "Le rectangle",
+    "en": "The rectangle",
+    "ar": "المستطيل"
+  },
+  "status": "reference",
+  "duration_minutes": 8,
+  "objectives": [
+    {
+      "fr": "Reconnaître les propriétés du rectangle",
+      "en": "Recognise rectangle properties",
+      "ar": "تعرف خصائص المستطيل"
+    },
+    {
+      "fr": "Calculer le périmètre",
+      "en": "Calculate perimeter",
+      "ar": "حساب المحيط"
+    }
+  ],
+  "skills": [
+    {
+      "id": "g02_properties",
+      "label": {
+        "fr": "Reconnaître les propriétés du rectangle",
+        "en": "Recognise rectangle properties",
+        "ar": "تعرف خصائص المستطيل"
+      },
+      "essential": true
+    },
+    {
+      "id": "g02_perimeter",
+      "label": {
+        "fr": "Calculer le périmètre",
+        "en": "Calculate perimeter",
+        "ar": "حساب المحيط"
+      },
+      "essential": true
+    }
+  ],
+  "intro": {
+    "fr": "Le jardinier doit entourer des parterres rectangulaires.",
+    "en": "The gardener needs borders for rectangular beds.",
+    "ar": "يحتاج البستاني إلى إحاطة أحواض مستطيلة."
+  },
+  "examples": [
+    {
+      "question": {
+        "fr": "Observe cet exemple guidé.",
+        "en": "Follow this worked example.",
+        "ar": "تابع هذا المثال الموجه."
+      },
+      "solution": {
+        "fr": "Un parterre mesure 6 cm sur 3 cm sur le plan.\n6 + 3 + 6 + 3 = 18 cm\nLe périmètre est le tour, pas la surface intérieure.",
+        "en": "A bed measures 6 cm by 3 cm on the plan.\n6 + 3 + 6 + 3 = 18 cm\nPerimeter is the distance around, not the inside area.",
+        "ar": "قياس الحوض في المخطط 6 cm على 3 cm.\n6 + 3 + 6 + 3 = 18 cm\nالمحيط هو طول الحدود وليس المساحة الداخلية."
+      }
+    }
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "label": {
+        "fr": "Facile",
+        "en": "Easy",
+        "ar": "سهل"
+      },
+      "exercises": [
+        {
+          "skill_id": "g02_properties",
+          "operation": "shape_property",
+          "params": {
+            "fact_id": "rect_right"
+          },
+          "question": {
+            "fr": "Quelle propriété suffit pour reconnaître un rectangle parmi les quadrilatères ?",
+            "en": "Which property identifies a rectangle among quadrilaterals?",
+            "ar": "ما الخاصية الكافية لتمييز المستطيل بين الأشكال الرباعية؟"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "a"
+          },
+          "hint": {
+            "fr": "Observe la définition et les propriétés, pas l’orientation du dessin.",
+            "en": "Look at the definition and properties, not the drawing’s orientation.",
+            "ar": "لاحظ التعريف والخصائص لا اتجاه الرسم."
+          },
+          "explanation": {
+            "fr": "4 angles droits",
+            "en": "4 right angles",
+            "ar": "4 زوايا قائمة"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "4 angles droits",
+                "en": "4 right angles",
+                "ar": "4 زوايا قائمة"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "4 côtés quelconques",
+                "en": "Any 4 sides",
+                "ar": "4 أضلاع كيفما كانت"
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "fr": "2 sommets",
+                "en": "2 vertices",
+                "ar": "2 رأسان"
+              }
+            }
+          ],
+          "id": "g02_e01",
+          "level": 1
+        },
+        {
+          "skill_id": "g02_perimeter",
+          "operation": "add",
+          "params": {
+            "a": 12,
+            "b": 6,
+            "context": "rectangle_perimeter",
+            "length": 6,
+            "width": 3,
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un rectangle a deux côtés voisins de 6 cm et 3 cm. Quel est son périmètre en cm ?",
+            "en": "A rectangle has adjacent sides 6 cm and 3 cm. What is its perimeter in cm?",
+            "ar": "شكل من نوع مستطيل ضلعاه المتجاوران 6 cm و3 cm. ما محيطه بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "18"
+          },
+          "hint": {
+            "fr": "Additionne les longueurs des 4 côtés.",
+            "en": "Add the lengths of all 4 sides.",
+            "ar": "اجمع أطوال الأضلاع الـ 4."
+          },
+          "explanation": {
+            "fr": "6 + 3 + 6 + 3 = 18 cm",
+            "en": "6 + 3 + 6 + 3 = 18 cm",
+            "ar": "6 + 3 + 6 + 3 = 18 cm"
+          },
+          "source": "reference",
+          "id": "g02_e02",
+          "level": 1
+        },
+        {
+          "skill_id": "g02_properties",
+          "operation": "shape_property",
+          "params": {
+            "shape": "rectangle",
+            "property": "vertices",
+            "count": 1
+          },
+          "question": {
+            "fr": "Combien de sommets compte un modèle de type rectangle ?",
+            "en": "How many vertices does a rectangle model have?",
+            "ar": "كم عدد رؤوس في نموذج من نوع مستطيل؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "4"
+          },
+          "hint": {
+            "fr": "Compte chaque élément une seule fois, même s’il est caché.",
+            "en": "Count every element once, including hidden ones.",
+            "ar": "عد كل عنصر مرة واحدة، حتى العناصر المخفية."
+          },
+          "explanation": {
+            "fr": "Chaque modèle compte 4 sommets : 1 × 4 = 4.",
+            "en": "Each model has 4 vertices: 1 × 4 = 4.",
+            "ar": "في كل نموذج 4 من رؤوس: 1 × 4 = 4."
+          },
+          "source": "reference",
+          "id": "g02_e03",
+          "level": 1
+        },
+        {
+          "skill_id": "g02_perimeter",
+          "operation": "add",
+          "params": {
+            "a": 16,
+            "b": 4,
+            "context": "rectangle_perimeter",
+            "length": 8,
+            "width": 2,
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un rectangle a deux côtés voisins de 8 cm et 2 cm. Quel est son périmètre en cm ?",
+            "en": "A rectangle has adjacent sides 8 cm and 2 cm. What is its perimeter in cm?",
+            "ar": "شكل من نوع مستطيل ضلعاه المتجاوران 8 cm و2 cm. ما محيطه بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "20"
+          },
+          "hint": {
+            "fr": "Additionne les longueurs des 4 côtés.",
+            "en": "Add the lengths of all 4 sides.",
+            "ar": "اجمع أطوال الأضلاع الـ 4."
+          },
+          "explanation": {
+            "fr": "8 + 2 + 8 + 2 = 20 cm",
+            "en": "8 + 2 + 8 + 2 = 20 cm",
+            "ar": "8 + 2 + 8 + 2 = 20 cm"
+          },
+          "source": "reference",
+          "id": "g02_e04",
+          "level": 1
+        },
+        {
+          "skill_id": "g02_perimeter",
+          "operation": "add",
+          "params": {
+            "a": 10,
+            "b": 8,
+            "context": "rectangle_perimeter",
+            "length": 5,
+            "width": 4,
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un rectangle a deux côtés voisins de 5 cm et 4 cm. Quel est son périmètre en cm ?",
+            "en": "A rectangle has adjacent sides 5 cm and 4 cm. What is its perimeter in cm?",
+            "ar": "شكل من نوع مستطيل ضلعاه المتجاوران 5 cm و4 cm. ما محيطه بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "18"
+          },
+          "hint": {
+            "fr": "Additionne les longueurs des 4 côtés.",
+            "en": "Add the lengths of all 4 sides.",
+            "ar": "اجمع أطوال الأضلاع الـ 4."
+          },
+          "explanation": {
+            "fr": "5 + 4 + 5 + 4 = 18 cm",
+            "en": "5 + 4 + 5 + 4 = 18 cm",
+            "ar": "5 + 4 + 5 + 4 = 18 cm"
+          },
+          "source": "reference",
+          "id": "g02_e05",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "label": {
+        "fr": "Intermédiaire",
+        "en": "Intermediate",
+        "ar": "متوسط"
+      },
+      "exercises": [
+        {
+          "skill_id": "g02_properties",
+          "operation": "shape_property",
+          "params": {
+            "fact_id": "rect_opposite"
+          },
+          "question": {
+            "fr": "Dans un rectangle, quels côtés ont toujours la même longueur ?",
+            "en": "In a rectangle, which sides always have the same length?",
+            "ar": "في المستطيل، ما الأضلاع المتساوية دائما في الطول؟"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "a"
+          },
+          "hint": {
+            "fr": "Observe la définition et les propriétés, pas l’orientation du dessin.",
+            "en": "Look at the definition and properties, not the drawing’s orientation.",
+            "ar": "لاحظ التعريف والخصائص لا اتجاه الرسم."
+          },
+          "explanation": {
+            "fr": "Deux côtés opposés",
+            "en": "Two opposite sides",
+            "ar": "ضلعان متقابلان"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "Deux côtés opposés",
+                "en": "Two opposite sides",
+                "ar": "ضلعان متقابلان"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "Deux côtés voisins",
+                "en": "Two adjacent sides",
+                "ar": "ضلعان متجاوران"
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "fr": "Aucun côté",
+                "en": "No sides",
+                "ar": "لا ضلع"
+              }
+            }
+          ],
+          "id": "g02_e06",
+          "level": 2
+        },
+        {
+          "skill_id": "g02_perimeter",
+          "operation": "add",
+          "params": {
+            "a": 24,
+            "b": 14,
+            "context": "rectangle_perimeter",
+            "length": 12,
+            "width": 7,
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un rectangle a deux côtés voisins de 12 cm et 7 cm. Quel est son périmètre en cm ?",
+            "en": "A rectangle has adjacent sides 12 cm and 7 cm. What is its perimeter in cm?",
+            "ar": "شكل من نوع مستطيل ضلعاه المتجاوران 12 cm و7 cm. ما محيطه بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "38"
+          },
+          "hint": {
+            "fr": "Additionne les longueurs des 4 côtés.",
+            "en": "Add the lengths of all 4 sides.",
+            "ar": "اجمع أطوال الأضلاع الـ 4."
+          },
+          "explanation": {
+            "fr": "12 + 7 + 12 + 7 = 38 cm",
+            "en": "12 + 7 + 12 + 7 = 38 cm",
+            "ar": "12 + 7 + 12 + 7 = 38 cm"
+          },
+          "source": "reference",
+          "id": "g02_e07",
+          "level": 2
+        },
+        {
+          "skill_id": "g02_properties",
+          "operation": "shape_property",
+          "params": {
+            "shape": "rectangle",
+            "property": "parallel_pairs",
+            "count": 1
+          },
+          "question": {
+            "fr": "Combien de paires de côtés opposés parallèles compte un modèle de type rectangle ?",
+            "en": "How many pairs of parallel opposite sides does a rectangle model have?",
+            "ar": "كم عدد أزواج الأضلاع المتقابلة المتوازية في نموذج من نوع مستطيل؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "2"
+          },
+          "hint": {
+            "fr": "Compte chaque élément une seule fois, même s’il est caché.",
+            "en": "Count every element once, including hidden ones.",
+            "ar": "عد كل عنصر مرة واحدة، حتى العناصر المخفية."
+          },
+          "explanation": {
+            "fr": "Chaque modèle compte 2 paires de côtés opposés parallèles : 1 × 2 = 2.",
+            "en": "Each model has 2 pairs of parallel opposite sides: 1 × 2 = 2.",
+            "ar": "في كل نموذج 2 من أزواج الأضلاع المتقابلة المتوازية: 1 × 2 = 2."
+          },
+          "source": "reference",
+          "id": "g02_e08",
+          "level": 2
+        },
+        {
+          "skill_id": "g02_perimeter",
+          "operation": "add",
+          "params": {
+            "a": 30,
+            "b": 16,
+            "context": "rectangle_perimeter",
+            "length": 15,
+            "width": 8,
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un rectangle a deux côtés voisins de 15 cm et 8 cm. Quel est son périmètre en cm ?",
+            "en": "A rectangle has adjacent sides 15 cm and 8 cm. What is its perimeter in cm?",
+            "ar": "شكل من نوع مستطيل ضلعاه المتجاوران 15 cm و8 cm. ما محيطه بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "46"
+          },
+          "hint": {
+            "fr": "Additionne les longueurs des 4 côtés.",
+            "en": "Add the lengths of all 4 sides.",
+            "ar": "اجمع أطوال الأضلاع الـ 4."
+          },
+          "explanation": {
+            "fr": "15 + 8 + 15 + 8 = 46 cm",
+            "en": "15 + 8 + 15 + 8 = 46 cm",
+            "ar": "15 + 8 + 15 + 8 = 46 cm"
+          },
+          "source": "reference",
+          "id": "g02_e09",
+          "level": 2
+        },
+        {
+          "skill_id": "g02_perimeter",
+          "operation": "add",
+          "params": {
+            "a": 36,
+            "b": 18,
+            "context": "rectangle_perimeter",
+            "length": 18,
+            "width": 9,
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un rectangle a deux côtés voisins de 18 cm et 9 cm. Quel est son périmètre en cm ?",
+            "en": "A rectangle has adjacent sides 18 cm and 9 cm. What is its perimeter in cm?",
+            "ar": "شكل من نوع مستطيل ضلعاه المتجاوران 18 cm و9 cm. ما محيطه بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "54"
+          },
+          "hint": {
+            "fr": "Additionne les longueurs des 4 côtés.",
+            "en": "Add the lengths of all 4 sides.",
+            "ar": "اجمع أطوال الأضلاع الـ 4."
+          },
+          "explanation": {
+            "fr": "18 + 9 + 18 + 9 = 54 cm",
+            "en": "18 + 9 + 18 + 9 = 54 cm",
+            "ar": "18 + 9 + 18 + 9 = 54 cm"
+          },
+          "source": "reference",
+          "id": "g02_e10",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "label": {
+        "fr": "Avancé",
+        "en": "Advanced",
+        "ar": "متقدم"
+      },
+      "exercises": [
+        {
+          "skill_id": "g02_properties",
+          "operation": "shape_property",
+          "params": {
+            "fact_id": "rect_square"
+          },
+          "question": {
+            "fr": "Un carré est-il aussi un rectangle ?",
+            "en": "Is a square also a rectangle?",
+            "ar": "هل المربع مستطيل أيضا؟"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "a"
+          },
+          "hint": {
+            "fr": "Observe la définition et les propriétés, pas l’orientation du dessin.",
+            "en": "Look at the definition and properties, not the drawing’s orientation.",
+            "ar": "لاحظ التعريف والخصائص لا اتجاه الرسم."
+          },
+          "explanation": {
+            "fr": "Oui, il a 4 angles droits",
+            "en": "Yes, it has 4 right angles",
+            "ar": "نعم، له 4 زوايا قائمة"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "Oui, il a 4 angles droits",
+                "en": "Yes, it has 4 right angles",
+                "ar": "نعم، له 4 زوايا قائمة"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "Non, il est trop court",
+                "en": "No, it is too short",
+                "ar": "لا، لأنه قصير"
+              }
+            }
+          ],
+          "id": "g02_e11",
+          "level": 3
+        },
+        {
+          "skill_id": "g02_perimeter",
+          "operation": "add",
+          "params": {
+            "a": 48,
+            "b": 26,
+            "context": "rectangle_perimeter",
+            "length": 24,
+            "width": 13,
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un rectangle a deux côtés voisins de 24 cm et 13 cm. Quel est son périmètre en cm ?",
+            "en": "A rectangle has adjacent sides 24 cm and 13 cm. What is its perimeter in cm?",
+            "ar": "شكل من نوع مستطيل ضلعاه المتجاوران 24 cm و13 cm. ما محيطه بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "74"
+          },
+          "hint": {
+            "fr": "Additionne les longueurs des 4 côtés.",
+            "en": "Add the lengths of all 4 sides.",
+            "ar": "اجمع أطوال الأضلاع الـ 4."
+          },
+          "explanation": {
+            "fr": "24 + 13 + 24 + 13 = 74 cm",
+            "en": "24 + 13 + 24 + 13 = 74 cm",
+            "ar": "24 + 13 + 24 + 13 = 74 cm"
+          },
+          "source": "reference",
+          "id": "g02_e12",
+          "level": 3
+        },
+        {
+          "skill_id": "g02_properties",
+          "operation": "shape_property",
+          "params": {
+            "shape": "rectangle",
+            "property": "right_angles",
+            "count": 1
+          },
+          "question": {
+            "fr": "Combien de angles droits compte un modèle de type rectangle ?",
+            "en": "How many right angles does a rectangle model have?",
+            "ar": "كم عدد زوايا قائمة في نموذج من نوع مستطيل؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "4"
+          },
+          "hint": {
+            "fr": "Compte chaque élément une seule fois, même s’il est caché.",
+            "en": "Count every element once, including hidden ones.",
+            "ar": "عد كل عنصر مرة واحدة، حتى العناصر المخفية."
+          },
+          "explanation": {
+            "fr": "Chaque modèle compte 4 angles droits : 1 × 4 = 4.",
+            "en": "Each model has 4 right angles: 1 × 4 = 4.",
+            "ar": "في كل نموذج 4 من زوايا قائمة: 1 × 4 = 4."
+          },
+          "source": "reference",
+          "id": "g02_e13",
+          "level": 3
+        },
+        {
+          "skill_id": "g02_perimeter",
+          "operation": "add",
+          "params": {
+            "a": 64,
+            "b": 32,
+            "context": "rectangle_perimeter",
+            "length": 32,
+            "width": 16,
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un rectangle a deux côtés voisins de 32 cm et 16 cm. Quel est son périmètre en cm ?",
+            "en": "A rectangle has adjacent sides 32 cm and 16 cm. What is its perimeter in cm?",
+            "ar": "شكل من نوع مستطيل ضلعاه المتجاوران 32 cm و16 cm. ما محيطه بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "96"
+          },
+          "hint": {
+            "fr": "Additionne les longueurs des 4 côtés.",
+            "en": "Add the lengths of all 4 sides.",
+            "ar": "اجمع أطوال الأضلاع الـ 4."
+          },
+          "explanation": {
+            "fr": "32 + 16 + 32 + 16 = 96 cm",
+            "en": "32 + 16 + 32 + 16 = 96 cm",
+            "ar": "32 + 16 + 32 + 16 = 96 cm"
+          },
+          "source": "reference",
+          "id": "g02_e14",
+          "level": 3
+        },
+        {
+          "skill_id": "g02_perimeter",
+          "operation": "add",
+          "params": {
+            "a": 90,
+            "b": 42,
+            "context": "rectangle_perimeter",
+            "length": 45,
+            "width": 21,
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un rectangle a deux côtés voisins de 45 cm et 21 cm. Quel est son périmètre en cm ?",
+            "en": "A rectangle has adjacent sides 45 cm and 21 cm. What is its perimeter in cm?",
+            "ar": "شكل من نوع مستطيل ضلعاه المتجاوران 45 cm و21 cm. ما محيطه بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "132"
+          },
+          "hint": {
+            "fr": "Additionne les longueurs des 4 côtés.",
+            "en": "Add the lengths of all 4 sides.",
+            "ar": "اجمع أطوال الأضلاع الـ 4."
+          },
+          "explanation": {
+            "fr": "45 + 21 + 45 + 21 = 132 cm",
+            "en": "45 + 21 + 45 + 21 = 132 cm",
+            "ar": "45 + 21 + 45 + 21 = 132 cm"
+          },
+          "source": "reference",
+          "id": "g02_e15",
+          "level": 3
+        }
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "skill_id": "g02_properties",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "Combien d’angles droits a un rectangle ?",
+        "en": "How many right angles does a rectangle have?",
+        "ar": "كم زاوية قائمة للمستطيل؟"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "2",
+            "en": "2",
+            "ar": "2"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "3",
+            "en": "3",
+            "ar": "3"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "fr": "4",
+            "en": "4",
+            "ar": "4"
+          }
+        }
+      ],
+      "correct_choice_id": "c",
+      "remediation": {
+        "fr": "Un rectangle a 4 angles droits. Ses côtés opposés sont égaux. Un carré est aussi un rectangle.",
+        "en": "A rectangle has 4 right angles. Opposite sides are equal. A square is also a rectangle.",
+        "ar": "للمستطيل 4 زوايا قائمة وأضلاعه المتقابلة متساوية. المربع مستطيل أيضا."
+      }
+    },
+    {
+      "skill_id": "g02_perimeter",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "2 × (4 + 2) = ?",
+        "en": "2 × (4 + 2) = ?",
+        "ar": "2 × (4 + 2) = ?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "6",
+            "en": "6",
+            "ar": "6"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "8",
+            "en": "8",
+            "ar": "8"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "fr": "12",
+            "en": "12",
+            "ar": "12"
+          }
+        }
+      ],
+      "correct_choice_id": "c",
+      "remediation": {
+        "fr": "4 + 2 + 4 + 2 = 12",
+        "en": "4 + 2 + 4 + 2 = 12",
+        "ar": "4 + 2 + 4 + 2 = 12"
+      }
+    }
+  ],
+  "bonus": {
+    "id": "bonus_g02",
+    "title": {
+      "fr": "Le jardin des rectangles",
+      "en": "Rectangle garden",
+      "ar": "حديقة المستطيلات"
+    },
+    "instructions": {
+      "fr": "Résous les deux énigmes pour aider le monde et débloquer ta récompense.",
+      "en": "Solve both puzzles to help the world and unlock your reward.",
+      "ar": "حل اللغزين لمساعدة العالم وفتح مكافأتك."
+    },
+    "exercises": [
+      {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "shape": "rectangle",
+          "property": "sides",
+          "count": 1
+        },
+        "question": {
+          "fr": "Combien de côtés compte un modèle de type rectangle ?",
+          "en": "How many sides does a rectangle model have?",
+          "ar": "كم عدد أضلاع في نموذج من نوع مستطيل؟"
+        },
+        "answer": {
+          "type": "integer",
+          "value": "4"
+        },
+        "hint": {
+          "fr": "Compte chaque élément une seule fois, même s’il est caché.",
+          "en": "Count every element once, including hidden ones.",
+          "ar": "عد كل عنصر مرة واحدة، حتى العناصر المخفية."
+        },
+        "explanation": {
+          "fr": "Chaque modèle compte 4 côtés : 1 × 4 = 4.",
+          "en": "Each model has 4 sides: 1 × 4 = 4.",
+          "ar": "في كل نموذج 4 من أضلاع: 1 × 4 = 4."
+        },
+        "source": "reference",
+        "id": "g02_e16",
+        "level": 3
+      },
+      {
+        "skill_id": "g02_perimeter",
+        "operation": "add",
+        "params": {
+          "a": 100,
+          "b": 48,
+          "context": "rectangle_perimeter",
+          "length": 50,
+          "width": 24,
+          "unit": "cm"
+        },
+        "question": {
+          "fr": "Un rectangle a deux côtés voisins de 50 cm et 24 cm. Quel est son périmètre en cm ?",
+          "en": "A rectangle has adjacent sides 50 cm and 24 cm. What is its perimeter in cm?",
+          "ar": "شكل من نوع مستطيل ضلعاه المتجاوران 50 cm و24 cm. ما محيطه بوحدة cm؟"
+        },
+        "answer": {
+          "type": "integer",
+          "value": "148"
+        },
+        "hint": {
+          "fr": "Additionne les longueurs des 4 côtés.",
+          "en": "Add the lengths of all 4 sides.",
+          "ar": "اجمع أطوال الأضلاع الـ 4."
+        },
+        "explanation": {
+          "fr": "50 + 24 + 50 + 24 = 148 cm",
+          "en": "50 + 24 + 50 + 24 = 148 cm",
+          "ar": "50 + 24 + 50 + 24 = 148 cm"
+        },
+        "source": "reference",
+        "id": "g02_e17",
+        "level": 3
+      }
+    ],
+    "reward_id": "reward_g02",
+    "reward_name": {
+      "fr": "Bâtisseur du rectangle",
+      "en": "Rectangle builder",
+      "ar": "باني المستطيل"
+    }
+  }
+}

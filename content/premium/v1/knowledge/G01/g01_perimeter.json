@@ -1,0 +1,676 @@
+{
+  "schema_version": "premium-1",
+  "id": "g01_perimeter",
+  "review_status": "reference",
+  "course_id": "G01",
+  "skill_id": "g01_perimeter",
+  "operations": [
+    "perimeter"
+  ],
+  "levels": [
+    1,
+    2,
+    3
+  ],
+  "prerequisite_ids": [],
+  "definition": {
+    "fr": "Le périmètre est la longueur du tour d’une figure, comme le ruban nécessaire pour entourer un cadre. Ce n’est pas la surface à l’intérieur.",
+    "en": "Perimeter is the distance around a shape, like the ribbon needed to surround a frame. It is not the surface inside.",
+    "ar": "المحيط طول المسار حول الشكل مثل شريط يحيط بإطار. ليس المساحة داخله."
+  },
+  "vocabulary": [
+    {
+      "term": {
+        "fr": "Mesurer le tour",
+        "en": "Measure around",
+        "ar": "قياس المحيط"
+      },
+      "definition": {
+        "fr": "Le périmètre est la longueur du tour d’une figure, comme le ruban nécessaire pour entourer un cadre. Ce n’est pas la surface à l’intérieur.",
+        "en": "Perimeter is the distance around a shape, like the ribbon needed to surround a frame. It is not the surface inside.",
+        "ar": "المحيط طول المسار حول الشكل مثل شريط يحيط بإطار. ليس المساحة داخله."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "g01_perimeter.trace",
+      "representation": "polygon_lengths",
+      "explanation": {
+        "fr": "Pars d’un coin et suis les bords jusqu’au point de départ. Additionne chaque longueur une seule fois.",
+        "en": "Start at a corner and trace edges back to it. Add every side length exactly once.",
+        "ar": "ابدأ من رأس وتتبّع الحواف حتى تعود إليه. اجمع طول كل ضلع مرة واحدة."
+      },
+      "conditions": {
+        "operations": [
+          "perimeter"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Faut-il couvrir l’intérieur ou entourer le bord ?",
+        "en": "Do we cover the inside or go around the edge?",
+        "ar": "هل نغطّي الداخل أم نحيط بالحافة؟"
+      }
+    },
+    {
+      "id": "g01_perimeter.pairs",
+      "representation": "polygon_lengths",
+      "explanation": {
+        "fr": "Repère les côtés de même longueur. Pour 4 côtés égaux, utilise 4 fois la longueur. Pour 2 paires égales, additionne les 2 longueurs différentes puis double.",
+        "en": "Find equal sides. For 4 equal sides use 4 times one length. For 2 equal pairs add the two different side lengths then double.",
+        "ar": "حدّد الأضلاع المتساوية. إذا تساوت الأضلاع الـ 4 فاضرب طول ضلع في 4. إذا وجدت زوجين متساويين فاجمع الطولين ثم ضاعف."
+      },
+      "conditions": {
+        "operations": [
+          "perimeter"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Faut-il couvrir l’intérieur ou entourer le bord ?",
+        "en": "Do we cover the inside or go around the edge?",
+        "ar": "هل نغطّي الداخل أم نحيط بالحافة؟"
+      }
+    },
+    {
+      "id": "g01_perimeter.ribbon",
+      "representation": "polygon_lengths",
+      "explanation": {
+        "fr": "Imagine un ruban droit que tu coupes en morceaux, un morceau pour chaque côté. Réunis les longueurs des morceaux pour retrouver celle du ruban entier.",
+        "en": "Imagine a ribbon cut into pieces, one piece per side. Join the lengths to recover the full ribbon length.",
+        "ar": "تخيّل شريطًا تقطعه إلى أجزاء، جزء لكل ضلع. اجمع أطوال الأجزاء لمعرفة طول الشريط الكامل."
+      },
+      "conditions": {
+        "operations": [
+          "perimeter"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Faut-il couvrir l’intérieur ou entourer le bord ?",
+        "en": "Do we cover the inside or go around the edge?",
+        "ar": "هل نغطّي الداخل أم نحيط بالحافة؟"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "level": 1,
+      "concept_id": "1.5",
+      "operation": "perimeter",
+      "variant": "perimeter_square",
+      "candidate": {
+        "skill": "g01_perimeter",
+        "kind": "perimeter",
+        "values": [
+          5
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "g01_perimeter",
+        "operation": "perimeter_square",
+        "params": {
+          "side": 5
+        }
+      },
+      "expected": "20",
+      "representation": "polygon_lengths",
+      "method_id": "g01_perimeter.trace"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.5",
+      "operation": "perimeter",
+      "variant": "perimeter_square",
+      "candidate": {
+        "skill": "g01_perimeter",
+        "kind": "perimeter",
+        "values": [
+          18
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "g01_perimeter",
+        "operation": "perimeter_square",
+        "params": {
+          "side": 18
+        }
+      },
+      "expected": "72",
+      "representation": "polygon_lengths",
+      "method_id": "g01_perimeter.trace"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.5",
+      "operation": "perimeter",
+      "variant": "perimeter_square",
+      "candidate": {
+        "skill": "g01_perimeter",
+        "kind": "perimeter",
+        "values": [
+          64
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "g01_perimeter",
+        "operation": "perimeter_square",
+        "params": {
+          "side": 64
+        }
+      },
+      "expected": "256",
+      "representation": "polygon_lengths",
+      "method_id": "g01_perimeter.trace"
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "g01_perimeter.common",
+      "description": {
+        "fr": "Calcule l’aire au lieu du tour.",
+        "en": "Calculates area instead of perimeter.",
+        "ar": "يحسب المساحة بدل المحيط."
+      },
+      "not_a_diagnosis": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "g01_perimeter.check",
+      "question": {
+        "fr": "Faut-il couvrir l’intérieur ou entourer le bord ?",
+        "en": "Do we cover the inside or go around the edge?",
+        "ar": "هل نغطّي الداخل أم نحيط بالحافة؟"
+      },
+      "requires_server_check": true
+    }
+  ],
+  "remediation": [
+    {
+      "id": "g01_perimeter.remedy",
+      "text": {
+        "fr": "Suis seulement le contour et note chaque côté en cm.",
+        "en": "Trace only the boundary and label each side in cm.",
+        "ar": "تتبّع المحيط فقط وسجّل طول كل ضلع بـ cm."
+      },
+      "practice_selection": "same_operation_and_level_distinct_candidate",
+      "no_score": true
+    }
+  ],
+  "reference_dialogues": [
+    {
+      "level": 1,
+      "concept_id": "1.5",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g01_perimeter.trace",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le périmètre est la longueur du tour d’une figure, comme le ruban nécessaire pour entourer un cadre. Ce n’est pas la surface à l’intérieur.",
+            "en": "Perimeter is the distance around a shape, like the ribbon needed to surround a frame. It is not the surface inside.",
+            "ar": "المحيط طول المسار حول الشكل مثل شريط يحيط بإطار. ليس المساحة داخله."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le périmètre est la longueur du tour d’une figure, comme le ruban nécessaire pour entourer un cadre. Ce n’est pas la surface à l’intérieur.",
+            "en": "Perimeter is the distance around a shape, like the ribbon needed to surround a frame. It is not the surface inside.",
+            "ar": "المحيط طول المسار حول الشكل مثل شريط يحيط بإطار. ليس المساحة داخله."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Suis le contour et additionne les longueurs des 4 côtés, une seule fois chacune.",
+            "en": "Trace the boundary and add all 4 side lengths once each.",
+            "ar": "تتبّع الحدود واجمع أطوال الأضلاع الـ 4 مرة واحدة لكل ضلع."
+          },
+          "equation": "5 + 5 + 5 + 5 = 20 cm",
+          "action": {
+            "kind": "trace_sides"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Repère les côtés de même longueur. Pour 4 côtés égaux, utilise 4 fois la longueur. Pour 2 paires égales, additionne les 2 longueurs différentes puis double.",
+            "en": "Find equal sides. For 4 equal sides use 4 times one length. For 2 equal pairs add the two different side lengths then double.",
+            "ar": "حدّد الأضلاع المتساوية. إذا تساوت الأضلاع الـ 4 فاضرب طول ضلع في 4. إذا وجدت زوجين متساويين فاجمع الطولين ثم ضاعف."
+          },
+          "equation": "4 × 5 = 20 cm",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Un carré a un côté de 7 cm. Quel est son périmètre ?",
+            "en": "A square has side 7 cm. What is its perimeter?",
+            "ar": "مربع ضلعه 7 cm. ما محيطه؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "28"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.5",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g01_perimeter.trace",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le périmètre est la longueur du tour d’une figure, comme le ruban nécessaire pour entourer un cadre. Ce n’est pas la surface à l’intérieur.",
+            "en": "Perimeter is the distance around a shape, like the ribbon needed to surround a frame. It is not the surface inside.",
+            "ar": "المحيط طول المسار حول الشكل مثل شريط يحيط بإطار. ليس المساحة داخله."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le périmètre est la longueur du tour d’une figure, comme le ruban nécessaire pour entourer un cadre. Ce n’est pas la surface à l’intérieur.",
+            "en": "Perimeter is the distance around a shape, like the ribbon needed to surround a frame. It is not the surface inside.",
+            "ar": "المحيط طول المسار حول الشكل مثل شريط يحيط بإطار. ليس المساحة داخله."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Suis le contour et additionne les longueurs des 4 côtés, une seule fois chacune.",
+            "en": "Trace the boundary and add all 4 side lengths once each.",
+            "ar": "تتبّع الحدود واجمع أطوال الأضلاع الـ 4 مرة واحدة لكل ضلع."
+          },
+          "equation": "18 + 18 + 18 + 18 = 72 cm",
+          "action": {
+            "kind": "trace_sides"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Repère les côtés de même longueur. Pour 4 côtés égaux, utilise 4 fois la longueur. Pour 2 paires égales, additionne les 2 longueurs différentes puis double.",
+            "en": "Find equal sides. For 4 equal sides use 4 times one length. For 2 equal pairs add the two different side lengths then double.",
+            "ar": "حدّد الأضلاع المتساوية. إذا تساوت الأضلاع الـ 4 فاضرب طول ضلع في 4. إذا وجدت زوجين متساويين فاجمع الطولين ثم ضاعف."
+          },
+          "equation": "4 × 18 = 72 cm",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Un carré a un côté de 20 cm. Quel est son périmètre ?",
+            "en": "A square has side 20 cm. What is its perimeter?",
+            "ar": "مربع ضلعه 20 cm. ما محيطه؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "80"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.5",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g01_perimeter.trace",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le périmètre est la longueur du tour d’une figure, comme le ruban nécessaire pour entourer un cadre. Ce n’est pas la surface à l’intérieur.",
+            "en": "Perimeter is the distance around a shape, like the ribbon needed to surround a frame. It is not the surface inside.",
+            "ar": "المحيط طول المسار حول الشكل مثل شريط يحيط بإطار. ليس المساحة داخله."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le périmètre est la longueur du tour d’une figure, comme le ruban nécessaire pour entourer un cadre. Ce n’est pas la surface à l’intérieur.",
+            "en": "Perimeter is the distance around a shape, like the ribbon needed to surround a frame. It is not the surface inside.",
+            "ar": "المحيط طول المسار حول الشكل مثل شريط يحيط بإطار. ليس المساحة داخله."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Suis le contour et additionne les longueurs des 4 côtés, une seule fois chacune.",
+            "en": "Trace the boundary and add all 4 side lengths once each.",
+            "ar": "تتبّع الحدود واجمع أطوال الأضلاع الـ 4 مرة واحدة لكل ضلع."
+          },
+          "equation": "64 + 64 + 64 + 64 = 256 cm",
+          "action": {
+            "kind": "trace_sides"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Repère les côtés de même longueur. Pour 4 côtés égaux, utilise 4 fois la longueur. Pour 2 paires égales, additionne les 2 longueurs différentes puis double.",
+            "en": "Find equal sides. For 4 equal sides use 4 times one length. For 2 equal pairs add the two different side lengths then double.",
+            "ar": "حدّد الأضلاع المتساوية. إذا تساوت الأضلاع الـ 4 فاضرب طول ضلع في 4. إذا وجدت زوجين متساويين فاجمع الطولين ثم ضاعف."
+          },
+          "equation": "4 × 64 = 256 cm",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Un carré a un côté de 66 cm. Quel est son périmètre ?",
+            "en": "A square has side 66 cm. What is its perimeter?",
+            "ar": "مربع ضلعه 66 cm. ما محيطه؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "264"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    }
+  ],
+  "reviewer": null,
+  "selection_rules": {
+    "current_hint": "use_exact_operation_values_and_scene_no_answer_leak",
+    "another": "distinct_example_same_operation_and_level",
+    "explain": "different_method_then_checkpoint",
+    "exhaustion": "state_no_new_valid_method_offer_review",
+    "local": "same_quality_requirements"
+  },
+  "guided_plans": [
+    {
+      "id": "g01_perimeter:1.5:guided",
+      "level": 1,
+      "concept_id": "1.5",
+      "variant": "perimeter_square",
+      "operation": "perimeter",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g01_perimeter",
+        "operation": "perimeter_square",
+        "params": {
+          "side": 5
+        }
+      },
+      "method_id": "g01_perimeter.trace",
+      "intro": {
+        "fr": "Un carré a un côté de 5 cm. Quel est son périmètre ?",
+        "en": "A square has side 5 cm. What is its perimeter?",
+        "ar": "مربع ضلعه 5 cm. ما محيطه؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Combien de côtés faut-il compter pour faire tout le tour ?",
+          "en": "How many sides must we count to go all the way around?",
+          "ar": "كم ضلعًا نعدّ لنحيط بالشكل كله؟"
+        },
+        "answer_type": "integer",
+        "expected": "4",
+        "on_error": {
+          "fr": "Suis seulement le contour et note chaque côté en cm.",
+          "en": "Trace only the boundary and label each side in cm.",
+          "ar": "تتبّع المحيط فقط وسجّل طول كل ضلع بـ cm."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.5",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Un carré a un côté de 7 cm. Quel est son périmètre ?",
+          "en": "A square has side 7 cm. What is its perimeter?",
+          "ar": "مربع ضلعه 7 cm. ما محيطه؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "28",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Suis seulement le contour et note chaque côté en cm.",
+          "en": "Trace only the boundary and label each side in cm.",
+          "ar": "تتبّع المحيط فقط وسجّل طول كل ضلع بـ cm."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g01_perimeter.pairs",
+        "g01_perimeter.ribbon"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g01_perimeter:2.5:guided",
+      "level": 2,
+      "concept_id": "2.5",
+      "variant": "perimeter_square",
+      "operation": "perimeter",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g01_perimeter",
+        "operation": "perimeter_square",
+        "params": {
+          "side": 18
+        }
+      },
+      "method_id": "g01_perimeter.trace",
+      "intro": {
+        "fr": "Un carré a un côté de 18 cm. Quel est son périmètre ?",
+        "en": "A square has side 18 cm. What is its perimeter?",
+        "ar": "مربع ضلعه 18 cm. ما محيطه؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Combien de côtés faut-il compter pour faire tout le tour ?",
+          "en": "How many sides must we count to go all the way around?",
+          "ar": "كم ضلعًا نعدّ لنحيط بالشكل كله؟"
+        },
+        "answer_type": "integer",
+        "expected": "4",
+        "on_error": {
+          "fr": "Suis seulement le contour et note chaque côté en cm.",
+          "en": "Trace only the boundary and label each side in cm.",
+          "ar": "تتبّع المحيط فقط وسجّل طول كل ضلع بـ cm."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.5",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Un carré a un côté de 20 cm. Quel est son périmètre ?",
+          "en": "A square has side 20 cm. What is its perimeter?",
+          "ar": "مربع ضلعه 20 cm. ما محيطه؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "80",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Suis seulement le contour et note chaque côté en cm.",
+          "en": "Trace only the boundary and label each side in cm.",
+          "ar": "تتبّع المحيط فقط وسجّل طول كل ضلع بـ cm."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g01_perimeter.pairs",
+        "g01_perimeter.ribbon"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g01_perimeter:3.5:guided",
+      "level": 3,
+      "concept_id": "3.5",
+      "variant": "perimeter_square",
+      "operation": "perimeter",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g01_perimeter",
+        "operation": "perimeter_square",
+        "params": {
+          "side": 64
+        }
+      },
+      "method_id": "g01_perimeter.trace",
+      "intro": {
+        "fr": "Un carré a un côté de 64 cm. Quel est son périmètre ?",
+        "en": "A square has side 64 cm. What is its perimeter?",
+        "ar": "مربع ضلعه 64 cm. ما محيطه؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Combien de côtés faut-il compter pour faire tout le tour ?",
+          "en": "How many sides must we count to go all the way around?",
+          "ar": "كم ضلعًا نعدّ لنحيط بالشكل كله؟"
+        },
+        "answer_type": "integer",
+        "expected": "4",
+        "on_error": {
+          "fr": "Suis seulement le contour et note chaque côté en cm.",
+          "en": "Trace only the boundary and label each side in cm.",
+          "ar": "تتبّع المحيط فقط وسجّل طول كل ضلع بـ cm."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.5",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Un carré a un côté de 66 cm. Quel est son périmètre ?",
+          "en": "A square has side 66 cm. What is its perimeter?",
+          "ar": "مربع ضلعه 66 cm. ما محيطه؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "264",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Suis seulement le contour et note chaque côté en cm.",
+          "en": "Trace only the boundary and label each side in cm.",
+          "ar": "تتبّع المحيط فقط وسجّل طول كل ضلع بـ cm."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g01_perimeter.pairs",
+        "g01_perimeter.ribbon"
+      ],
+      "review_status": "reference"
+    }
+  ]
+}

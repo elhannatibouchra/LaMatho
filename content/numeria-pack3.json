@@ -1,0 +1,1204 @@
+{
+  "N02": {
+    "guide": {
+      "scenario": {
+        "fr": "Le marché prépare les paniers. Aide à compter les fruits reçus et ceux vendus.",
+        "en": "The market is preparing baskets. Count the fruit delivered and sold.",
+        "ar": "يجهز السوق السلال. ساعد في حساب الفواكه الواردة والمبيعة."
+      },
+      "see": {
+        "fr": "Additionner, c’est réunir. Soustraire, c’est retirer ou chercher un écart. Aligne unités, dizaines et centaines.",
+        "en": "Adding joins amounts. Subtracting removes or finds a difference. Line up ones, tens and hundreds.",
+        "ar": "الجمع ضم كميات، والطرح إزالة كمية أو حساب الفرق. رتب الآحاد والعشرات والمئات."
+      },
+      "example": [
+        {
+          "fr": "Le marché a 27 pommes et reçoit 15 pommes.",
+          "en": "The market has 27 apples and receives 15 more.",
+          "ar": "في السوق 27 تفاحة وتصل 15 تفاحة أخرى."
+        },
+        {
+          "fr": "7 + 5 = 12 : échange 10 unités contre 1 dizaine.",
+          "en": "7 + 5 = 12: trade 10 ones for 1 ten.",
+          "ar": "7 + 5 = 12: استبدل 10 آحاد بعشرة واحدة."
+        },
+        {
+          "fr": "2 + 1 + 1 = 4 dizaines : 42. Vérifie : 42 - 15 = 27.",
+          "en": "2 + 1 + 1 = 4 tens: 42. Check: 42 - 15 = 27.",
+          "ar": "2 + 1 + 1 = 4 عشرات: 42. تحقق: 42 - 15 = 27."
+        }
+      ],
+      "task": {
+        "fr": "Ajoute 8 fruits à 16, puis échange 10 unités contre une dizaine.",
+        "en": "Add 8 fruits to 16, then trade 10 ones for a ten.",
+        "ar": "أضف 8 فواكه إلى 16 ثم استبدل 10 آحاد بعشرة."
+      },
+      "checked": {
+        "fr": "24 - 8 = ?",
+        "en": "24 - 8 = ?",
+        "ar": "24 - 8 = ?"
+      },
+      "options": [
+        "14",
+        "16",
+        "32"
+      ],
+      "correct": "16",
+      "explain": {
+        "fr": "Retire 8 de 24 : 24 - 8 = 16.",
+        "en": "Take 8 from 24: 24 - 8 = 16.",
+        "ar": "اطرح 8 من 24: 24 - 8 = 16."
+      },
+      "recap": {
+        "fr": "L’addition et la soustraction sont inverses. Regroupe par 10 et vérifie le résultat.",
+        "en": "Addition and subtraction undo each other. Regroup by 10 and check.",
+        "ar": "الجمع والطرح عمليتان عكسيتان. اجمع كل 10 آحاد وتحقق من الناتج."
+      },
+      "visual": "base10_trade"
+    },
+    "manipulation": {
+      "visual": "base10_trade",
+      "initial": {
+        "tens": 1,
+        "ones": 6,
+        "added_ones": 0
+      },
+      "actions": [
+        "add_one(max=8)",
+        "trade_10_ones_for_ten"
+      ],
+      "success": {
+        "tens": 2,
+        "ones": 4,
+        "added_ones": 8
+      },
+      "retry": "Reset to initial; undo last valid action. Incorrect action cannot complete activity. Keep user in lesson.",
+      "accessibility": "Buttons with translated accessible names, keyboard Tab/Enter/Space, announce updated state with aria-live; equivalent numeric or choice response checked by same deterministic criterion; never use color alone.",
+      "status": "requires_renderer"
+    },
+    "generation": {
+      "n02_add": {
+        "operations": [
+          "add"
+        ],
+        "params_by_operation": {
+          "add": [
+            "a",
+            "b"
+          ]
+        },
+        "level_domains": "a,b: 0..99 / 0..999 / 0..9999; sum <= 999999; nontrivial operands",
+        "valid_examples": [
+          {
+            "operation": "add",
+            "params": {
+              "a": 27,
+              "b": 15
+            },
+            "answer": {
+              "type": "integer",
+              "value": "42"
+            }
+          },
+          {
+            "operation": "add",
+            "params": {
+              "a": 5607,
+              "b": 3489
+            },
+            "answer": {
+              "type": "integer",
+              "value": "9096"
+            }
+          }
+        ],
+        "reject_and_common_errors": "Confondre les opérations, oublier la retenue ou l’emprunt, mal aligner les positions. Refuser résultat négatif ou hors bornes.",
+        "exact_validator": "Use operation and typed params, not Groq answer. See scripts/validate_pack3.py for offline reference calculations and docs/INTEGRATION.md for runtime restrictions.",
+        "visual_checks": "Use course-specific renderer and deterministic criteria from docs/INTEGRATION.md; preserve same mathematical quantities across FR/EN/AR; no answer leakage, no duplicate correct choice; provide text equivalent.",
+        "local_fallback": "Sample valid parameters from same domains deterministically; recompute and deduplicate; do not relabel local output as Groq.",
+        "groq_candidate": "Generate only supported operation/kind, bounded typed values and allowed context; reject extras; server calculates answer and produces localized wording.",
+        "tutor_plan": "Use the current structured plan with three distinct valid activities for the same skill; no current answer leakage; use closed facts for geometry and precomputed valid conversion tuples; cache and fallback as current engine."
+      },
+      "n02_sub": {
+        "operations": [
+          "subtract"
+        ],
+        "params_by_operation": {
+          "subtract": [
+            "a",
+            "b"
+          ]
+        },
+        "level_domains": "a,b: 0..99 / 0..999 / 0..9999; a>=b; include borrowing",
+        "valid_examples": [
+          {
+            "operation": "subtract",
+            "params": {
+              "a": 42,
+              "b": 18
+            },
+            "answer": {
+              "type": "integer",
+              "value": "24"
+            }
+          },
+          {
+            "operation": "subtract",
+            "params": {
+              "a": 9200,
+              "b": 4785
+            },
+            "answer": {
+              "type": "integer",
+              "value": "4415"
+            }
+          }
+        ],
+        "reject_and_common_errors": "Confondre les opérations, oublier la retenue ou l’emprunt, mal aligner les positions. Refuser résultat négatif ou hors bornes.",
+        "exact_validator": "Use operation and typed params, not Groq answer. See scripts/validate_pack3.py for offline reference calculations and docs/INTEGRATION.md for runtime restrictions.",
+        "visual_checks": "Use course-specific renderer and deterministic criteria from docs/INTEGRATION.md; preserve same mathematical quantities across FR/EN/AR; no answer leakage, no duplicate correct choice; provide text equivalent.",
+        "local_fallback": "Sample valid parameters from same domains deterministically; recompute and deduplicate; do not relabel local output as Groq.",
+        "groq_candidate": "Generate only supported operation/kind, bounded typed values and allowed context; reject extras; server calculates answer and produces localized wording.",
+        "tutor_plan": "Use the current structured plan with three distinct valid activities for the same skill; no current answer leakage; use closed facts for geometry and precomputed valid conversion tuples; cache and fallback as current engine."
+      }
+    },
+    "plans": {
+      "1": [
+        {
+          "skill": "n02_add",
+          "allowed_operations": [
+            "add"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n02_sub",
+          "allowed_operations": [
+            "subtract"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n02_add",
+          "allowed_operations": [
+            "add"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n02_sub",
+          "allowed_operations": [
+            "subtract"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n02_add",
+          "allowed_operations": [
+            "add"
+          ],
+          "template_context": "plain"
+        }
+      ],
+      "2": [
+        {
+          "skill": "n02_add",
+          "allowed_operations": [
+            "add"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n02_sub",
+          "allowed_operations": [
+            "subtract"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n02_add",
+          "allowed_operations": [
+            "add"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n02_sub",
+          "allowed_operations": [
+            "subtract"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n02_add",
+          "allowed_operations": [
+            "add"
+          ],
+          "template_context": "plain"
+        }
+      ],
+      "3": [
+        {
+          "skill": "n02_add",
+          "allowed_operations": [
+            "add"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n02_sub",
+          "allowed_operations": [
+            "subtract"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n02_add",
+          "allowed_operations": [
+            "add"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n02_sub",
+          "allowed_operations": [
+            "subtract"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n02_add",
+          "allowed_operations": [
+            "add"
+          ],
+          "template_context": "plain"
+        }
+      ],
+      "bonus": [
+        {
+          "skill": "n02_add",
+          "allowed_operations": [
+            "add"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n02_sub",
+          "allowed_operations": [
+            "subtract"
+          ],
+          "template_context": "plain"
+        }
+      ]
+    }
+  },
+  "N03": {
+    "guide": {
+      "scenario": {
+        "fr": "Le boulanger range ses pains dans des paniers identiques.",
+        "en": "The baker arranges bread in equal baskets.",
+        "ar": "يرتب الخباز الخبز في سلال متساوية."
+      },
+      "see": {
+        "fr": "Multiplier, c’est compter des groupes égaux. Diviser, c’est partager ou former des groupes. Le reste est plus petit que le diviseur.",
+        "en": "Multiplication counts equal groups. Division shares or makes groups. The remainder is smaller than the divisor.",
+        "ar": "الضرب يحسب مجموعات متساوية. القسمة توزع أو تكون مجموعات. الباقي أصغر من المقسوم عليه."
+      },
+      "example": [
+        {
+          "fr": "3 paniers de 4 pains donnent 3 × 4 = 12.",
+          "en": "3 baskets of 4 loaves give 3 × 4 = 12.",
+          "ar": "3 سلال بكل منها 4 أرغفة تعطي 3 × 4 = 12."
+        },
+        {
+          "fr": "Partage 14 pains dans 3 paniers : 4 dans chacun.",
+          "en": "Share 14 loaves into 3 baskets: 4 in each.",
+          "ar": "وزع 14 رغيفا على 3 سلال: 4 في كل سلة."
+        },
+        {
+          "fr": "3 × 4 + 2 = 14 : quotient 4, reste 2.",
+          "en": "3 × 4 + 2 = 14: quotient 4, remainder 2.",
+          "ar": "3 × 4 + 2 = 14: الخارج 4 والباقي 2."
+        }
+      ],
+      "task": {
+        "fr": "Distribue 17 pains dans 4 paniers, en donnant autant à chacun.",
+        "en": "Share 17 loaves equally among 4 baskets.",
+        "ar": "وزع 17 رغيفا بالتساوي على 4 سلال."
+      },
+      "checked": {
+        "fr": "17 = 4 × 4 + ?",
+        "en": "17 = 4 × 4 + ?",
+        "ar": "17 = 4 × 4 + ?"
+      },
+      "options": [
+        "0",
+        "1",
+        "3"
+      ],
+      "correct": "1",
+      "explain": {
+        "fr": "16 pains sont distribués et 1 reste.",
+        "en": "16 loaves are shared and 1 is left.",
+        "ar": "تم توزيع 16 رغيفا وبقي 1."
+      },
+      "recap": {
+        "fr": "Produit = groupes × quantité. Dividende = diviseur × quotient + reste.",
+        "en": "Product = groups × size. Dividend = divisor × quotient + remainder.",
+        "ar": "حاصل الضرب = عدد المجموعات × حجم المجموعة. المقسوم = المقسوم عليه × الخارج + الباقي."
+      },
+      "visual": "equal_share"
+    },
+    "manipulation": {
+      "visual": "equal_share",
+      "initial": {
+        "stock": 17,
+        "baskets": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "actions": [
+        "move_one_to_basket",
+        "undo"
+      ],
+      "success": {
+        "stock": 1,
+        "baskets": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "retry": "Reset to initial; undo last valid action. Incorrect action cannot complete activity. Keep user in lesson.",
+      "accessibility": "Buttons with translated accessible names, keyboard Tab/Enter/Space, announce updated state with aria-live; equivalent numeric or choice response checked by same deterministic criterion; never use color alone.",
+      "status": "requires_renderer"
+    },
+    "generation": {
+      "n03_multiply": {
+        "operations": [
+          "multiply"
+        ],
+        "params_by_operation": {
+          "multiply": [
+            "a",
+            "b"
+          ]
+        },
+        "level_domains": "a,b: 2..10 / a 2..30,b 2..10 / a 2..50,b 2..20",
+        "valid_examples": [
+          {
+            "operation": "multiply",
+            "params": {
+              "a": 3,
+              "b": 7
+            },
+            "answer": {
+              "type": "integer",
+              "value": "21"
+            }
+          },
+          {
+            "operation": "multiply",
+            "params": {
+              "a": 27,
+              "b": 14
+            },
+            "answer": {
+              "type": "integer",
+              "value": "378"
+            }
+          }
+        ],
+        "reject_and_common_errors": "Confondre nombre de groupes et quantité par groupe ; reste égal au diviseur ou plus grand ; diviseur nul. Contrôler a=bq+r.",
+        "exact_validator": "Use operation and typed params, not Groq answer. See scripts/validate_pack3.py for offline reference calculations and docs/INTEGRATION.md for runtime restrictions.",
+        "visual_checks": "Use course-specific renderer and deterministic criteria from docs/INTEGRATION.md; preserve same mathematical quantities across FR/EN/AR; no answer leakage, no duplicate correct choice; provide text equivalent.",
+        "local_fallback": "Sample valid parameters from same domains deterministically; recompute and deduplicate; do not relabel local output as Groq.",
+        "groq_candidate": "Generate only supported operation/kind, bounded typed values and allowed context; reject extras; server calculates answer and produces localized wording.",
+        "tutor_plan": "Use the current structured plan with three distinct valid activities for the same skill; no current answer leakage; use closed facts for geometry and precomputed valid conversion tuples; cache and fallback as current engine."
+      },
+      "n03_divide": {
+        "operations": [
+          "divide_exact",
+          "division_remainder"
+        ],
+        "params_by_operation": {
+          "divide_exact": [
+            "a",
+            "b"
+          ],
+          "division_remainder": [
+            "a",
+            "b",
+            "part"
+          ]
+        },
+        "level_domains": "divisor 2..10 / 2..12 / 2..20; quotient 1..10 / 1..20 / 1..50; remainder 0..divisor-1; choose part quotient or remainder",
+        "valid_examples": [
+          {
+            "operation": "divide_exact",
+            "params": {
+              "a": 24,
+              "b": 6
+            },
+            "answer": {
+              "type": "integer",
+              "value": "4"
+            }
+          },
+          {
+            "operation": "division_remainder",
+            "params": {
+              "a": 157,
+              "b": 12,
+              "part": "remainder"
+            },
+            "answer": {
+              "type": "integer",
+              "value": "1"
+            }
+          }
+        ],
+        "reject_and_common_errors": "Confondre nombre de groupes et quantité par groupe ; reste égal au diviseur ou plus grand ; diviseur nul. Contrôler a=bq+r.",
+        "exact_validator": "Use operation and typed params, not Groq answer. See scripts/validate_pack3.py for offline reference calculations and docs/INTEGRATION.md for runtime restrictions.",
+        "visual_checks": "Use course-specific renderer and deterministic criteria from docs/INTEGRATION.md; preserve same mathematical quantities across FR/EN/AR; no answer leakage, no duplicate correct choice; provide text equivalent.",
+        "local_fallback": "Sample valid parameters from same domains deterministically; recompute and deduplicate; do not relabel local output as Groq.",
+        "groq_candidate": "Generate only supported operation/kind, bounded typed values and allowed context; reject extras; server calculates answer and produces localized wording.",
+        "tutor_plan": "Use the current structured plan with three distinct valid activities for the same skill; no current answer leakage; use closed facts for geometry and precomputed valid conversion tuples; cache and fallback as current engine."
+      }
+    },
+    "plans": {
+      "1": [
+        {
+          "skill": "n03_multiply",
+          "allowed_operations": [
+            "multiply"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n03_divide",
+          "allowed_operations": [
+            "divide_exact"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n03_multiply",
+          "allowed_operations": [
+            "multiply"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n03_divide",
+          "allowed_operations": [
+            "division_remainder"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n03_multiply",
+          "allowed_operations": [
+            "multiply"
+          ],
+          "template_context": "plain"
+        }
+      ],
+      "2": [
+        {
+          "skill": "n03_multiply",
+          "allowed_operations": [
+            "multiply"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n03_divide",
+          "allowed_operations": [
+            "divide_exact"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n03_multiply",
+          "allowed_operations": [
+            "multiply"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n03_divide",
+          "allowed_operations": [
+            "division_remainder"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n03_multiply",
+          "allowed_operations": [
+            "multiply"
+          ],
+          "template_context": "plain"
+        }
+      ],
+      "3": [
+        {
+          "skill": "n03_multiply",
+          "allowed_operations": [
+            "multiply"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n03_divide",
+          "allowed_operations": [
+            "divide_exact"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n03_multiply",
+          "allowed_operations": [
+            "multiply"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n03_divide",
+          "allowed_operations": [
+            "division_remainder"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n03_multiply",
+          "allowed_operations": [
+            "multiply"
+          ],
+          "template_context": "plain"
+        }
+      ],
+      "bonus": [
+        {
+          "skill": "n03_multiply",
+          "allowed_operations": [
+            "multiply"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n03_divide",
+          "allowed_operations": [
+            "division_remainder"
+          ],
+          "template_context": "plain"
+        }
+      ]
+    }
+  },
+  "N04": {
+    "guide": {
+      "scenario": {
+        "fr": "Partage les galettes du banquet en parts égales.",
+        "en": "Share the feast’s flatbreads into equal pieces.",
+        "ar": "قسم فطائر الوليمة إلى أجزاء متساوية."
+      },
+      "see": {
+        "fr": "Le dénominateur compte toutes les parts égales et le numérateur celles que l’on prend. Pour additionner, il faut des parts de même taille.",
+        "en": "The denominator counts all equal parts; the numerator counts the selected ones. To add, pieces must be the same size.",
+        "ar": "المقام يعد الأجزاء المتساوية كلها والبسط يعد الأجزاء المختارة. للجمع يجب توحيد حجم الأجزاء."
+      },
+      "example": [
+        {
+          "fr": "Une galette en 4 parts : prends 1 part, soit 1/4.",
+          "en": "A flatbread has 4 equal pieces; take 1, or 1/4.",
+          "ar": "فطيرة مقسمة إلى 4 أجزاء متساوية: خذ جزءا أي 1/4."
+        },
+        {
+          "fr": "1/2 = 2/4 : les deux quantités sont égales.",
+          "en": "1/2 = 2/4: both amounts are equal.",
+          "ar": "1/2 = 2/4: الكميتان متساويتان."
+        },
+        {
+          "fr": "1/2 + 1/4 = 2/4 + 1/4 = 3/4",
+          "en": "1/2 + 1/4 = 2/4 + 1/4 = 3/4",
+          "ar": "1/2 + 1/4 = 2/4 + 1/4 = 3/4"
+        }
+      ],
+      "task": {
+        "fr": "Sur deux bandes de même longueur, colorie 1/2 et son équivalent en quarts.",
+        "en": "On two equal-length strips, shade 1/2 and its equivalent in quarters.",
+        "ar": "على شريطين متساويين في الطول، لون 1/2 وما يكافئه بالأرباع."
+      },
+      "checked": {
+        "fr": "1/4 + 2/4 = ?",
+        "en": "1/4 + 2/4 = ?",
+        "ar": "1/4 + 2/4 = ?"
+      },
+      "options": [
+        "2/4",
+        "3/4",
+        "3/8"
+      ],
+      "correct": "3/4",
+      "explain": {
+        "fr": "On garde le dénominateur 4 et on additionne les numérateurs.",
+        "en": "Keep denominator 4 and add the numerators.",
+        "ar": "نحتفظ بالمقام 4 ونجمع البسطين."
+      },
+      "recap": {
+        "fr": "Compare des parts du même tout. Mets au même dénominateur avant d’additionner ou de soustraire.",
+        "en": "Compare parts of the same whole. Use a common denominator before adding or subtracting.",
+        "ar": "قارن أجزاء من نفس الكل. وحد المقامات قبل الجمع أو الطرح."
+      },
+      "visual": "fraction_strips"
+    },
+    "manipulation": {
+      "visual": "fraction_strips",
+      "initial": {
+        "halves": [
+          false,
+          false
+        ],
+        "quarters": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "actions": [
+        "toggle_half",
+        "toggle_quarter"
+      ],
+      "success": {
+        "halves_count": 1,
+        "quarters_count": 2
+      },
+      "retry": "Reset to initial; undo last valid action. Incorrect action cannot complete activity. Keep user in lesson.",
+      "accessibility": "Buttons with translated accessible names, keyboard Tab/Enter/Space, announce updated state with aria-live; equivalent numeric or choice response checked by same deterministic criterion; never use color alone.",
+      "status": "requires_renderer"
+    },
+    "generation": {
+      "n04_compare": {
+        "operations": [
+          "compare_fraction"
+        ],
+        "params_by_operation": {
+          "compare_fraction": [
+            "a",
+            "b"
+          ]
+        },
+        "level_domains": "positive proper fractions (including equality); same denominator 2..10 / denominators 2..12 with one dividing other or equal / denominators 2..12, lcm <=60",
+        "valid_examples": [
+          {
+            "operation": "compare_fraction",
+            "params": {
+              "a": "1/4",
+              "b": "3/4"
+            },
+            "answer": {
+              "type": "choice",
+              "value": "a"
+            }
+          },
+          {
+            "operation": "compare_fraction",
+            "params": {
+              "a": "5/6",
+              "b": "7/9"
+            },
+            "answer": {
+              "type": "choice",
+              "value": "c"
+            }
+          }
+        ],
+        "reject_and_common_errors": "Addition des dénominateurs ; comparaison des seuls numérateurs ; dénominateur nul ; fractions équivalentes comptées comme différentes.",
+        "exact_validator": "Use operation and typed params, not Groq answer. See scripts/validate_pack3.py for offline reference calculations and docs/INTEGRATION.md for runtime restrictions.",
+        "visual_checks": "Use course-specific renderer and deterministic criteria from docs/INTEGRATION.md; preserve same mathematical quantities across FR/EN/AR; no answer leakage, no duplicate correct choice; provide text equivalent.",
+        "local_fallback": "Sample valid parameters from same domains deterministically; recompute and deduplicate; do not relabel local output as Groq.",
+        "groq_candidate": "Generate only supported operation/kind, bounded typed values and allowed context; reject extras; server calculates answer and produces localized wording.",
+        "tutor_plan": "Use the current structured plan with three distinct valid activities for the same skill; no current answer leakage; use closed facts for geometry and precomputed valid conversion tuples; cache and fallback as current engine."
+      },
+      "n04_calculate": {
+        "operations": [
+          "fraction_add",
+          "fraction_subtract"
+        ],
+        "params_by_operation": {
+          "fraction_add": [
+            "a",
+            "b"
+          ],
+          "fraction_subtract": [
+            "a",
+            "b"
+          ]
+        },
+        "level_domains": "same denominator 2..10 / compatible denominators 2..12 / denominators 2..12 lcm<=60; 0<=a±b<=2; denominators >0",
+        "valid_examples": [
+          {
+            "operation": "fraction_add",
+            "params": {
+              "a": "1/5",
+              "b": "2/5"
+            },
+            "answer": {
+              "type": "fraction",
+              "value": "3/5"
+            }
+          },
+          {
+            "operation": "fraction_subtract",
+            "params": {
+              "a": "7/8",
+              "b": "1/4"
+            },
+            "answer": {
+              "type": "fraction",
+              "value": "5/8"
+            }
+          }
+        ],
+        "reject_and_common_errors": "Addition des dénominateurs ; comparaison des seuls numérateurs ; dénominateur nul ; fractions équivalentes comptées comme différentes.",
+        "exact_validator": "Use operation and typed params, not Groq answer. See scripts/validate_pack3.py for offline reference calculations and docs/INTEGRATION.md for runtime restrictions.",
+        "visual_checks": "Use course-specific renderer and deterministic criteria from docs/INTEGRATION.md; preserve same mathematical quantities across FR/EN/AR; no answer leakage, no duplicate correct choice; provide text equivalent.",
+        "local_fallback": "Sample valid parameters from same domains deterministically; recompute and deduplicate; do not relabel local output as Groq.",
+        "groq_candidate": "Generate only supported operation/kind, bounded typed values and allowed context; reject extras; server calculates answer and produces localized wording.",
+        "tutor_plan": "Use the current structured plan with three distinct valid activities for the same skill; no current answer leakage; use closed facts for geometry and precomputed valid conversion tuples; cache and fallback as current engine."
+      }
+    },
+    "plans": {
+      "1": [
+        {
+          "skill": "n04_compare",
+          "allowed_operations": [
+            "compare_fraction"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n04_calculate",
+          "allowed_operations": [
+            "fraction_add"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n04_compare",
+          "allowed_operations": [
+            "compare_fraction"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n04_calculate",
+          "allowed_operations": [
+            "fraction_subtract"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n04_compare",
+          "allowed_operations": [
+            "compare_fraction"
+          ],
+          "template_context": "plain"
+        }
+      ],
+      "2": [
+        {
+          "skill": "n04_compare",
+          "allowed_operations": [
+            "compare_fraction"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n04_calculate",
+          "allowed_operations": [
+            "fraction_add"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n04_compare",
+          "allowed_operations": [
+            "compare_fraction"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n04_calculate",
+          "allowed_operations": [
+            "fraction_subtract"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n04_compare",
+          "allowed_operations": [
+            "compare_fraction"
+          ],
+          "template_context": "plain"
+        }
+      ],
+      "3": [
+        {
+          "skill": "n04_compare",
+          "allowed_operations": [
+            "compare_fraction"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n04_calculate",
+          "allowed_operations": [
+            "fraction_add"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n04_compare",
+          "allowed_operations": [
+            "compare_fraction"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n04_calculate",
+          "allowed_operations": [
+            "fraction_subtract"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n04_compare",
+          "allowed_operations": [
+            "compare_fraction"
+          ],
+          "template_context": "plain"
+        }
+      ],
+      "bonus": [
+        {
+          "skill": "n04_compare",
+          "allowed_operations": [
+            "compare_fraction"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n04_calculate",
+          "allowed_operations": [
+            "fraction_add"
+          ],
+          "template_context": "plain"
+        }
+      ]
+    }
+  },
+  "N05": {
+    "guide": {
+      "scenario": {
+        "fr": "Le marchand mesure des rubans au dixième de mètre.",
+        "en": "The merchant measures ribbons to tenths of a metre.",
+        "ar": "يقيس التاجر الأشرطة بأعشار المتر."
+      },
+      "see": {
+        "fr": "Après la virgule, la première place est celle des dixièmes, puis des centièmes. Un zéro final ne change pas la valeur.",
+        "en": "After the decimal point come tenths, then hundredths. A trailing zero does not change the value.",
+        "ar": "بعد الفاصلة تأتي الأعشار ثم الأجزاء من مئة. الصفر في النهاية لا يغير القيمة."
+      },
+      "example": [
+        {
+          "fr": "2.5 = 2.50",
+          "en": "2.5 = 2.50",
+          "ar": "2.5 = 2.50"
+        },
+        {
+          "fr": "Compare 2.50 et 2.35 : les unités sont égales, mais 5 dixièmes sont plus grands que 3.",
+          "en": "Compare 2.50 and 2.35: the ones match, but 5 tenths are greater than 3.",
+          "ar": "قارن 2.50 و2.35: الآحاد متساوية لكن 5 أعشار أكبر من 3."
+        },
+        {
+          "fr": "2.50 + 0.35 = 2.85",
+          "en": "2.50 + 0.35 = 2.85",
+          "ar": "2.50 + 0.35 = 2.85"
+        }
+      ],
+      "task": {
+        "fr": "Compose 1.35 avec 1 unité, 3 dixièmes et 5 centièmes.",
+        "en": "Build 1.35 with 1 whole, 3 tenths and 5 hundredths.",
+        "ar": "كون 1.35 باستعمال وحدة واحدة و3 أعشار و5 أجزاء من مئة."
+      },
+      "checked": {
+        "fr": "1.35 + 0.20 = ?",
+        "en": "1.35 + 0.20 = ?",
+        "ar": "1.35 + 0.20 = ?"
+      },
+      "options": [
+        "1.37",
+        "1.55",
+        "3.35"
+      ],
+      "correct": "1.55",
+      "explain": {
+        "fr": "Aligne les places : ajoute 2 dixièmes aux 3 dixièmes.",
+        "en": "Align place values: add 2 tenths to the 3 tenths.",
+        "ar": "رتب المنازل: أضف عشرين من المئة أي 2 من الأعشار إلى 3 أعشار."
+      },
+      "recap": {
+        "fr": "Aligne les virgules pour calculer. Compare les unités, puis les dixièmes et les centièmes.",
+        "en": "Align decimal points to calculate. Compare ones, tenths, then hundredths.",
+        "ar": "حاذ الفواصل عند الحساب. قارن الآحاد ثم الأعشار ثم الأجزاء من مئة."
+      },
+      "visual": "decimal_grid"
+    },
+    "manipulation": {
+      "visual": "decimal_grid",
+      "initial": {
+        "whole": 0,
+        "tenths": 0,
+        "hundredths": 0
+      },
+      "actions": [
+        "increment_or_decrement_place"
+      ],
+      "success": {
+        "whole": 1,
+        "tenths": 3,
+        "hundredths": 5
+      },
+      "retry": "Reset to initial; undo last valid action. Incorrect action cannot complete activity. Keep user in lesson.",
+      "accessibility": "Buttons with translated accessible names, keyboard Tab/Enter/Space, announce updated state with aria-live; equivalent numeric or choice response checked by same deterministic criterion; never use color alone.",
+      "status": "requires_renderer"
+    },
+    "generation": {
+      "n05_compare": {
+        "operations": [
+          "compare_decimal"
+        ],
+        "params_by_operation": {
+          "compare_decimal": [
+            "a",
+            "b"
+          ]
+        },
+        "level_domains": "0..9.9 tenths / 0..99.99 hundredths / 0..999.99 hundredths; trailing zeros allowed",
+        "valid_examples": [
+          {
+            "operation": "compare_decimal",
+            "params": {
+              "a": "2.5",
+              "b": "2.3"
+            },
+            "answer": {
+              "type": "choice",
+              "value": "c"
+            }
+          },
+          {
+            "operation": "compare_decimal",
+            "params": {
+              "a": "6.07",
+              "b": "6.70"
+            },
+            "answer": {
+              "type": "choice",
+              "value": "a"
+            }
+          }
+        ],
+        "reject_and_common_errors": "Traiter la partie décimale comme entier indépendant ; ignorer les zéros ; mal aligner ; refuser plus de 2 décimales dans ce cours.",
+        "exact_validator": "Use operation and typed params, not Groq answer. See scripts/validate_pack3.py for offline reference calculations and docs/INTEGRATION.md for runtime restrictions.",
+        "visual_checks": "Use course-specific renderer and deterministic criteria from docs/INTEGRATION.md; preserve same mathematical quantities across FR/EN/AR; no answer leakage, no duplicate correct choice; provide text equivalent.",
+        "local_fallback": "Sample valid parameters from same domains deterministically; recompute and deduplicate; do not relabel local output as Groq.",
+        "groq_candidate": "Generate only supported operation/kind, bounded typed values and allowed context; reject extras; server calculates answer and produces localized wording.",
+        "tutor_plan": "Use the current structured plan with three distinct valid activities for the same skill; no current answer leakage; use closed facts for geometry and precomputed valid conversion tuples; cache and fallback as current engine."
+      },
+      "n05_calculate": {
+        "operations": [
+          "decimal_add",
+          "decimal_subtract"
+        ],
+        "params_by_operation": {
+          "decimal_add": [
+            "a",
+            "b"
+          ],
+          "decimal_subtract": [
+            "a",
+            "b"
+          ]
+        },
+        "level_domains": "0..9.9 tenths / 0..99.99 hundredths / 0..999.99 hundredths; subtraction nonnegative; canonical decimal string",
+        "valid_examples": [
+          {
+            "operation": "decimal_add",
+            "params": {
+              "a": "1.4",
+              "b": "2.3"
+            },
+            "answer": {
+              "type": "decimal",
+              "value": "3.7"
+            }
+          },
+          {
+            "operation": "decimal_subtract",
+            "params": {
+              "a": "30.00",
+              "b": "12.48"
+            },
+            "answer": {
+              "type": "decimal",
+              "value": "17.52"
+            }
+          }
+        ],
+        "reject_and_common_errors": "Traiter la partie décimale comme entier indépendant ; ignorer les zéros ; mal aligner ; refuser plus de 2 décimales dans ce cours.",
+        "exact_validator": "Use operation and typed params, not Groq answer. See scripts/validate_pack3.py for offline reference calculations and docs/INTEGRATION.md for runtime restrictions.",
+        "visual_checks": "Use course-specific renderer and deterministic criteria from docs/INTEGRATION.md; preserve same mathematical quantities across FR/EN/AR; no answer leakage, no duplicate correct choice; provide text equivalent.",
+        "local_fallback": "Sample valid parameters from same domains deterministically; recompute and deduplicate; do not relabel local output as Groq.",
+        "groq_candidate": "Generate only supported operation/kind, bounded typed values and allowed context; reject extras; server calculates answer and produces localized wording.",
+        "tutor_plan": "Use the current structured plan with three distinct valid activities for the same skill; no current answer leakage; use closed facts for geometry and precomputed valid conversion tuples; cache and fallback as current engine."
+      }
+    },
+    "plans": {
+      "1": [
+        {
+          "skill": "n05_compare",
+          "allowed_operations": [
+            "compare_decimal"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n05_calculate",
+          "allowed_operations": [
+            "decimal_add"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n05_compare",
+          "allowed_operations": [
+            "compare_decimal"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n05_calculate",
+          "allowed_operations": [
+            "decimal_subtract"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n05_compare",
+          "allowed_operations": [
+            "compare_decimal"
+          ],
+          "template_context": "plain"
+        }
+      ],
+      "2": [
+        {
+          "skill": "n05_compare",
+          "allowed_operations": [
+            "compare_decimal"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n05_calculate",
+          "allowed_operations": [
+            "decimal_add"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n05_compare",
+          "allowed_operations": [
+            "compare_decimal"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n05_calculate",
+          "allowed_operations": [
+            "decimal_subtract"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n05_compare",
+          "allowed_operations": [
+            "compare_decimal"
+          ],
+          "template_context": "plain"
+        }
+      ],
+      "3": [
+        {
+          "skill": "n05_compare",
+          "allowed_operations": [
+            "compare_decimal"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n05_calculate",
+          "allowed_operations": [
+            "decimal_add"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n05_compare",
+          "allowed_operations": [
+            "compare_decimal"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n05_calculate",
+          "allowed_operations": [
+            "decimal_subtract"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n05_compare",
+          "allowed_operations": [
+            "compare_decimal"
+          ],
+          "template_context": "plain"
+        }
+      ],
+      "bonus": [
+        {
+          "skill": "n05_compare",
+          "allowed_operations": [
+            "compare_decimal"
+          ],
+          "template_context": "plain"
+        },
+        {
+          "skill": "n05_calculate",
+          "allowed_operations": [
+            "decimal_add"
+          ],
+          "template_context": "plain"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+/* Scope to character wrappers; movement coordinates stay on the outer engine element. */
+.lam-character-art { display:block; width:100%; height:100%; object-fit:contain; transform-origin:50% 92%; pointer-events:none; }
+.lam-character-facing-left { transform:scaleX(-1); }
+.lam-character-idle .lam-character-art { animation:lam-idle 2.8s ease-in-out infinite; }
+.lam-character-walk .lam-character-art { animation:lam-walk .42s ease-in-out infinite; }
+.lam-character-celebrate .lam-character-art { animation:lam-jump .65s ease-in-out 2; }
+.lam-companion-float .lam-character-art { animation:lam-float 2.2s ease-in-out infinite; }
+.lam-character-speaking .lam-character-art { animation:lam-speak .5s ease-in-out infinite; }
+@keyframes lam-idle { 0%,100%{transform:scale(1)}50%{transform:scale(1.025,.98)} }
+@keyframes lam-walk {0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-4px) rotate(3deg)}}
+@keyframes lam-jump {0%,100%{transform:translateY(0)}45%{transform:translateY(-16px) scale(1.04)}}
+@keyframes lam-float {0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes lam-speak {0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
+@media(prefers-reduced-motion:reduce){.lam-character-art{animation:none!important}}
+.lam-reduce-motion .lam-character-art{animation:none!important}

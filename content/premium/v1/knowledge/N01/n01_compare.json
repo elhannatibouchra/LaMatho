@@ -1,0 +1,1722 @@
+{
+  "schema_version": "premium-1",
+  "id": "n01_compare",
+  "review_status": "reference",
+  "course_id": "N01",
+  "skill_id": "n01_compare",
+  "operations": [
+    "max",
+    "middle",
+    "min"
+  ],
+  "levels": [
+    1,
+    2,
+    3
+  ],
+  "prerequisite_ids": [],
+  "definition": {
+    "fr": "Ranger des nombres, c’est les placer du plus petit au plus grand ou dans l’autre sens. Le nombre du milieu a un nombre plus petit et un plus grand de chaque côté lorsque les 3 nombres sont différents.",
+    "en": "Ordering means putting numbers from smallest to greatest or the other way around. With 3 distinct numbers, the middle one has a smaller and a greater number on either side.",
+    "ar": "ترتيب الأعداد يعني وضعها من الأصغر إلى الأكبر أو بالعكس. بين 3 أعداد مختلفة، يقع العدد الأوسط بين عدد أصغر وآخر أكبر."
+  },
+  "vocabulary": [
+    {
+      "term": {
+        "fr": "Comparer et ranger",
+        "en": "Compare and order",
+        "ar": "مقارنة الأعداد وترتيبها"
+      },
+      "definition": {
+        "fr": "Ranger des nombres, c’est les placer du plus petit au plus grand ou dans l’autre sens. Le nombre du milieu a un nombre plus petit et un plus grand de chaque côté lorsque les 3 nombres sont différents.",
+        "en": "Ordering means putting numbers from smallest to greatest or the other way around. With 3 distinct numbers, the middle one has a smaller and a greater number on either side.",
+        "ar": "ترتيب الأعداد يعني وضعها من الأصغر إلى الأكبر أو بالعكس. بين 3 أعداد مختلفة، يقع العدد الأوسط بين عدد أصغر وآخر أكبر."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "n01_compare.left_digits",
+      "representation": "place_digits",
+      "explanation": {
+        "fr": "Sans compter les zéros inutiles au début, regarde d’abord combien de chiffres possède chaque nombre. À longueur égale, compare les chiffres de gauche à droite jusqu’au premier qui diffère.",
+        "en": "Ignoring leading zeros, first count digits. For equal lengths, compare from the left until the first differing digit.",
+        "ar": "تجاهل الأصفار غير اللازمة في البداية ثم قارن عدد الأرقام. عند التساوي قارن الأرقام من اليسار حتى أول اختلاف."
+      },
+      "conditions": {
+        "operations": [
+          "max",
+          "middle",
+          "min"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Quel nombre est le plus grand : 302 ou 478 ? Compare d’abord les centaines.",
+        "en": "Which is greater: 302 or 478? Compare hundreds first.",
+        "ar": "أيهما أكبر: 302 أم 478؟ قارن المئات أولًا."
+      }
+    },
+    {
+      "id": "n01_compare.number_line",
+      "representation": "number_line",
+      "explanation": {
+        "fr": "Place les nombres sur une droite graduée. Les petits nombres sont à gauche et les grands à droite. Cherche ensuite la position demandée.",
+        "en": "Place numbers on a number line. Smaller numbers are on the left, greater ones on the right. Find the requested position.",
+        "ar": "ضع الأعداد على مستقيم مدرّج. الأصغر يسارًا والأكبر يمينًا. حدّد الموقع المطلوب."
+      },
+      "conditions": {
+        "operations": [
+          "max",
+          "middle",
+          "min"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Quel nombre est le plus grand : 302 ou 478 ? Compare d’abord les centaines.",
+        "en": "Which is greater: 302 or 478? Compare hundreds first.",
+        "ar": "أيهما أكبر: 302 أم 478؟ قارن المئات أولًا."
+      }
+    },
+    {
+      "id": "n01_compare.pair_sort",
+      "representation": "number_cards",
+      "explanation": {
+        "fr": "Compare deux cartes, garde la plus petite à gauche. Insère la troisième à sa bonne place si elle existe. Vérifie chaque paire voisine.",
+        "en": "Compare two cards and keep the smaller on the left. Insert the third in its correct place if there is one. Check adjacent pairs.",
+        "ar": "قارن بطاقتين وضع الأصغر يسارًا. أدرج الثالثة في مكانها إن وجدت. تحقّق من كل زوج متجاور."
+      },
+      "conditions": {
+        "operations": [
+          "max",
+          "middle",
+          "min"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Quel nombre est le plus grand : 302 ou 478 ? Compare d’abord les centaines.",
+        "en": "Which is greater: 302 or 478? Compare hundreds first.",
+        "ar": "أيهما أكبر: 302 أم 478؟ قارن المئات أولًا."
+      }
+    }
+  ],
+  "examples": [
+    {
+      "level": 1,
+      "concept_id": "1.5",
+      "operation": "min",
+      "variant": "compare_integer_min",
+      "candidate": {
+        "skill": "n01_compare",
+        "kind": "min",
+        "values": [
+          104,
+          131
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n01_compare",
+        "operation": "compare_integer",
+        "params": {
+          "numbers": [
+            104,
+            131
+          ],
+          "target": "min"
+        }
+      },
+      "expected": "104",
+      "representation": "number_cards",
+      "method_id": "n01_compare.left_digits"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.6",
+      "operation": "max",
+      "variant": "compare_integer_max",
+      "candidate": {
+        "skill": "n01_compare",
+        "kind": "max",
+        "values": [
+          104,
+          131
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n01_compare",
+        "operation": "compare_integer",
+        "params": {
+          "numbers": [
+            104,
+            131
+          ],
+          "target": "max"
+        }
+      },
+      "expected": "131",
+      "representation": "number_cards",
+      "method_id": "n01_compare.left_digits"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.7",
+      "operation": "middle",
+      "variant": "compare_integer_middle",
+      "candidate": {
+        "skill": "n01_compare",
+        "kind": "middle",
+        "values": [
+          104,
+          131,
+          120
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n01_compare",
+        "operation": "compare_integer",
+        "params": {
+          "numbers": [
+            104,
+            131,
+            120
+          ],
+          "target": "middle"
+        }
+      },
+      "expected": "120",
+      "representation": "number_cards",
+      "method_id": "n01_compare.left_digits"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.5",
+      "operation": "min",
+      "variant": "compare_integer_min",
+      "candidate": {
+        "skill": "n01_compare",
+        "kind": "min",
+        "values": [
+          4004,
+          4031
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n01_compare",
+        "operation": "compare_integer",
+        "params": {
+          "numbers": [
+            4004,
+            4031
+          ],
+          "target": "min"
+        }
+      },
+      "expected": "4004",
+      "representation": "number_cards",
+      "method_id": "n01_compare.left_digits"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.6",
+      "operation": "max",
+      "variant": "compare_integer_max",
+      "candidate": {
+        "skill": "n01_compare",
+        "kind": "max",
+        "values": [
+          4004,
+          4031
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n01_compare",
+        "operation": "compare_integer",
+        "params": {
+          "numbers": [
+            4004,
+            4031
+          ],
+          "target": "max"
+        }
+      },
+      "expected": "4031",
+      "representation": "number_cards",
+      "method_id": "n01_compare.left_digits"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.7",
+      "operation": "middle",
+      "variant": "compare_integer_middle",
+      "candidate": {
+        "skill": "n01_compare",
+        "kind": "middle",
+        "values": [
+          4004,
+          4031,
+          4020
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n01_compare",
+        "operation": "compare_integer",
+        "params": {
+          "numbers": [
+            4004,
+            4031,
+            4020
+          ],
+          "target": "middle"
+        }
+      },
+      "expected": "4020",
+      "representation": "number_cards",
+      "method_id": "n01_compare.left_digits"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.5",
+      "operation": "min",
+      "variant": "compare_integer_min",
+      "candidate": {
+        "skill": "n01_compare",
+        "kind": "min",
+        "values": [
+          300004,
+          300031
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n01_compare",
+        "operation": "compare_integer",
+        "params": {
+          "numbers": [
+            300004,
+            300031
+          ],
+          "target": "min"
+        }
+      },
+      "expected": "300004",
+      "representation": "number_cards",
+      "method_id": "n01_compare.left_digits"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.6",
+      "operation": "max",
+      "variant": "compare_integer_max",
+      "candidate": {
+        "skill": "n01_compare",
+        "kind": "max",
+        "values": [
+          300004,
+          300031
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n01_compare",
+        "operation": "compare_integer",
+        "params": {
+          "numbers": [
+            300004,
+            300031
+          ],
+          "target": "max"
+        }
+      },
+      "expected": "300031",
+      "representation": "number_cards",
+      "method_id": "n01_compare.left_digits"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.7",
+      "operation": "middle",
+      "variant": "compare_integer_middle",
+      "candidate": {
+        "skill": "n01_compare",
+        "kind": "middle",
+        "values": [
+          300004,
+          300031,
+          300020
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n01_compare",
+        "operation": "compare_integer",
+        "params": {
+          "numbers": [
+            300004,
+            300031,
+            300020
+          ],
+          "target": "middle"
+        }
+      },
+      "expected": "300020",
+      "representation": "number_cards",
+      "method_id": "n01_compare.left_digits"
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "n01_compare.common",
+      "description": {
+        "fr": "Compare seulement le dernier chiffre ou choisit le nombre écrit au milieu.",
+        "en": "Compares only last digits or picks the number printed in the middle.",
+        "ar": "يقارن الرقم الأخير فقط أو يختار العدد المكتوب في الوسط."
+      },
+      "not_a_diagnosis": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "n01_compare.check",
+      "question": {
+        "fr": "Quel nombre est le plus grand : 302 ou 478 ? Compare d’abord les centaines.",
+        "en": "Which is greater: 302 or 478? Compare hundreds first.",
+        "ar": "أيهما أكبر: 302 أم 478؟ قارن المئات أولًا."
+      },
+      "requires_server_check": true
+    }
+  ],
+  "remediation": [
+    {
+      "id": "n01_compare.remedy",
+      "text": {
+        "fr": "Range les cartes avant de choisir la position demandée.",
+        "en": "Order the cards before choosing the requested position.",
+        "ar": "رتّب البطاقات قبل اختيار الموقع المطلوب."
+      },
+      "practice_selection": "same_operation_and_level_distinct_candidate",
+      "no_score": true
+    }
+  ],
+  "reference_dialogues": [
+    {
+      "level": 1,
+      "concept_id": "1.5",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n01_compare.left_digits",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Ranger des nombres, c’est les placer du plus petit au plus grand ou dans l’autre sens. Le nombre du milieu a un nombre plus petit et un plus grand de chaque côté lorsque les 3 nombres sont différents.",
+            "en": "Ordering means putting numbers from smallest to greatest or the other way around. With 3 distinct numbers, the middle one has a smaller and a greater number on either side.",
+            "ar": "ترتيب الأعداد يعني وضعها من الأصغر إلى الأكبر أو بالعكس. بين 3 أعداد مختلفة، يقع العدد الأوسط بين عدد أصغر وآخر أكبر."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Sans compter les zéros inutiles au début, regarde d’abord combien de chiffres possède chaque nombre. À longueur égale, compare les chiffres de gauche à droite jusqu’au premier qui diffère.",
+            "en": "Ignoring leading zeros, first count digits. For equal lengths, compare from the left until the first differing digit.",
+            "ar": "تجاهل الأصفار غير اللازمة في البداية ثم قارن عدد الأرقام. عند التساوي قارن الأرقام من اليسار حتى أول اختلاف."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Range les cartes du plus petit au plus grand. Vérifie chaque paire voisine.",
+            "en": "Sort the cards from smallest to greatest. Check every adjacent pair.",
+            "ar": "رتّب البطاقات من الأصغر إلى الأكبر. تحقّق من كل زوج متجاور."
+          },
+          "equation": "104 < 131",
+          "action": {
+            "kind": "sort_cards"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le nombre demandé est 104. Vérifie sa position sur la droite.",
+            "en": "The requested number is 104. Check its place on the line.",
+            "ar": "العدد المطلوب 104. تحقّق من موضعه على المستقيم."
+          },
+          "equation": "104",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Choisis le plus petit nombre parmi 115 / 155.",
+            "en": "Choose the smallest number in 115 / 155.",
+            "ar": "اختر أصغر عدد من 115 / 155."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "115"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 1,
+      "concept_id": "1.6",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n01_compare.left_digits",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Ranger des nombres, c’est les placer du plus petit au plus grand ou dans l’autre sens. Le nombre du milieu a un nombre plus petit et un plus grand de chaque côté lorsque les 3 nombres sont différents.",
+            "en": "Ordering means putting numbers from smallest to greatest or the other way around. With 3 distinct numbers, the middle one has a smaller and a greater number on either side.",
+            "ar": "ترتيب الأعداد يعني وضعها من الأصغر إلى الأكبر أو بالعكس. بين 3 أعداد مختلفة، يقع العدد الأوسط بين عدد أصغر وآخر أكبر."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Sans compter les zéros inutiles au début, regarde d’abord combien de chiffres possède chaque nombre. À longueur égale, compare les chiffres de gauche à droite jusqu’au premier qui diffère.",
+            "en": "Ignoring leading zeros, first count digits. For equal lengths, compare from the left until the first differing digit.",
+            "ar": "تجاهل الأصفار غير اللازمة في البداية ثم قارن عدد الأرقام. عند التساوي قارن الأرقام من اليسار حتى أول اختلاف."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Range les cartes du plus petit au plus grand. Vérifie chaque paire voisine.",
+            "en": "Sort the cards from smallest to greatest. Check every adjacent pair.",
+            "ar": "رتّب البطاقات من الأصغر إلى الأكبر. تحقّق من كل زوج متجاور."
+          },
+          "equation": "104 < 131",
+          "action": {
+            "kind": "sort_cards"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le nombre demandé est 131. Vérifie sa position sur la droite.",
+            "en": "The requested number is 131. Check its place on the line.",
+            "ar": "العدد المطلوب 131. تحقّق من موضعه على المستقيم."
+          },
+          "equation": "131",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Choisis le plus grand nombre parmi 115 / 155.",
+            "en": "Choose the greatest number in 115 / 155.",
+            "ar": "اختر أكبر عدد من 115 / 155."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "155"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.5",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n01_compare.left_digits",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Ranger des nombres, c’est les placer du plus petit au plus grand ou dans l’autre sens. Le nombre du milieu a un nombre plus petit et un plus grand de chaque côté lorsque les 3 nombres sont différents.",
+            "en": "Ordering means putting numbers from smallest to greatest or the other way around. With 3 distinct numbers, the middle one has a smaller and a greater number on either side.",
+            "ar": "ترتيب الأعداد يعني وضعها من الأصغر إلى الأكبر أو بالعكس. بين 3 أعداد مختلفة، يقع العدد الأوسط بين عدد أصغر وآخر أكبر."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Sans compter les zéros inutiles au début, regarde d’abord combien de chiffres possède chaque nombre. À longueur égale, compare les chiffres de gauche à droite jusqu’au premier qui diffère.",
+            "en": "Ignoring leading zeros, first count digits. For equal lengths, compare from the left until the first differing digit.",
+            "ar": "تجاهل الأصفار غير اللازمة في البداية ثم قارن عدد الأرقام. عند التساوي قارن الأرقام من اليسار حتى أول اختلاف."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Range les cartes du plus petit au plus grand. Vérifie chaque paire voisine.",
+            "en": "Sort the cards from smallest to greatest. Check every adjacent pair.",
+            "ar": "رتّب البطاقات من الأصغر إلى الأكبر. تحقّق من كل زوج متجاور."
+          },
+          "equation": "4004 < 4031",
+          "action": {
+            "kind": "sort_cards"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le nombre demandé est 4004. Vérifie sa position sur la droite.",
+            "en": "The requested number is 4004. Check its place on the line.",
+            "ar": "العدد المطلوب 4004. تحقّق من موضعه على المستقيم."
+          },
+          "equation": "4004",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Choisis le plus petit nombre parmi 4015 / 4055.",
+            "en": "Choose the smallest number in 4015 / 4055.",
+            "ar": "اختر أصغر عدد من 4015 / 4055."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "4015"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.6",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n01_compare.left_digits",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Ranger des nombres, c’est les placer du plus petit au plus grand ou dans l’autre sens. Le nombre du milieu a un nombre plus petit et un plus grand de chaque côté lorsque les 3 nombres sont différents.",
+            "en": "Ordering means putting numbers from smallest to greatest or the other way around. With 3 distinct numbers, the middle one has a smaller and a greater number on either side.",
+            "ar": "ترتيب الأعداد يعني وضعها من الأصغر إلى الأكبر أو بالعكس. بين 3 أعداد مختلفة، يقع العدد الأوسط بين عدد أصغر وآخر أكبر."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Sans compter les zéros inutiles au début, regarde d’abord combien de chiffres possède chaque nombre. À longueur égale, compare les chiffres de gauche à droite jusqu’au premier qui diffère.",
+            "en": "Ignoring leading zeros, first count digits. For equal lengths, compare from the left until the first differing digit.",
+            "ar": "تجاهل الأصفار غير اللازمة في البداية ثم قارن عدد الأرقام. عند التساوي قارن الأرقام من اليسار حتى أول اختلاف."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Range les cartes du plus petit au plus grand. Vérifie chaque paire voisine.",
+            "en": "Sort the cards from smallest to greatest. Check every adjacent pair.",
+            "ar": "رتّب البطاقات من الأصغر إلى الأكبر. تحقّق من كل زوج متجاور."
+          },
+          "equation": "4004 < 4031",
+          "action": {
+            "kind": "sort_cards"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le nombre demandé est 4031. Vérifie sa position sur la droite.",
+            "en": "The requested number is 4031. Check its place on the line.",
+            "ar": "العدد المطلوب 4031. تحقّق من موضعه على المستقيم."
+          },
+          "equation": "4031",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Choisis le plus grand nombre parmi 4015 / 4055.",
+            "en": "Choose the greatest number in 4015 / 4055.",
+            "ar": "اختر أكبر عدد من 4015 / 4055."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "4055"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.5",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n01_compare.left_digits",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Ranger des nombres, c’est les placer du plus petit au plus grand ou dans l’autre sens. Le nombre du milieu a un nombre plus petit et un plus grand de chaque côté lorsque les 3 nombres sont différents.",
+            "en": "Ordering means putting numbers from smallest to greatest or the other way around. With 3 distinct numbers, the middle one has a smaller and a greater number on either side.",
+            "ar": "ترتيب الأعداد يعني وضعها من الأصغر إلى الأكبر أو بالعكس. بين 3 أعداد مختلفة، يقع العدد الأوسط بين عدد أصغر وآخر أكبر."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Sans compter les zéros inutiles au début, regarde d’abord combien de chiffres possède chaque nombre. À longueur égale, compare les chiffres de gauche à droite jusqu’au premier qui diffère.",
+            "en": "Ignoring leading zeros, first count digits. For equal lengths, compare from the left until the first differing digit.",
+            "ar": "تجاهل الأصفار غير اللازمة في البداية ثم قارن عدد الأرقام. عند التساوي قارن الأرقام من اليسار حتى أول اختلاف."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Range les cartes du plus petit au plus grand. Vérifie chaque paire voisine.",
+            "en": "Sort the cards from smallest to greatest. Check every adjacent pair.",
+            "ar": "رتّب البطاقات من الأصغر إلى الأكبر. تحقّق من كل زوج متجاور."
+          },
+          "equation": "300004 < 300031",
+          "action": {
+            "kind": "sort_cards"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le nombre demandé est 300004. Vérifie sa position sur la droite.",
+            "en": "The requested number is 300004. Check its place on the line.",
+            "ar": "العدد المطلوب 300004. تحقّق من موضعه على المستقيم."
+          },
+          "equation": "300004",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Choisis le plus petit nombre parmi 300015 / 300055.",
+            "en": "Choose the smallest number in 300015 / 300055.",
+            "ar": "اختر أصغر عدد من 300015 / 300055."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "300015"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.6",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n01_compare.left_digits",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Ranger des nombres, c’est les placer du plus petit au plus grand ou dans l’autre sens. Le nombre du milieu a un nombre plus petit et un plus grand de chaque côté lorsque les 3 nombres sont différents.",
+            "en": "Ordering means putting numbers from smallest to greatest or the other way around. With 3 distinct numbers, the middle one has a smaller and a greater number on either side.",
+            "ar": "ترتيب الأعداد يعني وضعها من الأصغر إلى الأكبر أو بالعكس. بين 3 أعداد مختلفة، يقع العدد الأوسط بين عدد أصغر وآخر أكبر."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Sans compter les zéros inutiles au début, regarde d’abord combien de chiffres possède chaque nombre. À longueur égale, compare les chiffres de gauche à droite jusqu’au premier qui diffère.",
+            "en": "Ignoring leading zeros, first count digits. For equal lengths, compare from the left until the first differing digit.",
+            "ar": "تجاهل الأصفار غير اللازمة في البداية ثم قارن عدد الأرقام. عند التساوي قارن الأرقام من اليسار حتى أول اختلاف."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Range les cartes du plus petit au plus grand. Vérifie chaque paire voisine.",
+            "en": "Sort the cards from smallest to greatest. Check every adjacent pair.",
+            "ar": "رتّب البطاقات من الأصغر إلى الأكبر. تحقّق من كل زوج متجاور."
+          },
+          "equation": "300004 < 300031",
+          "action": {
+            "kind": "sort_cards"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le nombre demandé est 300031. Vérifie sa position sur la droite.",
+            "en": "The requested number is 300031. Check its place on the line.",
+            "ar": "العدد المطلوب 300031. تحقّق من موضعه على المستقيم."
+          },
+          "equation": "300031",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Choisis le plus grand nombre parmi 300015 / 300055.",
+            "en": "Choose the greatest number in 300015 / 300055.",
+            "ar": "اختر أكبر عدد من 300015 / 300055."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "300055"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    }
+  ],
+  "reviewer": null,
+  "selection_rules": {
+    "current_hint": "use_exact_operation_values_and_scene_no_answer_leak",
+    "another": "distinct_example_same_operation_and_level",
+    "explain": "different_method_then_checkpoint",
+    "exhaustion": "state_no_new_valid_method_offer_review",
+    "local": "same_quality_requirements"
+  },
+  "guided_plans": [
+    {
+      "id": "n01_compare:1.5:guided",
+      "level": 1,
+      "concept_id": "1.5",
+      "variant": "compare_integer_min",
+      "operation": "min",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n01_compare",
+        "operation": "compare_integer",
+        "params": {
+          "numbers": [
+            104,
+            131
+          ],
+          "target": "min"
+        }
+      },
+      "method_id": "n01_compare.left_digits",
+      "intro": {
+        "fr": "Choisis le plus petit nombre parmi 104 / 131.",
+        "en": "Choose the smallest number in 104 / 131.",
+        "ar": "اختر أصغر عدد من 104 / 131."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Commençons par ranger les cartes. Quel nombre est le plus petit ?",
+          "en": "Start sorting the cards. Which number is smallest?",
+          "ar": "لنبدأ بترتيب البطاقات. ما أصغر عدد؟"
+        },
+        "answer_type": "integer",
+        "expected": "104",
+        "on_error": {
+          "fr": "Range les cartes avant de choisir la position demandée.",
+          "en": "Order the cards before choosing the requested position.",
+          "ar": "رتّب البطاقات قبل اختيار الموقع المطلوب."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.5",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Choisis le plus petit nombre parmi 115 / 155.",
+          "en": "Choose the smallest number in 115 / 155.",
+          "ar": "اختر أصغر عدد من 115 / 155."
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "115",
+            "label": {
+              "fr": "115",
+              "en": "115",
+              "ar": "115"
+            }
+          },
+          {
+            "id": "155",
+            "label": {
+              "fr": "155",
+              "en": "155",
+              "ar": "155"
+            }
+          }
+        ],
+        "expected": "115",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Range les cartes avant de choisir la position demandée.",
+          "en": "Order the cards before choosing the requested position.",
+          "ar": "رتّب البطاقات قبل اختيار الموقع المطلوب."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n01_compare.number_line",
+        "n01_compare.pair_sort"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n01_compare:1.6:guided",
+      "level": 1,
+      "concept_id": "1.6",
+      "variant": "compare_integer_max",
+      "operation": "max",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n01_compare",
+        "operation": "compare_integer",
+        "params": {
+          "numbers": [
+            104,
+            131
+          ],
+          "target": "max"
+        }
+      },
+      "method_id": "n01_compare.left_digits",
+      "intro": {
+        "fr": "Choisis le plus grand nombre parmi 104 / 131.",
+        "en": "Choose the greatest number in 104 / 131.",
+        "ar": "اختر أكبر عدد من 104 / 131."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Commençons par ranger les cartes. Quel nombre est le plus petit ?",
+          "en": "Start sorting the cards. Which number is smallest?",
+          "ar": "لنبدأ بترتيب البطاقات. ما أصغر عدد؟"
+        },
+        "answer_type": "integer",
+        "expected": "104",
+        "on_error": {
+          "fr": "Range les cartes avant de choisir la position demandée.",
+          "en": "Order the cards before choosing the requested position.",
+          "ar": "رتّب البطاقات قبل اختيار الموقع المطلوب."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.6",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Choisis le plus grand nombre parmi 115 / 155.",
+          "en": "Choose the greatest number in 115 / 155.",
+          "ar": "اختر أكبر عدد من 115 / 155."
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "115",
+            "label": {
+              "fr": "115",
+              "en": "115",
+              "ar": "115"
+            }
+          },
+          {
+            "id": "155",
+            "label": {
+              "fr": "155",
+              "en": "155",
+              "ar": "155"
+            }
+          }
+        ],
+        "expected": "155",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Range les cartes avant de choisir la position demandée.",
+          "en": "Order the cards before choosing the requested position.",
+          "ar": "رتّب البطاقات قبل اختيار الموقع المطلوب."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n01_compare.number_line",
+        "n01_compare.pair_sort"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n01_compare:1.7:guided",
+      "level": 1,
+      "concept_id": "1.7",
+      "variant": "compare_integer_middle",
+      "operation": "middle",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n01_compare",
+        "operation": "compare_integer",
+        "params": {
+          "numbers": [
+            104,
+            131,
+            120
+          ],
+          "target": "middle"
+        }
+      },
+      "method_id": "n01_compare.left_digits",
+      "intro": {
+        "fr": "Range ces 3 nombres : 104 / 131 / 120. Quel est celui du milieu ?",
+        "en": "Order these 3 numbers: 104 / 131 / 120. Which is in the middle?",
+        "ar": "رتّب هذه الأعداد الـ 3: 104 / 131 / 120. ما العدد الأوسط؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Commençons par ranger les cartes. Quel nombre est le plus petit ?",
+          "en": "Start sorting the cards. Which number is smallest?",
+          "ar": "لنبدأ بترتيب البطاقات. ما أصغر عدد؟"
+        },
+        "answer_type": "integer",
+        "expected": "104",
+        "on_error": {
+          "fr": "Range les cartes avant de choisir la position demandée.",
+          "en": "Order the cards before choosing the requested position.",
+          "ar": "رتّب البطاقات قبل اختيار الموقع المطلوب."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.7",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Range ces 3 nombres : 115 / 155 / 137. Quel est celui du milieu ?",
+          "en": "Order these 3 numbers: 115 / 155 / 137. Which is in the middle?",
+          "ar": "رتّب هذه الأعداد الـ 3: 115 / 155 / 137. ما العدد الأوسط؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "115",
+            "label": {
+              "fr": "115",
+              "en": "115",
+              "ar": "115"
+            }
+          },
+          {
+            "id": "155",
+            "label": {
+              "fr": "155",
+              "en": "155",
+              "ar": "155"
+            }
+          },
+          {
+            "id": "137",
+            "label": {
+              "fr": "137",
+              "en": "137",
+              "ar": "137"
+            }
+          }
+        ],
+        "expected": "137",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Range les cartes avant de choisir la position demandée.",
+          "en": "Order the cards before choosing the requested position.",
+          "ar": "رتّب البطاقات قبل اختيار الموقع المطلوب."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n01_compare.number_line",
+        "n01_compare.pair_sort"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n01_compare:2.5:guided",
+      "level": 2,
+      "concept_id": "2.5",
+      "variant": "compare_integer_min",
+      "operation": "min",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n01_compare",
+        "operation": "compare_integer",
+        "params": {
+          "numbers": [
+            4004,
+            4031
+          ],
+          "target": "min"
+        }
+      },
+      "method_id": "n01_compare.left_digits",
+      "intro": {
+        "fr": "Choisis le plus petit nombre parmi 4004 / 4031.",
+        "en": "Choose the smallest number in 4004 / 4031.",
+        "ar": "اختر أصغر عدد من 4004 / 4031."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Commençons par ranger les cartes. Quel nombre est le plus petit ?",
+          "en": "Start sorting the cards. Which number is smallest?",
+          "ar": "لنبدأ بترتيب البطاقات. ما أصغر عدد؟"
+        },
+        "answer_type": "integer",
+        "expected": "4004",
+        "on_error": {
+          "fr": "Range les cartes avant de choisir la position demandée.",
+          "en": "Order the cards before choosing the requested position.",
+          "ar": "رتّب البطاقات قبل اختيار الموقع المطلوب."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.5",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Choisis le plus petit nombre parmi 4015 / 4055.",
+          "en": "Choose the smallest number in 4015 / 4055.",
+          "ar": "اختر أصغر عدد من 4015 / 4055."
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "4015",
+            "label": {
+              "fr": "4015",
+              "en": "4015",
+              "ar": "4015"
+            }
+          },
+          {
+            "id": "4055",
+            "label": {
+              "fr": "4055",
+              "en": "4055",
+              "ar": "4055"
+            }
+          }
+        ],
+        "expected": "4015",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Range les cartes avant de choisir la position demandée.",
+          "en": "Order the cards before choosing the requested position.",
+          "ar": "رتّب البطاقات قبل اختيار الموقع المطلوب."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n01_compare.number_line",
+        "n01_compare.pair_sort"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n01_compare:2.6:guided",
+      "level": 2,
+      "concept_id": "2.6",
+      "variant": "compare_integer_max",
+      "operation": "max",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n01_compare",
+        "operation": "compare_integer",
+        "params": {
+          "numbers": [
+            4004,
+            4031
+          ],
+          "target": "max"
+        }
+      },
+      "method_id": "n01_compare.left_digits",
+      "intro": {
+        "fr": "Choisis le plus grand nombre parmi 4004 / 4031.",
+        "en": "Choose the greatest number in 4004 / 4031.",
+        "ar": "اختر أكبر عدد من 4004 / 4031."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Commençons par ranger les cartes. Quel nombre est le plus petit ?",
+          "en": "Start sorting the cards. Which number is smallest?",
+          "ar": "لنبدأ بترتيب البطاقات. ما أصغر عدد؟"
+        },
+        "answer_type": "integer",
+        "expected": "4004",
+        "on_error": {
+          "fr": "Range les cartes avant de choisir la position demandée.",
+          "en": "Order the cards before choosing the requested position.",
+          "ar": "رتّب البطاقات قبل اختيار الموقع المطلوب."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.6",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Choisis le plus grand nombre parmi 4015 / 4055.",
+          "en": "Choose the greatest number in 4015 / 4055.",
+          "ar": "اختر أكبر عدد من 4015 / 4055."
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "4015",
+            "label": {
+              "fr": "4015",
+              "en": "4015",
+              "ar": "4015"
+            }
+          },
+          {
+            "id": "4055",
+            "label": {
+              "fr": "4055",
+              "en": "4055",
+              "ar": "4055"
+            }
+          }
+        ],
+        "expected": "4055",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Range les cartes avant de choisir la position demandée.",
+          "en": "Order the cards before choosing the requested position.",
+          "ar": "رتّب البطاقات قبل اختيار الموقع المطلوب."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n01_compare.number_line",
+        "n01_compare.pair_sort"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n01_compare:2.7:guided",
+      "level": 2,
+      "concept_id": "2.7",
+      "variant": "compare_integer_middle",
+      "operation": "middle",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n01_compare",
+        "operation": "compare_integer",
+        "params": {
+          "numbers": [
+            4004,
+            4031,
+            4020
+          ],
+          "target": "middle"
+        }
+      },
+      "method_id": "n01_compare.left_digits",
+      "intro": {
+        "fr": "Range ces 3 nombres : 4004 / 4031 / 4020. Quel est celui du milieu ?",
+        "en": "Order these 3 numbers: 4004 / 4031 / 4020. Which is in the middle?",
+        "ar": "رتّب هذه الأعداد الـ 3: 4004 / 4031 / 4020. ما العدد الأوسط؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Commençons par ranger les cartes. Quel nombre est le plus petit ?",
+          "en": "Start sorting the cards. Which number is smallest?",
+          "ar": "لنبدأ بترتيب البطاقات. ما أصغر عدد؟"
+        },
+        "answer_type": "integer",
+        "expected": "4004",
+        "on_error": {
+          "fr": "Range les cartes avant de choisir la position demandée.",
+          "en": "Order the cards before choosing the requested position.",
+          "ar": "رتّب البطاقات قبل اختيار الموقع المطلوب."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.7",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Range ces 3 nombres : 4015 / 4055 / 4037. Quel est celui du milieu ?",
+          "en": "Order these 3 numbers: 4015 / 4055 / 4037. Which is in the middle?",
+          "ar": "رتّب هذه الأعداد الـ 3: 4015 / 4055 / 4037. ما العدد الأوسط؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "4015",
+            "label": {
+              "fr": "4015",
+              "en": "4015",
+              "ar": "4015"
+            }
+          },
+          {
+            "id": "4055",
+            "label": {
+              "fr": "4055",
+              "en": "4055",
+              "ar": "4055"
+            }
+          },
+          {
+            "id": "4037",
+            "label": {
+              "fr": "4037",
+              "en": "4037",
+              "ar": "4037"
+            }
+          }
+        ],
+        "expected": "4037",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Range les cartes avant de choisir la position demandée.",
+          "en": "Order the cards before choosing the requested position.",
+          "ar": "رتّب البطاقات قبل اختيار الموقع المطلوب."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n01_compare.number_line",
+        "n01_compare.pair_sort"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n01_compare:3.5:guided",
+      "level": 3,
+      "concept_id": "3.5",
+      "variant": "compare_integer_min",
+      "operation": "min",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n01_compare",
+        "operation": "compare_integer",
+        "params": {
+          "numbers": [
+            300004,
+            300031
+          ],
+          "target": "min"
+        }
+      },
+      "method_id": "n01_compare.left_digits",
+      "intro": {
+        "fr": "Choisis le plus petit nombre parmi 300004 / 300031.",
+        "en": "Choose the smallest number in 300004 / 300031.",
+        "ar": "اختر أصغر عدد من 300004 / 300031."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Commençons par ranger les cartes. Quel nombre est le plus petit ?",
+          "en": "Start sorting the cards. Which number is smallest?",
+          "ar": "لنبدأ بترتيب البطاقات. ما أصغر عدد؟"
+        },
+        "answer_type": "integer",
+        "expected": "300004",
+        "on_error": {
+          "fr": "Range les cartes avant de choisir la position demandée.",
+          "en": "Order the cards before choosing the requested position.",
+          "ar": "رتّب البطاقات قبل اختيار الموقع المطلوب."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.5",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Choisis le plus petit nombre parmi 300015 / 300055.",
+          "en": "Choose the smallest number in 300015 / 300055.",
+          "ar": "اختر أصغر عدد من 300015 / 300055."
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "300015",
+            "label": {
+              "fr": "300015",
+              "en": "300015",
+              "ar": "300015"
+            }
+          },
+          {
+            "id": "300055",
+            "label": {
+              "fr": "300055",
+              "en": "300055",
+              "ar": "300055"
+            }
+          }
+        ],
+        "expected": "300015",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Range les cartes avant de choisir la position demandée.",
+          "en": "Order the cards before choosing the requested position.",
+          "ar": "رتّب البطاقات قبل اختيار الموقع المطلوب."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n01_compare.number_line",
+        "n01_compare.pair_sort"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n01_compare:3.6:guided",
+      "level": 3,
+      "concept_id": "3.6",
+      "variant": "compare_integer_max",
+      "operation": "max",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n01_compare",
+        "operation": "compare_integer",
+        "params": {
+          "numbers": [
+            300004,
+            300031
+          ],
+          "target": "max"
+        }
+      },
+      "method_id": "n01_compare.left_digits",
+      "intro": {
+        "fr": "Choisis le plus grand nombre parmi 300004 / 300031.",
+        "en": "Choose the greatest number in 300004 / 300031.",
+        "ar": "اختر أكبر عدد من 300004 / 300031."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Commençons par ranger les cartes. Quel nombre est le plus petit ?",
+          "en": "Start sorting the cards. Which number is smallest?",
+          "ar": "لنبدأ بترتيب البطاقات. ما أصغر عدد؟"
+        },
+        "answer_type": "integer",
+        "expected": "300004",
+        "on_error": {
+          "fr": "Range les cartes avant de choisir la position demandée.",
+          "en": "Order the cards before choosing the requested position.",
+          "ar": "رتّب البطاقات قبل اختيار الموقع المطلوب."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.6",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Choisis le plus grand nombre parmi 300015 / 300055.",
+          "en": "Choose the greatest number in 300015 / 300055.",
+          "ar": "اختر أكبر عدد من 300015 / 300055."
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "300015",
+            "label": {
+              "fr": "300015",
+              "en": "300015",
+              "ar": "300015"
+            }
+          },
+          {
+            "id": "300055",
+            "label": {
+              "fr": "300055",
+              "en": "300055",
+              "ar": "300055"
+            }
+          }
+        ],
+        "expected": "300055",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Range les cartes avant de choisir la position demandée.",
+          "en": "Order the cards before choosing the requested position.",
+          "ar": "رتّب البطاقات قبل اختيار الموقع المطلوب."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n01_compare.number_line",
+        "n01_compare.pair_sort"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n01_compare:3.7:guided",
+      "level": 3,
+      "concept_id": "3.7",
+      "variant": "compare_integer_middle",
+      "operation": "middle",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n01_compare",
+        "operation": "compare_integer",
+        "params": {
+          "numbers": [
+            300004,
+            300031,
+            300020
+          ],
+          "target": "middle"
+        }
+      },
+      "method_id": "n01_compare.left_digits",
+      "intro": {
+        "fr": "Range ces 3 nombres : 300004 / 300031 / 300020. Quel est celui du milieu ?",
+        "en": "Order these 3 numbers: 300004 / 300031 / 300020. Which is in the middle?",
+        "ar": "رتّب هذه الأعداد الـ 3: 300004 / 300031 / 300020. ما العدد الأوسط؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Commençons par ranger les cartes. Quel nombre est le plus petit ?",
+          "en": "Start sorting the cards. Which number is smallest?",
+          "ar": "لنبدأ بترتيب البطاقات. ما أصغر عدد؟"
+        },
+        "answer_type": "integer",
+        "expected": "300004",
+        "on_error": {
+          "fr": "Range les cartes avant de choisir la position demandée.",
+          "en": "Order the cards before choosing the requested position.",
+          "ar": "رتّب البطاقات قبل اختيار الموقع المطلوب."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.7",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Range ces 3 nombres : 300015 / 300055 / 300037. Quel est celui du milieu ?",
+          "en": "Order these 3 numbers: 300015 / 300055 / 300037. Which is in the middle?",
+          "ar": "رتّب هذه الأعداد الـ 3: 300015 / 300055 / 300037. ما العدد الأوسط؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "300015",
+            "label": {
+              "fr": "300015",
+              "en": "300015",
+              "ar": "300015"
+            }
+          },
+          {
+            "id": "300055",
+            "label": {
+              "fr": "300055",
+              "en": "300055",
+              "ar": "300055"
+            }
+          },
+          {
+            "id": "300037",
+            "label": {
+              "fr": "300037",
+              "en": "300037",
+              "ar": "300037"
+            }
+          }
+        ],
+        "expected": "300037",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Range les cartes avant de choisir la position demandée.",
+          "en": "Order the cards before choosing the requested position.",
+          "ar": "رتّب البطاقات قبل اختيار الموقع المطلوب."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n01_compare.number_line",
+        "n01_compare.pair_sort"
+      ],
+      "review_status": "reference"
+    }
+  ]
+}

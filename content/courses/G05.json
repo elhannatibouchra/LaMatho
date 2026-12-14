@@ -1,0 +1,727 @@
+{
+  "schema_version": "3.0.0",
+  "id": "G05",
+  "world_id": "geometria",
+  "title": {
+    "fr": "Le cube et la pyramide",
+    "en": "The cube and pyramid",
+    "ar": "المكعب والهرم"
+  },
+  "status": "reference",
+  "duration_minutes": 8,
+  "objectives": [
+    {
+      "fr": "Décrire le cube",
+      "en": "Describe a cube",
+      "ar": "وصف المكعب"
+    },
+    {
+      "fr": "Décrire la pyramide à base carrée",
+      "en": "Describe a square-based pyramid",
+      "ar": "وصف الهرم ذي القاعدة المربعة"
+    }
+  ],
+  "skills": [
+    {
+      "id": "g05_cube",
+      "label": {
+        "fr": "Décrire le cube",
+        "en": "Describe a cube",
+        "ar": "وصف المكعب"
+      },
+      "essential": true
+    },
+    {
+      "id": "g05_pyramid",
+      "label": {
+        "fr": "Décrire la pyramide à base carrée",
+        "en": "Describe a square-based pyramid",
+        "ar": "وصف الهرم ذي القاعدة المربعة"
+      },
+      "essential": true
+    }
+  ],
+  "intro": {
+    "fr": "Le musée rassemble des blocs cubiques et des pyramides à base carrée.",
+    "en": "The museum collects cubes and square-based pyramids.",
+    "ar": "يجمع المتحف مكعبات وأهراما ذات قاعدة مربعة."
+  },
+  "examples": [
+    {
+      "question": {
+        "fr": "Observe cet exemple guidé.",
+        "en": "Follow this worked example.",
+        "ar": "تابع هذا المثال الموجه."
+      },
+      "solution": {
+        "fr": "Un cube a 6 faces carrées, 12 arêtes et 8 sommets.\nLa pyramide à base carrée a 5 faces, dont 4 triangulaires.\nElle possède 8 arêtes et 5 sommets, en comptant la base.",
+        "en": "A cube has 6 square faces, 12 edges and 8 vertices.\nA square-based pyramid has 5 faces, including 4 triangles.\nIt has 8 edges and 5 vertices, counting the base.",
+        "ar": "للمكعب 6 أوجه مربعة و12 حرفا و8 رؤوس.\nللهرم ذي القاعدة المربعة 5 أوجه منها 4 مثلثات.\nله 8 أحرف و5 رؤوس مع احتساب القاعدة."
+      }
+    }
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "label": {
+        "fr": "Facile",
+        "en": "Easy",
+        "ar": "سهل"
+      },
+      "exercises": [
+        {
+          "skill_id": "g05_cube",
+          "operation": "shape_property",
+          "params": {
+            "shape": "cube",
+            "property": "faces",
+            "count": 1
+          },
+          "question": {
+            "fr": "Combien de faces compte un modèle de type cube ?",
+            "en": "How many faces does a cube model have?",
+            "ar": "كم عدد أوجه في نموذج من نوع مكعب؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "6"
+          },
+          "hint": {
+            "fr": "Compte chaque élément une seule fois, même s’il est caché.",
+            "en": "Count every element once, including hidden ones.",
+            "ar": "عد كل عنصر مرة واحدة، حتى العناصر المخفية."
+          },
+          "explanation": {
+            "fr": "Chaque modèle compte 6 faces : 1 × 6 = 6.",
+            "en": "Each model has 6 faces: 1 × 6 = 6.",
+            "ar": "في كل نموذج 6 من أوجه: 1 × 6 = 6."
+          },
+          "source": "reference",
+          "id": "g05_e01",
+          "level": 1
+        },
+        {
+          "skill_id": "g05_pyramid",
+          "operation": "shape_property",
+          "params": {
+            "shape": "square_pyramid",
+            "property": "faces",
+            "count": 1
+          },
+          "question": {
+            "fr": "Combien de faces compte un modèle de type pyramide à base carrée ?",
+            "en": "How many faces does a square-based pyramid model have?",
+            "ar": "كم عدد أوجه في نموذج من نوع هرم ذو قاعدة مربعة؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "5"
+          },
+          "hint": {
+            "fr": "Compte chaque élément une seule fois, même s’il est caché.",
+            "en": "Count every element once, including hidden ones.",
+            "ar": "عد كل عنصر مرة واحدة، حتى العناصر المخفية."
+          },
+          "explanation": {
+            "fr": "Chaque modèle compte 5 faces : 1 × 5 = 5.",
+            "en": "Each model has 5 faces: 1 × 5 = 5.",
+            "ar": "في كل نموذج 5 من أوجه: 1 × 5 = 5."
+          },
+          "source": "reference",
+          "id": "g05_e02",
+          "level": 1
+        },
+        {
+          "skill_id": "g05_cube",
+          "operation": "shape_property",
+          "params": {
+            "shape": "cube",
+            "property": "edges",
+            "count": 1
+          },
+          "question": {
+            "fr": "Combien de arêtes compte un modèle de type cube ?",
+            "en": "How many edges does a cube model have?",
+            "ar": "كم عدد أحرف في نموذج من نوع مكعب؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "12"
+          },
+          "hint": {
+            "fr": "Compte chaque élément une seule fois, même s’il est caché.",
+            "en": "Count every element once, including hidden ones.",
+            "ar": "عد كل عنصر مرة واحدة، حتى العناصر المخفية."
+          },
+          "explanation": {
+            "fr": "Chaque modèle compte 12 arêtes : 1 × 12 = 12.",
+            "en": "Each model has 12 edges: 1 × 12 = 12.",
+            "ar": "في كل نموذج 12 من أحرف: 1 × 12 = 12."
+          },
+          "source": "reference",
+          "id": "g05_e03",
+          "level": 1
+        },
+        {
+          "skill_id": "g05_pyramid",
+          "operation": "shape_property",
+          "params": {
+            "shape": "square_pyramid",
+            "property": "edges",
+            "count": 1
+          },
+          "question": {
+            "fr": "Combien de arêtes compte un modèle de type pyramide à base carrée ?",
+            "en": "How many edges does a square-based pyramid model have?",
+            "ar": "كم عدد أحرف في نموذج من نوع هرم ذو قاعدة مربعة؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "8"
+          },
+          "hint": {
+            "fr": "Compte chaque élément une seule fois, même s’il est caché.",
+            "en": "Count every element once, including hidden ones.",
+            "ar": "عد كل عنصر مرة واحدة، حتى العناصر المخفية."
+          },
+          "explanation": {
+            "fr": "Chaque modèle compte 8 arêtes : 1 × 8 = 8.",
+            "en": "Each model has 8 edges: 1 × 8 = 8.",
+            "ar": "في كل نموذج 8 من أحرف: 1 × 8 = 8."
+          },
+          "source": "reference",
+          "id": "g05_e04",
+          "level": 1
+        },
+        {
+          "skill_id": "g05_cube",
+          "operation": "shape_property",
+          "params": {
+            "shape": "cube",
+            "property": "vertices",
+            "count": 1
+          },
+          "question": {
+            "fr": "Combien de sommets compte un modèle de type cube ?",
+            "en": "How many vertices does a cube model have?",
+            "ar": "كم عدد رؤوس في نموذج من نوع مكعب؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "8"
+          },
+          "hint": {
+            "fr": "Compte chaque élément une seule fois, même s’il est caché.",
+            "en": "Count every element once, including hidden ones.",
+            "ar": "عد كل عنصر مرة واحدة، حتى العناصر المخفية."
+          },
+          "explanation": {
+            "fr": "Chaque modèle compte 8 sommets : 1 × 8 = 8.",
+            "en": "Each model has 8 vertices: 1 × 8 = 8.",
+            "ar": "في كل نموذج 8 من رؤوس: 1 × 8 = 8."
+          },
+          "source": "reference",
+          "id": "g05_e05",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "label": {
+        "fr": "Intermédiaire",
+        "en": "Intermediate",
+        "ar": "متوسط"
+      },
+      "exercises": [
+        {
+          "skill_id": "g05_pyramid",
+          "operation": "shape_property",
+          "params": {
+            "shape": "square_pyramid",
+            "property": "vertices",
+            "count": 1
+          },
+          "question": {
+            "fr": "Combien de sommets compte un modèle de type pyramide à base carrée ?",
+            "en": "How many vertices does a square-based pyramid model have?",
+            "ar": "كم عدد رؤوس في نموذج من نوع هرم ذو قاعدة مربعة؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "5"
+          },
+          "hint": {
+            "fr": "Compte chaque élément une seule fois, même s’il est caché.",
+            "en": "Count every element once, including hidden ones.",
+            "ar": "عد كل عنصر مرة واحدة، حتى العناصر المخفية."
+          },
+          "explanation": {
+            "fr": "Chaque modèle compte 5 sommets : 1 × 5 = 5.",
+            "en": "Each model has 5 vertices: 1 × 5 = 5.",
+            "ar": "في كل نموذج 5 من رؤوس: 1 × 5 = 5."
+          },
+          "source": "reference",
+          "id": "g05_e06",
+          "level": 2
+        },
+        {
+          "skill_id": "g05_cube",
+          "operation": "shape_property",
+          "params": {
+            "shape": "cube",
+            "property": "square_faces",
+            "count": 1
+          },
+          "question": {
+            "fr": "Combien de faces carrées compte un modèle de type cube ?",
+            "en": "How many square faces does a cube model have?",
+            "ar": "كم عدد أوجه مربعة في نموذج من نوع مكعب؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "6"
+          },
+          "hint": {
+            "fr": "Compte chaque élément une seule fois, même s’il est caché.",
+            "en": "Count every element once, including hidden ones.",
+            "ar": "عد كل عنصر مرة واحدة، حتى العناصر المخفية."
+          },
+          "explanation": {
+            "fr": "Chaque modèle compte 6 faces carrées : 1 × 6 = 6.",
+            "en": "Each model has 6 square faces: 1 × 6 = 6.",
+            "ar": "في كل نموذج 6 من أوجه مربعة: 1 × 6 = 6."
+          },
+          "source": "reference",
+          "id": "g05_e07",
+          "level": 2
+        },
+        {
+          "skill_id": "g05_pyramid",
+          "operation": "shape_property",
+          "params": {
+            "shape": "square_pyramid",
+            "property": "triangular_faces",
+            "count": 1
+          },
+          "question": {
+            "fr": "Combien de faces triangulaires compte un modèle de type pyramide à base carrée ?",
+            "en": "How many triangular faces does a square-based pyramid model have?",
+            "ar": "كم عدد أوجه مثلثة في نموذج من نوع هرم ذو قاعدة مربعة؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "4"
+          },
+          "hint": {
+            "fr": "Compte chaque élément une seule fois, même s’il est caché.",
+            "en": "Count every element once, including hidden ones.",
+            "ar": "عد كل عنصر مرة واحدة، حتى العناصر المخفية."
+          },
+          "explanation": {
+            "fr": "Chaque modèle compte 4 faces triangulaires : 1 × 4 = 4.",
+            "en": "Each model has 4 triangular faces: 1 × 4 = 4.",
+            "ar": "في كل نموذج 4 من أوجه مثلثة: 1 × 4 = 4."
+          },
+          "source": "reference",
+          "id": "g05_e08",
+          "level": 2
+        },
+        {
+          "skill_id": "g05_cube",
+          "operation": "shape_property",
+          "params": {
+            "shape": "cube",
+            "property": "triangular_faces",
+            "count": 1
+          },
+          "question": {
+            "fr": "Combien de faces triangulaires compte un modèle de type cube ?",
+            "en": "How many triangular faces does a cube model have?",
+            "ar": "كم عدد أوجه مثلثة في نموذج من نوع مكعب؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "0"
+          },
+          "hint": {
+            "fr": "Compte chaque élément une seule fois, même s’il est caché.",
+            "en": "Count every element once, including hidden ones.",
+            "ar": "عد كل عنصر مرة واحدة، حتى العناصر المخفية."
+          },
+          "explanation": {
+            "fr": "Chaque modèle compte 0 faces triangulaires : 1 × 0 = 0.",
+            "en": "Each model has 0 triangular faces: 1 × 0 = 0.",
+            "ar": "في كل نموذج 0 من أوجه مثلثة: 1 × 0 = 0."
+          },
+          "source": "reference",
+          "id": "g05_e09",
+          "level": 2
+        },
+        {
+          "skill_id": "g05_pyramid",
+          "operation": "shape_property",
+          "params": {
+            "shape": "square_pyramid",
+            "property": "square_faces",
+            "count": 1
+          },
+          "question": {
+            "fr": "Combien de faces carrées compte un modèle de type pyramide à base carrée ?",
+            "en": "How many square faces does a square-based pyramid model have?",
+            "ar": "كم عدد أوجه مربعة في نموذج من نوع هرم ذو قاعدة مربعة؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "1"
+          },
+          "hint": {
+            "fr": "Compte chaque élément une seule fois, même s’il est caché.",
+            "en": "Count every element once, including hidden ones.",
+            "ar": "عد كل عنصر مرة واحدة، حتى العناصر المخفية."
+          },
+          "explanation": {
+            "fr": "Chaque modèle compte 1 faces carrées : 1 × 1 = 1.",
+            "en": "Each model has 1 square faces: 1 × 1 = 1.",
+            "ar": "في كل نموذج 1 من أوجه مربعة: 1 × 1 = 1."
+          },
+          "source": "reference",
+          "id": "g05_e10",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "label": {
+        "fr": "Avancé",
+        "en": "Advanced",
+        "ar": "متقدم"
+      },
+      "exercises": [
+        {
+          "skill_id": "g05_cube",
+          "operation": "shape_property",
+          "params": {
+            "shape": "cube",
+            "property": "faces",
+            "count": 2
+          },
+          "question": {
+            "fr": "Combien de faces au total pour 2 modèle(s) de type cube, séparés ?",
+            "en": "How many faces in total for 2 separate cube model(s)?",
+            "ar": "كم عدد أوجه إجمالا في 2 نموذج منفصل من نوع مكعب؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "12"
+          },
+          "hint": {
+            "fr": "Compte chaque élément une seule fois, même s’il est caché.",
+            "en": "Count every element once, including hidden ones.",
+            "ar": "عد كل عنصر مرة واحدة، حتى العناصر المخفية."
+          },
+          "explanation": {
+            "fr": "Chaque modèle compte 6 faces : 2 × 6 = 12.",
+            "en": "Each model has 6 faces: 2 × 6 = 12.",
+            "ar": "في كل نموذج 6 من أوجه: 2 × 6 = 12."
+          },
+          "source": "reference",
+          "id": "g05_e11",
+          "level": 3
+        },
+        {
+          "skill_id": "g05_pyramid",
+          "operation": "shape_property",
+          "params": {
+            "shape": "square_pyramid",
+            "property": "edges",
+            "count": 2
+          },
+          "question": {
+            "fr": "Combien de arêtes au total pour 2 modèle(s) de type pyramide à base carrée, séparés ?",
+            "en": "How many edges in total for 2 separate square-based pyramid model(s)?",
+            "ar": "كم عدد أحرف إجمالا في 2 نموذج منفصل من نوع هرم ذو قاعدة مربعة؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "16"
+          },
+          "hint": {
+            "fr": "Compte chaque élément une seule fois, même s’il est caché.",
+            "en": "Count every element once, including hidden ones.",
+            "ar": "عد كل عنصر مرة واحدة، حتى العناصر المخفية."
+          },
+          "explanation": {
+            "fr": "Chaque modèle compte 8 arêtes : 2 × 8 = 16.",
+            "en": "Each model has 8 edges: 2 × 8 = 16.",
+            "ar": "في كل نموذج 8 من أحرف: 2 × 8 = 16."
+          },
+          "source": "reference",
+          "id": "g05_e12",
+          "level": 3
+        },
+        {
+          "skill_id": "g05_cube",
+          "operation": "shape_property",
+          "params": {
+            "shape": "cube",
+            "property": "vertices",
+            "count": 3
+          },
+          "question": {
+            "fr": "Combien de sommets au total pour 3 modèle(s) de type cube, séparés ?",
+            "en": "How many vertices in total for 3 separate cube model(s)?",
+            "ar": "كم عدد رؤوس إجمالا في 3 نموذج منفصل من نوع مكعب؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "24"
+          },
+          "hint": {
+            "fr": "Compte chaque élément une seule fois, même s’il est caché.",
+            "en": "Count every element once, including hidden ones.",
+            "ar": "عد كل عنصر مرة واحدة، حتى العناصر المخفية."
+          },
+          "explanation": {
+            "fr": "Chaque modèle compte 8 sommets : 3 × 8 = 24.",
+            "en": "Each model has 8 vertices: 3 × 8 = 24.",
+            "ar": "في كل نموذج 8 من رؤوس: 3 × 8 = 24."
+          },
+          "source": "reference",
+          "id": "g05_e13",
+          "level": 3
+        },
+        {
+          "skill_id": "g05_pyramid",
+          "operation": "shape_property",
+          "params": {
+            "shape": "square_pyramid",
+            "property": "faces",
+            "count": 3
+          },
+          "question": {
+            "fr": "Combien de faces au total pour 3 modèle(s) de type pyramide à base carrée, séparés ?",
+            "en": "How many faces in total for 3 separate square-based pyramid model(s)?",
+            "ar": "كم عدد أوجه إجمالا في 3 نموذج منفصل من نوع هرم ذو قاعدة مربعة؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "15"
+          },
+          "hint": {
+            "fr": "Compte chaque élément une seule fois, même s’il est caché.",
+            "en": "Count every element once, including hidden ones.",
+            "ar": "عد كل عنصر مرة واحدة، حتى العناصر المخفية."
+          },
+          "explanation": {
+            "fr": "Chaque modèle compte 5 faces : 3 × 5 = 15.",
+            "en": "Each model has 5 faces: 3 × 5 = 15.",
+            "ar": "في كل نموذج 5 من أوجه: 3 × 5 = 15."
+          },
+          "source": "reference",
+          "id": "g05_e14",
+          "level": 3
+        },
+        {
+          "skill_id": "g05_cube",
+          "operation": "shape_property",
+          "params": {
+            "shape": "cube",
+            "property": "edges",
+            "count": 2
+          },
+          "question": {
+            "fr": "Combien de arêtes au total pour 2 modèle(s) de type cube, séparés ?",
+            "en": "How many edges in total for 2 separate cube model(s)?",
+            "ar": "كم عدد أحرف إجمالا في 2 نموذج منفصل من نوع مكعب؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "24"
+          },
+          "hint": {
+            "fr": "Compte chaque élément une seule fois, même s’il est caché.",
+            "en": "Count every element once, including hidden ones.",
+            "ar": "عد كل عنصر مرة واحدة، حتى العناصر المخفية."
+          },
+          "explanation": {
+            "fr": "Chaque modèle compte 12 arêtes : 2 × 12 = 24.",
+            "en": "Each model has 12 edges: 2 × 12 = 24.",
+            "ar": "في كل نموذج 12 من أحرف: 2 × 12 = 24."
+          },
+          "source": "reference",
+          "id": "g05_e15",
+          "level": 3
+        }
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "skill_id": "g05_cube",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "Combien de faces a un cube ?",
+        "en": "How many faces does a cube have?",
+        "ar": "كم وجها للمكعب؟"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "4",
+            "en": "4",
+            "ar": "4"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "6",
+            "en": "6",
+            "ar": "6"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "fr": "8",
+            "en": "8",
+            "ar": "8"
+          }
+        }
+      ],
+      "correct_choice_id": "b",
+      "remediation": {
+        "fr": "Un cube a 6 faces carrées, 12 arêtes et 8 sommets.",
+        "en": "A cube has 6 square faces, 12 edges and 8 vertices.",
+        "ar": "للمكعب 6 أوجه مربعة و12 حرفا و8 رؤوس."
+      }
+    },
+    {
+      "skill_id": "g05_pyramid",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "Combien de faces triangulaires a une pyramide à base carrée ?",
+        "en": "How many triangular faces does a square-based pyramid have?",
+        "ar": "كم وجها مثلثا للهرم ذي القاعدة المربعة؟"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "3",
+            "en": "3",
+            "ar": "3"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "4",
+            "en": "4",
+            "ar": "4"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "fr": "5",
+            "en": "5",
+            "ar": "5"
+          }
+        }
+      ],
+      "correct_choice_id": "b",
+      "remediation": {
+        "fr": "La pyramide à base carrée a 5 faces, dont 4 triangulaires.",
+        "en": "A square-based pyramid has 5 faces, including 4 triangles.",
+        "ar": "للهرم ذي القاعدة المربعة 5 أوجه منها 4 مثلثات."
+      }
+    }
+  ],
+  "bonus": {
+    "id": "bonus_g05",
+    "title": {
+      "fr": "Le musée des solides",
+      "en": "Solid museum",
+      "ar": "متحف المجسمات"
+    },
+    "instructions": {
+      "fr": "Résous les deux énigmes pour aider le monde et débloquer ta récompense.",
+      "en": "Solve both puzzles to help the world and unlock your reward.",
+      "ar": "حل اللغزين لمساعدة العالم وفتح مكافأتك."
+    },
+    "exercises": [
+      {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "square_faces",
+          "count": 3
+        },
+        "question": {
+          "fr": "Combien de faces carrées au total pour 3 modèle(s) de type cube, séparés ?",
+          "en": "How many square faces in total for 3 separate cube model(s)?",
+          "ar": "كم عدد أوجه مربعة إجمالا في 3 نموذج منفصل من نوع مكعب؟"
+        },
+        "answer": {
+          "type": "integer",
+          "value": "18"
+        },
+        "hint": {
+          "fr": "Compte chaque élément une seule fois, même s’il est caché.",
+          "en": "Count every element once, including hidden ones.",
+          "ar": "عد كل عنصر مرة واحدة، حتى العناصر المخفية."
+        },
+        "explanation": {
+          "fr": "Chaque modèle compte 6 faces carrées : 3 × 6 = 18.",
+          "en": "Each model has 6 square faces: 3 × 6 = 18.",
+          "ar": "في كل نموذج 6 من أوجه مربعة: 3 × 6 = 18."
+        },
+        "source": "reference",
+        "id": "g05_e16",
+        "level": 3
+      },
+      {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "vertices",
+          "count": 2
+        },
+        "question": {
+          "fr": "Combien de sommets au total pour 2 modèle(s) de type pyramide à base carrée, séparés ?",
+          "en": "How many vertices in total for 2 separate square-based pyramid model(s)?",
+          "ar": "كم عدد رؤوس إجمالا في 2 نموذج منفصل من نوع هرم ذو قاعدة مربعة؟"
+        },
+        "answer": {
+          "type": "integer",
+          "value": "10"
+        },
+        "hint": {
+          "fr": "Compte chaque élément une seule fois, même s’il est caché.",
+          "en": "Count every element once, including hidden ones.",
+          "ar": "عد كل عنصر مرة واحدة، حتى العناصر المخفية."
+        },
+        "explanation": {
+          "fr": "Chaque modèle compte 5 sommets : 2 × 5 = 10.",
+          "en": "Each model has 5 vertices: 2 × 5 = 10.",
+          "ar": "في كل نموذج 5 من رؤوس: 2 × 5 = 10."
+        },
+        "source": "reference",
+        "id": "g05_e17",
+        "level": 3
+      }
+    ],
+    "reward_id": "reward_g05",
+    "reward_name": {
+      "fr": "Explorateur des solides",
+      "en": "Solid explorer",
+      "ar": "مستكشف المجسمات"
+    }
+  }
+}

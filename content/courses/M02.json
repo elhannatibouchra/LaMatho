@@ -1,0 +1,689 @@
+{
+  "schema_version": "3.0.0",
+  "id": "M02",
+  "world_id": "matheoria",
+  "title": {
+    "fr": "Masses",
+    "en": "Masses",
+    "ar": "الكتل"
+  },
+  "status": "reference",
+  "duration_minutes": 8,
+  "objectives": [
+    {
+      "fr": "Convertir les masses",
+      "en": "Convert masses",
+      "ar": "تحويل الكتل"
+    }
+  ],
+  "skills": [
+    {
+      "id": "m02_convert",
+      "label": {
+        "fr": "Convertir les masses",
+        "en": "Convert masses",
+        "ar": "تحويل الكتل"
+      },
+      "essential": true
+    }
+  ],
+  "intro": {
+    "fr": "La cuisine du château pèse les ingrédients.",
+    "en": "The castle kitchen weighs ingredients.",
+    "ar": "يزن مطبخ القلعة المكونات."
+  },
+  "examples": [
+    {
+      "question": {
+        "fr": "Observe cet exemple guidé.",
+        "en": "Follow this worked example.",
+        "ar": "تابع هذا المثال الموجه."
+      },
+      "solution": {
+        "fr": "Un sac pèse 2 kg.\n2 × 1000 = 2000 g\nPour revenir aux kilogrammes, divise par 1000 si la conversion est exacte.",
+        "en": "A bag weighs 2 kg.\n2 × 1000 = 2000 g\nTo return to kilograms, divide by 1000 if the conversion is exact.",
+        "ar": "كتلة كيس 2 kg.\n2 × 1000 = 2000 g\nللعودة إلى الكيلوغرام اقسم على 1000 إذا كان التحويل تاما."
+      }
+    }
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "label": {
+        "fr": "Facile",
+        "en": "Easy",
+        "ar": "سهل"
+      },
+      "exercises": [
+        {
+          "skill_id": "m02_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "2",
+            "from_unit": "kg",
+            "to_unit": "g",
+            "dimension": "mass"
+          },
+          "question": {
+            "fr": "Convertis 2 kg en g.",
+            "en": "Convert 2 kg to g.",
+            "ar": "حول 2 kg إلى g."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "2000"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "2 kg = 2000 g",
+            "en": "2 kg = 2000 g",
+            "ar": "2 kg = 2000 g"
+          },
+          "source": "reference",
+          "id": "m02_e01",
+          "level": 1
+        },
+        {
+          "skill_id": "m02_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "4",
+            "from_unit": "g",
+            "to_unit": "mg",
+            "dimension": "mass"
+          },
+          "question": {
+            "fr": "Convertis 4 g en mg.",
+            "en": "Convert 4 g to mg.",
+            "ar": "حول 4 g إلى mg."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "4000"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "4 g = 4000 mg",
+            "en": "4 g = 4000 mg",
+            "ar": "4 g = 4000 mg"
+          },
+          "source": "reference",
+          "id": "m02_e02",
+          "level": 1
+        },
+        {
+          "skill_id": "m02_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "7",
+            "from_unit": "kg",
+            "to_unit": "g",
+            "dimension": "mass"
+          },
+          "question": {
+            "fr": "Convertis 7 kg en g.",
+            "en": "Convert 7 kg to g.",
+            "ar": "حول 7 kg إلى g."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "7000"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "7 kg = 7000 g",
+            "en": "7 kg = 7000 g",
+            "ar": "7 kg = 7000 g"
+          },
+          "source": "reference",
+          "id": "m02_e03",
+          "level": 1
+        },
+        {
+          "skill_id": "m02_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "6",
+            "from_unit": "g",
+            "to_unit": "mg",
+            "dimension": "mass"
+          },
+          "question": {
+            "fr": "Convertis 6 g en mg.",
+            "en": "Convert 6 g to mg.",
+            "ar": "حول 6 g إلى mg."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "6000"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "6 g = 6000 mg",
+            "en": "6 g = 6000 mg",
+            "ar": "6 g = 6000 mg"
+          },
+          "source": "reference",
+          "id": "m02_e04",
+          "level": 1
+        },
+        {
+          "skill_id": "m02_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "9",
+            "from_unit": "kg",
+            "to_unit": "g",
+            "dimension": "mass"
+          },
+          "question": {
+            "fr": "Convertis 9 kg en g.",
+            "en": "Convert 9 kg to g.",
+            "ar": "حول 9 kg إلى g."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "9000"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "9 kg = 9000 g",
+            "en": "9 kg = 9000 g",
+            "ar": "9 kg = 9000 g"
+          },
+          "source": "reference",
+          "id": "m02_e05",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "label": {
+        "fr": "Intermédiaire",
+        "en": "Intermediate",
+        "ar": "متوسط"
+      },
+      "exercises": [
+        {
+          "skill_id": "m02_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "3000",
+            "from_unit": "g",
+            "to_unit": "kg",
+            "dimension": "mass"
+          },
+          "question": {
+            "fr": "Convertis 3000 g en kg.",
+            "en": "Convert 3000 g to kg.",
+            "ar": "حول 3000 g إلى kg."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "3"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "3000 g = 3 kg",
+            "en": "3000 g = 3 kg",
+            "ar": "3000 g = 3 kg"
+          },
+          "source": "reference",
+          "id": "m02_e06",
+          "level": 2
+        },
+        {
+          "skill_id": "m02_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "8000",
+            "from_unit": "mg",
+            "to_unit": "g",
+            "dimension": "mass"
+          },
+          "question": {
+            "fr": "Convertis 8000 mg en g.",
+            "en": "Convert 8000 mg to g.",
+            "ar": "حول 8000 mg إلى g."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "8"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "8000 mg = 8 g",
+            "en": "8000 mg = 8 g",
+            "ar": "8000 mg = 8 g"
+          },
+          "source": "reference",
+          "id": "m02_e07",
+          "level": 2
+        },
+        {
+          "skill_id": "m02_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "15",
+            "from_unit": "kg",
+            "to_unit": "g",
+            "dimension": "mass"
+          },
+          "question": {
+            "fr": "Convertis 15 kg en g.",
+            "en": "Convert 15 kg to g.",
+            "ar": "حول 15 kg إلى g."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "15000"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "15 kg = 15000 g",
+            "en": "15 kg = 15000 g",
+            "ar": "15 kg = 15000 g"
+          },
+          "source": "reference",
+          "id": "m02_e08",
+          "level": 2
+        },
+        {
+          "skill_id": "m02_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "12000",
+            "from_unit": "g",
+            "to_unit": "kg",
+            "dimension": "mass"
+          },
+          "question": {
+            "fr": "Convertis 12000 g en kg.",
+            "en": "Convert 12000 g to kg.",
+            "ar": "حول 12000 g إلى kg."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "12"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "12000 g = 12 kg",
+            "en": "12000 g = 12 kg",
+            "ar": "12000 g = 12 kg"
+          },
+          "source": "reference",
+          "id": "m02_e09",
+          "level": 2
+        },
+        {
+          "skill_id": "m02_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "25",
+            "from_unit": "g",
+            "to_unit": "mg",
+            "dimension": "mass"
+          },
+          "question": {
+            "fr": "Convertis 25 g en mg.",
+            "en": "Convert 25 g to mg.",
+            "ar": "حول 25 g إلى mg."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "25000"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "25 g = 25000 mg",
+            "en": "25 g = 25000 mg",
+            "ar": "25 g = 25000 mg"
+          },
+          "source": "reference",
+          "id": "m02_e10",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "label": {
+        "fr": "Avancé",
+        "en": "Advanced",
+        "ar": "متقدم"
+      },
+      "exercises": [
+        {
+          "skill_id": "m02_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "3",
+            "from_unit": "kg",
+            "to_unit": "mg",
+            "dimension": "mass"
+          },
+          "question": {
+            "fr": "Convertis 3 kg en mg.",
+            "en": "Convert 3 kg to mg.",
+            "ar": "حول 3 kg إلى mg."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "3000000"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "3 kg = 3000000 mg",
+            "en": "3 kg = 3000000 mg",
+            "ar": "3 kg = 3000000 mg"
+          },
+          "source": "reference",
+          "id": "m02_e11",
+          "level": 3
+        },
+        {
+          "skill_id": "m02_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "2000000",
+            "from_unit": "mg",
+            "to_unit": "kg",
+            "dimension": "mass"
+          },
+          "question": {
+            "fr": "Convertis 2000000 mg en kg.",
+            "en": "Convert 2000000 mg to kg.",
+            "ar": "حول 2000000 mg إلى kg."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "2"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "2000000 mg = 2 kg",
+            "en": "2000000 mg = 2 kg",
+            "ar": "2000000 mg = 2 kg"
+          },
+          "source": "reference",
+          "id": "m02_e12",
+          "level": 3
+        },
+        {
+          "skill_id": "m02_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "45000",
+            "from_unit": "g",
+            "to_unit": "kg",
+            "dimension": "mass"
+          },
+          "question": {
+            "fr": "Convertis 45000 g en kg.",
+            "en": "Convert 45000 g to kg.",
+            "ar": "حول 45000 g إلى kg."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "45"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "45000 g = 45 kg",
+            "en": "45000 g = 45 kg",
+            "ar": "45000 g = 45 kg"
+          },
+          "source": "reference",
+          "id": "m02_e13",
+          "level": 3
+        },
+        {
+          "skill_id": "m02_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "17000",
+            "from_unit": "mg",
+            "to_unit": "g",
+            "dimension": "mass"
+          },
+          "question": {
+            "fr": "Convertis 17000 mg en g.",
+            "en": "Convert 17000 mg to g.",
+            "ar": "حول 17000 mg إلى g."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "17"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "17000 mg = 17 g",
+            "en": "17000 mg = 17 g",
+            "ar": "17000 mg = 17 g"
+          },
+          "source": "reference",
+          "id": "m02_e14",
+          "level": 3
+        },
+        {
+          "skill_id": "m02_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "35",
+            "from_unit": "kg",
+            "to_unit": "mg",
+            "dimension": "mass"
+          },
+          "question": {
+            "fr": "Convertis 35 kg en mg.",
+            "en": "Convert 35 kg to mg.",
+            "ar": "حول 35 kg إلى mg."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "35000000"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "35 kg = 35000000 mg",
+            "en": "35 kg = 35000000 mg",
+            "ar": "35 kg = 35000000 mg"
+          },
+          "source": "reference",
+          "id": "m02_e15",
+          "level": 3
+        }
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "skill_id": "m02_convert",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "1 kg = ? g",
+        "en": "1 kg = ? g",
+        "ar": "1 kg = ? g"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "10",
+            "en": "10",
+            "ar": "10"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "100",
+            "en": "100",
+            "ar": "100"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "fr": "1000",
+            "en": "1000",
+            "ar": "1000"
+          }
+        }
+      ],
+      "correct_choice_id": "c",
+      "remediation": {
+        "fr": "1 kg = 1000 g",
+        "en": "1 kg = 1000 g",
+        "ar": "1 kg = 1000 g"
+      }
+    }
+  ],
+  "bonus": {
+    "id": "bonus_m02",
+    "title": {
+      "fr": "La cuisine du château",
+      "en": "Castle kitchen",
+      "ar": "مطبخ القلعة"
+    },
+    "instructions": {
+      "fr": "Résous les deux énigmes pour aider le monde et débloquer ta récompense.",
+      "en": "Solve both puzzles to help the world and unlock your reward.",
+      "ar": "حل اللغزين لمساعدة العالم وفتح مكافأتك."
+    },
+    "exercises": [
+      {
+        "skill_id": "m02_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "42000",
+          "from_unit": "g",
+          "to_unit": "kg",
+          "dimension": "mass"
+        },
+        "question": {
+          "fr": "Convertis 42000 g en kg.",
+          "en": "Convert 42000 g to kg.",
+          "ar": "حول 42000 g إلى kg."
+        },
+        "answer": {
+          "type": "integer",
+          "value": "42"
+        },
+        "hint": {
+          "fr": "Utilise le facteur exact entre les deux unités.",
+          "en": "Use the exact factor between the two units.",
+          "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+        },
+        "explanation": {
+          "fr": "42000 g = 42 kg",
+          "en": "42000 g = 42 kg",
+          "ar": "42000 g = 42 kg"
+        },
+        "source": "reference",
+        "id": "m02_e16",
+        "level": 3
+      },
+      {
+        "skill_id": "m02_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "9000000",
+          "from_unit": "mg",
+          "to_unit": "kg",
+          "dimension": "mass"
+        },
+        "question": {
+          "fr": "Convertis 9000000 mg en kg.",
+          "en": "Convert 9000000 mg to kg.",
+          "ar": "حول 9000000 mg إلى kg."
+        },
+        "answer": {
+          "type": "integer",
+          "value": "9"
+        },
+        "hint": {
+          "fr": "Utilise le facteur exact entre les deux unités.",
+          "en": "Use the exact factor between the two units.",
+          "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+        },
+        "explanation": {
+          "fr": "9000000 mg = 9 kg",
+          "en": "9000000 mg = 9 kg",
+          "ar": "9000000 mg = 9 kg"
+        },
+        "source": "reference",
+        "id": "m02_e17",
+        "level": 3
+      }
+    ],
+    "reward_id": "reward_m02",
+    "reward_name": {
+      "fr": "Gardien des masses",
+      "en": "Mass guardian",
+      "ar": "حارس الكتل"
+    }
+  }
+}

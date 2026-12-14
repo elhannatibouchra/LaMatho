@@ -1,0 +1,574 @@
+{
+  "schema_version": "3.0.0",
+  "pack_id": "lamatho_pack1",
+  "version": "1.1.0",
+  "assets": [
+    {
+      "path": "PROMPT_CODEX.md",
+      "kind": "document",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "README.md",
+      "kind": "document",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/decor/bench.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/decor/boulder.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/decor/crystal.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/decor/fence.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/decor/flower-bed.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/decor/flower-shrub.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/decor/lantern.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/decor/moss-rock.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/decor/mushrooms.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/decor/pine.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/decor/signpost.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/decor/stone-arch.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/decor/tree-green.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/decor/tree-pink.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/decor/waterfall.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/emblem.svg",
+      "kind": "asset",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/home-panorama.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/icons/arrow-left.svg",
+      "kind": "asset",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/icons/arrow-right.svg",
+      "kind": "asset",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/icons/book.svg",
+      "kind": "asset",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/icons/check.svg",
+      "kind": "asset",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/icons/chest.svg",
+      "kind": "asset",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/icons/lock.svg",
+      "kind": "asset",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/icons/map.svg",
+      "kind": "asset",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/icons/mic.svg",
+      "kind": "asset",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/icons/play.svg",
+      "kind": "asset",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/icons/sound.svg",
+      "kind": "asset",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/shared/icons/star.svg",
+      "kind": "asset",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/geometria/01-sky.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/geometria/02-distant.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/geometria/03-ground.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/geometria/04-foreground.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/geometria/buildings/G01.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/geometria/buildings/G02.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/geometria/buildings/G03.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/geometria/buildings/G04.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/geometria/buildings/G05.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/geometria/stage-1.svg",
+      "kind": "asset",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/geometria/stage-2.svg",
+      "kind": "asset",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/geometria/stage-3.svg",
+      "kind": "asset",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/geometria/thumbnail.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/matheoria/01-sky.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/matheoria/02-distant.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/matheoria/03-ground.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/matheoria/04-foreground.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/matheoria/buildings/M01.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/matheoria/buildings/M02.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/matheoria/buildings/M03.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/matheoria/buildings/M04.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/matheoria/buildings/M05.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/matheoria/stage-1.svg",
+      "kind": "asset",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/matheoria/stage-2.svg",
+      "kind": "asset",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/matheoria/stage-3.svg",
+      "kind": "asset",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/matheoria/thumbnail.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/numeria/01-sky.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/numeria/02-distant.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/numeria/03-ground.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/numeria/04-foreground.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/numeria/buildings/N01.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/numeria/buildings/N02.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/numeria/buildings/N03.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/numeria/buildings/N04.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/numeria/buildings/N05.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/numeria/stage-1.svg",
+      "kind": "asset",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/numeria/stage-2.svg",
+      "kind": "asset",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/numeria/stage-3.svg",
+      "kind": "asset",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "assets/worlds/numeria/thumbnail.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "config/asset_metadata.json",
+      "kind": "contract",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "config/geometria.json",
+      "kind": "contract",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "config/home.json",
+      "kind": "contract",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "config/matheoria.json",
+      "kind": "contract",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "config/numeria.json",
+      "kind": "contract",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "config/tokens.json",
+      "kind": "contract",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "docs/INTEGRATION.md",
+      "kind": "document",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "preview.html",
+      "kind": "document",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "previews/geometria.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "previews/matheoria.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "previews/numeria.webp",
+      "kind": "asset",
+      "provenance": "Illustrations générées par IA et adaptées pour LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "scripts/validate_pack.py",
+      "kind": "script",
+      "provenance": "Ressource originale du projet LaMatho",
+      "license": "Usage et adaptation pour LaMatho ; vérifier les droits avant diffusion publique",
+      "status": "reference"
+    }
+  ]
+}

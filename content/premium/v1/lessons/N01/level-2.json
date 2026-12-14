@@ -1,0 +1,1090 @@
+{
+  "schema_version": "premium-1",
+  "course_id": "N01",
+  "level": 2,
+  "concepts": [
+    {
+      "id": "2.0",
+      "title": {
+        "fr": "Lire un nombre",
+        "en": "Read a number",
+        "ar": "قراءة عدد"
+      },
+      "introduction": {
+        "fr": "Un nombre dit combien il y a de choses. On le construit avec des chiffres de 0 à 9. La place du chiffre change sa valeur.",
+        "en": "A number tells how many things there are. We build it with digits 0 to 9. A digit’s place changes its value.",
+        "ar": "يخبرنا العدد بكمية الأشياء. نكتبه بالأرقام من 0 إلى 9. تتغيّر قيمة الرقم حسب مكانه."
+      },
+      "problem": {
+        "fr": "Écris en chiffres « cinq mille vingt ».",
+        "en": "Write “five thousand and twenty” in digits.",
+        "ar": "اكتب «خمسة آلاف وعشرون» بالأرقام."
+      },
+      "skill_id": "n01_read",
+      "operation": "read_integer",
+      "variant": "read_integer",
+      "stages": [
+        {
+          "text": {
+            "fr": "Lis les groupes de chiffres de gauche à droite. Commence par les milliers s’il y en a, puis les centaines, les dizaines et les unités. Un 0 garde sa place même si tu ne le prononces pas.",
+            "en": "Read groups of digits from left to right. Start with thousands if there are any, then hundreds, tens and ones. A 0 holds its place even when you do not say it.",
+            "ar": "اقرأ مجموعات الأرقام من اليسار إلى اليمين. ابدأ بالآلاف إن وجدت، ثم المئات والعشرات والآحاد. يحفظ 0 مكانه حتى إن لم تنطقه."
+          },
+          "visual": {
+            "kind": "place_digits",
+            "spec": {
+              "skill_id": "n01_read",
+              "operation": "read_integer",
+              "params": {
+                "number": 5020,
+                "number_words": {
+                  "fr": "cinq mille vingt",
+                  "en": "five thousand and twenty",
+                  "ar": "خمسة آلاف وعشرون"
+                }
+              }
+            },
+            "digits": "5020"
+          }
+        },
+        {
+          "text": {
+            "fr": "Sépare le nombre en valeurs. Même une colonne vide garde sa place.",
+            "en": "Split the number into place values. Even an empty column keeps its place.",
+            "ar": "فكّك العدد إلى قيم المنازل. حتى المنزلة الفارغة تحتفظ بمكانها."
+          },
+          "visual": {
+            "kind": "place_digits",
+            "spec": {
+              "skill_id": "n01_read",
+              "operation": "read_integer",
+              "params": {
+                "number": 5020,
+                "number_words": {
+                  "fr": "cinq mille vingt",
+                  "en": "five thousand and twenty",
+                  "ar": "خمسة آلاف وعشرون"
+                }
+              }
+            },
+            "digits": "5020"
+          },
+          "equation": "5000 + 20 = 5020"
+        },
+        {
+          "text": {
+            "fr": "Lis puis écris le nombre : cinq mille vingt.",
+            "en": "Read then write the number: five thousand and twenty.",
+            "ar": "اقرأ ثم اكتب العدد: خمسة آلاف وعشرون."
+          },
+          "visual": {
+            "kind": "place_digits",
+            "spec": {
+              "skill_id": "n01_read",
+              "operation": "read_integer",
+              "params": {
+                "number": 5020,
+                "number_words": {
+                  "fr": "cinq mille vingt",
+                  "en": "five thousand and twenty",
+                  "ar": "خمسة آلاف وعشرون"
+                }
+              }
+            },
+            "digits": "5020"
+          },
+          "equation": "5020"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Écris en chiffres « quarante-cinq mille six ».",
+          "en": "Write “forty-five thousand and six” in digits.",
+          "ar": "اكتب «خمسة وأربعون ألفا وستة» بالأرقام."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "none"
+        }
+      },
+      "recap": {
+        "fr": "Garde la colonne vide avec 0 et relis chaque groupe.",
+        "en": "Keep the empty column with 0 and reread each group.",
+        "ar": "احتفظ بالمنزلة الفارغة واكتب 0 ثم أعد قراءة المجموعات."
+      },
+      "learning_outcome": {
+        "fr": "Lire un nombre",
+        "en": "Read a number",
+        "ar": "قراءة عدد"
+      },
+      "review_status": "reference"
+    },
+    {
+      "id": "2.1",
+      "title": {
+        "fr": "Lire un nombre",
+        "en": "Read a number",
+        "ar": "قراءة عدد"
+      },
+      "introduction": {
+        "fr": "Un nombre dit combien il y a de choses. On le construit avec des chiffres de 0 à 9. La place du chiffre change sa valeur.",
+        "en": "A number tells how many things there are. We build it with digits 0 to 9. A digit’s place changes its value.",
+        "ar": "يخبرنا العدد بكمية الأشياء. نكتبه بالأرقام من 0 إلى 9. تتغيّر قيمة الرقم حسب مكانه."
+      },
+      "problem": {
+        "fr": "Écris en chiffres « mille quatre cent deux ».",
+        "en": "Write “one thousand four hundred and two” in digits.",
+        "ar": "اكتب «ألف وأربعمائة واثنان» بالأرقام."
+      },
+      "skill_id": "n01_read",
+      "operation": "read_integer",
+      "variant": "read_integer",
+      "stages": [
+        {
+          "text": {
+            "fr": "Lis les groupes de chiffres de gauche à droite. Commence par les milliers s’il y en a, puis les centaines, les dizaines et les unités. Un 0 garde sa place même si tu ne le prononces pas.",
+            "en": "Read groups of digits from left to right. Start with thousands if there are any, then hundreds, tens and ones. A 0 holds its place even when you do not say it.",
+            "ar": "اقرأ مجموعات الأرقام من اليسار إلى اليمين. ابدأ بالآلاف إن وجدت، ثم المئات والعشرات والآحاد. يحفظ 0 مكانه حتى إن لم تنطقه."
+          },
+          "visual": {
+            "kind": "place_digits",
+            "spec": {
+              "skill_id": "n01_read",
+              "operation": "read_integer",
+              "params": {
+                "number": 1402,
+                "number_words": {
+                  "fr": "mille quatre cent deux",
+                  "en": "one thousand four hundred and two",
+                  "ar": "ألف وأربعمائة واثنان"
+                }
+              }
+            },
+            "digits": "1402"
+          }
+        },
+        {
+          "text": {
+            "fr": "Sépare le nombre en valeurs. Même une colonne vide garde sa place.",
+            "en": "Split the number into place values. Even an empty column keeps its place.",
+            "ar": "فكّك العدد إلى قيم المنازل. حتى المنزلة الفارغة تحتفظ بمكانها."
+          },
+          "visual": {
+            "kind": "place_digits",
+            "spec": {
+              "skill_id": "n01_read",
+              "operation": "read_integer",
+              "params": {
+                "number": 1402,
+                "number_words": {
+                  "fr": "mille quatre cent deux",
+                  "en": "one thousand four hundred and two",
+                  "ar": "ألف وأربعمائة واثنان"
+                }
+              }
+            },
+            "digits": "1402"
+          },
+          "equation": "1000 + 400 + 2 = 1402"
+        },
+        {
+          "text": {
+            "fr": "Lis puis écris le nombre : mille quatre cent deux.",
+            "en": "Read then write the number: one thousand four hundred and two.",
+            "ar": "اقرأ ثم اكتب العدد: ألف وأربعمائة واثنان."
+          },
+          "visual": {
+            "kind": "place_digits",
+            "spec": {
+              "skill_id": "n01_read",
+              "operation": "read_integer",
+              "params": {
+                "number": 1402,
+                "number_words": {
+                  "fr": "mille quatre cent deux",
+                  "en": "one thousand four hundred and two",
+                  "ar": "ألف وأربعمائة واثنان"
+                }
+              }
+            },
+            "digits": "1402"
+          },
+          "equation": "1402"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Écris en chiffres « quatre-vingt-dix mille neuf ».",
+          "en": "Write “ninety thousand and nine” in digits.",
+          "ar": "اكتب «تسعون ألفا وتسعة» بالأرقام."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "none"
+        }
+      },
+      "recap": {
+        "fr": "Garde la colonne vide avec 0 et relis chaque groupe.",
+        "en": "Keep the empty column with 0 and reread each group.",
+        "ar": "احتفظ بالمنزلة الفارغة واكتب 0 ثم أعد قراءة المجموعات."
+      },
+      "learning_outcome": {
+        "fr": "Lire un nombre",
+        "en": "Read a number",
+        "ar": "قراءة عدد"
+      },
+      "review_status": "reference"
+    },
+    {
+      "id": "2.2",
+      "title": {
+        "fr": "Trouver la valeur du chiffre",
+        "en": "Find digit value",
+        "ar": "إيجاد قيمة الرقم"
+      },
+      "introduction": {
+        "fr": "Un chiffre compte des groupes. Dans les dizaines, chaque groupe vaut 10. Dans les centaines, chaque groupe vaut 100. Le chiffre et sa valeur ne sont pas la même chose.",
+        "en": "A digit counts groups. In the tens column, each group is worth 10. In the hundreds column, each group is worth 100. The digit and its value are different.",
+        "ar": "يعدّ الرقم مجموعات. في العشرات كل مجموعة تساوي 10، وفي المئات كل مجموعة تساوي 100. الرقم وقيمته ليسا الشيء نفسه."
+      },
+      "problem": {
+        "fr": "Dans 4205, quelle est la valeur du chiffre des centaines ?",
+        "en": "In 4205, what is the value of the digit in the hundreds column?",
+        "ar": "في 4205، ما قيمة رقم منزلة المئات؟"
+      },
+      "skill_id": "n01_place",
+      "operation": "place_value",
+      "variant": "place_value",
+      "stages": [
+        {
+          "text": {
+            "fr": "Pars de la droite : unités, dizaines, centaines, milliers. Repère la colonne demandée et multiplie son chiffre par la valeur de la colonne.",
+            "en": "Start on the right: ones, tens, hundreds, thousands. Find the requested column and multiply its digit by the column value.",
+            "ar": "ابدأ من اليمين: الآحاد، العشرات، المئات، الآلاف. حدّد المنزلة المطلوبة واضرب رقمها في قيمتها."
+          },
+          "visual": {
+            "kind": "place_digits",
+            "spec": {
+              "skill_id": "n01_place",
+              "operation": "place_value",
+              "params": {
+                "number": 4205,
+                "place": 100
+              }
+            },
+            "digits": "4205",
+            "parts": [
+              4000,
+              200,
+              5
+            ]
+          }
+        },
+        {
+          "text": {
+            "fr": "Chaque chiffre compte pour la valeur de sa colonne. Regarde comment les groupes forment le nombre.",
+            "en": "Each digit counts for its place value. See how the groups build the number.",
+            "ar": "كل رقم يمثل قيمة منزلته. لاحظ كيف تكوّن المجموعات العدد."
+          },
+          "visual": {
+            "kind": "place_digits",
+            "spec": {
+              "skill_id": "n01_place",
+              "operation": "place_value",
+              "params": {
+                "number": 4205,
+                "place": 100
+              }
+            },
+            "digits": "4205",
+            "parts": [
+              4000,
+              200,
+              5
+            ]
+          },
+          "equation": "4000 + 200 + 5 = 4205"
+        },
+        {
+          "text": {
+            "fr": "Le chiffre demandé est 2. Il représente 2 fois 100, donc 200.",
+            "en": "The requested digit is 2. It stands for 2 times 100, so 200.",
+            "ar": "الرقم المطلوب 2. يمثل 2 مرات 100، أي 200."
+          },
+          "visual": {
+            "kind": "place_digits",
+            "spec": {
+              "skill_id": "n01_place",
+              "operation": "place_value",
+              "params": {
+                "number": 4205,
+                "place": 100
+              }
+            },
+            "digits": "4205",
+            "parts": [
+              4000,
+              200,
+              5
+            ],
+            "highlight_place": 100
+          },
+          "equation": "2 × 100 = 200"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Dans 5020, quelle est la valeur du chiffre des centaines ?",
+          "en": "In 5020, what is the value of the digit in the hundreds column?",
+          "ar": "في 5020، ما قيمة رقم منزلة المئات؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "place_digits",
+          "digits": "5020"
+        }
+      },
+      "recap": {
+        "fr": "Construis les paquets de la colonne et compte leur valeur.",
+        "en": "Build bundles for the column and count their value.",
+        "ar": "كوّن حزم المنزلة واحسب قيمتها."
+      },
+      "learning_outcome": {
+        "fr": "La valeur des chiffres",
+        "en": "Digit values",
+        "ar": "قيمة الأرقام"
+      },
+      "review_status": "reference"
+    },
+    {
+      "id": "2.3",
+      "title": {
+        "fr": "Compléter une décomposition",
+        "en": "Complete expanded form",
+        "ar": "إكمال التفكيك"
+      },
+      "introduction": {
+        "fr": "Un chiffre compte des groupes. Dans les dizaines, chaque groupe vaut 10. Dans les centaines, chaque groupe vaut 100. Le chiffre et sa valeur ne sont pas la même chose.",
+        "en": "A digit counts groups. In the tens column, each group is worth 10. In the hundreds column, each group is worth 100. The digit and its value are different.",
+        "ar": "يعدّ الرقم مجموعات. في العشرات كل مجموعة تساوي 10، وفي المئات كل مجموعة تساوي 100. الرقم وقيمته ليسا الشيء نفسه."
+      },
+      "problem": {
+        "fr": "Complète : 4205 = 4000 + □ + 5.",
+        "en": "Complete: 4205 = 4000 + □ + 5.",
+        "ar": "أكمل: 4205 = 4000 + □ + 5."
+      },
+      "skill_id": "n01_place",
+      "operation": "decompose",
+      "variant": "decompose",
+      "stages": [
+        {
+          "text": {
+            "fr": "Pars de la droite : unités, dizaines, centaines, milliers. Repère la colonne demandée et multiplie son chiffre par la valeur de la colonne.",
+            "en": "Start on the right: ones, tens, hundreds, thousands. Find the requested column and multiply its digit by the column value.",
+            "ar": "ابدأ من اليمين: الآحاد، العشرات، المئات، الآلاف. حدّد المنزلة المطلوبة واضرب رقمها في قيمتها."
+          },
+          "visual": {
+            "kind": "place_digits",
+            "spec": {
+              "skill_id": "n01_place",
+              "operation": "decompose",
+              "params": {
+                "number": 4205,
+                "place": 100
+              }
+            },
+            "digits": "4205",
+            "parts": [
+              4000,
+              200,
+              5
+            ]
+          }
+        },
+        {
+          "text": {
+            "fr": "Chaque chiffre compte pour la valeur de sa colonne. Regarde comment les groupes forment le nombre.",
+            "en": "Each digit counts for its place value. See how the groups build the number.",
+            "ar": "كل رقم يمثل قيمة منزلته. لاحظ كيف تكوّن المجموعات العدد."
+          },
+          "visual": {
+            "kind": "place_digits",
+            "spec": {
+              "skill_id": "n01_place",
+              "operation": "decompose",
+              "params": {
+                "number": 4205,
+                "place": 100
+              }
+            },
+            "digits": "4205",
+            "parts": [
+              4000,
+              200,
+              5
+            ]
+          },
+          "equation": "4000 + 200 + 5 = 4205"
+        },
+        {
+          "text": {
+            "fr": "Le chiffre demandé est 2. Il représente 2 fois 100, donc 200.",
+            "en": "The requested digit is 2. It stands for 2 times 100, so 200.",
+            "ar": "الرقم المطلوب 2. يمثل 2 مرات 100، أي 200."
+          },
+          "visual": {
+            "kind": "place_digits",
+            "spec": {
+              "skill_id": "n01_place",
+              "operation": "decompose",
+              "params": {
+                "number": 4205,
+                "place": 100
+              }
+            },
+            "digits": "4205",
+            "parts": [
+              4000,
+              200,
+              5
+            ],
+            "highlight_place": 100
+          },
+          "equation": "2 × 100 = 200"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Complète : 5020 = □ + 20.",
+          "en": "Complete: 5020 = □ + 20.",
+          "ar": "أكمل: 5020 = □ + 20."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "none"
+        }
+      },
+      "recap": {
+        "fr": "Construis les paquets de la colonne et compte leur valeur.",
+        "en": "Build bundles for the column and count their value.",
+        "ar": "كوّن حزم المنزلة واحسب قيمتها."
+      },
+      "learning_outcome": {
+        "fr": "La valeur des chiffres",
+        "en": "Digit values",
+        "ar": "قيمة الأرقام"
+      },
+      "review_status": "reference"
+    },
+    {
+      "id": "2.4",
+      "title": {
+        "fr": "Construire un nombre",
+        "en": "Build a number",
+        "ar": "تركيب عدد"
+      },
+      "introduction": {
+        "fr": "On peut réunir des centaines, des dizaines et des unités pour former un seul nombre. Une place sans objet est notée 0.",
+        "en": "We can join hundreds, tens and ones to build one number. A place with no objects is written 0.",
+        "ar": "نجمع المئات والعشرات والآحاد لنكوّن عددًا واحدًا. نكتب 0 في المنزلة الخالية."
+      },
+      "problem": {
+        "fr": "Quel nombre correspond à 7000 + 300 + 8 ?",
+        "en": "Which number is 7000 + 300 + 8?",
+        "ar": "ما العدد الموافق لـ 7000 + 300 + 8؟"
+      },
+      "skill_id": "n01_compose",
+      "operation": "compose_integer",
+      "variant": "compose_integer",
+      "stages": [
+        {
+          "text": {
+            "fr": "Range chaque quantité dans sa colonne. Écris le nombre de groupes dans chaque case, puis lis les chiffres de gauche à droite.",
+            "en": "Put each amount in its column. Write the number of groups in each box, then read digits left to right.",
+            "ar": "ضع كل كمية في منزلتها. اكتب عدد المجموعات في كل خانة ثم اقرأ الأرقام من اليسار إلى اليمين."
+          },
+          "visual": {
+            "kind": "place_digits",
+            "spec": {
+              "skill_id": "n01_compose",
+              "operation": "compose_integer",
+              "params": {
+                "parts": [
+                  7000,
+                  300,
+                  8
+                ]
+              }
+            },
+            "digits": "7308",
+            "parts": [
+              7000,
+              300,
+              8
+            ]
+          }
+        },
+        {
+          "text": {
+            "fr": "Chaque chiffre compte pour la valeur de sa colonne. Regarde comment les groupes forment le nombre.",
+            "en": "Each digit counts for its place value. See how the groups build the number.",
+            "ar": "كل رقم يمثل قيمة منزلته. لاحظ كيف تكوّن المجموعات العدد."
+          },
+          "visual": {
+            "kind": "place_digits",
+            "spec": {
+              "skill_id": "n01_compose",
+              "operation": "compose_integer",
+              "params": {
+                "parts": [
+                  7000,
+                  300,
+                  8
+                ]
+              }
+            },
+            "digits": "7308",
+            "parts": [
+              7000,
+              300,
+              8
+            ]
+          },
+          "equation": "7000 + 300 + 8 = 7308"
+        },
+        {
+          "text": {
+            "fr": "Lis toutes les colonnes, en gardant les zéros. Décompose à nouveau pour vérifier.",
+            "en": "Read all columns, keeping zeros. Expand again to check.",
+            "ar": "اقرأ كل المنازل مع الأصفار. فكّك العدد من جديد للتحقق."
+          },
+          "visual": {
+            "kind": "place_digits",
+            "spec": {
+              "skill_id": "n01_compose",
+              "operation": "compose_integer",
+              "params": {
+                "parts": [
+                  7000,
+                  300,
+                  8
+                ]
+              }
+            },
+            "digits": "7308",
+            "parts": [
+              7000,
+              300,
+              8
+            ]
+          },
+          "equation": "7308"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Quel nombre correspond à 9000 + 20 ?",
+          "en": "Which number is 9000 + 20?",
+          "ar": "ما العدد الموافق لـ 9000 + 20؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "none"
+        }
+      },
+      "recap": {
+        "fr": "Utilise le tableau, puis vérifie par décomposition.",
+        "en": "Use the place table, then check by expanding.",
+        "ar": "استعمل جدول المنازل ثم تحقّق بالتفكيك."
+      },
+      "learning_outcome": {
+        "fr": "Construire un nombre",
+        "en": "Build a number",
+        "ar": "تركيب عدد"
+      },
+      "review_status": "reference"
+    },
+    {
+      "id": "2.5",
+      "title": {
+        "fr": "Trouver le plus petit",
+        "en": "Find the smallest",
+        "ar": "إيجاد الأصغر"
+      },
+      "introduction": {
+        "fr": "Ranger des nombres, c’est les placer du plus petit au plus grand ou dans l’autre sens. Le nombre du milieu a un nombre plus petit et un plus grand de chaque côté lorsque les 3 nombres sont différents.",
+        "en": "Ordering means putting numbers from smallest to greatest or the other way around. With 3 distinct numbers, the middle one has a smaller and a greater number on either side.",
+        "ar": "ترتيب الأعداد يعني وضعها من الأصغر إلى الأكبر أو بالعكس. بين 3 أعداد مختلفة، يقع العدد الأوسط بين عدد أصغر وآخر أكبر."
+      },
+      "problem": {
+        "fr": "Choisis le plus petit nombre parmi 4004 / 4031.",
+        "en": "Choose the smallest number in 4004 / 4031.",
+        "ar": "اختر أصغر عدد من 4004 / 4031."
+      },
+      "skill_id": "n01_compare",
+      "operation": "compare_integer",
+      "variant": "compare_integer_min",
+      "stages": [
+        {
+          "text": {
+            "fr": "Sans compter les zéros inutiles au début, regarde d’abord combien de chiffres possède chaque nombre. À longueur égale, compare les chiffres de gauche à droite jusqu’au premier qui diffère.",
+            "en": "Ignoring leading zeros, first count digits. For equal lengths, compare from the left until the first differing digit.",
+            "ar": "تجاهل الأصفار غير اللازمة في البداية ثم قارن عدد الأرقام. عند التساوي قارن الأرقام من اليسار حتى أول اختلاف."
+          },
+          "visual": {
+            "kind": "number_cards",
+            "spec": {
+              "skill_id": "n01_compare",
+              "operation": "compare_integer",
+              "params": {
+                "numbers": [
+                  4004,
+                  4031
+                ],
+                "target": "min"
+              }
+            },
+            "values": [
+              4004,
+              4031
+            ]
+          }
+        },
+        {
+          "text": {
+            "fr": "Range les cartes du plus petit au plus grand. Vérifie chaque paire voisine.",
+            "en": "Sort the cards from smallest to greatest. Check every adjacent pair.",
+            "ar": "رتّب البطاقات من الأصغر إلى الأكبر. تحقّق من كل زوج متجاور."
+          },
+          "visual": {
+            "kind": "number_cards",
+            "spec": {
+              "skill_id": "n01_compare",
+              "operation": "compare_integer",
+              "params": {
+                "numbers": [
+                  4004,
+                  4031
+                ],
+                "target": "min"
+              }
+            },
+            "values": [
+              4004,
+              4031
+            ],
+            "ordered": [
+              4004,
+              4031
+            ]
+          },
+          "equation": "4004 < 4031",
+          "action": {
+            "kind": "sort_cards"
+          }
+        },
+        {
+          "text": {
+            "fr": "Le nombre demandé est 4004. Vérifie sa position sur la droite.",
+            "en": "The requested number is 4004. Check its place on the line.",
+            "ar": "العدد المطلوب 4004. تحقّق من موضعه على المستقيم."
+          },
+          "visual": {
+            "kind": "number_line",
+            "spec": {
+              "skill_id": "n01_compare",
+              "operation": "compare_integer",
+              "params": {
+                "numbers": [
+                  4004,
+                  4031
+                ],
+                "target": "min"
+              }
+            },
+            "values": [
+              4004,
+              4031
+            ],
+            "ordered": [
+              4004,
+              4031
+            ],
+            "highlight": 4004
+          },
+          "equation": "4004"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Choisis le plus petit nombre parmi 4015 / 4055.",
+          "en": "Choose the smallest number in 4015 / 4055.",
+          "ar": "اختر أصغر عدد من 4015 / 4055."
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "4015",
+            "label": {
+              "fr": "4015",
+              "en": "4015",
+              "ar": "4015"
+            }
+          },
+          {
+            "id": "4055",
+            "label": {
+              "fr": "4055",
+              "en": "4055",
+              "ar": "4055"
+            }
+          }
+        ],
+        "interaction": {
+          "kind": "none"
+        }
+      },
+      "recap": {
+        "fr": "Range les cartes avant de choisir la position demandée.",
+        "en": "Order the cards before choosing the requested position.",
+        "ar": "رتّب البطاقات قبل اختيار الموقع المطلوب."
+      },
+      "learning_outcome": {
+        "fr": "Comparer et ranger",
+        "en": "Compare and order",
+        "ar": "مقارنة الأعداد وترتيبها"
+      },
+      "review_status": "reference",
+      "variant_label": "compare_integer_min"
+    },
+    {
+      "id": "2.6",
+      "title": {
+        "fr": "Trouver le plus grand",
+        "en": "Find the greatest",
+        "ar": "إيجاد الأكبر"
+      },
+      "introduction": {
+        "fr": "Ranger des nombres, c’est les placer du plus petit au plus grand ou dans l’autre sens. Le nombre du milieu a un nombre plus petit et un plus grand de chaque côté lorsque les 3 nombres sont différents.",
+        "en": "Ordering means putting numbers from smallest to greatest or the other way around. With 3 distinct numbers, the middle one has a smaller and a greater number on either side.",
+        "ar": "ترتيب الأعداد يعني وضعها من الأصغر إلى الأكبر أو بالعكس. بين 3 أعداد مختلفة، يقع العدد الأوسط بين عدد أصغر وآخر أكبر."
+      },
+      "problem": {
+        "fr": "Choisis le plus grand nombre parmi 4004 / 4031.",
+        "en": "Choose the greatest number in 4004 / 4031.",
+        "ar": "اختر أكبر عدد من 4004 / 4031."
+      },
+      "skill_id": "n01_compare",
+      "operation": "compare_integer",
+      "variant": "compare_integer_max",
+      "stages": [
+        {
+          "text": {
+            "fr": "Sans compter les zéros inutiles au début, regarde d’abord combien de chiffres possède chaque nombre. À longueur égale, compare les chiffres de gauche à droite jusqu’au premier qui diffère.",
+            "en": "Ignoring leading zeros, first count digits. For equal lengths, compare from the left until the first differing digit.",
+            "ar": "تجاهل الأصفار غير اللازمة في البداية ثم قارن عدد الأرقام. عند التساوي قارن الأرقام من اليسار حتى أول اختلاف."
+          },
+          "visual": {
+            "kind": "number_cards",
+            "spec": {
+              "skill_id": "n01_compare",
+              "operation": "compare_integer",
+              "params": {
+                "numbers": [
+                  4004,
+                  4031
+                ],
+                "target": "max"
+              }
+            },
+            "values": [
+              4004,
+              4031
+            ]
+          }
+        },
+        {
+          "text": {
+            "fr": "Range les cartes du plus petit au plus grand. Vérifie chaque paire voisine.",
+            "en": "Sort the cards from smallest to greatest. Check every adjacent pair.",
+            "ar": "رتّب البطاقات من الأصغر إلى الأكبر. تحقّق من كل زوج متجاور."
+          },
+          "visual": {
+            "kind": "number_cards",
+            "spec": {
+              "skill_id": "n01_compare",
+              "operation": "compare_integer",
+              "params": {
+                "numbers": [
+                  4004,
+                  4031
+                ],
+                "target": "max"
+              }
+            },
+            "values": [
+              4004,
+              4031
+            ],
+            "ordered": [
+              4004,
+              4031
+            ]
+          },
+          "equation": "4004 < 4031",
+          "action": {
+            "kind": "sort_cards"
+          }
+        },
+        {
+          "text": {
+            "fr": "Le nombre demandé est 4031. Vérifie sa position sur la droite.",
+            "en": "The requested number is 4031. Check its place on the line.",
+            "ar": "العدد المطلوب 4031. تحقّق من موضعه على المستقيم."
+          },
+          "visual": {
+            "kind": "number_line",
+            "spec": {
+              "skill_id": "n01_compare",
+              "operation": "compare_integer",
+              "params": {
+                "numbers": [
+                  4004,
+                  4031
+                ],
+                "target": "max"
+              }
+            },
+            "values": [
+              4004,
+              4031
+            ],
+            "ordered": [
+              4004,
+              4031
+            ],
+            "highlight": 4031
+          },
+          "equation": "4031"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Choisis le plus grand nombre parmi 4015 / 4055.",
+          "en": "Choose the greatest number in 4015 / 4055.",
+          "ar": "اختر أكبر عدد من 4015 / 4055."
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "4015",
+            "label": {
+              "fr": "4015",
+              "en": "4015",
+              "ar": "4015"
+            }
+          },
+          {
+            "id": "4055",
+            "label": {
+              "fr": "4055",
+              "en": "4055",
+              "ar": "4055"
+            }
+          }
+        ],
+        "interaction": {
+          "kind": "none"
+        }
+      },
+      "recap": {
+        "fr": "Range les cartes avant de choisir la position demandée.",
+        "en": "Order the cards before choosing the requested position.",
+        "ar": "رتّب البطاقات قبل اختيار الموقع المطلوب."
+      },
+      "learning_outcome": {
+        "fr": "Comparer et ranger",
+        "en": "Compare and order",
+        "ar": "مقارنة الأعداد وترتيبها"
+      },
+      "review_status": "reference",
+      "variant_label": "compare_integer_max"
+    },
+    {
+      "id": "2.7",
+      "title": {
+        "fr": "Trouver le nombre du milieu",
+        "en": "Find the middle number",
+        "ar": "إيجاد العدد الأوسط"
+      },
+      "introduction": {
+        "fr": "Ranger des nombres, c’est les placer du plus petit au plus grand ou dans l’autre sens. Le nombre du milieu a un nombre plus petit et un plus grand de chaque côté lorsque les 3 nombres sont différents.",
+        "en": "Ordering means putting numbers from smallest to greatest or the other way around. With 3 distinct numbers, the middle one has a smaller and a greater number on either side.",
+        "ar": "ترتيب الأعداد يعني وضعها من الأصغر إلى الأكبر أو بالعكس. بين 3 أعداد مختلفة، يقع العدد الأوسط بين عدد أصغر وآخر أكبر."
+      },
+      "problem": {
+        "fr": "Range ces 3 nombres : 4004 / 4031 / 4020. Quel est celui du milieu ?",
+        "en": "Order these 3 numbers: 4004 / 4031 / 4020. Which is in the middle?",
+        "ar": "رتّب هذه الأعداد الـ 3: 4004 / 4031 / 4020. ما العدد الأوسط؟"
+      },
+      "skill_id": "n01_compare",
+      "operation": "compare_integer",
+      "variant": "compare_integer_middle",
+      "stages": [
+        {
+          "text": {
+            "fr": "Sans compter les zéros inutiles au début, regarde d’abord combien de chiffres possède chaque nombre. À longueur égale, compare les chiffres de gauche à droite jusqu’au premier qui diffère.",
+            "en": "Ignoring leading zeros, first count digits. For equal lengths, compare from the left until the first differing digit.",
+            "ar": "تجاهل الأصفار غير اللازمة في البداية ثم قارن عدد الأرقام. عند التساوي قارن الأرقام من اليسار حتى أول اختلاف."
+          },
+          "visual": {
+            "kind": "number_cards",
+            "spec": {
+              "skill_id": "n01_compare",
+              "operation": "compare_integer",
+              "params": {
+                "numbers": [
+                  4004,
+                  4031,
+                  4020
+                ],
+                "target": "middle"
+              }
+            },
+            "values": [
+              4004,
+              4031,
+              4020
+            ]
+          }
+        },
+        {
+          "text": {
+            "fr": "Range les cartes du plus petit au plus grand. Vérifie chaque paire voisine.",
+            "en": "Sort the cards from smallest to greatest. Check every adjacent pair.",
+            "ar": "رتّب البطاقات من الأصغر إلى الأكبر. تحقّق من كل زوج متجاور."
+          },
+          "visual": {
+            "kind": "number_cards",
+            "spec": {
+              "skill_id": "n01_compare",
+              "operation": "compare_integer",
+              "params": {
+                "numbers": [
+                  4004,
+                  4031,
+                  4020
+                ],
+                "target": "middle"
+              }
+            },
+            "values": [
+              4004,
+              4031,
+              4020
+            ],
+            "ordered": [
+              4004,
+              4020,
+              4031
+            ]
+          },
+          "equation": "4004 < 4020 < 4031",
+          "action": {
+            "kind": "sort_cards"
+          }
+        },
+        {
+          "text": {
+            "fr": "Le nombre demandé est 4020. Vérifie sa position sur la droite.",
+            "en": "The requested number is 4020. Check its place on the line.",
+            "ar": "العدد المطلوب 4020. تحقّق من موضعه على المستقيم."
+          },
+          "visual": {
+            "kind": "number_line",
+            "spec": {
+              "skill_id": "n01_compare",
+              "operation": "compare_integer",
+              "params": {
+                "numbers": [
+                  4004,
+                  4031,
+                  4020
+                ],
+                "target": "middle"
+              }
+            },
+            "values": [
+              4004,
+              4031,
+              4020
+            ],
+            "ordered": [
+              4004,
+              4020,
+              4031
+            ],
+            "highlight": 4020
+          },
+          "equation": "4020"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Range ces 3 nombres : 4015 / 4055 / 4037. Quel est celui du milieu ?",
+          "en": "Order these 3 numbers: 4015 / 4055 / 4037. Which is in the middle?",
+          "ar": "رتّب هذه الأعداد الـ 3: 4015 / 4055 / 4037. ما العدد الأوسط؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "4015",
+            "label": {
+              "fr": "4015",
+              "en": "4015",
+              "ar": "4015"
+            }
+          },
+          {
+            "id": "4055",
+            "label": {
+              "fr": "4055",
+              "en": "4055",
+              "ar": "4055"
+            }
+          },
+          {
+            "id": "4037",
+            "label": {
+              "fr": "4037",
+              "en": "4037",
+              "ar": "4037"
+            }
+          }
+        ],
+        "interaction": {
+          "kind": "none"
+        }
+      },
+      "recap": {
+        "fr": "Range les cartes avant de choisir la position demandée.",
+        "en": "Order the cards before choosing the requested position.",
+        "ar": "رتّب البطاقات قبل اختيار الموقع المطلوب."
+      },
+      "learning_outcome": {
+        "fr": "Comparer et ranger",
+        "en": "Compare and order",
+        "ar": "مقارنة الأعداد وترتيبها"
+      },
+      "review_status": "reference",
+      "variant_label": "compare_integer_middle"
+    }
+  ],
+  "units": {},
+  "review_status": "reference"
+}

@@ -1,0 +1,1699 @@
+{
+  "schema_version": "premium-1",
+  "id": "m04_convert",
+  "review_status": "draft",
+  "course_id": "M04",
+  "skill_id": "m04_convert",
+  "operations": [
+    "unit_convert"
+  ],
+  "levels": [
+    1,
+    2,
+    3
+  ],
+  "prerequisite_ids": [],
+  "definition": {
+    "fr": "Le temps mesure combien dure une activité. 1 minute contient 60 secondes. 1 heure contient 60 minutes. Une heure contient donc 3600 secondes. Ici, on ne passe pas par des groupes de 10.",
+    "en": "Time measures how long an activity lasts. 1 minute has 60 seconds. 1 hour has 60 minutes, so 1 hour has 3600 seconds. We do not use groups of 10 here.",
+    "ar": "يقيس الزمن مدة النشاط. الدقيقة فيها 60 ثانية والساعة فيها 60 دقيقة، إذن الساعة فيها 3600 ثانية. لا نستعمل مجموعات من 10 هنا."
+  },
+  "vocabulary": [
+    {
+      "term": {
+        "fr": "Heures, minutes et secondes",
+        "en": "Hours, minutes and seconds",
+        "ar": "الساعات والدقائق والثواني"
+      },
+      "definition": {
+        "fr": "Le temps mesure combien dure une activité. 1 minute contient 60 secondes. 1 heure contient 60 minutes. Une heure contient donc 3600 secondes. Ici, on ne passe pas par des groupes de 10.",
+        "en": "Time measures how long an activity lasts. 1 minute has 60 seconds. 1 hour has 60 minutes, so 1 hour has 3600 seconds. We do not use groups of 10 here.",
+        "ar": "يقيس الزمن مدة النشاط. الدقيقة فيها 60 ثانية والساعة فيها 60 دقيقة، إذن الساعة فيها 3600 ثانية. لا نستعمل مجموعات من 10 هنا."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "m04_convert.clock",
+      "representation": "clock",
+      "explanation": {
+        "fr": "Observe une horloge : un tour de la grande aiguille représente 60 minutes. Une minute contient aussi 60 secondes. Compte les tours complets.",
+        "en": "Look at a clock: one full turn of the minute hand is 60 minutes. One minute also has 60 seconds. Count full turns.",
+        "ar": "انظر إلى ساعة: دورة كاملة لعقرب الدقائق تعني 60 دقيقة. والدقيقة فيها 60 ثانية. عدّ الدورات الكاملة."
+      },
+      "conditions": {
+        "operations": [
+          "unit_convert"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Après 09:59, quelle heure affiche l’horloge une minute plus tard ?",
+        "en": "What time comes one minute after 09:59?",
+        "ar": "ما الوقت بعد دقيقة واحدة من 09:59؟"
+      }
+    },
+    {
+      "id": "m04_convert.groups60",
+      "representation": "unit_groups",
+      "explanation": {
+        "fr": "Forme des groupes de 60 : 60 secondes font 1 minute et 60 minutes font 1 heure. Multiplie vers la petite unité et divise vers la grande.",
+        "en": "Make groups of 60: 60 seconds make 1 minute and 60 minutes make 1 hour. Multiply to smaller units, divide to larger ones.",
+        "ar": "كوّن مجموعات من 60: 60 ثانية دقيقة واحدة و60 دقيقة ساعة واحدة. اضرب نحو الأصغر واقسم نحو الأكبر."
+      },
+      "conditions": {
+        "operations": [
+          "unit_convert"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Après 09:59, quelle heure affiche l’horloge une minute plus tard ?",
+        "en": "What time comes one minute after 09:59?",
+        "ar": "ما الوقت بعد دقيقة واحدة من 09:59؟"
+      }
+    },
+    {
+      "id": "m04_convert.chain",
+      "representation": "unit_ladder",
+      "explanation": {
+        "fr": "Pour passer des heures aux secondes, passe d’abord aux minutes, puis aux secondes. Vérifie dans le sens inverse en divisant par 60 à chaque étape.",
+        "en": "To go from hours to seconds, first convert to minutes then seconds. Check in reverse by dividing by 60 each step.",
+        "ar": "للانتقال من الساعات إلى الثواني مرّ بالدقائق أولًا ثم الثواني. تحقّق بالعكس بالقسمة على 60 في كل خطوة."
+      },
+      "conditions": {
+        "operations": [
+          "unit_convert"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Après 09:59, quelle heure affiche l’horloge une minute plus tard ?",
+        "en": "What time comes one minute after 09:59?",
+        "ar": "ما الوقت بعد دقيقة واحدة من 09:59؟"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "level": 1,
+      "concept_id": "1.0",
+      "operation": "unit_convert",
+      "variant": "unit_convert_h_min",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m04_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "h",
+          "to_unit": "min",
+          "dimension": "time"
+        }
+      },
+      "expected": "120",
+      "representation": "unit_ladder",
+      "method_id": "m04_convert.clock"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.1",
+      "operation": "unit_convert",
+      "variant": "unit_convert_min_s",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m04_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "min",
+          "to_unit": "s",
+          "dimension": "time"
+        }
+      },
+      "expected": "120",
+      "representation": "unit_ladder",
+      "method_id": "m04_convert.clock"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.0",
+      "operation": "unit_convert",
+      "variant": "unit_convert_h_min",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m04_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "h",
+          "to_unit": "min",
+          "dimension": "time"
+        }
+      },
+      "expected": "120",
+      "representation": "unit_ladder",
+      "method_id": "m04_convert.clock"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.1",
+      "operation": "unit_convert",
+      "variant": "unit_convert_min_s",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m04_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "min",
+          "to_unit": "s",
+          "dimension": "time"
+        }
+      },
+      "expected": "120",
+      "representation": "unit_ladder",
+      "method_id": "m04_convert.clock"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.2",
+      "operation": "unit_convert",
+      "variant": "unit_convert_min_h",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m04_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "120",
+          "from_unit": "min",
+          "to_unit": "h",
+          "dimension": "time"
+        }
+      },
+      "expected": "2",
+      "representation": "unit_ladder",
+      "method_id": "m04_convert.clock"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.3",
+      "operation": "unit_convert",
+      "variant": "unit_convert_s_min",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m04_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "120",
+          "from_unit": "s",
+          "to_unit": "min",
+          "dimension": "time"
+        }
+      },
+      "expected": "2",
+      "representation": "unit_ladder",
+      "method_id": "m04_convert.clock"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.0",
+      "operation": "unit_convert",
+      "variant": "unit_convert_h_min",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m04_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "h",
+          "to_unit": "min",
+          "dimension": "time"
+        }
+      },
+      "expected": "120",
+      "representation": "unit_ladder",
+      "method_id": "m04_convert.clock"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.1",
+      "operation": "unit_convert",
+      "variant": "unit_convert_min_s",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m04_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "min",
+          "to_unit": "s",
+          "dimension": "time"
+        }
+      },
+      "expected": "120",
+      "representation": "unit_ladder",
+      "method_id": "m04_convert.clock"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.2",
+      "operation": "unit_convert",
+      "variant": "unit_convert_min_h",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m04_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "120",
+          "from_unit": "min",
+          "to_unit": "h",
+          "dimension": "time"
+        }
+      },
+      "expected": "2",
+      "representation": "unit_ladder",
+      "method_id": "m04_convert.clock"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.3",
+      "operation": "unit_convert",
+      "variant": "unit_convert_s_min",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m04_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "120",
+          "from_unit": "s",
+          "to_unit": "min",
+          "dimension": "time"
+        }
+      },
+      "expected": "2",
+      "representation": "unit_ladder",
+      "method_id": "m04_convert.clock"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.4",
+      "operation": "unit_convert",
+      "variant": "unit_convert_h_s",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m04_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "h",
+          "to_unit": "s",
+          "dimension": "time"
+        }
+      },
+      "expected": "7200",
+      "representation": "unit_ladder",
+      "method_id": "m04_convert.clock"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.5",
+      "operation": "unit_convert",
+      "variant": "unit_convert_s_h",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m04_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "7200",
+          "from_unit": "s",
+          "to_unit": "h",
+          "dimension": "time"
+        }
+      },
+      "expected": "2",
+      "representation": "unit_ladder",
+      "method_id": "m04_convert.clock"
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "m04_convert.common",
+      "description": {
+        "fr": "Pense qu’une heure contient 100 minutes.",
+        "en": "Thinks an hour contains 100 minutes.",
+        "ar": "يظن أن الساعة فيها 100 دقيقة."
+      },
+      "not_a_diagnosis": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "m04_convert.check",
+      "question": {
+        "fr": "Après 09:59, quelle heure affiche l’horloge une minute plus tard ?",
+        "en": "What time comes one minute after 09:59?",
+        "ar": "ما الوقت بعد دقيقة واحدة من 09:59؟"
+      },
+      "requires_server_check": true
+    }
+  ],
+  "remediation": [
+    {
+      "id": "m04_convert.remedy",
+      "text": {
+        "fr": "Fais tourner l’aiguille et compte 60 minutes pour une heure.",
+        "en": "Turn the hand and count 60 minutes for an hour.",
+        "ar": "أدر العقرب وعدّ 60 دقيقة لتكوين ساعة."
+      },
+      "practice_selection": "same_operation_and_level_distinct_candidate",
+      "no_score": true
+    }
+  ],
+  "reference_dialogues": [
+    {
+      "level": 1,
+      "concept_id": "1.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "m04_convert.clock",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le temps mesure combien dure une activité. 1 minute contient 60 secondes. 1 heure contient 60 minutes. Une heure contient donc 3600 secondes. Ici, on ne passe pas par des groupes de 10.",
+            "en": "Time measures how long an activity lasts. 1 minute has 60 seconds. 1 hour has 60 minutes, so 1 hour has 3600 seconds. We do not use groups of 10 here.",
+            "ar": "يقيس الزمن مدة النشاط. الدقيقة فيها 60 ثانية والساعة فيها 60 دقيقة، إذن الساعة فيها 3600 ثانية. لا نستعمل مجموعات من 10 هنا."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le temps mesure combien dure une activité. 1 minute contient 60 secondes. 1 heure contient 60 minutes. Une heure contient donc 3600 secondes. Ici, on ne passe pas par des groupes de 10.",
+            "en": "Time measures how long an activity lasts. 1 minute has 60 seconds. 1 hour has 60 minutes, so 1 hour has 3600 seconds. We do not use groups of 10 here.",
+            "ar": "يقيس الزمن مدة النشاط. الدقيقة فيها 60 ثانية والساعة فيها 60 دقيقة، إذن الساعة فيها 3600 ثانية. لا نستعمل مجموعات من 10 هنا."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une unité h contient 60 unités min. Pour passer de h à min, multiplie par 60. La quantité mesurée ne change pas.",
+            "en": "One h unit contains 60 min units. To go from h to min, multiply by 60. The measured amount stays the same.",
+            "ar": "وحدة h تحتوي على 60 وحدات min. للانتقال من h إلى min اضرب على 60. الكمية المقاسة ثابتة."
+          },
+          "equation": "2 h → 120 min",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "equation": "2 h = 120 min",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Convertis 3 h en min.",
+            "en": "Convert 3 h to min.",
+            "ar": "حوّل 3 h إلى min."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "180"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 1,
+      "concept_id": "1.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "m04_convert.clock",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le temps mesure combien dure une activité. 1 minute contient 60 secondes. 1 heure contient 60 minutes. Une heure contient donc 3600 secondes. Ici, on ne passe pas par des groupes de 10.",
+            "en": "Time measures how long an activity lasts. 1 minute has 60 seconds. 1 hour has 60 minutes, so 1 hour has 3600 seconds. We do not use groups of 10 here.",
+            "ar": "يقيس الزمن مدة النشاط. الدقيقة فيها 60 ثانية والساعة فيها 60 دقيقة، إذن الساعة فيها 3600 ثانية. لا نستعمل مجموعات من 10 هنا."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le temps mesure combien dure une activité. 1 minute contient 60 secondes. 1 heure contient 60 minutes. Une heure contient donc 3600 secondes. Ici, on ne passe pas par des groupes de 10.",
+            "en": "Time measures how long an activity lasts. 1 minute has 60 seconds. 1 hour has 60 minutes, so 1 hour has 3600 seconds. We do not use groups of 10 here.",
+            "ar": "يقيس الزمن مدة النشاط. الدقيقة فيها 60 ثانية والساعة فيها 60 دقيقة، إذن الساعة فيها 3600 ثانية. لا نستعمل مجموعات من 10 هنا."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une unité min contient 60 unités s. Pour passer de min à s, multiplie par 60. La quantité mesurée ne change pas.",
+            "en": "One min unit contains 60 s units. To go from min to s, multiply by 60. The measured amount stays the same.",
+            "ar": "وحدة min تحتوي على 60 وحدات s. للانتقال من min إلى s اضرب على 60. الكمية المقاسة ثابتة."
+          },
+          "equation": "2 min → 120 s",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "equation": "2 min = 120 s",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Convertis 3 min en s.",
+            "en": "Convert 3 min to s.",
+            "ar": "حوّل 3 min إلى s."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "180"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "m04_convert.clock",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le temps mesure combien dure une activité. 1 minute contient 60 secondes. 1 heure contient 60 minutes. Une heure contient donc 3600 secondes. Ici, on ne passe pas par des groupes de 10.",
+            "en": "Time measures how long an activity lasts. 1 minute has 60 seconds. 1 hour has 60 minutes, so 1 hour has 3600 seconds. We do not use groups of 10 here.",
+            "ar": "يقيس الزمن مدة النشاط. الدقيقة فيها 60 ثانية والساعة فيها 60 دقيقة، إذن الساعة فيها 3600 ثانية. لا نستعمل مجموعات من 10 هنا."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le temps mesure combien dure une activité. 1 minute contient 60 secondes. 1 heure contient 60 minutes. Une heure contient donc 3600 secondes. Ici, on ne passe pas par des groupes de 10.",
+            "en": "Time measures how long an activity lasts. 1 minute has 60 seconds. 1 hour has 60 minutes, so 1 hour has 3600 seconds. We do not use groups of 10 here.",
+            "ar": "يقيس الزمن مدة النشاط. الدقيقة فيها 60 ثانية والساعة فيها 60 دقيقة، إذن الساعة فيها 3600 ثانية. لا نستعمل مجموعات من 10 هنا."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une unité h contient 60 unités min. Pour passer de h à min, multiplie par 60. La quantité mesurée ne change pas.",
+            "en": "One h unit contains 60 min units. To go from h to min, multiply by 60. The measured amount stays the same.",
+            "ar": "وحدة h تحتوي على 60 وحدات min. للانتقال من h إلى min اضرب على 60. الكمية المقاسة ثابتة."
+          },
+          "equation": "2 h → 120 min",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "equation": "2 h = 120 min",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Convertis 3 h en min.",
+            "en": "Convert 3 h to min.",
+            "ar": "حوّل 3 h إلى min."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "180"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "m04_convert.clock",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le temps mesure combien dure une activité. 1 minute contient 60 secondes. 1 heure contient 60 minutes. Une heure contient donc 3600 secondes. Ici, on ne passe pas par des groupes de 10.",
+            "en": "Time measures how long an activity lasts. 1 minute has 60 seconds. 1 hour has 60 minutes, so 1 hour has 3600 seconds. We do not use groups of 10 here.",
+            "ar": "يقيس الزمن مدة النشاط. الدقيقة فيها 60 ثانية والساعة فيها 60 دقيقة، إذن الساعة فيها 3600 ثانية. لا نستعمل مجموعات من 10 هنا."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le temps mesure combien dure une activité. 1 minute contient 60 secondes. 1 heure contient 60 minutes. Une heure contient donc 3600 secondes. Ici, on ne passe pas par des groupes de 10.",
+            "en": "Time measures how long an activity lasts. 1 minute has 60 seconds. 1 hour has 60 minutes, so 1 hour has 3600 seconds. We do not use groups of 10 here.",
+            "ar": "يقيس الزمن مدة النشاط. الدقيقة فيها 60 ثانية والساعة فيها 60 دقيقة، إذن الساعة فيها 3600 ثانية. لا نستعمل مجموعات من 10 هنا."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une unité min contient 60 unités s. Pour passer de min à s, multiplie par 60. La quantité mesurée ne change pas.",
+            "en": "One min unit contains 60 s units. To go from min to s, multiply by 60. The measured amount stays the same.",
+            "ar": "وحدة min تحتوي على 60 وحدات s. للانتقال من min إلى s اضرب على 60. الكمية المقاسة ثابتة."
+          },
+          "equation": "2 min → 120 s",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "equation": "2 min = 120 s",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Convertis 3 min en s.",
+            "en": "Convert 3 min to s.",
+            "ar": "حوّل 3 min إلى s."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "180"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "m04_convert.clock",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le temps mesure combien dure une activité. 1 minute contient 60 secondes. 1 heure contient 60 minutes. Une heure contient donc 3600 secondes. Ici, on ne passe pas par des groupes de 10.",
+            "en": "Time measures how long an activity lasts. 1 minute has 60 seconds. 1 hour has 60 minutes, so 1 hour has 3600 seconds. We do not use groups of 10 here.",
+            "ar": "يقيس الزمن مدة النشاط. الدقيقة فيها 60 ثانية والساعة فيها 60 دقيقة، إذن الساعة فيها 3600 ثانية. لا نستعمل مجموعات من 10 هنا."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le temps mesure combien dure une activité. 1 minute contient 60 secondes. 1 heure contient 60 minutes. Une heure contient donc 3600 secondes. Ici, on ne passe pas par des groupes de 10.",
+            "en": "Time measures how long an activity lasts. 1 minute has 60 seconds. 1 hour has 60 minutes, so 1 hour has 3600 seconds. We do not use groups of 10 here.",
+            "ar": "يقيس الزمن مدة النشاط. الدقيقة فيها 60 ثانية والساعة فيها 60 دقيقة، إذن الساعة فيها 3600 ثانية. لا نستعمل مجموعات من 10 هنا."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une unité h contient 60 unités min. Pour passer de h à min, multiplie par 60. La quantité mesurée ne change pas.",
+            "en": "One h unit contains 60 min units. To go from h to min, multiply by 60. The measured amount stays the same.",
+            "ar": "وحدة h تحتوي على 60 وحدات min. للانتقال من h إلى min اضرب على 60. الكمية المقاسة ثابتة."
+          },
+          "equation": "2 h → 120 min",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "equation": "2 h = 120 min",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Convertis 3 h en min.",
+            "en": "Convert 3 h to min.",
+            "ar": "حوّل 3 h إلى min."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "180"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "m04_convert.clock",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le temps mesure combien dure une activité. 1 minute contient 60 secondes. 1 heure contient 60 minutes. Une heure contient donc 3600 secondes. Ici, on ne passe pas par des groupes de 10.",
+            "en": "Time measures how long an activity lasts. 1 minute has 60 seconds. 1 hour has 60 minutes, so 1 hour has 3600 seconds. We do not use groups of 10 here.",
+            "ar": "يقيس الزمن مدة النشاط. الدقيقة فيها 60 ثانية والساعة فيها 60 دقيقة، إذن الساعة فيها 3600 ثانية. لا نستعمل مجموعات من 10 هنا."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le temps mesure combien dure une activité. 1 minute contient 60 secondes. 1 heure contient 60 minutes. Une heure contient donc 3600 secondes. Ici, on ne passe pas par des groupes de 10.",
+            "en": "Time measures how long an activity lasts. 1 minute has 60 seconds. 1 hour has 60 minutes, so 1 hour has 3600 seconds. We do not use groups of 10 here.",
+            "ar": "يقيس الزمن مدة النشاط. الدقيقة فيها 60 ثانية والساعة فيها 60 دقيقة، إذن الساعة فيها 3600 ثانية. لا نستعمل مجموعات من 10 هنا."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une unité min contient 60 unités s. Pour passer de min à s, multiplie par 60. La quantité mesurée ne change pas.",
+            "en": "One min unit contains 60 s units. To go from min to s, multiply by 60. The measured amount stays the same.",
+            "ar": "وحدة min تحتوي على 60 وحدات s. للانتقال من min إلى s اضرب على 60. الكمية المقاسة ثابتة."
+          },
+          "equation": "2 min → 120 s",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "equation": "2 min = 120 s",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Convertis 3 min en s.",
+            "en": "Convert 3 min to s.",
+            "ar": "حوّل 3 min إلى s."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "180"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    }
+  ],
+  "reviewer": null,
+  "selection_rules": {
+    "current_hint": "use_exact_operation_values_and_scene_no_answer_leak",
+    "another": "distinct_example_same_operation_and_level",
+    "explain": "different_method_then_checkpoint",
+    "exhaustion": "state_no_new_valid_method_offer_review",
+    "local": "same_quality_requirements"
+  },
+  "guided_plans": [
+    {
+      "id": "m04_convert:1.0:guided",
+      "level": 1,
+      "concept_id": "1.0",
+      "variant": "unit_convert_h_min",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m04_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "h",
+          "to_unit": "min",
+          "dimension": "time"
+        }
+      },
+      "method_id": "m04_convert.clock",
+      "intro": {
+        "fr": "Convertis 2 h en min.",
+        "en": "Convert 2 h to min.",
+        "ar": "حوّل 2 h إلى min."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre h et min, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from h to min, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من h إلى min، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "60",
+        "on_error": {
+          "fr": "Fais tourner l’aiguille et compte 60 minutes pour une heure.",
+          "en": "Turn the hand and count 60 minutes for an hour.",
+          "ar": "أدر العقرب وعدّ 60 دقيقة لتكوين ساعة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 h en min.",
+          "en": "Convert 3 h to min.",
+          "ar": "حوّل 3 h إلى min."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "180",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Fais tourner l’aiguille et compte 60 minutes pour une heure.",
+          "en": "Turn the hand and count 60 minutes for an hour.",
+          "ar": "أدر العقرب وعدّ 60 دقيقة لتكوين ساعة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m04_convert.groups60",
+        "m04_convert.chain"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m04_convert:1.1:guided",
+      "level": 1,
+      "concept_id": "1.1",
+      "variant": "unit_convert_min_s",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m04_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "min",
+          "to_unit": "s",
+          "dimension": "time"
+        }
+      },
+      "method_id": "m04_convert.clock",
+      "intro": {
+        "fr": "Convertis 2 min en s.",
+        "en": "Convert 2 min to s.",
+        "ar": "حوّل 2 min إلى s."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre min et s, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from min to s, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من min إلى s، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "60",
+        "on_error": {
+          "fr": "Fais tourner l’aiguille et compte 60 minutes pour une heure.",
+          "en": "Turn the hand and count 60 minutes for an hour.",
+          "ar": "أدر العقرب وعدّ 60 دقيقة لتكوين ساعة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 min en s.",
+          "en": "Convert 3 min to s.",
+          "ar": "حوّل 3 min إلى s."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "180",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Fais tourner l’aiguille et compte 60 minutes pour une heure.",
+          "en": "Turn the hand and count 60 minutes for an hour.",
+          "ar": "أدر العقرب وعدّ 60 دقيقة لتكوين ساعة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m04_convert.groups60",
+        "m04_convert.chain"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m04_convert:2.0:guided",
+      "level": 2,
+      "concept_id": "2.0",
+      "variant": "unit_convert_h_min",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m04_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "h",
+          "to_unit": "min",
+          "dimension": "time"
+        }
+      },
+      "method_id": "m04_convert.clock",
+      "intro": {
+        "fr": "Convertis 2 h en min.",
+        "en": "Convert 2 h to min.",
+        "ar": "حوّل 2 h إلى min."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre h et min, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from h to min, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من h إلى min، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "60",
+        "on_error": {
+          "fr": "Fais tourner l’aiguille et compte 60 minutes pour une heure.",
+          "en": "Turn the hand and count 60 minutes for an hour.",
+          "ar": "أدر العقرب وعدّ 60 دقيقة لتكوين ساعة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 h en min.",
+          "en": "Convert 3 h to min.",
+          "ar": "حوّل 3 h إلى min."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "180",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Fais tourner l’aiguille et compte 60 minutes pour une heure.",
+          "en": "Turn the hand and count 60 minutes for an hour.",
+          "ar": "أدر العقرب وعدّ 60 دقيقة لتكوين ساعة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m04_convert.groups60",
+        "m04_convert.chain"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m04_convert:2.1:guided",
+      "level": 2,
+      "concept_id": "2.1",
+      "variant": "unit_convert_min_s",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m04_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "min",
+          "to_unit": "s",
+          "dimension": "time"
+        }
+      },
+      "method_id": "m04_convert.clock",
+      "intro": {
+        "fr": "Convertis 2 min en s.",
+        "en": "Convert 2 min to s.",
+        "ar": "حوّل 2 min إلى s."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre min et s, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from min to s, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من min إلى s، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "60",
+        "on_error": {
+          "fr": "Fais tourner l’aiguille et compte 60 minutes pour une heure.",
+          "en": "Turn the hand and count 60 minutes for an hour.",
+          "ar": "أدر العقرب وعدّ 60 دقيقة لتكوين ساعة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 min en s.",
+          "en": "Convert 3 min to s.",
+          "ar": "حوّل 3 min إلى s."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "180",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Fais tourner l’aiguille et compte 60 minutes pour une heure.",
+          "en": "Turn the hand and count 60 minutes for an hour.",
+          "ar": "أدر العقرب وعدّ 60 دقيقة لتكوين ساعة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m04_convert.groups60",
+        "m04_convert.chain"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m04_convert:2.2:guided",
+      "level": 2,
+      "concept_id": "2.2",
+      "variant": "unit_convert_min_h",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m04_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "120",
+          "from_unit": "min",
+          "to_unit": "h",
+          "dimension": "time"
+        }
+      },
+      "method_id": "m04_convert.clock",
+      "intro": {
+        "fr": "Convertis 120 min en h.",
+        "en": "Convert 120 min to h.",
+        "ar": "حوّل 120 min إلى h."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre min et h, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from min to h, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من min إلى h، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "60",
+        "on_error": {
+          "fr": "Fais tourner l’aiguille et compte 60 minutes pour une heure.",
+          "en": "Turn the hand and count 60 minutes for an hour.",
+          "ar": "أدر العقرب وعدّ 60 دقيقة لتكوين ساعة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 180 min en h.",
+          "en": "Convert 180 min to h.",
+          "ar": "حوّل 180 min إلى h."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Fais tourner l’aiguille et compte 60 minutes pour une heure.",
+          "en": "Turn the hand and count 60 minutes for an hour.",
+          "ar": "أدر العقرب وعدّ 60 دقيقة لتكوين ساعة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m04_convert.groups60",
+        "m04_convert.chain"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m04_convert:2.3:guided",
+      "level": 2,
+      "concept_id": "2.3",
+      "variant": "unit_convert_s_min",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m04_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "120",
+          "from_unit": "s",
+          "to_unit": "min",
+          "dimension": "time"
+        }
+      },
+      "method_id": "m04_convert.clock",
+      "intro": {
+        "fr": "Convertis 120 s en min.",
+        "en": "Convert 120 s to min.",
+        "ar": "حوّل 120 s إلى min."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre s et min, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from s to min, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من s إلى min، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "60",
+        "on_error": {
+          "fr": "Fais tourner l’aiguille et compte 60 minutes pour une heure.",
+          "en": "Turn the hand and count 60 minutes for an hour.",
+          "ar": "أدر العقرب وعدّ 60 دقيقة لتكوين ساعة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.3",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 180 s en min.",
+          "en": "Convert 180 s to min.",
+          "ar": "حوّل 180 s إلى min."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Fais tourner l’aiguille et compte 60 minutes pour une heure.",
+          "en": "Turn the hand and count 60 minutes for an hour.",
+          "ar": "أدر العقرب وعدّ 60 دقيقة لتكوين ساعة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m04_convert.groups60",
+        "m04_convert.chain"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m04_convert:3.0:guided",
+      "level": 3,
+      "concept_id": "3.0",
+      "variant": "unit_convert_h_min",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m04_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "h",
+          "to_unit": "min",
+          "dimension": "time"
+        }
+      },
+      "method_id": "m04_convert.clock",
+      "intro": {
+        "fr": "Convertis 2 h en min.",
+        "en": "Convert 2 h to min.",
+        "ar": "حوّل 2 h إلى min."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre h et min, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from h to min, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من h إلى min، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "60",
+        "on_error": {
+          "fr": "Fais tourner l’aiguille et compte 60 minutes pour une heure.",
+          "en": "Turn the hand and count 60 minutes for an hour.",
+          "ar": "أدر العقرب وعدّ 60 دقيقة لتكوين ساعة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 h en min.",
+          "en": "Convert 3 h to min.",
+          "ar": "حوّل 3 h إلى min."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "180",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Fais tourner l’aiguille et compte 60 minutes pour une heure.",
+          "en": "Turn the hand and count 60 minutes for an hour.",
+          "ar": "أدر العقرب وعدّ 60 دقيقة لتكوين ساعة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m04_convert.groups60",
+        "m04_convert.chain"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m04_convert:3.1:guided",
+      "level": 3,
+      "concept_id": "3.1",
+      "variant": "unit_convert_min_s",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m04_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "min",
+          "to_unit": "s",
+          "dimension": "time"
+        }
+      },
+      "method_id": "m04_convert.clock",
+      "intro": {
+        "fr": "Convertis 2 min en s.",
+        "en": "Convert 2 min to s.",
+        "ar": "حوّل 2 min إلى s."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre min et s, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from min to s, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من min إلى s، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "60",
+        "on_error": {
+          "fr": "Fais tourner l’aiguille et compte 60 minutes pour une heure.",
+          "en": "Turn the hand and count 60 minutes for an hour.",
+          "ar": "أدر العقرب وعدّ 60 دقيقة لتكوين ساعة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 min en s.",
+          "en": "Convert 3 min to s.",
+          "ar": "حوّل 3 min إلى s."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "180",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Fais tourner l’aiguille et compte 60 minutes pour une heure.",
+          "en": "Turn the hand and count 60 minutes for an hour.",
+          "ar": "أدر العقرب وعدّ 60 دقيقة لتكوين ساعة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m04_convert.groups60",
+        "m04_convert.chain"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m04_convert:3.2:guided",
+      "level": 3,
+      "concept_id": "3.2",
+      "variant": "unit_convert_min_h",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m04_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "120",
+          "from_unit": "min",
+          "to_unit": "h",
+          "dimension": "time"
+        }
+      },
+      "method_id": "m04_convert.clock",
+      "intro": {
+        "fr": "Convertis 120 min en h.",
+        "en": "Convert 120 min to h.",
+        "ar": "حوّل 120 min إلى h."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre min et h, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from min to h, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من min إلى h، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "60",
+        "on_error": {
+          "fr": "Fais tourner l’aiguille et compte 60 minutes pour une heure.",
+          "en": "Turn the hand and count 60 minutes for an hour.",
+          "ar": "أدر العقرب وعدّ 60 دقيقة لتكوين ساعة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 180 min en h.",
+          "en": "Convert 180 min to h.",
+          "ar": "حوّل 180 min إلى h."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Fais tourner l’aiguille et compte 60 minutes pour une heure.",
+          "en": "Turn the hand and count 60 minutes for an hour.",
+          "ar": "أدر العقرب وعدّ 60 دقيقة لتكوين ساعة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m04_convert.groups60",
+        "m04_convert.chain"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m04_convert:3.3:guided",
+      "level": 3,
+      "concept_id": "3.3",
+      "variant": "unit_convert_s_min",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m04_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "120",
+          "from_unit": "s",
+          "to_unit": "min",
+          "dimension": "time"
+        }
+      },
+      "method_id": "m04_convert.clock",
+      "intro": {
+        "fr": "Convertis 120 s en min.",
+        "en": "Convert 120 s to min.",
+        "ar": "حوّل 120 s إلى min."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre s et min, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from s to min, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من s إلى min، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "60",
+        "on_error": {
+          "fr": "Fais tourner l’aiguille et compte 60 minutes pour une heure.",
+          "en": "Turn the hand and count 60 minutes for an hour.",
+          "ar": "أدر العقرب وعدّ 60 دقيقة لتكوين ساعة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.3",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 180 s en min.",
+          "en": "Convert 180 s to min.",
+          "ar": "حوّل 180 s إلى min."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Fais tourner l’aiguille et compte 60 minutes pour une heure.",
+          "en": "Turn the hand and count 60 minutes for an hour.",
+          "ar": "أدر العقرب وعدّ 60 دقيقة لتكوين ساعة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m04_convert.groups60",
+        "m04_convert.chain"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m04_convert:3.4:guided",
+      "level": 3,
+      "concept_id": "3.4",
+      "variant": "unit_convert_h_s",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m04_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "h",
+          "to_unit": "s",
+          "dimension": "time"
+        }
+      },
+      "method_id": "m04_convert.clock",
+      "intro": {
+        "fr": "Convertis 2 h en s.",
+        "en": "Convert 2 h to s.",
+        "ar": "حوّل 2 h إلى s."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre h et min, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from h to min, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من h إلى min، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "60",
+        "on_error": {
+          "fr": "Fais tourner l’aiguille et compte 60 minutes pour une heure.",
+          "en": "Turn the hand and count 60 minutes for an hour.",
+          "ar": "أدر العقرب وعدّ 60 دقيقة لتكوين ساعة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.4",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 h en s.",
+          "en": "Convert 3 h to s.",
+          "ar": "حوّل 3 h إلى s."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "10800",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Fais tourner l’aiguille et compte 60 minutes pour une heure.",
+          "en": "Turn the hand and count 60 minutes for an hour.",
+          "ar": "أدر العقرب وعدّ 60 دقيقة لتكوين ساعة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m04_convert.groups60",
+        "m04_convert.chain"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m04_convert:3.5:guided",
+      "level": 3,
+      "concept_id": "3.5",
+      "variant": "unit_convert_s_h",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m04_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "7200",
+          "from_unit": "s",
+          "to_unit": "h",
+          "dimension": "time"
+        }
+      },
+      "method_id": "m04_convert.clock",
+      "intro": {
+        "fr": "Convertis 7200 s en h.",
+        "en": "Convert 7200 s to h.",
+        "ar": "حوّل 7200 s إلى h."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre s et min, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from s to min, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من s إلى min، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "60",
+        "on_error": {
+          "fr": "Fais tourner l’aiguille et compte 60 minutes pour une heure.",
+          "en": "Turn the hand and count 60 minutes for an hour.",
+          "ar": "أدر العقرب وعدّ 60 دقيقة لتكوين ساعة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.5",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 10800 s en h.",
+          "en": "Convert 10800 s to h.",
+          "ar": "حوّل 10800 s إلى h."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Fais tourner l’aiguille et compte 60 minutes pour une heure.",
+          "en": "Turn the hand and count 60 minutes for an hour.",
+          "ar": "أدر العقرب وعدّ 60 دقيقة لتكوين ساعة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m04_convert.groups60",
+        "m04_convert.chain"
+      ],
+      "review_status": "reference"
+    }
+  ]
+}

@@ -1,0 +1,695 @@
+{
+  "schema_version": "premium-1",
+  "id": "n03_multiply",
+  "review_status": "reference",
+  "course_id": "N03",
+  "skill_id": "n03_multiply",
+  "operations": [
+    "multiply"
+  ],
+  "levels": [
+    1,
+    2,
+    3
+  ],
+  "prerequisite_ids": [],
+  "definition": {
+    "fr": "Lorsque plusieurs groupes ont la même taille, la multiplication donne leur total plus rapidement qu’une longue addition.",
+    "en": "When several groups have equal size, multiplication finds their total faster than a long addition.",
+    "ar": "عندما تكون المجموعات متساوية الحجم، يعطينا الضرب مجموعها بسرعة أكبر من الجمع المتكرر."
+  },
+  "vocabulary": [
+    {
+      "term": {
+        "fr": "Multiplier des groupes",
+        "en": "Multiply groups",
+        "ar": "ضرب المجموعات"
+      },
+      "definition": {
+        "fr": "Lorsque plusieurs groupes ont la même taille, la multiplication donne leur total plus rapidement qu’une longue addition.",
+        "en": "When several groups have equal size, multiplication finds their total faster than a long addition.",
+        "ar": "عندما تكون المجموعات متساوية الحجم، يعطينا الضرب مجموعها بسرعة أكبر من الجمع المتكرر."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "n03_multiply.groups",
+      "representation": "group_calculation",
+      "explanation": {
+        "fr": "Dessine le nombre de groupes. Mets la même quantité dans chacun. Additionne les quantités ou utilise la multiplication.",
+        "en": "Draw the number of groups. Put the same amount in each. Add the amounts or multiply.",
+        "ar": "ارسم عدد المجموعات وضع الكمية نفسها في كل مجموعة. اجمع الكميات أو اضرب."
+      },
+      "conditions": {
+        "operations": [
+          "multiply"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "3 paniers de 4 objets : faut-il compter 3 + 4 ou 4 + 4 + 4 ?",
+        "en": "3 baskets with 4 objects each: count 3 + 4 or 4 + 4 + 4?",
+        "ar": "3 سلال في كل منها 4 أشياء: هل نحسب 3 + 4 أم 4 + 4 + 4؟"
+      }
+    },
+    {
+      "id": "n03_multiply.array",
+      "representation": "array_grid",
+      "explanation": {
+        "fr": "Dispose les objets en lignes égales. Multiplie le nombre de lignes par le nombre d’objets de chaque ligne. Tourner le tableau ne change pas le total.",
+        "en": "Arrange objects in equal rows. Multiply rows by objects per row. Turning the array does not change the total.",
+        "ar": "رتّب الأشياء في صفوف متساوية. اضرب عدد الصفوف في عدد الأشياء بكل صف. تدوير الجدول لا يغيّر المجموع."
+      },
+      "conditions": {
+        "operations": [
+          "multiply"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "3 paniers de 4 objets : faut-il compter 3 + 4 ou 4 + 4 + 4 ?",
+        "en": "3 baskets with 4 objects each: count 3 + 4 or 4 + 4 + 4?",
+        "ar": "3 سلال في كل منها 4 أشياء: هل نحسب 3 + 4 أم 4 + 4 + 4؟"
+      }
+    },
+    {
+      "id": "n03_multiply.split_product",
+      "representation": "area_grid",
+      "explanation": {
+        "fr": "Sépare un grand nombre en dizaines et unités. Multiplie chaque partie par l’autre nombre puis additionne les résultats.",
+        "en": "Split a large number into tens and ones. Multiply each part by the other number, then add the results.",
+        "ar": "فكّك العدد الكبير إلى عشرات وآحاد. اضرب كل جزء في العدد الآخر ثم اجمع النتائج."
+      },
+      "conditions": {
+        "operations": [
+          "multiply"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "3 paniers de 4 objets : faut-il compter 3 + 4 ou 4 + 4 + 4 ?",
+        "en": "3 baskets with 4 objects each: count 3 + 4 or 4 + 4 + 4?",
+        "ar": "3 سلال في كل منها 4 أشياء: هل نحسب 3 + 4 أم 4 + 4 + 4؟"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "level": 1,
+      "concept_id": "1.0",
+      "operation": "multiply",
+      "variant": "multiply",
+      "candidate": {
+        "skill": "n03_multiply",
+        "kind": "multiply",
+        "values": [
+          3,
+          7
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n03_multiply",
+        "operation": "multiply",
+        "params": {
+          "a": 3,
+          "b": 7
+        }
+      },
+      "expected": "21",
+      "representation": "group_calculation",
+      "method_id": "n03_multiply.groups"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.0",
+      "operation": "multiply",
+      "variant": "multiply",
+      "candidate": {
+        "skill": "n03_multiply",
+        "kind": "multiply",
+        "values": [
+          12,
+          7
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n03_multiply",
+        "operation": "multiply",
+        "params": {
+          "a": 12,
+          "b": 7
+        }
+      },
+      "expected": "84",
+      "representation": "group_calculation",
+      "method_id": "n03_multiply.groups"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.0",
+      "operation": "multiply",
+      "variant": "multiply",
+      "candidate": {
+        "skill": "n03_multiply",
+        "kind": "multiply",
+        "values": [
+          24,
+          13
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n03_multiply",
+        "operation": "multiply",
+        "params": {
+          "a": 24,
+          "b": 13
+        }
+      },
+      "expected": "312",
+      "representation": "group_calculation",
+      "method_id": "n03_multiply.groups"
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "n03_multiply.common",
+      "description": {
+        "fr": "Additionne les deux facteurs.",
+        "en": "Adds the two factors.",
+        "ar": "يجمع العاملين بدل ضربهما."
+      },
+      "not_a_diagnosis": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "n03_multiply.check",
+      "question": {
+        "fr": "3 paniers de 4 objets : faut-il compter 3 + 4 ou 4 + 4 + 4 ?",
+        "en": "3 baskets with 4 objects each: count 3 + 4 or 4 + 4 + 4?",
+        "ar": "3 سلال في كل منها 4 أشياء: هل نحسب 3 + 4 أم 4 + 4 + 4؟"
+      },
+      "requires_server_check": true
+    }
+  ],
+  "remediation": [
+    {
+      "id": "n03_multiply.remedy",
+      "text": {
+        "fr": "Construis des groupes égaux et compte-les.",
+        "en": "Build equal groups and count them.",
+        "ar": "كوّن مجموعات متساوية وعدّها."
+      },
+      "practice_selection": "same_operation_and_level_distinct_candidate",
+      "no_score": true
+    }
+  ],
+  "reference_dialogues": [
+    {
+      "level": 1,
+      "concept_id": "1.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n03_multiply.groups",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Lorsque plusieurs groupes ont la même taille, la multiplication donne leur total plus rapidement qu’une longue addition.",
+            "en": "When several groups have equal size, multiplication finds their total faster than a long addition.",
+            "ar": "عندما تكون المجموعات متساوية الحجم، يعطينا الضرب مجموعها بسرعة أكبر من الجمع المتكرر."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Construis 3 groupes de 7 objets. Chaque groupe contient la même quantité.",
+            "en": "Build 3 groups of 7 objects. Each group has the same amount.",
+            "ar": "كوّن 3 مجموعات في كل منها 7 أشياء. الكمية نفسها في كل مجموعة."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte par groupes, ou dispose-les en lignes égales. La multiplication remplace cette addition répétée.",
+            "en": "Count in groups or arrange equal rows. Multiplication replaces repeated addition.",
+            "ar": "عدّ بالمجموعات أو رتّبها في صفوف متساوية. الضرب يعوّض الجمع المتكرر."
+          },
+          "equation": "3 × 7 = 21",
+          "action": {
+            "kind": "build_groups"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifie en partageant le total en groupes de la taille donnée.",
+            "en": "Check by splitting the total into groups of the given size.",
+            "ar": "تحقّق بتقسيم المجموع إلى مجموعات بالحجم المعطى."
+          },
+          "equation": "21 ÷ 7 = 3",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 8 × 4.",
+            "en": "Work out 8 × 4.",
+            "ar": "احسب 8 × 4."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "32"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n03_multiply.groups",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Lorsque plusieurs groupes ont la même taille, la multiplication donne leur total plus rapidement qu’une longue addition.",
+            "en": "When several groups have equal size, multiplication finds their total faster than a long addition.",
+            "ar": "عندما تكون المجموعات متساوية الحجم، يعطينا الضرب مجموعها بسرعة أكبر من الجمع المتكرر."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Construis 12 groupes de 7 objets. Chaque groupe contient la même quantité.",
+            "en": "Build 12 groups of 7 objects. Each group has the same amount.",
+            "ar": "كوّن 12 مجموعات في كل منها 7 أشياء. الكمية نفسها في كل مجموعة."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte par groupes, ou dispose-les en lignes égales. La multiplication remplace cette addition répétée.",
+            "en": "Count in groups or arrange equal rows. Multiplication replaces repeated addition.",
+            "ar": "عدّ بالمجموعات أو رتّبها في صفوف متساوية. الضرب يعوّض الجمع المتكرر."
+          },
+          "equation": "12 × 7 = 84",
+          "action": {
+            "kind": "build_groups"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifie en partageant le total en groupes de la taille donnée.",
+            "en": "Check by splitting the total into groups of the given size.",
+            "ar": "تحقّق بتقسيم المجموع إلى مجموعات بالحجم المعطى."
+          },
+          "equation": "84 ÷ 7 = 12",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 23 × 4.",
+            "en": "Work out 23 × 4.",
+            "ar": "احسب 23 × 4."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "92"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n03_multiply.groups",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Lorsque plusieurs groupes ont la même taille, la multiplication donne leur total plus rapidement qu’une longue addition.",
+            "en": "When several groups have equal size, multiplication finds their total faster than a long addition.",
+            "ar": "عندما تكون المجموعات متساوية الحجم، يعطينا الضرب مجموعها بسرعة أكبر من الجمع المتكرر."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Construis 24 groupes de 13 objets. Chaque groupe contient la même quantité.",
+            "en": "Build 24 groups of 13 objects. Each group has the same amount.",
+            "ar": "كوّن 24 مجموعات في كل منها 13 أشياء. الكمية نفسها في كل مجموعة."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte par groupes, ou dispose-les en lignes égales. La multiplication remplace cette addition répétée.",
+            "en": "Count in groups or arrange equal rows. Multiplication replaces repeated addition.",
+            "ar": "عدّ بالمجموعات أو رتّبها في صفوف متساوية. الضرب يعوّض الجمع المتكرر."
+          },
+          "equation": "24 × 13 = 312",
+          "action": {
+            "kind": "build_groups"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Sépare le second nombre en dizaines et unités. Multiplie chaque partie, puis additionne les deux résultats.",
+            "en": "Split the second number into tens and ones. Multiply each part and add the products.",
+            "ar": "فكّك العدد الثاني إلى عشرات وآحاد. اضرب كل جزء ثم اجمع الناتجين."
+          },
+          "equation": "24 × 10 + 24 × 3 = 240 + 72 = 312",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifie en partageant le total en groupes de la taille donnée.",
+            "en": "Check by splitting the total into groups of the given size.",
+            "ar": "تحقّق بتقسيم المجموع إلى مجموعات بالحجم المعطى."
+          },
+          "equation": "312 ÷ 13 = 24",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 32 × 15.",
+            "en": "Work out 32 × 15.",
+            "ar": "احسب 32 × 15."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "480"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    }
+  ],
+  "reviewer": null,
+  "selection_rules": {
+    "current_hint": "use_exact_operation_values_and_scene_no_answer_leak",
+    "another": "distinct_example_same_operation_and_level",
+    "explain": "different_method_then_checkpoint",
+    "exhaustion": "state_no_new_valid_method_offer_review",
+    "local": "same_quality_requirements"
+  },
+  "guided_plans": [
+    {
+      "id": "n03_multiply:1.0:guided",
+      "level": 1,
+      "concept_id": "1.0",
+      "variant": "multiply",
+      "operation": "multiply",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n03_multiply",
+        "operation": "multiply",
+        "params": {
+          "a": 3,
+          "b": 7
+        }
+      },
+      "method_id": "n03_multiply.groups",
+      "intro": {
+        "fr": "Calcule 3 × 7.",
+        "en": "Work out 3 × 7.",
+        "ar": "احسب 3 × 7."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Si 1 groupe contient 7 objets, combien y en a-t-il dans 2 groupes ?",
+          "en": "If 1 group has 7 objects, how many are in 2 groups?",
+          "ar": "إذا كان في مجموعة واحدة 7 أشياء، فكم في مجموعتين؟"
+        },
+        "answer_type": "integer",
+        "expected": "14",
+        "on_error": {
+          "fr": "Construis des groupes égaux et compte-les.",
+          "en": "Build equal groups and count them.",
+          "ar": "كوّن مجموعات متساوية وعدّها."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 8 × 4.",
+          "en": "Work out 8 × 4.",
+          "ar": "احسب 8 × 4."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "32",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Construis des groupes égaux et compte-les.",
+          "en": "Build equal groups and count them.",
+          "ar": "كوّن مجموعات متساوية وعدّها."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n03_multiply.array",
+        "n03_multiply.split_product"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n03_multiply:2.0:guided",
+      "level": 2,
+      "concept_id": "2.0",
+      "variant": "multiply",
+      "operation": "multiply",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n03_multiply",
+        "operation": "multiply",
+        "params": {
+          "a": 12,
+          "b": 7
+        }
+      },
+      "method_id": "n03_multiply.groups",
+      "intro": {
+        "fr": "Calcule 12 × 7.",
+        "en": "Work out 12 × 7.",
+        "ar": "احسب 12 × 7."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Si 1 groupe contient 7 objets, combien y en a-t-il dans 2 groupes ?",
+          "en": "If 1 group has 7 objects, how many are in 2 groups?",
+          "ar": "إذا كان في مجموعة واحدة 7 أشياء، فكم في مجموعتين؟"
+        },
+        "answer_type": "integer",
+        "expected": "14",
+        "on_error": {
+          "fr": "Construis des groupes égaux et compte-les.",
+          "en": "Build equal groups and count them.",
+          "ar": "كوّن مجموعات متساوية وعدّها."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 23 × 4.",
+          "en": "Work out 23 × 4.",
+          "ar": "احسب 23 × 4."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "92",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Construis des groupes égaux et compte-les.",
+          "en": "Build equal groups and count them.",
+          "ar": "كوّن مجموعات متساوية وعدّها."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n03_multiply.array",
+        "n03_multiply.split_product"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n03_multiply:3.0:guided",
+      "level": 3,
+      "concept_id": "3.0",
+      "variant": "multiply",
+      "operation": "multiply",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n03_multiply",
+        "operation": "multiply",
+        "params": {
+          "a": 24,
+          "b": 13
+        }
+      },
+      "method_id": "n03_multiply.groups",
+      "intro": {
+        "fr": "Calcule 24 × 13.",
+        "en": "Work out 24 × 13.",
+        "ar": "احسب 24 × 13."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Si 1 groupe contient 13 objets, combien y en a-t-il dans 2 groupes ?",
+          "en": "If 1 group has 13 objects, how many are in 2 groups?",
+          "ar": "إذا كان في مجموعة واحدة 13 أشياء، فكم في مجموعتين؟"
+        },
+        "answer_type": "integer",
+        "expected": "26",
+        "on_error": {
+          "fr": "Construis des groupes égaux et compte-les.",
+          "en": "Build equal groups and count them.",
+          "ar": "كوّن مجموعات متساوية وعدّها."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 32 × 15.",
+          "en": "Work out 32 × 15.",
+          "ar": "احسب 32 × 15."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "480",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Construis des groupes égaux et compte-les.",
+          "en": "Build equal groups and count them.",
+          "ar": "كوّن مجموعات متساوية وعدّها."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n03_multiply.array",
+        "n03_multiply.split_product"
+      ],
+      "review_status": "reference"
+    }
+  ]
+}

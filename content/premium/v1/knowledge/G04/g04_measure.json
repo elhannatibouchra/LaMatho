@@ -1,0 +1,1187 @@
+{
+  "schema_version": "premium-1",
+  "id": "g04_measure",
+  "review_status": "draft",
+  "course_id": "G04",
+  "skill_id": "g04_measure",
+  "operations": [
+    "divide_exact",
+    "multiply"
+  ],
+  "levels": [
+    1,
+    2,
+    3
+  ],
+  "prerequisite_ids": [],
+  "definition": {
+    "fr": "Un diamètre traverse le centre du cercle. Il contient 2 rayons mis bout à bout. Tous les rayons du même cercle ont la même longueur.",
+    "en": "A diameter crosses the centre of a circle. It is 2 radii end to end. All radii of one circle have equal length.",
+    "ar": "يمر القطر بمركز الدائرة. يتكوّن من نصفي قطر متتاليين. كل أنصاف أقطار الدائرة نفسها متساوية."
+  },
+  "vocabulary": [
+    {
+      "term": {
+        "fr": "Rayon et diamètre",
+        "en": "Radius and diameter",
+        "ar": "نصف القطر والقطر"
+      },
+      "definition": {
+        "fr": "Un diamètre traverse le centre du cercle. Il contient 2 rayons mis bout à bout. Tous les rayons du même cercle ont la même longueur.",
+        "en": "A diameter crosses the centre of a circle. It is 2 radii end to end. All radii of one circle have equal length.",
+        "ar": "يمر القطر بمركز الدائرة. يتكوّن من نصفي قطر متتاليين. كل أنصاف أقطار الدائرة نفسها متساوية."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "g04_measure.two_segments",
+      "representation": "circle_disk",
+      "explanation": {
+        "fr": "Montre les 2 segments du centre vers les extrémités opposées. Additionne leurs longueurs pour obtenir le diamètre.",
+        "en": "Show the 2 segments from the centre to opposite ends. Add their lengths to get the diameter.",
+        "ar": "أظهر القطعتين من المركز إلى الطرفين المتقابلين. اجمع طوليْهما للحصول على القطر."
+      },
+      "conditions": {
+        "operations": [
+          "divide_exact",
+          "multiply"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Lequel est le plus long : le rayon ou le diamètre ?",
+        "en": "Which is longer: radius or diameter?",
+        "ar": "أيهما أطول: نصف القطر أم القطر؟"
+      }
+    },
+    {
+      "id": "g04_measure.fold",
+      "representation": "circle_disk",
+      "explanation": {
+        "fr": "Partage le diamètre en 2 parties égales au centre. Une seule partie est le rayon. Si le diamètre est donné, divise sa longueur par 2.",
+        "en": "Split the diameter into 2 equal parts at the centre. One part is the radius. If the diameter is given, divide its length by 2.",
+        "ar": "اقسم القطر إلى جزأين متساويين عند المركز. جزء واحد نصف القطر. إذا عُرف القطر فاقسم طوله على 2."
+      },
+      "conditions": {
+        "operations": [
+          "divide_exact",
+          "multiply"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Lequel est le plus long : le rayon ou le diamètre ?",
+        "en": "Which is longer: radius or diameter?",
+        "ar": "أيهما أطول: نصف القطر أم القطر؟"
+      }
+    },
+    {
+      "id": "g04_measure.ruler",
+      "representation": "circle_disk",
+      "explanation": {
+        "fr": "Place la règle d’un bord à l’autre en passant par le centre. Vérifie que le centre est exactement à mi-chemin, puis lis la longueur demandée.",
+        "en": "Place a ruler from edge to edge through the centre. Check that the centre is halfway, then read the requested length.",
+        "ar": "ضع المسطرة من حافة إلى أخرى عبر المركز. تحقّق أن المركز في المنتصف ثم اقرأ الطول المطلوب."
+      },
+      "conditions": {
+        "operations": [
+          "divide_exact",
+          "multiply"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Lequel est le plus long : le rayon ou le diamètre ?",
+        "en": "Which is longer: radius or diameter?",
+        "ar": "أيهما أطول: نصف القطر أم القطر؟"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "level": 1,
+      "concept_id": "1.7",
+      "operation": "multiply",
+      "variant": "multiply",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g04_measure",
+        "operation": "multiply",
+        "params": {
+          "a": 2,
+          "b": 3,
+          "context": "circle_diameter",
+          "unit": "cm"
+        }
+      },
+      "expected": "6",
+      "representation": "circle_disk",
+      "method_id": "g04_measure.two_segments"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.8",
+      "operation": "divide_exact",
+      "variant": "divide_exact",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g04_measure",
+        "operation": "divide_exact",
+        "params": {
+          "a": 6,
+          "b": 2,
+          "context": "circle_radius",
+          "unit": "cm"
+        }
+      },
+      "expected": "3",
+      "representation": "circle_disk",
+      "method_id": "g04_measure.two_segments"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.7",
+      "operation": "multiply",
+      "variant": "multiply",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g04_measure",
+        "operation": "multiply",
+        "params": {
+          "a": 2,
+          "b": 11,
+          "context": "circle_diameter",
+          "unit": "cm"
+        }
+      },
+      "expected": "22",
+      "representation": "circle_disk",
+      "method_id": "g04_measure.two_segments"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.8",
+      "operation": "divide_exact",
+      "variant": "divide_exact",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g04_measure",
+        "operation": "divide_exact",
+        "params": {
+          "a": 22,
+          "b": 2,
+          "context": "circle_radius",
+          "unit": "cm"
+        }
+      },
+      "expected": "11",
+      "representation": "circle_disk",
+      "method_id": "g04_measure.two_segments"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.7",
+      "operation": "multiply",
+      "variant": "multiply",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g04_measure",
+        "operation": "multiply",
+        "params": {
+          "a": 2,
+          "b": 24,
+          "context": "circle_diameter",
+          "unit": "cm"
+        }
+      },
+      "expected": "48",
+      "representation": "circle_disk",
+      "method_id": "g04_measure.two_segments"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.8",
+      "operation": "divide_exact",
+      "variant": "divide_exact",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g04_measure",
+        "operation": "divide_exact",
+        "params": {
+          "a": 48,
+          "b": 2,
+          "context": "circle_radius",
+          "unit": "cm"
+        }
+      },
+      "expected": "24",
+      "representation": "circle_disk",
+      "method_id": "g04_measure.two_segments"
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "g04_measure.common",
+      "description": {
+        "fr": "Multiplie par 2 lorsqu’il faut trouver le rayon.",
+        "en": "Doubles when asked for radius.",
+        "ar": "يضاعف حين يُطلب نصف القطر."
+      },
+      "not_a_diagnosis": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "g04_measure.check",
+      "question": {
+        "fr": "Lequel est le plus long : le rayon ou le diamètre ?",
+        "en": "Which is longer: radius or diameter?",
+        "ar": "أيهما أطول: نصف القطر أم القطر؟"
+      },
+      "requires_server_check": true
+    }
+  ],
+  "remediation": [
+    {
+      "id": "g04_measure.remedy",
+      "text": {
+        "fr": "Dessine le diamètre en 2 couleurs pour séparer les rayons.",
+        "en": "Draw the diameter in 2 colours to separate radii.",
+        "ar": "ارسم القطر بلونين لتمييز نصفي القطر."
+      },
+      "practice_selection": "same_operation_and_level_distinct_candidate",
+      "no_score": true
+    }
+  ],
+  "reference_dialogues": [
+    {
+      "level": 1,
+      "concept_id": "1.7",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g04_measure.two_segments",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Un diamètre traverse le centre du cercle. Il contient 2 rayons mis bout à bout. Tous les rayons du même cercle ont la même longueur.",
+            "en": "A diameter crosses the centre of a circle. It is 2 radii end to end. All radii of one circle have equal length.",
+            "ar": "يمر القطر بمركز الدائرة. يتكوّن من نصفي قطر متتاليين. كل أنصاف أقطار الدائرة نفسها متساوية."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Un diamètre traverse le centre du cercle. Il contient 2 rayons mis bout à bout. Tous les rayons du même cercle ont la même longueur.",
+            "en": "A diameter crosses the centre of a circle. It is 2 radii end to end. All radii of one circle have equal length.",
+            "ar": "يمر القطر بمركز الدائرة. يتكوّن من نصفي قطر متتاليين. كل أنصاف أقطار الدائرة نفسها متساوية."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Marque le centre. Colorie les 2 rayons qui forment ensemble le diamètre.",
+            "en": "Mark the centre. Colour the 2 radii that together form the diameter.",
+            "ar": "علّم المركز. لوّن نصفي القطر اللذين يشكّلان القطر."
+          },
+          "equation": "3 + 3 = 6 cm",
+          "action": {
+            "kind": "mark_radius"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Pour le diamètre, double le rayon. Pour le rayon, partage le diamètre en 2.",
+            "en": "For diameter, double the radius. For radius, split diameter in 2.",
+            "ar": "لإيجاد القطر ضاعف نصف القطر. لإيجاد نصف القطر اقسم القطر على 2."
+          },
+          "equation": "3 × 2 = 6 cm",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le rayon mesure 5 cm. Quel est le diamètre ?",
+            "en": "The radius is 5 cm. What is the diameter?",
+            "ar": "نصف القطر 5 cm. ما القطر؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "10"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 1,
+      "concept_id": "1.8",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g04_measure.two_segments",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Un diamètre traverse le centre du cercle. Il contient 2 rayons mis bout à bout. Tous les rayons du même cercle ont la même longueur.",
+            "en": "A diameter crosses the centre of a circle. It is 2 radii end to end. All radii of one circle have equal length.",
+            "ar": "يمر القطر بمركز الدائرة. يتكوّن من نصفي قطر متتاليين. كل أنصاف أقطار الدائرة نفسها متساوية."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Un diamètre traverse le centre du cercle. Il contient 2 rayons mis bout à bout. Tous les rayons du même cercle ont la même longueur.",
+            "en": "A diameter crosses the centre of a circle. It is 2 radii end to end. All radii of one circle have equal length.",
+            "ar": "يمر القطر بمركز الدائرة. يتكوّن من نصفي قطر متتاليين. كل أنصاف أقطار الدائرة نفسها متساوية."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Marque le centre. Colorie les 2 rayons qui forment ensemble le diamètre.",
+            "en": "Mark the centre. Colour the 2 radii that together form the diameter.",
+            "ar": "علّم المركز. لوّن نصفي القطر اللذين يشكّلان القطر."
+          },
+          "equation": "3 + 3 = 6 cm",
+          "action": {
+            "kind": "mark_radius"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Pour le diamètre, double le rayon. Pour le rayon, partage le diamètre en 2.",
+            "en": "For diameter, double the radius. For radius, split diameter in 2.",
+            "ar": "لإيجاد القطر ضاعف نصف القطر. لإيجاد نصف القطر اقسم القطر على 2."
+          },
+          "equation": "6 ÷ 2 = 3 cm",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le diamètre mesure 10 cm. Quel est le rayon ?",
+            "en": "The diameter is 10 cm. What is the radius?",
+            "ar": "القطر 10 cm. ما نصف القطر؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "5"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.7",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g04_measure.two_segments",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Un diamètre traverse le centre du cercle. Il contient 2 rayons mis bout à bout. Tous les rayons du même cercle ont la même longueur.",
+            "en": "A diameter crosses the centre of a circle. It is 2 radii end to end. All radii of one circle have equal length.",
+            "ar": "يمر القطر بمركز الدائرة. يتكوّن من نصفي قطر متتاليين. كل أنصاف أقطار الدائرة نفسها متساوية."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Un diamètre traverse le centre du cercle. Il contient 2 rayons mis bout à bout. Tous les rayons du même cercle ont la même longueur.",
+            "en": "A diameter crosses the centre of a circle. It is 2 radii end to end. All radii of one circle have equal length.",
+            "ar": "يمر القطر بمركز الدائرة. يتكوّن من نصفي قطر متتاليين. كل أنصاف أقطار الدائرة نفسها متساوية."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Marque le centre. Colorie les 2 rayons qui forment ensemble le diamètre.",
+            "en": "Mark the centre. Colour the 2 radii that together form the diameter.",
+            "ar": "علّم المركز. لوّن نصفي القطر اللذين يشكّلان القطر."
+          },
+          "equation": "11 + 11 = 22 cm",
+          "action": {
+            "kind": "mark_radius"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Pour le diamètre, double le rayon. Pour le rayon, partage le diamètre en 2.",
+            "en": "For diameter, double the radius. For radius, split diameter in 2.",
+            "ar": "لإيجاد القطر ضاعف نصف القطر. لإيجاد نصف القطر اقسم القطر على 2."
+          },
+          "equation": "11 × 2 = 22 cm",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le rayon mesure 15 cm. Quel est le diamètre ?",
+            "en": "The radius is 15 cm. What is the diameter?",
+            "ar": "نصف القطر 15 cm. ما القطر؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "30"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.8",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g04_measure.two_segments",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Un diamètre traverse le centre du cercle. Il contient 2 rayons mis bout à bout. Tous les rayons du même cercle ont la même longueur.",
+            "en": "A diameter crosses the centre of a circle. It is 2 radii end to end. All radii of one circle have equal length.",
+            "ar": "يمر القطر بمركز الدائرة. يتكوّن من نصفي قطر متتاليين. كل أنصاف أقطار الدائرة نفسها متساوية."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Un diamètre traverse le centre du cercle. Il contient 2 rayons mis bout à bout. Tous les rayons du même cercle ont la même longueur.",
+            "en": "A diameter crosses the centre of a circle. It is 2 radii end to end. All radii of one circle have equal length.",
+            "ar": "يمر القطر بمركز الدائرة. يتكوّن من نصفي قطر متتاليين. كل أنصاف أقطار الدائرة نفسها متساوية."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Marque le centre. Colorie les 2 rayons qui forment ensemble le diamètre.",
+            "en": "Mark the centre. Colour the 2 radii that together form the diameter.",
+            "ar": "علّم المركز. لوّن نصفي القطر اللذين يشكّلان القطر."
+          },
+          "equation": "11 + 11 = 22 cm",
+          "action": {
+            "kind": "mark_radius"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Pour le diamètre, double le rayon. Pour le rayon, partage le diamètre en 2.",
+            "en": "For diameter, double the radius. For radius, split diameter in 2.",
+            "ar": "لإيجاد القطر ضاعف نصف القطر. لإيجاد نصف القطر اقسم القطر على 2."
+          },
+          "equation": "22 ÷ 2 = 11 cm",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le diamètre mesure 30 cm. Quel est le rayon ?",
+            "en": "The diameter is 30 cm. What is the radius?",
+            "ar": "القطر 30 cm. ما نصف القطر؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "15"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.7",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g04_measure.two_segments",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Un diamètre traverse le centre du cercle. Il contient 2 rayons mis bout à bout. Tous les rayons du même cercle ont la même longueur.",
+            "en": "A diameter crosses the centre of a circle. It is 2 radii end to end. All radii of one circle have equal length.",
+            "ar": "يمر القطر بمركز الدائرة. يتكوّن من نصفي قطر متتاليين. كل أنصاف أقطار الدائرة نفسها متساوية."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Un diamètre traverse le centre du cercle. Il contient 2 rayons mis bout à bout. Tous les rayons du même cercle ont la même longueur.",
+            "en": "A diameter crosses the centre of a circle. It is 2 radii end to end. All radii of one circle have equal length.",
+            "ar": "يمر القطر بمركز الدائرة. يتكوّن من نصفي قطر متتاليين. كل أنصاف أقطار الدائرة نفسها متساوية."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Marque le centre. Colorie les 2 rayons qui forment ensemble le diamètre.",
+            "en": "Mark the centre. Colour the 2 radii that together form the diameter.",
+            "ar": "علّم المركز. لوّن نصفي القطر اللذين يشكّلان القطر."
+          },
+          "equation": "24 + 24 = 48 cm",
+          "action": {
+            "kind": "mark_radius"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Pour le diamètre, double le rayon. Pour le rayon, partage le diamètre en 2.",
+            "en": "For diameter, double the radius. For radius, split diameter in 2.",
+            "ar": "لإيجاد القطر ضاعف نصف القطر. لإيجاد نصف القطر اقسم القطر على 2."
+          },
+          "equation": "24 × 2 = 48 cm",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le rayon mesure 40 cm. Quel est le diamètre ?",
+            "en": "The radius is 40 cm. What is the diameter?",
+            "ar": "نصف القطر 40 cm. ما القطر؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "80"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.8",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g04_measure.two_segments",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Un diamètre traverse le centre du cercle. Il contient 2 rayons mis bout à bout. Tous les rayons du même cercle ont la même longueur.",
+            "en": "A diameter crosses the centre of a circle. It is 2 radii end to end. All radii of one circle have equal length.",
+            "ar": "يمر القطر بمركز الدائرة. يتكوّن من نصفي قطر متتاليين. كل أنصاف أقطار الدائرة نفسها متساوية."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Un diamètre traverse le centre du cercle. Il contient 2 rayons mis bout à bout. Tous les rayons du même cercle ont la même longueur.",
+            "en": "A diameter crosses the centre of a circle. It is 2 radii end to end. All radii of one circle have equal length.",
+            "ar": "يمر القطر بمركز الدائرة. يتكوّن من نصفي قطر متتاليين. كل أنصاف أقطار الدائرة نفسها متساوية."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Marque le centre. Colorie les 2 rayons qui forment ensemble le diamètre.",
+            "en": "Mark the centre. Colour the 2 radii that together form the diameter.",
+            "ar": "علّم المركز. لوّن نصفي القطر اللذين يشكّلان القطر."
+          },
+          "equation": "24 + 24 = 48 cm",
+          "action": {
+            "kind": "mark_radius"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Pour le diamètre, double le rayon. Pour le rayon, partage le diamètre en 2.",
+            "en": "For diameter, double the radius. For radius, split diameter in 2.",
+            "ar": "لإيجاد القطر ضاعف نصف القطر. لإيجاد نصف القطر اقسم القطر على 2."
+          },
+          "equation": "48 ÷ 2 = 24 cm",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le diamètre mesure 80 cm. Quel est le rayon ?",
+            "en": "The diameter is 80 cm. What is the radius?",
+            "ar": "القطر 80 cm. ما نصف القطر؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "40"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    }
+  ],
+  "reviewer": null,
+  "selection_rules": {
+    "current_hint": "use_exact_operation_values_and_scene_no_answer_leak",
+    "another": "distinct_example_same_operation_and_level",
+    "explain": "different_method_then_checkpoint",
+    "exhaustion": "state_no_new_valid_method_offer_review",
+    "local": "same_quality_requirements"
+  },
+  "guided_plans": [
+    {
+      "id": "g04_measure:1.7:guided",
+      "level": 1,
+      "concept_id": "1.7",
+      "variant": "multiply",
+      "operation": "multiply",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g04_measure",
+        "operation": "multiply",
+        "params": {
+          "a": 2,
+          "b": 3,
+          "context": "circle_diameter",
+          "unit": "cm"
+        }
+      },
+      "method_id": "g04_measure.two_segments",
+      "intro": {
+        "fr": "Le rayon mesure 3 cm. Quel est le diamètre ?",
+        "en": "The radius is 3 cm. What is the diameter?",
+        "ar": "نصف القطر 3 cm. ما القطر؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Combien de rayons placés bout à bout forment le diamètre ?",
+          "en": "How many radii end to end form the diameter?",
+          "ar": "كم نصف قطر متتاليًا يشكّل القطر؟"
+        },
+        "answer_type": "integer",
+        "expected": "2",
+        "on_error": {
+          "fr": "Dessine le diamètre en 2 couleurs pour séparer les rayons.",
+          "en": "Draw the diameter in 2 colours to separate radii.",
+          "ar": "ارسم القطر بلونين لتمييز نصفي القطر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.7",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Le rayon mesure 5 cm. Quel est le diamètre ?",
+          "en": "The radius is 5 cm. What is the diameter?",
+          "ar": "نصف القطر 5 cm. ما القطر؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "10",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Dessine le diamètre en 2 couleurs pour séparer les rayons.",
+          "en": "Draw the diameter in 2 colours to separate radii.",
+          "ar": "ارسم القطر بلونين لتمييز نصفي القطر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g04_measure.fold",
+        "g04_measure.ruler"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g04_measure:1.8:guided",
+      "level": 1,
+      "concept_id": "1.8",
+      "variant": "divide_exact",
+      "operation": "divide_exact",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g04_measure",
+        "operation": "divide_exact",
+        "params": {
+          "a": 6,
+          "b": 2,
+          "context": "circle_radius",
+          "unit": "cm"
+        }
+      },
+      "method_id": "g04_measure.two_segments",
+      "intro": {
+        "fr": "Le diamètre mesure 6 cm. Quel est le rayon ?",
+        "en": "The diameter is 6 cm. What is the radius?",
+        "ar": "القطر 6 cm. ما نصف القطر؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Combien de rayons placés bout à bout forment le diamètre ?",
+          "en": "How many radii end to end form the diameter?",
+          "ar": "كم نصف قطر متتاليًا يشكّل القطر؟"
+        },
+        "answer_type": "integer",
+        "expected": "2",
+        "on_error": {
+          "fr": "Dessine le diamètre en 2 couleurs pour séparer les rayons.",
+          "en": "Draw the diameter in 2 colours to separate radii.",
+          "ar": "ارسم القطر بلونين لتمييز نصفي القطر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.8",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Le diamètre mesure 10 cm. Quel est le rayon ?",
+          "en": "The diameter is 10 cm. What is the radius?",
+          "ar": "القطر 10 cm. ما نصف القطر؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "5",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Dessine le diamètre en 2 couleurs pour séparer les rayons.",
+          "en": "Draw the diameter in 2 colours to separate radii.",
+          "ar": "ارسم القطر بلونين لتمييز نصفي القطر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g04_measure.fold",
+        "g04_measure.ruler"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g04_measure:2.7:guided",
+      "level": 2,
+      "concept_id": "2.7",
+      "variant": "multiply",
+      "operation": "multiply",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g04_measure",
+        "operation": "multiply",
+        "params": {
+          "a": 2,
+          "b": 11,
+          "context": "circle_diameter",
+          "unit": "cm"
+        }
+      },
+      "method_id": "g04_measure.two_segments",
+      "intro": {
+        "fr": "Le rayon mesure 11 cm. Quel est le diamètre ?",
+        "en": "The radius is 11 cm. What is the diameter?",
+        "ar": "نصف القطر 11 cm. ما القطر؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Combien de rayons placés bout à bout forment le diamètre ?",
+          "en": "How many radii end to end form the diameter?",
+          "ar": "كم نصف قطر متتاليًا يشكّل القطر؟"
+        },
+        "answer_type": "integer",
+        "expected": "2",
+        "on_error": {
+          "fr": "Dessine le diamètre en 2 couleurs pour séparer les rayons.",
+          "en": "Draw the diameter in 2 colours to separate radii.",
+          "ar": "ارسم القطر بلونين لتمييز نصفي القطر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.7",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Le rayon mesure 15 cm. Quel est le diamètre ?",
+          "en": "The radius is 15 cm. What is the diameter?",
+          "ar": "نصف القطر 15 cm. ما القطر؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "30",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Dessine le diamètre en 2 couleurs pour séparer les rayons.",
+          "en": "Draw the diameter in 2 colours to separate radii.",
+          "ar": "ارسم القطر بلونين لتمييز نصفي القطر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g04_measure.fold",
+        "g04_measure.ruler"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g04_measure:2.8:guided",
+      "level": 2,
+      "concept_id": "2.8",
+      "variant": "divide_exact",
+      "operation": "divide_exact",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g04_measure",
+        "operation": "divide_exact",
+        "params": {
+          "a": 22,
+          "b": 2,
+          "context": "circle_radius",
+          "unit": "cm"
+        }
+      },
+      "method_id": "g04_measure.two_segments",
+      "intro": {
+        "fr": "Le diamètre mesure 22 cm. Quel est le rayon ?",
+        "en": "The diameter is 22 cm. What is the radius?",
+        "ar": "القطر 22 cm. ما نصف القطر؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Combien de rayons placés bout à bout forment le diamètre ?",
+          "en": "How many radii end to end form the diameter?",
+          "ar": "كم نصف قطر متتاليًا يشكّل القطر؟"
+        },
+        "answer_type": "integer",
+        "expected": "2",
+        "on_error": {
+          "fr": "Dessine le diamètre en 2 couleurs pour séparer les rayons.",
+          "en": "Draw the diameter in 2 colours to separate radii.",
+          "ar": "ارسم القطر بلونين لتمييز نصفي القطر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.8",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Le diamètre mesure 30 cm. Quel est le rayon ?",
+          "en": "The diameter is 30 cm. What is the radius?",
+          "ar": "القطر 30 cm. ما نصف القطر؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "15",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Dessine le diamètre en 2 couleurs pour séparer les rayons.",
+          "en": "Draw the diameter in 2 colours to separate radii.",
+          "ar": "ارسم القطر بلونين لتمييز نصفي القطر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g04_measure.fold",
+        "g04_measure.ruler"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g04_measure:3.7:guided",
+      "level": 3,
+      "concept_id": "3.7",
+      "variant": "multiply",
+      "operation": "multiply",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g04_measure",
+        "operation": "multiply",
+        "params": {
+          "a": 2,
+          "b": 24,
+          "context": "circle_diameter",
+          "unit": "cm"
+        }
+      },
+      "method_id": "g04_measure.two_segments",
+      "intro": {
+        "fr": "Le rayon mesure 24 cm. Quel est le diamètre ?",
+        "en": "The radius is 24 cm. What is the diameter?",
+        "ar": "نصف القطر 24 cm. ما القطر؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Combien de rayons placés bout à bout forment le diamètre ?",
+          "en": "How many radii end to end form the diameter?",
+          "ar": "كم نصف قطر متتاليًا يشكّل القطر؟"
+        },
+        "answer_type": "integer",
+        "expected": "2",
+        "on_error": {
+          "fr": "Dessine le diamètre en 2 couleurs pour séparer les rayons.",
+          "en": "Draw the diameter in 2 colours to separate radii.",
+          "ar": "ارسم القطر بلونين لتمييز نصفي القطر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.7",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Le rayon mesure 40 cm. Quel est le diamètre ?",
+          "en": "The radius is 40 cm. What is the diameter?",
+          "ar": "نصف القطر 40 cm. ما القطر؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "80",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Dessine le diamètre en 2 couleurs pour séparer les rayons.",
+          "en": "Draw the diameter in 2 colours to separate radii.",
+          "ar": "ارسم القطر بلونين لتمييز نصفي القطر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g04_measure.fold",
+        "g04_measure.ruler"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g04_measure:3.8:guided",
+      "level": 3,
+      "concept_id": "3.8",
+      "variant": "divide_exact",
+      "operation": "divide_exact",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g04_measure",
+        "operation": "divide_exact",
+        "params": {
+          "a": 48,
+          "b": 2,
+          "context": "circle_radius",
+          "unit": "cm"
+        }
+      },
+      "method_id": "g04_measure.two_segments",
+      "intro": {
+        "fr": "Le diamètre mesure 48 cm. Quel est le rayon ?",
+        "en": "The diameter is 48 cm. What is the radius?",
+        "ar": "القطر 48 cm. ما نصف القطر؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Combien de rayons placés bout à bout forment le diamètre ?",
+          "en": "How many radii end to end form the diameter?",
+          "ar": "كم نصف قطر متتاليًا يشكّل القطر؟"
+        },
+        "answer_type": "integer",
+        "expected": "2",
+        "on_error": {
+          "fr": "Dessine le diamètre en 2 couleurs pour séparer les rayons.",
+          "en": "Draw the diameter in 2 colours to separate radii.",
+          "ar": "ارسم القطر بلونين لتمييز نصفي القطر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.8",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Le diamètre mesure 80 cm. Quel est le rayon ?",
+          "en": "The diameter is 80 cm. What is the radius?",
+          "ar": "القطر 80 cm. ما نصف القطر؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "40",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Dessine le diamètre en 2 couleurs pour séparer les rayons.",
+          "en": "Draw the diameter in 2 colours to separate radii.",
+          "ar": "ارسم القطر بلونين لتمييز نصفي القطر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g04_measure.fold",
+        "g04_measure.ruler"
+      ],
+      "review_status": "reference"
+    }
+  ]
+}

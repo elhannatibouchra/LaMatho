@@ -1,0 +1,219 @@
+{
+  "id": "geometria",
+  "title": {
+    "fr": "Geometria",
+    "en": "Geometria",
+    "ar": "جيومتريا"
+  },
+  "description": {
+    "fr": "Cité des formes",
+    "en": "City of shapes",
+    "ar": "مدينة الأشكال"
+  },
+  "design_size": {
+    "width": 2400,
+    "height": 720
+  },
+  "coordinate_system": "normalized; x from left, y from top; building anchor bottom-center",
+  "spawn": {
+    "x": 0.045,
+    "y": 0.836111
+  },
+  "walk_bounds": {
+    "min_x": 0.035,
+    "max_x": 0.965,
+    "y": 0.836111
+  },
+  "avatar_suggested_height": 0.16,
+  "layers": [
+    {
+      "id": "sky",
+      "asset": "assets/worlds/geometria/01-sky.webp",
+      "z": 0,
+      "parallax": 1
+    },
+    {
+      "id": "distant",
+      "asset": "assets/worlds/geometria/02-distant.webp",
+      "z": 1,
+      "parallax": 1
+    },
+    {
+      "id": "ground",
+      "asset": "assets/worlds/geometria/03-ground.webp",
+      "z": 2,
+      "parallax": 1
+    },
+    {
+      "id": "foreground",
+      "asset": "assets/worlds/geometria/04-foreground.webp",
+      "z": 50,
+      "parallax": 1,
+      "pointer_events": "none"
+    }
+  ],
+  "building_z": 10,
+  "avatar_z": 30,
+  "ui_z": 100,
+  "points_of_interest": [
+    {
+      "id": "poi-G01",
+      "course_id": "G01",
+      "label": {
+        "fr": "Le carré",
+        "en": "The square",
+        "ar": "المربع"
+      },
+      "asset": "assets/worlds/geometria/buildings/G01.webp",
+      "x": 0.1125,
+      "y": 0.727778,
+      "width": 0.133333,
+      "height": 0.444444,
+      "interaction_x": 0.1125,
+      "interaction_radius": 0.053,
+      "hitbox": {
+        "x": 0.045833,
+        "y": 0.283333,
+        "width": 0.133333,
+        "height": 0.444444
+      },
+      "availability": "reference"
+    },
+    {
+      "id": "poi-G02",
+      "course_id": "G02",
+      "label": {
+        "fr": "Le rectangle",
+        "en": "The rectangle",
+        "ar": "المستطيل"
+      },
+      "asset": "assets/worlds/geometria/buildings/G02.webp",
+      "x": 0.30625,
+      "y": 0.727778,
+      "width": 0.133333,
+      "height": 0.444444,
+      "interaction_x": 0.30625,
+      "interaction_radius": 0.053,
+      "hitbox": {
+        "x": 0.239583,
+        "y": 0.283333,
+        "width": 0.133333,
+        "height": 0.444444
+      },
+      "availability": "draft"
+    },
+    {
+      "id": "poi-G03",
+      "course_id": "G03",
+      "label": {
+        "fr": "Le losange et le parallélogramme",
+        "en": "The rhombus and parallelogram",
+        "ar": "المعين ومتوازي الأضلاع"
+      },
+      "asset": "assets/worlds/geometria/buildings/G03.webp",
+      "x": 0.5,
+      "y": 0.727778,
+      "width": 0.133333,
+      "height": 0.444444,
+      "interaction_x": 0.5,
+      "interaction_radius": 0.053,
+      "hitbox": {
+        "x": 0.433333,
+        "y": 0.283333,
+        "width": 0.133333,
+        "height": 0.444444
+      },
+      "availability": "draft"
+    },
+    {
+      "id": "poi-G04",
+      "course_id": "G04",
+      "label": {
+        "fr": "Le cercle et le disque",
+        "en": "The circle and disk",
+        "ar": "الدائرة والقرص"
+      },
+      "asset": "assets/worlds/geometria/buildings/G04.webp",
+      "x": 0.69375,
+      "y": 0.727778,
+      "width": 0.133333,
+      "height": 0.444444,
+      "interaction_x": 0.69375,
+      "interaction_radius": 0.053,
+      "hitbox": {
+        "x": 0.627083,
+        "y": 0.283333,
+        "width": 0.133333,
+        "height": 0.444444
+      },
+      "availability": "draft"
+    },
+    {
+      "id": "poi-G05",
+      "course_id": "G05",
+      "label": {
+        "fr": "Le cube et la pyramide",
+        "en": "The cube and pyramid",
+        "ar": "المكعب والهرم"
+      },
+      "asset": "assets/worlds/geometria/buildings/G05.webp",
+      "x": 0.8875,
+      "y": 0.727778,
+      "width": 0.133333,
+      "height": 0.444444,
+      "interaction_x": 0.8875,
+      "interaction_radius": 0.053,
+      "hitbox": {
+        "x": 0.820833,
+        "y": 0.283333,
+        "width": 0.133333,
+        "height": 0.444444
+      },
+      "availability": "draft"
+    }
+  ],
+  "stages": [
+    {
+      "min_percent": 0,
+      "asset": null
+    },
+    {
+      "min_percent": 25,
+      "asset": "assets/worlds/geometria/stage-1.svg",
+      "z": 5,
+      "cumulative": true
+    },
+    {
+      "min_percent": 50,
+      "asset": "assets/worlds/geometria/stage-2.svg",
+      "z": 5,
+      "cumulative": true
+    },
+    {
+      "min_percent": 75,
+      "asset": "assets/worlds/geometria/stage-3.svg",
+      "z": 5,
+      "cumulative": true
+    }
+  ],
+  "palette": {
+    "sky": "#72b5f8",
+    "light": "#d9f6ff",
+    "mount": "#a9b6e5",
+    "mount2": "#6f8ed0",
+    "hill": "#77b4ac",
+    "hill2": "#4a8c9e",
+    "ground": "#c9d6f4",
+    "edge": "#6376ac",
+    "wall": "#e4ebff",
+    "shade": "#8792ce",
+    "roof": "#5575d6",
+    "roof2": "#56509c",
+    "trim": "#35467e",
+    "accent": "#6be8ed",
+    "window": "#6edbff",
+    "leaf": "#389d99",
+    "leaf2": "#78d5b0",
+    "flower": "#ba87ed"
+  }
+}

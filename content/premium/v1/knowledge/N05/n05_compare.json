@@ -1,0 +1,754 @@
+{
+  "schema_version": "premium-1",
+  "id": "n05_compare",
+  "review_status": "reference",
+  "course_id": "N05",
+  "skill_id": "n05_compare",
+  "operations": [
+    "compare_decimal"
+  ],
+  "levels": [
+    1,
+    2,
+    3
+  ],
+  "prerequisite_ids": [],
+  "definition": {
+    "fr": "La virgule sépare les unités entières des petites parts. 1 dixième vaut 1/10 et 1 centième vaut 1/100. Ajouter un 0 à la fin de la partie décimale ne change pas la valeur.",
+    "en": "The decimal point separates whole units from smaller parts. 1 tenth is 1/10 and 1 hundredth is 1/100. Adding a trailing decimal 0 does not change value.",
+    "ar": "تفصل الفاصلة العشرية الوحدات الصحيحة عن الأجزاء الصغيرة. العشر يساوي 1/10 والجزء من مئة يساوي 1/100. إضافة 0 في نهاية الجزء العشري لا تغيّر القيمة."
+  },
+  "vocabulary": [
+    {
+      "term": {
+        "fr": "Comparer des décimaux",
+        "en": "Compare decimals",
+        "ar": "مقارنة الأعداد العشرية"
+      },
+      "definition": {
+        "fr": "La virgule sépare les unités entières des petites parts. 1 dixième vaut 1/10 et 1 centième vaut 1/100. Ajouter un 0 à la fin de la partie décimale ne change pas la valeur.",
+        "en": "The decimal point separates whole units from smaller parts. 1 tenth is 1/10 and 1 hundredth is 1/100. Adding a trailing decimal 0 does not change value.",
+        "ar": "تفصل الفاصلة العشرية الوحدات الصحيحة عن الأجزاء الصغيرة. العشر يساوي 1/10 والجزء من مئة يساوي 1/100. إضافة 0 في نهاية الجزء العشري لا تغيّر القيمة."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "n05_compare.decimal_columns",
+      "representation": "decimal_columns",
+      "explanation": {
+        "fr": "Aligne les virgules. Compare d’abord les unités entières, puis les dixièmes et les centièmes. Complète les places manquantes avec 0 si nécessaire.",
+        "en": "Align decimal points. Compare whole units, then tenths and hundredths. Fill missing places with 0 if needed.",
+        "ar": "حاذ الفواصل. قارن الوحدات الصحيحة ثم الأعشار ثم الأجزاء من مئة. أكمل المنازل الناقصة بـ 0 عند الحاجة."
+      },
+      "conditions": {
+        "operations": [
+          "compare_decimal"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "2,5 et 2,50 représentent-ils la même quantité ?",
+        "en": "Do 2.5 and 2.50 represent the same amount?",
+        "ar": "هل يمثّل 2.5 و2.50 الكمية نفسها؟"
+      }
+    },
+    {
+      "id": "n05_compare.hundred_grid",
+      "representation": "hundred_grid",
+      "explanation": {
+        "fr": "Représente chaque unité par un carré partagé en 100 petites cases. Une colonne de 10 cases vaut un dixième. Compare les quantités de cases coloriées.",
+        "en": "Represent each unit with a square of 100 small cells. A column of 10 cells is one tenth. Compare the shaded amounts.",
+        "ar": "مثّل كل وحدة بمربع من 100 خانة. عمود من 10 خانات يساوي عشرًا. قارن عدد الخانات الملوّنة."
+      },
+      "conditions": {
+        "operations": [
+          "compare_decimal"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "2,5 et 2,50 représentent-ils la même quantité ?",
+        "en": "Do 2.5 and 2.50 represent the same amount?",
+        "ar": "هل يمثّل 2.5 و2.50 الكمية نفسها؟"
+      }
+    },
+    {
+      "id": "n05_compare.decimal_line",
+      "representation": "number_line",
+      "explanation": {
+        "fr": "Repère les deux entiers qui encadrent chaque nombre. Place ensuite les dixièmes, puis les centièmes entre les graduations.",
+        "en": "Find the whole numbers around each value. Mark tenths, then hundredths between ticks.",
+        "ar": "حدّد العددين الصحيحين المحيطين بكل قيمة. مثّل الأعشار ثم الأجزاء من مئة بين التدريجات."
+      },
+      "conditions": {
+        "operations": [
+          "compare_decimal"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "2,5 et 2,50 représentent-ils la même quantité ?",
+        "en": "Do 2.5 and 2.50 represent the same amount?",
+        "ar": "هل يمثّل 2.5 و2.50 الكمية نفسها؟"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "level": 1,
+      "concept_id": "1.0",
+      "operation": "compare_decimal",
+      "variant": "compare_decimal",
+      "candidate": {
+        "skill": "n05_compare",
+        "kind": "compare_decimal",
+        "values": [
+          250,
+          230
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n05_compare",
+        "operation": "compare_decimal",
+        "params": {
+          "a": "2.5",
+          "b": "2.3"
+        }
+      },
+      "expected": ">",
+      "representation": "hundred_grid",
+      "method_id": "n05_compare.decimal_columns"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.0",
+      "operation": "compare_decimal",
+      "variant": "compare_decimal",
+      "candidate": {
+        "skill": "n05_compare",
+        "kind": "compare_decimal",
+        "values": [
+          305,
+          350
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n05_compare",
+        "operation": "compare_decimal",
+        "params": {
+          "a": "3.05",
+          "b": "3.50"
+        }
+      },
+      "expected": "<",
+      "representation": "hundred_grid",
+      "method_id": "n05_compare.decimal_columns"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.0",
+      "operation": "compare_decimal",
+      "variant": "compare_decimal",
+      "candidate": {
+        "skill": "n05_compare",
+        "kind": "compare_decimal",
+        "values": [
+          1205,
+          1250
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n05_compare",
+        "operation": "compare_decimal",
+        "params": {
+          "a": "12.05",
+          "b": "12.5"
+        }
+      },
+      "expected": "<",
+      "representation": "hundred_grid",
+      "method_id": "n05_compare.decimal_columns"
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "n05_compare.common",
+      "description": {
+        "fr": "Croit que le nombre avec plus de chiffres après la virgule est plus grand.",
+        "en": "Thinks more decimal digits means a larger value.",
+        "ar": "يظن أن زيادة الأرقام بعد الفاصلة تعني عددًا أكبر."
+      },
+      "not_a_diagnosis": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "n05_compare.check",
+      "question": {
+        "fr": "2,5 et 2,50 représentent-ils la même quantité ?",
+        "en": "Do 2.5 and 2.50 represent the same amount?",
+        "ar": "هل يمثّل 2.5 و2.50 الكمية نفسها؟"
+      },
+      "requires_server_check": true
+    }
+  ],
+  "remediation": [
+    {
+      "id": "n05_compare.remedy",
+      "text": {
+        "fr": "Ajoute un zéro final, puis compare colonne par colonne.",
+        "en": "Add a trailing zero, then compare column by column.",
+        "ar": "أضف صفرًا في النهاية ثم قارن منزلة بمنزلة."
+      },
+      "practice_selection": "same_operation_and_level_distinct_candidate",
+      "no_score": true
+    }
+  ],
+  "reference_dialogues": [
+    {
+      "level": 1,
+      "concept_id": "1.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n05_compare.decimal_columns",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "La virgule sépare les unités entières des petites parts. 1 dixième vaut 1/10 et 1 centième vaut 1/100. Ajouter un 0 à la fin de la partie décimale ne change pas la valeur.",
+            "en": "The decimal point separates whole units from smaller parts. 1 tenth is 1/10 and 1 hundredth is 1/100. Adding a trailing decimal 0 does not change value.",
+            "ar": "تفصل الفاصلة العشرية الوحدات الصحيحة عن الأجزاء الصغيرة. العشر يساوي 1/10 والجزء من مئة يساوي 1/100. إضافة 0 في نهاية الجزء العشري لا تغيّر القيمة."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "La virgule sépare les unités entières des petites parts. 1 dixième vaut 1/10 et 1 centième vaut 1/100. Ajouter un 0 à la fin de la partie décimale ne change pas la valeur.",
+            "en": "The decimal point separates whole units from smaller parts. 1 tenth is 1/10 and 1 hundredth is 1/100. Adding a trailing decimal 0 does not change value.",
+            "ar": "تفصل الفاصلة العشرية الوحدات الصحيحة عن الأجزاء الصغيرة. العشر يساوي 1/10 والجزء من مئة يساوي 1/100. إضافة 0 في نهاية الجزء العشري لا تغيّر القيمة."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Aligne les virgules et complète à droite avec des zéros. Compare d’abord les unités entières, puis les dixièmes et centièmes.",
+            "en": "Align decimal points and add zeros on the right. Compare whole units first, then tenths and hundredths.",
+            "ar": "حاذ الفواصل وأكمل بالأصفار يمينًا. قارن الوحدات أولًا ثم الأعشار والأجزاء من مئة."
+          },
+          "equation": "2.50 ? 2.30",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifie le signe en comparant les quantités de centièmes.",
+            "en": "Check the sign by comparing counts of hundredths.",
+            "ar": "تحقّق من الرمز بمقارنة عدد الأجزاء من مئة."
+          },
+          "equation": "2.50 > 2.30",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compare 4.2 et 4.20. Choisis le signe.",
+            "en": "Compare 4.2 and 4.20. Choose the sign.",
+            "ar": "قارن 4.2 و4.20. اختر الرمز."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "="
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n05_compare.decimal_columns",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "La virgule sépare les unités entières des petites parts. 1 dixième vaut 1/10 et 1 centième vaut 1/100. Ajouter un 0 à la fin de la partie décimale ne change pas la valeur.",
+            "en": "The decimal point separates whole units from smaller parts. 1 tenth is 1/10 and 1 hundredth is 1/100. Adding a trailing decimal 0 does not change value.",
+            "ar": "تفصل الفاصلة العشرية الوحدات الصحيحة عن الأجزاء الصغيرة. العشر يساوي 1/10 والجزء من مئة يساوي 1/100. إضافة 0 في نهاية الجزء العشري لا تغيّر القيمة."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "La virgule sépare les unités entières des petites parts. 1 dixième vaut 1/10 et 1 centième vaut 1/100. Ajouter un 0 à la fin de la partie décimale ne change pas la valeur.",
+            "en": "The decimal point separates whole units from smaller parts. 1 tenth is 1/10 and 1 hundredth is 1/100. Adding a trailing decimal 0 does not change value.",
+            "ar": "تفصل الفاصلة العشرية الوحدات الصحيحة عن الأجزاء الصغيرة. العشر يساوي 1/10 والجزء من مئة يساوي 1/100. إضافة 0 في نهاية الجزء العشري لا تغيّر القيمة."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Aligne les virgules et complète à droite avec des zéros. Compare d’abord les unités entières, puis les dixièmes et centièmes.",
+            "en": "Align decimal points and add zeros on the right. Compare whole units first, then tenths and hundredths.",
+            "ar": "حاذ الفواصل وأكمل بالأصفار يمينًا. قارن الوحدات أولًا ثم الأعشار والأجزاء من مئة."
+          },
+          "equation": "3.05 ? 3.50",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifie le signe en comparant les quantités de centièmes.",
+            "en": "Check the sign by comparing counts of hundredths.",
+            "ar": "تحقّق من الرمز بمقارنة عدد الأجزاء من مئة."
+          },
+          "equation": "3.05 < 3.50",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compare 2.7 et 2.69. Choisis le signe.",
+            "en": "Compare 2.7 and 2.69. Choose the sign.",
+            "ar": "قارن 2.7 و2.69. اختر الرمز."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": ">"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n05_compare.decimal_columns",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "La virgule sépare les unités entières des petites parts. 1 dixième vaut 1/10 et 1 centième vaut 1/100. Ajouter un 0 à la fin de la partie décimale ne change pas la valeur.",
+            "en": "The decimal point separates whole units from smaller parts. 1 tenth is 1/10 and 1 hundredth is 1/100. Adding a trailing decimal 0 does not change value.",
+            "ar": "تفصل الفاصلة العشرية الوحدات الصحيحة عن الأجزاء الصغيرة. العشر يساوي 1/10 والجزء من مئة يساوي 1/100. إضافة 0 في نهاية الجزء العشري لا تغيّر القيمة."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "La virgule sépare les unités entières des petites parts. 1 dixième vaut 1/10 et 1 centième vaut 1/100. Ajouter un 0 à la fin de la partie décimale ne change pas la valeur.",
+            "en": "The decimal point separates whole units from smaller parts. 1 tenth is 1/10 and 1 hundredth is 1/100. Adding a trailing decimal 0 does not change value.",
+            "ar": "تفصل الفاصلة العشرية الوحدات الصحيحة عن الأجزاء الصغيرة. العشر يساوي 1/10 والجزء من مئة يساوي 1/100. إضافة 0 في نهاية الجزء العشري لا تغيّر القيمة."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Aligne les virgules et complète à droite avec des zéros. Compare d’abord les unités entières, puis les dixièmes et centièmes.",
+            "en": "Align decimal points and add zeros on the right. Compare whole units first, then tenths and hundredths.",
+            "ar": "حاذ الفواصل وأكمل بالأصفار يمينًا. قارن الوحدات أولًا ثم الأعشار والأجزاء من مئة."
+          },
+          "equation": "12.05 ? 12.50",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifie le signe en comparant les quantités de centièmes.",
+            "en": "Check the sign by comparing counts of hundredths.",
+            "ar": "تحقّق من الرمز بمقارنة عدد الأجزاء من مئة."
+          },
+          "equation": "12.05 < 12.50",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compare 0.99 et 1.01. Choisis le signe.",
+            "en": "Compare 0.99 and 1.01. Choose the sign.",
+            "ar": "قارن 0.99 و1.01. اختر الرمز."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "<"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    }
+  ],
+  "reviewer": null,
+  "selection_rules": {
+    "current_hint": "use_exact_operation_values_and_scene_no_answer_leak",
+    "another": "distinct_example_same_operation_and_level",
+    "explain": "different_method_then_checkpoint",
+    "exhaustion": "state_no_new_valid_method_offer_review",
+    "local": "same_quality_requirements"
+  },
+  "guided_plans": [
+    {
+      "id": "n05_compare:1.0:guided",
+      "level": 1,
+      "concept_id": "1.0",
+      "variant": "compare_decimal",
+      "operation": "compare_decimal",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n05_compare",
+        "operation": "compare_decimal",
+        "params": {
+          "a": "2.5",
+          "b": "2.3"
+        }
+      },
+      "method_id": "n05_compare.decimal_columns",
+      "intro": {
+        "fr": "Compare 2.5 et 2.3. Choisis le signe.",
+        "en": "Compare 2.5 and 2.3. Choose the sign.",
+        "ar": "قارن 2.5 و2.3. اختر الرمز."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Combien de centièmes représentent 2.5 unités ?",
+          "en": "How many hundredths make 2.5 units?",
+          "ar": "كم جزءًا من مئة يمثل 2.5 وحدة؟"
+        },
+        "answer_type": "integer",
+        "expected": "250",
+        "on_error": {
+          "fr": "Ajoute un zéro final, puis compare colonne par colonne.",
+          "en": "Add a trailing zero, then compare column by column.",
+          "ar": "أضف صفرًا في النهاية ثم قارن منزلة بمنزلة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Compare 4.2 et 4.20. Choisis le signe.",
+          "en": "Compare 4.2 and 4.20. Choose the sign.",
+          "ar": "قارن 4.2 و4.20. اختر الرمز."
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "<",
+            "label": {
+              "fr": "<",
+              "en": "<",
+              "ar": "<"
+            }
+          },
+          {
+            "id": "=",
+            "label": {
+              "fr": "=",
+              "en": "=",
+              "ar": "="
+            }
+          },
+          {
+            "id": ">",
+            "label": {
+              "fr": ">",
+              "en": ">",
+              "ar": ">"
+            }
+          }
+        ],
+        "expected": "=",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Ajoute un zéro final, puis compare colonne par colonne.",
+          "en": "Add a trailing zero, then compare column by column.",
+          "ar": "أضف صفرًا في النهاية ثم قارن منزلة بمنزلة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n05_compare.hundred_grid",
+        "n05_compare.decimal_line"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n05_compare:2.0:guided",
+      "level": 2,
+      "concept_id": "2.0",
+      "variant": "compare_decimal",
+      "operation": "compare_decimal",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n05_compare",
+        "operation": "compare_decimal",
+        "params": {
+          "a": "3.05",
+          "b": "3.50"
+        }
+      },
+      "method_id": "n05_compare.decimal_columns",
+      "intro": {
+        "fr": "Compare 3.05 et 3.50. Choisis le signe.",
+        "en": "Compare 3.05 and 3.50. Choose the sign.",
+        "ar": "قارن 3.05 و3.50. اختر الرمز."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Combien de centièmes représentent 3.05 unités ?",
+          "en": "How many hundredths make 3.05 units?",
+          "ar": "كم جزءًا من مئة يمثل 3.05 وحدة؟"
+        },
+        "answer_type": "integer",
+        "expected": "305",
+        "on_error": {
+          "fr": "Ajoute un zéro final, puis compare colonne par colonne.",
+          "en": "Add a trailing zero, then compare column by column.",
+          "ar": "أضف صفرًا في النهاية ثم قارن منزلة بمنزلة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Compare 2.7 et 2.69. Choisis le signe.",
+          "en": "Compare 2.7 and 2.69. Choose the sign.",
+          "ar": "قارن 2.7 و2.69. اختر الرمز."
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "<",
+            "label": {
+              "fr": "<",
+              "en": "<",
+              "ar": "<"
+            }
+          },
+          {
+            "id": "=",
+            "label": {
+              "fr": "=",
+              "en": "=",
+              "ar": "="
+            }
+          },
+          {
+            "id": ">",
+            "label": {
+              "fr": ">",
+              "en": ">",
+              "ar": ">"
+            }
+          }
+        ],
+        "expected": ">",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Ajoute un zéro final, puis compare colonne par colonne.",
+          "en": "Add a trailing zero, then compare column by column.",
+          "ar": "أضف صفرًا في النهاية ثم قارن منزلة بمنزلة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n05_compare.hundred_grid",
+        "n05_compare.decimal_line"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n05_compare:3.0:guided",
+      "level": 3,
+      "concept_id": "3.0",
+      "variant": "compare_decimal",
+      "operation": "compare_decimal",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n05_compare",
+        "operation": "compare_decimal",
+        "params": {
+          "a": "12.05",
+          "b": "12.5"
+        }
+      },
+      "method_id": "n05_compare.decimal_columns",
+      "intro": {
+        "fr": "Compare 12.05 et 12.5. Choisis le signe.",
+        "en": "Compare 12.05 and 12.5. Choose the sign.",
+        "ar": "قارن 12.05 و12.5. اختر الرمز."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Combien de centièmes représentent 12.05 unités ?",
+          "en": "How many hundredths make 12.05 units?",
+          "ar": "كم جزءًا من مئة يمثل 12.05 وحدة؟"
+        },
+        "answer_type": "integer",
+        "expected": "1205",
+        "on_error": {
+          "fr": "Ajoute un zéro final, puis compare colonne par colonne.",
+          "en": "Add a trailing zero, then compare column by column.",
+          "ar": "أضف صفرًا في النهاية ثم قارن منزلة بمنزلة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Compare 0.99 et 1.01. Choisis le signe.",
+          "en": "Compare 0.99 and 1.01. Choose the sign.",
+          "ar": "قارن 0.99 و1.01. اختر الرمز."
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "<",
+            "label": {
+              "fr": "<",
+              "en": "<",
+              "ar": "<"
+            }
+          },
+          {
+            "id": "=",
+            "label": {
+              "fr": "=",
+              "en": "=",
+              "ar": "="
+            }
+          },
+          {
+            "id": ">",
+            "label": {
+              "fr": ">",
+              "en": ">",
+              "ar": ">"
+            }
+          }
+        ],
+        "expected": "<",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Ajoute un zéro final, puis compare colonne par colonne.",
+          "en": "Add a trailing zero, then compare column by column.",
+          "ar": "أضف صفرًا في النهاية ثم قارن منزلة بمنزلة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n05_compare.hundred_grid",
+        "n05_compare.decimal_line"
+      ],
+      "review_status": "reference"
+    }
+  ]
+}

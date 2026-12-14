@@ -1,0 +1,235 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lamatho.invalid/schemas/exercise.schema.json",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-zA-Z][a-zA-Z0-9_-]{0,79}$"
+    },
+    "skill_id": {
+      "type": "string",
+      "pattern": "^[a-zA-Z][a-zA-Z0-9_-]{0,79}$"
+    },
+    "level": {
+      "enum": [
+        1,
+        2,
+        3
+      ]
+    },
+    "operation": {
+      "enum": [
+        "read_integer",
+        "place_value",
+        "compose_integer",
+        "compare_integer",
+        "add",
+        "subtract",
+        "multiply",
+        "divide_exact",
+        "fraction_add",
+        "fraction_subtract",
+        "decimal_add",
+        "decimal_subtract",
+        "area_rectangle",
+        "area_square",
+        "unit_convert",
+        "compare_fraction",
+        "compare_decimal",
+        "divisibility",
+        "parity",
+        "division_remainder",
+        "shape_property"
+      ]
+    },
+    "params": {
+      "type": "object"
+    },
+    "question": {
+      "type": "object",
+      "properties": {
+        "fr": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[^٠-٩۰-۹]*$"
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[^٠-٩۰-۹]*$"
+        },
+        "ar": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[^٠-٩۰-۹]*$"
+        }
+      },
+      "required": [
+        "fr",
+        "en",
+        "ar"
+      ],
+      "additionalProperties": false
+    },
+    "choices": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z][a-zA-Z0-9_-]{0,79}$"
+          },
+          "label": {
+            "type": "object",
+            "properties": {
+              "fr": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[^٠-٩۰-۹]*$"
+              },
+              "en": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[^٠-٩۰-۹]*$"
+              },
+              "ar": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[^٠-٩۰-۹]*$"
+              }
+            },
+            "required": [
+              "fr",
+              "en",
+              "ar"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "id",
+          "label"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 2,
+      "maxItems": 6
+    },
+    "answer": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "enum": [
+            "integer",
+            "decimal",
+            "fraction",
+            "choice"
+          ]
+        },
+        "value": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "type",
+        "value"
+      ],
+      "additionalProperties": false
+    },
+    "hint": {
+      "type": "object",
+      "properties": {
+        "fr": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[^٠-٩۰-۹]*$"
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[^٠-٩۰-۹]*$"
+        },
+        "ar": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[^٠-٩۰-۹]*$"
+        }
+      },
+      "required": [
+        "fr",
+        "en",
+        "ar"
+      ],
+      "additionalProperties": false
+    },
+    "explanation": {
+      "type": "object",
+      "properties": {
+        "fr": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[^٠-٩۰-۹]*$"
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[^٠-٩۰-۹]*$"
+        },
+        "ar": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[^٠-٩۰-۹]*$"
+        }
+      },
+      "required": [
+        "fr",
+        "en",
+        "ar"
+      ],
+      "additionalProperties": false
+    },
+    "source": {
+      "enum": [
+        "reference",
+        "algorithmic",
+        "groq_validated"
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "skill_id",
+    "level",
+    "operation",
+    "params",
+    "question",
+    "answer",
+    "hint",
+    "explanation",
+    "source"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "answer": {
+            "properties": {
+              "type": {
+                "const": "choice"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "choices"
+        ]
+      }
+    }
+  ]
+}

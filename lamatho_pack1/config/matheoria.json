@@ -1,0 +1,219 @@
+{
+  "id": "matheoria",
+  "title": {
+    "fr": "Mathéoria",
+    "en": "Mathéoria",
+    "ar": "ماثيوريا"
+  },
+  "description": {
+    "fr": "Château des énigmes",
+    "en": "Castle of riddles",
+    "ar": "قلعة الألغاز"
+  },
+  "design_size": {
+    "width": 2400,
+    "height": 720
+  },
+  "coordinate_system": "normalized; x from left, y from top; building anchor bottom-center",
+  "spawn": {
+    "x": 0.045,
+    "y": 0.836111
+  },
+  "walk_bounds": {
+    "min_x": 0.035,
+    "max_x": 0.965,
+    "y": 0.836111
+  },
+  "avatar_suggested_height": 0.16,
+  "layers": [
+    {
+      "id": "sky",
+      "asset": "assets/worlds/matheoria/01-sky.webp",
+      "z": 0,
+      "parallax": 1
+    },
+    {
+      "id": "distant",
+      "asset": "assets/worlds/matheoria/02-distant.webp",
+      "z": 1,
+      "parallax": 1
+    },
+    {
+      "id": "ground",
+      "asset": "assets/worlds/matheoria/03-ground.webp",
+      "z": 2,
+      "parallax": 1
+    },
+    {
+      "id": "foreground",
+      "asset": "assets/worlds/matheoria/04-foreground.webp",
+      "z": 50,
+      "parallax": 1,
+      "pointer_events": "none"
+    }
+  ],
+  "building_z": 10,
+  "avatar_z": 30,
+  "ui_z": 100,
+  "points_of_interest": [
+    {
+      "id": "poi-M01",
+      "course_id": "M01",
+      "label": {
+        "fr": "Longueurs et conversions",
+        "en": "Lengths and conversions",
+        "ar": "الأطوال والتحويلات"
+      },
+      "asset": "assets/worlds/matheoria/buildings/M01.webp",
+      "x": 0.1125,
+      "y": 0.727778,
+      "width": 0.133333,
+      "height": 0.444444,
+      "interaction_x": 0.1125,
+      "interaction_radius": 0.053,
+      "hitbox": {
+        "x": 0.045833,
+        "y": 0.283333,
+        "width": 0.133333,
+        "height": 0.444444
+      },
+      "availability": "reference"
+    },
+    {
+      "id": "poi-M02",
+      "course_id": "M02",
+      "label": {
+        "fr": "Masses",
+        "en": "Masses",
+        "ar": "الكتل"
+      },
+      "asset": "assets/worlds/matheoria/buildings/M02.webp",
+      "x": 0.30625,
+      "y": 0.727778,
+      "width": 0.133333,
+      "height": 0.444444,
+      "interaction_x": 0.30625,
+      "interaction_radius": 0.053,
+      "hitbox": {
+        "x": 0.239583,
+        "y": 0.283333,
+        "width": 0.133333,
+        "height": 0.444444
+      },
+      "availability": "draft"
+    },
+    {
+      "id": "poi-M03",
+      "course_id": "M03",
+      "label": {
+        "fr": "Capacités",
+        "en": "Capacities",
+        "ar": "السعات"
+      },
+      "asset": "assets/worlds/matheoria/buildings/M03.webp",
+      "x": 0.5,
+      "y": 0.727778,
+      "width": 0.133333,
+      "height": 0.444444,
+      "interaction_x": 0.5,
+      "interaction_radius": 0.053,
+      "hitbox": {
+        "x": 0.433333,
+        "y": 0.283333,
+        "width": 0.133333,
+        "height": 0.444444
+      },
+      "availability": "draft"
+    },
+    {
+      "id": "poi-M04",
+      "course_id": "M04",
+      "label": {
+        "fr": "Temps et durées",
+        "en": "Time and durations",
+        "ar": "الوقت والمدد"
+      },
+      "asset": "assets/worlds/matheoria/buildings/M04.webp",
+      "x": 0.69375,
+      "y": 0.727778,
+      "width": 0.133333,
+      "height": 0.444444,
+      "interaction_x": 0.69375,
+      "interaction_radius": 0.053,
+      "hitbox": {
+        "x": 0.627083,
+        "y": 0.283333,
+        "width": 0.133333,
+        "height": 0.444444
+      },
+      "availability": "draft"
+    },
+    {
+      "id": "poi-M05",
+      "course_id": "M05",
+      "label": {
+        "fr": "Aires du carré et du rectangle",
+        "en": "Areas of squares and rectangles",
+        "ar": "مساحتا المربع والمستطيل"
+      },
+      "asset": "assets/worlds/matheoria/buildings/M05.webp",
+      "x": 0.8875,
+      "y": 0.727778,
+      "width": 0.133333,
+      "height": 0.444444,
+      "interaction_x": 0.8875,
+      "interaction_radius": 0.053,
+      "hitbox": {
+        "x": 0.820833,
+        "y": 0.283333,
+        "width": 0.133333,
+        "height": 0.444444
+      },
+      "availability": "draft"
+    }
+  ],
+  "stages": [
+    {
+      "min_percent": 0,
+      "asset": null
+    },
+    {
+      "min_percent": 25,
+      "asset": "assets/worlds/matheoria/stage-1.svg",
+      "z": 5,
+      "cumulative": true
+    },
+    {
+      "min_percent": 50,
+      "asset": "assets/worlds/matheoria/stage-2.svg",
+      "z": 5,
+      "cumulative": true
+    },
+    {
+      "min_percent": 75,
+      "asset": "assets/worlds/matheoria/stage-3.svg",
+      "z": 5,
+      "cumulative": true
+    }
+  ],
+  "palette": {
+    "sky": "#a4a2f4",
+    "light": "#ffe1ef",
+    "mount": "#bca9e2",
+    "mount2": "#8976c1",
+    "hill": "#ae99da",
+    "hill2": "#796bb2",
+    "ground": "#f1d4e6",
+    "edge": "#7c699f",
+    "wall": "#fbe0eb",
+    "shade": "#c098c4",
+    "roof": "#9a5bd0",
+    "roof2": "#66488c",
+    "trim": "#614176",
+    "accent": "#ffd17d",
+    "window": "#f6c5ff",
+    "leaf": "#a75bba",
+    "leaf2": "#e391c9",
+    "flower": "#f4b75f"
+  }
+}

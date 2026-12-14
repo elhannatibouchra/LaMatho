@@ -1,0 +1,1399 @@
+{
+  "schema_version": "premium-1",
+  "id": "n05_calculate",
+  "review_status": "reference",
+  "course_id": "N05",
+  "skill_id": "n05_calculate",
+  "operations": [
+    "decimal_add",
+    "decimal_subtract"
+  ],
+  "levels": [
+    1,
+    2,
+    3
+  ],
+  "prerequisite_ids": [],
+  "definition": {
+    "fr": "On peut réunir ou retirer des quantités avec des petites parts d’une unité. Pour le faire correctement, on place les dixièmes sous les dixièmes et les centièmes sous les centièmes.",
+    "en": "We can join or remove amounts with small parts of a unit. Put tenths under tenths and hundredths under hundredths.",
+    "ar": "يمكن جمع أو طرح كميات فيها أجزاء من الوحدة. نضع الأعشار تحت الأعشار والأجزاء من مئة تحت الأجزاء من مئة."
+  },
+  "vocabulary": [
+    {
+      "term": {
+        "fr": "Calculer avec la virgule",
+        "en": "Calculate with decimals",
+        "ar": "الحساب بالأعداد العشرية"
+      },
+      "definition": {
+        "fr": "On peut réunir ou retirer des quantités avec des petites parts d’une unité. Pour le faire correctement, on place les dixièmes sous les dixièmes et les centièmes sous les centièmes.",
+        "en": "We can join or remove amounts with small parts of a unit. Put tenths under tenths and hundredths under hundredths.",
+        "ar": "يمكن جمع أو طرح كميات فيها أجزاء من الوحدة. نضع الأعشار تحت الأعشار والأجزاء من مئة تحت الأجزاء من مئة."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "n05_calculate.align",
+      "representation": "decimal_columns",
+      "explanation": {
+        "fr": "Aligne les virgules. Complète avec des zéros si nécessaire. Calcule de droite à gauche comme avec les entiers, en montrant les retenues ou les échanges. Remets la virgule dans la même colonne.",
+        "en": "Align points, add zeros if needed. Calculate from right to left as with whole numbers, showing carries or exchanges. Keep the decimal point aligned.",
+        "ar": "حاذ الفواصل وأكمل بالأصفار عند الحاجة. احسب من اليمين إلى اليسار مثل الأعداد الصحيحة مع إظهار الاحتفاظ أو التبديل. حافظ على موضع الفاصلة."
+      },
+      "conditions": {
+        "operations": [
+          "decimal_add",
+          "decimal_subtract"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Dans 2,5 + 0,25, où placer le chiffre 2 de 0,25 ?",
+        "en": "In 2.5 + 0.25, where should the 2 of 0.25 go?",
+        "ar": "في 2.5 + 0.25، في أي منزلة نضع الرقم 2 من 0.25؟"
+      }
+    },
+    {
+      "id": "n05_calculate.hundredths",
+      "representation": "hundred_grid",
+      "explanation": {
+        "fr": "Transforme chaque nombre en centièmes. Calcule avec les nombres entiers de centièmes, puis transforme le résultat en unités et centièmes.",
+        "en": "Turn each amount into hundredths. Calculate with whole counts of hundredths, then turn the result into units and hundredths.",
+        "ar": "حوّل كل عدد إلى أجزاء من مئة. احسب بعدد صحيح من هذه الأجزاء ثم حوّل الناتج إلى وحدات وأجزاء من مئة."
+      },
+      "conditions": {
+        "operations": [
+          "decimal_add",
+          "decimal_subtract"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Dans 2,5 + 0,25, où placer le chiffre 2 de 0,25 ?",
+        "en": "In 2.5 + 0.25, where should the 2 of 0.25 go?",
+        "ar": "في 2.5 + 0.25، في أي منزلة نضع الرقم 2 من 0.25؟"
+      }
+    },
+    {
+      "id": "n05_calculate.money",
+      "representation": "number_line",
+      "explanation": {
+        "fr": "Imagine des dirhams et centimes : 1 dirham = 100 centimes. Réunis ou retire les montants, puis échange les groupes de 100 centimes si nécessaire.",
+        "en": "Imagine dirhams and centimes: 1 dirham = 100 centimes. Join or remove amounts, exchanging groups of 100 centimes if needed.",
+        "ar": "تخيّل الدراهم والسنتيمات: درهم واحد = 100 سنتيم. اجمع أو اطرح المبالغ وبدّل كل 100 سنتيم عند الحاجة."
+      },
+      "conditions": {
+        "operations": [
+          "decimal_add",
+          "decimal_subtract"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Dans 2,5 + 0,25, où placer le chiffre 2 de 0,25 ?",
+        "en": "In 2.5 + 0.25, where should the 2 of 0.25 go?",
+        "ar": "في 2.5 + 0.25، في أي منزلة نضع الرقم 2 من 0.25؟"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "level": 1,
+      "concept_id": "1.1",
+      "operation": "decimal_add",
+      "variant": "decimal_add",
+      "candidate": {
+        "skill": "n05_calculate",
+        "kind": "decimal_add",
+        "values": [
+          140,
+          230
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n05_calculate",
+        "operation": "decimal_add",
+        "params": {
+          "a": "1.4",
+          "b": "2.3"
+        }
+      },
+      "expected": "3.7",
+      "representation": "decimal_columns",
+      "method_id": "n05_calculate.align"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.2",
+      "operation": "decimal_subtract",
+      "variant": "decimal_subtract",
+      "candidate": {
+        "skill": "n05_calculate",
+        "kind": "decimal_subtract",
+        "values": [
+          580,
+          260
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n05_calculate",
+        "operation": "decimal_subtract",
+        "params": {
+          "a": "5.8",
+          "b": "2.6"
+        }
+      },
+      "expected": "3.2",
+      "representation": "decimal_columns",
+      "method_id": "n05_calculate.align"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.1",
+      "operation": "decimal_add",
+      "variant": "decimal_add",
+      "candidate": {
+        "skill": "n05_calculate",
+        "kind": "decimal_add",
+        "values": [
+          425,
+          136
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n05_calculate",
+        "operation": "decimal_add",
+        "params": {
+          "a": "4.25",
+          "b": "1.36"
+        }
+      },
+      "expected": "5.61",
+      "representation": "decimal_columns",
+      "method_id": "n05_calculate.align"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.2",
+      "operation": "decimal_subtract",
+      "variant": "decimal_subtract",
+      "candidate": {
+        "skill": "n05_calculate",
+        "kind": "decimal_subtract",
+        "values": [
+          720,
+          345
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n05_calculate",
+        "operation": "decimal_subtract",
+        "params": {
+          "a": "7.20",
+          "b": "3.45"
+        }
+      },
+      "expected": "3.75",
+      "representation": "decimal_columns",
+      "method_id": "n05_calculate.align"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.1",
+      "operation": "decimal_add",
+      "variant": "decimal_add",
+      "candidate": {
+        "skill": "n05_calculate",
+        "kind": "decimal_add",
+        "values": [
+          1875,
+          968
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n05_calculate",
+        "operation": "decimal_add",
+        "params": {
+          "a": "18.75",
+          "b": "9.68"
+        }
+      },
+      "expected": "28.43",
+      "representation": "decimal_columns",
+      "method_id": "n05_calculate.align"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.2",
+      "operation": "decimal_subtract",
+      "variant": "decimal_subtract",
+      "candidate": {
+        "skill": "n05_calculate",
+        "kind": "decimal_subtract",
+        "values": [
+          3000,
+          1248
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n05_calculate",
+        "operation": "decimal_subtract",
+        "params": {
+          "a": "30.00",
+          "b": "12.48"
+        }
+      },
+      "expected": "17.52",
+      "representation": "decimal_columns",
+      "method_id": "n05_calculate.align"
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "n05_calculate.common",
+      "description": {
+        "fr": "Aligne les derniers chiffres au lieu des virgules.",
+        "en": "Aligns last digits instead of decimal points.",
+        "ar": "يحاذي آخر الأرقام بدل الفواصل."
+      },
+      "not_a_diagnosis": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "n05_calculate.check",
+      "question": {
+        "fr": "Dans 2,5 + 0,25, où placer le chiffre 2 de 0,25 ?",
+        "en": "In 2.5 + 0.25, where should the 2 of 0.25 go?",
+        "ar": "في 2.5 + 0.25، في أي منزلة نضع الرقم 2 من 0.25؟"
+      },
+      "requires_server_check": true
+    }
+  ],
+  "remediation": [
+    {
+      "id": "n05_calculate.remedy",
+      "text": {
+        "fr": "Écris 2,50 puis aligne les colonnes avant de calculer.",
+        "en": "Write 2.50 and line up the columns before calculating.",
+        "ar": "اكتب 2.50 ثم حاذ المنازل قبل الحساب."
+      },
+      "practice_selection": "same_operation_and_level_distinct_candidate",
+      "no_score": true
+    }
+  ],
+  "reference_dialogues": [
+    {
+      "level": 1,
+      "concept_id": "1.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n05_calculate.align",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "On peut réunir ou retirer des quantités avec des petites parts d’une unité. Pour le faire correctement, on place les dixièmes sous les dixièmes et les centièmes sous les centièmes.",
+            "en": "We can join or remove amounts with small parts of a unit. Put tenths under tenths and hundredths under hundredths.",
+            "ar": "يمكن جمع أو طرح كميات فيها أجزاء من الوحدة. نضع الأعشار تحت الأعشار والأجزاء من مئة تحت الأجزاء من مئة."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Pose les nombres l’un sous l’autre. Aligne les virgules et les colonnes.",
+            "en": "Write numbers one under the other. Align decimal points and columns.",
+            "ar": "اكتب العددين أحدهما تحت الآخر وحاذ الفواصل والمنازل."
+          },
+          "equation": "1.4 + 2.3",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les centièmes, additionne 0 et 0. Le résultat est 0. Écris-le dans cette colonne ; aucune nouvelle retenue.",
+            "en": "In the hundredths column, add 0 and 0. The result is 0. Write it in this column; no new carry.",
+            "ar": "في منزلة الأجزاء من مئة اجمع 0 و0. الناتج 0. اكتبه في هذه المنزلة دون احتفاظ جديد."
+          },
+          "equation": "0 + 0 = 0",
+          "action": {
+            "kind": "reveal_column",
+            "column": 0
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les dixièmes, additionne 4 et 3. Le résultat est 7. Écris-le dans cette colonne ; aucune nouvelle retenue.",
+            "en": "In the tenths column, add 4 and 3. The result is 7. Write it in this column; no new carry.",
+            "ar": "في منزلة الأعشار اجمع 4 و3. الناتج 7. اكتبه في هذه المنزلة دون احتفاظ جديد."
+          },
+          "equation": "4 + 3 = 7",
+          "action": {
+            "kind": "reveal_column",
+            "column": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les unités, additionne 1 et 2. Le résultat est 3. Écris-le dans cette colonne ; aucune nouvelle retenue.",
+            "en": "In the ones column, add 1 and 2. The result is 3. Write it in this column; no new carry.",
+            "ar": "في منزلة الآحاد اجمع 1 و2. الناتج 3. اكتبه في هذه المنزلة دون احتفاظ جديد."
+          },
+          "equation": "1 + 2 = 3",
+          "action": {
+            "kind": "reveal_column",
+            "column": 2
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Lis le résultat. Vérifie avec l’opération inverse : tu dois retrouver le nombre de départ.",
+            "en": "Read the result. Check using the inverse operation: you should get the starting number back.",
+            "ar": "اقرأ الناتج. تحقّق بالعملية العكسية: يجب استعادة العدد الأول."
+          },
+          "equation": "1.4 + 2.3 = 3.7",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 2.7 + 1.5.",
+            "en": "Work out 2.7 + 1.5.",
+            "ar": "احسب 2.7 + 1.5."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "4.2"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 1,
+      "concept_id": "1.2",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n05_calculate.align",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "On peut réunir ou retirer des quantités avec des petites parts d’une unité. Pour le faire correctement, on place les dixièmes sous les dixièmes et les centièmes sous les centièmes.",
+            "en": "We can join or remove amounts with small parts of a unit. Put tenths under tenths and hundredths under hundredths.",
+            "ar": "يمكن جمع أو طرح كميات فيها أجزاء من الوحدة. نضع الأعشار تحت الأعشار والأجزاء من مئة تحت الأجزاء من مئة."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Pose les nombres l’un sous l’autre. Aligne les virgules et les colonnes.",
+            "en": "Write numbers one under the other. Align decimal points and columns.",
+            "ar": "اكتب العددين أحدهما تحت الآخر وحاذ الفواصل والمنازل."
+          },
+          "equation": "5.8 − 2.6",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les centièmes, retire 0 de 0. Il reste 0. Écris 0 dans cette colonne.",
+            "en": "In the hundredths column, take 0 from 0. That leaves 0. Write 0 in this column.",
+            "ar": "في منزلة الأجزاء من مئة اطرح 0 من 0. يبقى 0. اكتبه في هذه المنزلة."
+          },
+          "equation": "0 − 0 = 0",
+          "action": {
+            "kind": "reveal_column",
+            "column": 0
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les dixièmes, retire 6 de 8. Il reste 2. Écris 2 dans cette colonne.",
+            "en": "In the tenths column, take 6 from 8. That leaves 2. Write 2 in this column.",
+            "ar": "في منزلة الأعشار اطرح 6 من 8. يبقى 2. اكتبه في هذه المنزلة."
+          },
+          "equation": "8 − 6 = 2",
+          "action": {
+            "kind": "reveal_column",
+            "column": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les unités, retire 2 de 5. Il reste 3. Écris 3 dans cette colonne.",
+            "en": "In the ones column, take 2 from 5. That leaves 3. Write 3 in this column.",
+            "ar": "في منزلة الآحاد اطرح 2 من 5. يبقى 3. اكتبه في هذه المنزلة."
+          },
+          "equation": "5 − 2 = 3",
+          "action": {
+            "kind": "reveal_column",
+            "column": 2
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Lis le résultat. Vérifie avec l’opération inverse : tu dois retrouver le nombre de départ.",
+            "en": "Read the result. Check using the inverse operation: you should get the starting number back.",
+            "ar": "اقرأ الناتج. تحقّق بالعملية العكسية: يجب استعادة العدد الأول."
+          },
+          "equation": "5.8 − 2.6 = 3.2",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 5.2 − 1.7.",
+            "en": "Work out 5.2 − 1.7.",
+            "ar": "احسب 5.2 − 1.7."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "3.5"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n05_calculate.align",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "On peut réunir ou retirer des quantités avec des petites parts d’une unité. Pour le faire correctement, on place les dixièmes sous les dixièmes et les centièmes sous les centièmes.",
+            "en": "We can join or remove amounts with small parts of a unit. Put tenths under tenths and hundredths under hundredths.",
+            "ar": "يمكن جمع أو طرح كميات فيها أجزاء من الوحدة. نضع الأعشار تحت الأعشار والأجزاء من مئة تحت الأجزاء من مئة."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Pose les nombres l’un sous l’autre. Aligne les virgules et les colonnes.",
+            "en": "Write numbers one under the other. Align decimal points and columns.",
+            "ar": "اكتب العددين أحدهما تحت الآخر وحاذ الفواصل والمنازل."
+          },
+          "equation": "4.25 + 1.36",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les centièmes, additionne 5 et 6. Le total 11 contient un groupe de 10. Écris 1 dans le résultat et place le petit 1 au-dessus de la colonne de gauche.",
+            "en": "In the hundredths column, add 5 and 6. The total 11 contains a group of 10. Write 1 in the answer and put the small 1 above the next column to the left.",
+            "ar": "في منزلة الأجزاء من مئة اجمع 5 و6. المجموع 11 فيه مجموعة من 10. اكتب 1 في الناتج وضع 1 صغيرًا فوق المنزلة اليسرى."
+          },
+          "equation": "5 + 6 = 11",
+          "action": {
+            "kind": "reveal_column",
+            "column": 0
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les dixièmes, additionne 2 et 3 et la retenue 1. Le résultat est 6. Écris-le dans cette colonne ; aucune nouvelle retenue.",
+            "en": "In the tenths column, add 2 and 3 and the carry 1. The result is 6. Write it in this column; no new carry.",
+            "ar": "في منزلة الأعشار اجمع 2 و3 والاحتفاظ 1. الناتج 6. اكتبه في هذه المنزلة دون احتفاظ جديد."
+          },
+          "equation": "2 + 3 + 1 = 6",
+          "action": {
+            "kind": "reveal_column",
+            "column": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les unités, additionne 4 et 1. Le résultat est 5. Écris-le dans cette colonne ; aucune nouvelle retenue.",
+            "en": "In the ones column, add 4 and 1. The result is 5. Write it in this column; no new carry.",
+            "ar": "في منزلة الآحاد اجمع 4 و1. الناتج 5. اكتبه في هذه المنزلة دون احتفاظ جديد."
+          },
+          "equation": "4 + 1 = 5",
+          "action": {
+            "kind": "reveal_column",
+            "column": 2
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Lis le résultat. Vérifie avec l’opération inverse : tu dois retrouver le nombre de départ.",
+            "en": "Read the result. Check using the inverse operation: you should get the starting number back.",
+            "ar": "اقرأ الناتج. تحقّق بالعملية العكسية: يجب استعادة العدد الأول."
+          },
+          "equation": "4.25 + 1.36 = 5.61",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 2.75 + 3.68.",
+            "en": "Work out 2.75 + 3.68.",
+            "ar": "احسب 2.75 + 3.68."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "6.43"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.2",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n05_calculate.align",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "On peut réunir ou retirer des quantités avec des petites parts d’une unité. Pour le faire correctement, on place les dixièmes sous les dixièmes et les centièmes sous les centièmes.",
+            "en": "We can join or remove amounts with small parts of a unit. Put tenths under tenths and hundredths under hundredths.",
+            "ar": "يمكن جمع أو طرح كميات فيها أجزاء من الوحدة. نضع الأعشار تحت الأعشار والأجزاء من مئة تحت الأجزاء من مئة."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Pose les nombres l’un sous l’autre. Aligne les virgules et les colonnes.",
+            "en": "Write numbers one under the other. Align decimal points and columns.",
+            "ar": "اكتب العددين أحدهما تحت الآخر وحاذ الفواصل والمنازل."
+          },
+          "equation": "7.20 − 3.45",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les centièmes, 0 ne suffit pas pour retirer 5. Échange depuis la gauche : chaque groupe prêté donne 10 dans la colonne voisine. Regarde les chiffres barrés et remplacés. Tu as 10 ici sans changer le nombre de départ. Retire 5, il reste 5.",
+            "en": "In the hundredths column, 0 is too small to remove 5. Exchange from the left: each borrowed group gives 10 in its neighbouring column. Watch the crossed-out and replaced digits. You have 10 here without changing the starting number. Remove 5, leaving 5.",
+            "ar": "في منزلة الأجزاء من مئة لا يكفي 0 لطرح 5. بدّل من اليسار: كل مجموعة تعطي 10 في المنزلة المجاورة. لاحظ الأرقام المشطوبة والمعدّلة. لديك 10 هنا دون تغيير العدد الأول. اطرح 5 فيبقى 5."
+          },
+          "equation": "10 − 5 = 5",
+          "action": {
+            "kind": "reveal_column",
+            "column": 0
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les dixièmes, 1 ne suffit pas pour retirer 4. Échange depuis la gauche : chaque groupe prêté donne 10 dans la colonne voisine. Regarde les chiffres barrés et remplacés. Tu as 11 ici sans changer le nombre de départ. Retire 4, il reste 7.",
+            "en": "In the tenths column, 1 is too small to remove 4. Exchange from the left: each borrowed group gives 10 in its neighbouring column. Watch the crossed-out and replaced digits. You have 11 here without changing the starting number. Remove 4, leaving 7.",
+            "ar": "في منزلة الأعشار لا يكفي 1 لطرح 4. بدّل من اليسار: كل مجموعة تعطي 10 في المنزلة المجاورة. لاحظ الأرقام المشطوبة والمعدّلة. لديك 11 هنا دون تغيير العدد الأول. اطرح 4 فيبقى 7."
+          },
+          "equation": "11 − 4 = 7",
+          "action": {
+            "kind": "reveal_column",
+            "column": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les unités, retire 3 de 6. Il reste 3. Écris 3 dans cette colonne.",
+            "en": "In the ones column, take 3 from 6. That leaves 3. Write 3 in this column.",
+            "ar": "في منزلة الآحاد اطرح 3 من 6. يبقى 3. اكتبه في هذه المنزلة."
+          },
+          "equation": "6 − 3 = 3",
+          "action": {
+            "kind": "reveal_column",
+            "column": 2
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Lis le résultat. Vérifie avec l’opération inverse : tu dois retrouver le nombre de départ.",
+            "en": "Read the result. Check using the inverse operation: you should get the starting number back.",
+            "ar": "اقرأ الناتج. تحقّق بالعملية العكسية: يجب استعادة العدد الأول."
+          },
+          "equation": "7.20 − 3.45 = 3.75",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 8.01 − 2.56.",
+            "en": "Work out 8.01 − 2.56.",
+            "ar": "احسب 8.01 − 2.56."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "5.45"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n05_calculate.align",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "On peut réunir ou retirer des quantités avec des petites parts d’une unité. Pour le faire correctement, on place les dixièmes sous les dixièmes et les centièmes sous les centièmes.",
+            "en": "We can join or remove amounts with small parts of a unit. Put tenths under tenths and hundredths under hundredths.",
+            "ar": "يمكن جمع أو طرح كميات فيها أجزاء من الوحدة. نضع الأعشار تحت الأعشار والأجزاء من مئة تحت الأجزاء من مئة."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Pose les nombres l’un sous l’autre. Aligne les virgules et les colonnes.",
+            "en": "Write numbers one under the other. Align decimal points and columns.",
+            "ar": "اكتب العددين أحدهما تحت الآخر وحاذ الفواصل والمنازل."
+          },
+          "equation": "18.75 + 9.68",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les centièmes, additionne 5 et 8. Le total 13 contient un groupe de 10. Écris 3 dans le résultat et place le petit 1 au-dessus de la colonne de gauche.",
+            "en": "In the hundredths column, add 5 and 8. The total 13 contains a group of 10. Write 3 in the answer and put the small 1 above the next column to the left.",
+            "ar": "في منزلة الأجزاء من مئة اجمع 5 و8. المجموع 13 فيه مجموعة من 10. اكتب 3 في الناتج وضع 1 صغيرًا فوق المنزلة اليسرى."
+          },
+          "equation": "5 + 8 = 13",
+          "action": {
+            "kind": "reveal_column",
+            "column": 0
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les dixièmes, additionne 7 et 6 et la retenue 1. Le total 14 contient un groupe de 10. Écris 4 dans le résultat et place le petit 1 au-dessus de la colonne de gauche.",
+            "en": "In the tenths column, add 7 and 6 and the carry 1. The total 14 contains a group of 10. Write 4 in the answer and put the small 1 above the next column to the left.",
+            "ar": "في منزلة الأعشار اجمع 7 و6 والاحتفاظ 1. المجموع 14 فيه مجموعة من 10. اكتب 4 في الناتج وضع 1 صغيرًا فوق المنزلة اليسرى."
+          },
+          "equation": "7 + 6 + 1 = 14",
+          "action": {
+            "kind": "reveal_column",
+            "column": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les unités, additionne 8 et 9 et la retenue 1. Le total 18 contient un groupe de 10. Écris 8 dans le résultat et place le petit 1 au-dessus de la colonne de gauche.",
+            "en": "In the ones column, add 8 and 9 and the carry 1. The total 18 contains a group of 10. Write 8 in the answer and put the small 1 above the next column to the left.",
+            "ar": "في منزلة الآحاد اجمع 8 و9 والاحتفاظ 1. المجموع 18 فيه مجموعة من 10. اكتب 8 في الناتج وضع 1 صغيرًا فوق المنزلة اليسرى."
+          },
+          "equation": "8 + 9 + 1 = 18",
+          "action": {
+            "kind": "reveal_column",
+            "column": 2
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les dizaines, additionne 1 et 0 et la retenue 1. Le résultat est 2. Écris-le dans cette colonne ; aucune nouvelle retenue.",
+            "en": "In the tens column, add 1 and 0 and the carry 1. The result is 2. Write it in this column; no new carry.",
+            "ar": "في منزلة العشرات اجمع 1 و0 والاحتفاظ 1. الناتج 2. اكتبه في هذه المنزلة دون احتفاظ جديد."
+          },
+          "equation": "1 + 0 + 1 = 2",
+          "action": {
+            "kind": "reveal_column",
+            "column": 3
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Lis le résultat. Vérifie avec l’opération inverse : tu dois retrouver le nombre de départ.",
+            "en": "Read the result. Check using the inverse operation: you should get the starting number back.",
+            "ar": "اقرأ الناتج. تحقّق بالعملية العكسية: يجب استعادة العدد الأول."
+          },
+          "equation": "18.75 + 9.68 = 28.43",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 23.46 + 8.79.",
+            "en": "Work out 23.46 + 8.79.",
+            "ar": "احسب 23.46 + 8.79."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "32.25"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.2",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n05_calculate.align",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "On peut réunir ou retirer des quantités avec des petites parts d’une unité. Pour le faire correctement, on place les dixièmes sous les dixièmes et les centièmes sous les centièmes.",
+            "en": "We can join or remove amounts with small parts of a unit. Put tenths under tenths and hundredths under hundredths.",
+            "ar": "يمكن جمع أو طرح كميات فيها أجزاء من الوحدة. نضع الأعشار تحت الأعشار والأجزاء من مئة تحت الأجزاء من مئة."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Pose les nombres l’un sous l’autre. Aligne les virgules et les colonnes.",
+            "en": "Write numbers one under the other. Align decimal points and columns.",
+            "ar": "اكتب العددين أحدهما تحت الآخر وحاذ الفواصل والمنازل."
+          },
+          "equation": "30.00 − 12.48",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les centièmes, 0 ne suffit pas pour retirer 8. Échange depuis la gauche : chaque groupe prêté donne 10 dans la colonne voisine. Regarde les chiffres barrés et remplacés. Tu as 10 ici sans changer le nombre de départ. Retire 8, il reste 2.",
+            "en": "In the hundredths column, 0 is too small to remove 8. Exchange from the left: each borrowed group gives 10 in its neighbouring column. Watch the crossed-out and replaced digits. You have 10 here without changing the starting number. Remove 8, leaving 2.",
+            "ar": "في منزلة الأجزاء من مئة لا يكفي 0 لطرح 8. بدّل من اليسار: كل مجموعة تعطي 10 في المنزلة المجاورة. لاحظ الأرقام المشطوبة والمعدّلة. لديك 10 هنا دون تغيير العدد الأول. اطرح 8 فيبقى 2."
+          },
+          "equation": "10 − 8 = 2",
+          "action": {
+            "kind": "reveal_column",
+            "column": 0
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les dixièmes, retire 4 de 9. Il reste 5. Écris 5 dans cette colonne.",
+            "en": "In the tenths column, take 4 from 9. That leaves 5. Write 5 in this column.",
+            "ar": "في منزلة الأعشار اطرح 4 من 9. يبقى 5. اكتبه في هذه المنزلة."
+          },
+          "equation": "9 − 4 = 5",
+          "action": {
+            "kind": "reveal_column",
+            "column": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les unités, retire 2 de 9. Il reste 7. Écris 7 dans cette colonne.",
+            "en": "In the ones column, take 2 from 9. That leaves 7. Write 7 in this column.",
+            "ar": "في منزلة الآحاد اطرح 2 من 9. يبقى 7. اكتبه في هذه المنزلة."
+          },
+          "equation": "9 − 2 = 7",
+          "action": {
+            "kind": "reveal_column",
+            "column": 2
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les dizaines, retire 1 de 2. Il reste 1. Écris 1 dans cette colonne.",
+            "en": "In the tens column, take 1 from 2. That leaves 1. Write 1 in this column.",
+            "ar": "في منزلة العشرات اطرح 1 من 2. يبقى 1. اكتبه في هذه المنزلة."
+          },
+          "equation": "2 − 1 = 1",
+          "action": {
+            "kind": "reveal_column",
+            "column": 3
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Lis le résultat. Vérifie avec l’opération inverse : tu dois retrouver le nombre de départ.",
+            "en": "Read the result. Check using the inverse operation: you should get the starting number back.",
+            "ar": "اقرأ الناتج. تحقّق بالعملية العكسية: يجب استعادة العدد الأول."
+          },
+          "equation": "30.00 − 12.48 = 17.52",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 40.00 − 19.79.",
+            "en": "Work out 40.00 − 19.79.",
+            "ar": "احسب 40.00 − 19.79."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "20.21"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    }
+  ],
+  "reviewer": null,
+  "selection_rules": {
+    "current_hint": "use_exact_operation_values_and_scene_no_answer_leak",
+    "another": "distinct_example_same_operation_and_level",
+    "explain": "different_method_then_checkpoint",
+    "exhaustion": "state_no_new_valid_method_offer_review",
+    "local": "same_quality_requirements"
+  },
+  "guided_plans": [
+    {
+      "id": "n05_calculate:1.1:guided",
+      "level": 1,
+      "concept_id": "1.1",
+      "variant": "decimal_add",
+      "operation": "decimal_add",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n05_calculate",
+        "operation": "decimal_add",
+        "params": {
+          "a": "1.4",
+          "b": "2.3"
+        }
+      },
+      "method_id": "n05_calculate.align",
+      "intro": {
+        "fr": "Calcule 1.4 + 2.3.",
+        "en": "Work out 1.4 + 2.3.",
+        "ar": "احسب 1.4 + 2.3."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Commençons par une colonne. Combien font 4 + 3 ?",
+          "en": "Let us start with one column. What is 4 + 3?",
+          "ar": "لنبدأ بمنزلة واحدة. كم يساوي 4 + 3؟"
+        },
+        "answer_type": "integer",
+        "expected": "7",
+        "on_error": {
+          "fr": "Pars de 4 et avance de 3.",
+          "en": "Start at 4 and count up 3.",
+          "ar": "ابدأ من 4 وزد 3."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 2.7 + 1.5.",
+          "en": "Work out 2.7 + 1.5.",
+          "ar": "احسب 2.7 + 1.5."
+        },
+        "answer_type": "decimal",
+        "choices": [],
+        "expected": "4.2",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Écris 2,50 puis aligne les colonnes avant de calculer.",
+          "en": "Write 2.50 and line up the columns before calculating.",
+          "ar": "اكتب 2.50 ثم حاذ المنازل قبل الحساب."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n05_calculate.hundredths",
+        "n05_calculate.money"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n05_calculate:1.2:guided",
+      "level": 1,
+      "concept_id": "1.2",
+      "variant": "decimal_subtract",
+      "operation": "decimal_subtract",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n05_calculate",
+        "operation": "decimal_subtract",
+        "params": {
+          "a": "5.8",
+          "b": "2.6"
+        }
+      },
+      "method_id": "n05_calculate.align",
+      "intro": {
+        "fr": "Calcule 5.8 − 2.6.",
+        "en": "Work out 5.8 − 2.6.",
+        "ar": "احسب 5.8 − 2.6."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Combien reste-t-il si on retire 6 de 8 ?",
+          "en": "How many remain if we take 6 from 8?",
+          "ar": "كم يبقى إذا طرحنا 6 من 8؟"
+        },
+        "answer_type": "integer",
+        "expected": "2",
+        "on_error": {
+          "fr": "Écris 2,50 puis aligne les colonnes avant de calculer.",
+          "en": "Write 2.50 and line up the columns before calculating.",
+          "ar": "اكتب 2.50 ثم حاذ المنازل قبل الحساب."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 5.2 − 1.7.",
+          "en": "Work out 5.2 − 1.7.",
+          "ar": "احسب 5.2 − 1.7."
+        },
+        "answer_type": "decimal",
+        "choices": [],
+        "expected": "3.5",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Écris 2,50 puis aligne les colonnes avant de calculer.",
+          "en": "Write 2.50 and line up the columns before calculating.",
+          "ar": "اكتب 2.50 ثم حاذ المنازل قبل الحساب."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n05_calculate.hundredths",
+        "n05_calculate.money"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n05_calculate:2.1:guided",
+      "level": 2,
+      "concept_id": "2.1",
+      "variant": "decimal_add",
+      "operation": "decimal_add",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n05_calculate",
+        "operation": "decimal_add",
+        "params": {
+          "a": "4.25",
+          "b": "1.36"
+        }
+      },
+      "method_id": "n05_calculate.align",
+      "intro": {
+        "fr": "Calcule 4.25 + 1.36.",
+        "en": "Work out 4.25 + 1.36.",
+        "ar": "احسب 4.25 + 1.36."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Commençons par une colonne. Combien font 5 + 6 ?",
+          "en": "Let us start with one column. What is 5 + 6?",
+          "ar": "لنبدأ بمنزلة واحدة. كم يساوي 5 + 6؟"
+        },
+        "answer_type": "integer",
+        "expected": "11",
+        "on_error": {
+          "fr": "Pars de 5 et avance de 6.",
+          "en": "Start at 5 and count up 6.",
+          "ar": "ابدأ من 5 وزد 6."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 2.75 + 3.68.",
+          "en": "Work out 2.75 + 3.68.",
+          "ar": "احسب 2.75 + 3.68."
+        },
+        "answer_type": "decimal",
+        "choices": [],
+        "expected": "6.43",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Écris 2,50 puis aligne les colonnes avant de calculer.",
+          "en": "Write 2.50 and line up the columns before calculating.",
+          "ar": "اكتب 2.50 ثم حاذ المنازل قبل الحساب."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n05_calculate.hundredths",
+        "n05_calculate.money"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n05_calculate:2.2:guided",
+      "level": 2,
+      "concept_id": "2.2",
+      "variant": "decimal_subtract",
+      "operation": "decimal_subtract",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n05_calculate",
+        "operation": "decimal_subtract",
+        "params": {
+          "a": "7.20",
+          "b": "3.45"
+        }
+      },
+      "method_id": "n05_calculate.align",
+      "intro": {
+        "fr": "Calcule 7.20 − 3.45.",
+        "en": "Work out 7.20 − 3.45.",
+        "ar": "احسب 7.20 − 3.45."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Nous avons 0 dans cette colonne. Après l’échange de 1 groupe de la colonne voisine, combien en avons-nous ici ?",
+          "en": "We have 0 in this column. After exchanging 1 group from the next column, how many are here?",
+          "ar": "لدينا 0 في هذه المنزلة. بعد تبديل مجموعة واحدة من المنزلة المجاورة، كم لدينا هنا؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Un groupe de la colonne voisine donne 10 ici. Ajoute 10 à 0.",
+          "en": "One group from the next column gives 10 here. Add 10 to 0.",
+          "ar": "تعطي مجموعة من المنزلة المجاورة 10 هنا. أضف 10 إلى 0."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 8.01 − 2.56.",
+          "en": "Work out 8.01 − 2.56.",
+          "ar": "احسب 8.01 − 2.56."
+        },
+        "answer_type": "decimal",
+        "choices": [],
+        "expected": "5.45",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Écris 2,50 puis aligne les colonnes avant de calculer.",
+          "en": "Write 2.50 and line up the columns before calculating.",
+          "ar": "اكتب 2.50 ثم حاذ المنازل قبل الحساب."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n05_calculate.hundredths",
+        "n05_calculate.money"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n05_calculate:3.1:guided",
+      "level": 3,
+      "concept_id": "3.1",
+      "variant": "decimal_add",
+      "operation": "decimal_add",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n05_calculate",
+        "operation": "decimal_add",
+        "params": {
+          "a": "18.75",
+          "b": "9.68"
+        }
+      },
+      "method_id": "n05_calculate.align",
+      "intro": {
+        "fr": "Calcule 18.75 + 9.68.",
+        "en": "Work out 18.75 + 9.68.",
+        "ar": "احسب 18.75 + 9.68."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Commençons par une colonne. Combien font 5 + 8 ?",
+          "en": "Let us start with one column. What is 5 + 8?",
+          "ar": "لنبدأ بمنزلة واحدة. كم يساوي 5 + 8؟"
+        },
+        "answer_type": "integer",
+        "expected": "13",
+        "on_error": {
+          "fr": "Pars de 5 et avance de 8.",
+          "en": "Start at 5 and count up 8.",
+          "ar": "ابدأ من 5 وزد 8."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 23.46 + 8.79.",
+          "en": "Work out 23.46 + 8.79.",
+          "ar": "احسب 23.46 + 8.79."
+        },
+        "answer_type": "decimal",
+        "choices": [],
+        "expected": "32.25",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Écris 2,50 puis aligne les colonnes avant de calculer.",
+          "en": "Write 2.50 and line up the columns before calculating.",
+          "ar": "اكتب 2.50 ثم حاذ المنازل قبل الحساب."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n05_calculate.hundredths",
+        "n05_calculate.money"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n05_calculate:3.2:guided",
+      "level": 3,
+      "concept_id": "3.2",
+      "variant": "decimal_subtract",
+      "operation": "decimal_subtract",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n05_calculate",
+        "operation": "decimal_subtract",
+        "params": {
+          "a": "30.00",
+          "b": "12.48"
+        }
+      },
+      "method_id": "n05_calculate.align",
+      "intro": {
+        "fr": "Calcule 30.00 − 12.48.",
+        "en": "Work out 30.00 − 12.48.",
+        "ar": "احسب 30.00 − 12.48."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Nous avons 0 dans cette colonne. Après l’échange de 1 groupe de la colonne voisine, combien en avons-nous ici ?",
+          "en": "We have 0 in this column. After exchanging 1 group from the next column, how many are here?",
+          "ar": "لدينا 0 في هذه المنزلة. بعد تبديل مجموعة واحدة من المنزلة المجاورة، كم لدينا هنا؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Un groupe de la colonne voisine donne 10 ici. Ajoute 10 à 0.",
+          "en": "One group from the next column gives 10 here. Add 10 to 0.",
+          "ar": "تعطي مجموعة من المنزلة المجاورة 10 هنا. أضف 10 إلى 0."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 40.00 − 19.79.",
+          "en": "Work out 40.00 − 19.79.",
+          "ar": "احسب 40.00 − 19.79."
+        },
+        "answer_type": "decimal",
+        "choices": [],
+        "expected": "20.21",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Écris 2,50 puis aligne les colonnes avant de calculer.",
+          "en": "Write 2.50 and line up the columns before calculating.",
+          "ar": "اكتب 2.50 ثم حاذ المنازل قبل الحساب."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n05_calculate.hundredths",
+        "n05_calculate.money"
+      ],
+      "review_status": "reference"
+    }
+  ]
+}

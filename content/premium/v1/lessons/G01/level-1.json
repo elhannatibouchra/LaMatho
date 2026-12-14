@@ -1,0 +1,805 @@
+{
+  "schema_version": "premium-1",
+  "course_id": "G01",
+  "level": 1,
+  "concepts": [
+    {
+      "id": "1.0",
+      "title": {
+        "fr": "Observer : carré, côtés",
+        "en": "Explore: square, sides",
+        "ar": "لاحظ: مربع، أضلاع"
+      },
+      "introduction": {
+        "fr": "Un côté est un bord droit. Un sommet est un coin. Un angle droit a la forme du coin d’une feuille. Un carré a 4 côtés de même longueur et 4 angles droits.",
+        "en": "A side is a straight edge. A vertex is a corner. A right angle looks like the corner of paper. A square has 4 equal sides and 4 right angles.",
+        "ar": "الضلع حافة مستقيمة. الرأس ركن. الزاوية القائمة مثل ركن ورقة. للمربع 4 أضلاع متساوية و4 زوايا قائمة."
+      },
+      "problem": {
+        "fr": "Combien de côtés sur 1 modèle(s) séparé(s) de type carré ?",
+        "en": "How many sides on 1 separate square model(s)?",
+        "ar": "كم عدد أضلاع في 1 نموذج من نوع مربع؟"
+      },
+      "skill_id": "g01_properties",
+      "operation": "shape_property",
+      "variant": "shape_property_square_sides",
+      "stages": [
+        {
+          "text": {
+            "fr": "Pose le coin d’une feuille sur chaque angle, puis compare les longueurs des 4 côtés avec une règle. Il faut réussir les deux tests.",
+            "en": "Match a paper corner to each angle, then compare all 4 side lengths with a ruler. Both tests must pass.",
+            "ar": "طابق ركن ورقة مع كل زاوية ثم قارن أطوال الأضلاع الـ 4 بمسطرة. يجب تحقق الشرطين."
+          },
+          "visual": {
+            "kind": "turn_square",
+            "spec": {
+              "skill_id": "g01_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "square",
+                "property": "sides",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "square",
+            "property": "sides",
+            "count": 1,
+            "angle": 0
+          }
+        },
+        {
+          "text": {
+            "fr": "Tourne la figure sans la déformer. Ses côtés et ses angles restent les mêmes. Un carré posé sur un coin est toujours un carré.",
+            "en": "Rotate the shape without stretching it. Sides and angles stay the same. A square standing on a corner is still a square.",
+            "ar": "أدر الشكل دون تشويهه. تبقى أضلاعه وزواياه نفسها. المربع الواقف على رأسه يبقى مربعًا."
+          },
+          "visual": {
+            "kind": "turn_square",
+            "spec": {
+              "skill_id": "g01_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "square",
+                "property": "sides",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "square",
+            "property": "sides",
+            "count": 1,
+            "angle": 45
+          },
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "text": {
+            "fr": "Compte les éléments demandés sur un seul modèle : 4. Pour 1 modèle(s) séparé(s), on obtient 4.",
+            "en": "Count requested elements on one model: 4. For 1 separate model(s), we get 4.",
+            "ar": "عدّ العناصر المطلوبة في نموذج واحد: 4. لعدد 1 من النماذج المنفصلة نحصل على 4."
+          },
+          "visual": {
+            "kind": "turn_square",
+            "spec": {
+              "skill_id": "g01_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "square",
+                "property": "sides",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "square",
+            "property": "sides",
+            "count": 1,
+            "angle": 0
+          }
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Combien de côtés sur 1 modèle(s) séparé(s) de type carré ?",
+          "en": "How many sides on 1 separate square model(s)?",
+          "ar": "كم عدد أضلاع في 1 نموذج من نوع مربع؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "shape_compare",
+          "shape": "square",
+          "count": 1,
+          "property": "sides"
+        },
+        "review_mode": "finite_fact_recall"
+      },
+      "recap": {
+        "fr": "Tourne la dalle et teste les 4 angles et longueurs.",
+        "en": "Rotate the tile and test all 4 angles and lengths.",
+        "ar": "أدر البلاطة واختبر الزوايا والأطوال الـ 4."
+      },
+      "learning_outcome": {
+        "fr": "Reconnaître le carré",
+        "en": "Recognise a square",
+        "ar": "التعرف على المربع"
+      },
+      "review_status": "reference",
+      "variant_label": "shape_property_square_sides"
+    },
+    {
+      "id": "1.1",
+      "title": {
+        "fr": "Observer : carré, sommets",
+        "en": "Explore: square, vertices",
+        "ar": "لاحظ: مربع، رؤوس"
+      },
+      "introduction": {
+        "fr": "Un côté est un bord droit. Un sommet est un coin. Un angle droit a la forme du coin d’une feuille. Un carré a 4 côtés de même longueur et 4 angles droits.",
+        "en": "A side is a straight edge. A vertex is a corner. A right angle looks like the corner of paper. A square has 4 equal sides and 4 right angles.",
+        "ar": "الضلع حافة مستقيمة. الرأس ركن. الزاوية القائمة مثل ركن ورقة. للمربع 4 أضلاع متساوية و4 زوايا قائمة."
+      },
+      "problem": {
+        "fr": "Combien de sommets sur 1 modèle(s) séparé(s) de type carré ?",
+        "en": "How many vertices on 1 separate square model(s)?",
+        "ar": "كم عدد رؤوس في 1 نموذج من نوع مربع؟"
+      },
+      "skill_id": "g01_properties",
+      "operation": "shape_property",
+      "variant": "shape_property_square_vertices",
+      "stages": [
+        {
+          "text": {
+            "fr": "Pose le coin d’une feuille sur chaque angle, puis compare les longueurs des 4 côtés avec une règle. Il faut réussir les deux tests.",
+            "en": "Match a paper corner to each angle, then compare all 4 side lengths with a ruler. Both tests must pass.",
+            "ar": "طابق ركن ورقة مع كل زاوية ثم قارن أطوال الأضلاع الـ 4 بمسطرة. يجب تحقق الشرطين."
+          },
+          "visual": {
+            "kind": "turn_square",
+            "spec": {
+              "skill_id": "g01_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "square",
+                "property": "vertices",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "square",
+            "property": "vertices",
+            "count": 1,
+            "angle": 0
+          }
+        },
+        {
+          "text": {
+            "fr": "Tourne la figure sans la déformer. Ses côtés et ses angles restent les mêmes. Un carré posé sur un coin est toujours un carré.",
+            "en": "Rotate the shape without stretching it. Sides and angles stay the same. A square standing on a corner is still a square.",
+            "ar": "أدر الشكل دون تشويهه. تبقى أضلاعه وزواياه نفسها. المربع الواقف على رأسه يبقى مربعًا."
+          },
+          "visual": {
+            "kind": "turn_square",
+            "spec": {
+              "skill_id": "g01_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "square",
+                "property": "vertices",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "square",
+            "property": "vertices",
+            "count": 1,
+            "angle": 45
+          },
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "text": {
+            "fr": "Compte les éléments demandés sur un seul modèle : 4. Pour 1 modèle(s) séparé(s), on obtient 4.",
+            "en": "Count requested elements on one model: 4. For 1 separate model(s), we get 4.",
+            "ar": "عدّ العناصر المطلوبة في نموذج واحد: 4. لعدد 1 من النماذج المنفصلة نحصل على 4."
+          },
+          "visual": {
+            "kind": "turn_square",
+            "spec": {
+              "skill_id": "g01_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "square",
+                "property": "vertices",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "square",
+            "property": "vertices",
+            "count": 1,
+            "angle": 0
+          }
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Combien de sommets sur 1 modèle(s) séparé(s) de type carré ?",
+          "en": "How many vertices on 1 separate square model(s)?",
+          "ar": "كم عدد رؤوس في 1 نموذج من نوع مربع؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "shape_compare",
+          "shape": "square",
+          "count": 1,
+          "property": "vertices"
+        },
+        "review_mode": "finite_fact_recall"
+      },
+      "recap": {
+        "fr": "Tourne la dalle et teste les 4 angles et longueurs.",
+        "en": "Rotate the tile and test all 4 angles and lengths.",
+        "ar": "أدر البلاطة واختبر الزوايا والأطوال الـ 4."
+      },
+      "learning_outcome": {
+        "fr": "Reconnaître le carré",
+        "en": "Recognise a square",
+        "ar": "التعرف على المربع"
+      },
+      "review_status": "reference",
+      "variant_label": "shape_property_square_vertices"
+    },
+    {
+      "id": "1.2",
+      "title": {
+        "fr": "Observer : carré, angles droits",
+        "en": "Explore: square, right angles",
+        "ar": "لاحظ: مربع، زوايا قائمة"
+      },
+      "introduction": {
+        "fr": "Un côté est un bord droit. Un sommet est un coin. Un angle droit a la forme du coin d’une feuille. Un carré a 4 côtés de même longueur et 4 angles droits.",
+        "en": "A side is a straight edge. A vertex is a corner. A right angle looks like the corner of paper. A square has 4 equal sides and 4 right angles.",
+        "ar": "الضلع حافة مستقيمة. الرأس ركن. الزاوية القائمة مثل ركن ورقة. للمربع 4 أضلاع متساوية و4 زوايا قائمة."
+      },
+      "problem": {
+        "fr": "Combien de angles droits sur 1 modèle(s) séparé(s) de type carré ?",
+        "en": "How many right angles on 1 separate square model(s)?",
+        "ar": "كم عدد زوايا قائمة في 1 نموذج من نوع مربع؟"
+      },
+      "skill_id": "g01_properties",
+      "operation": "shape_property",
+      "variant": "shape_property_square_right_angles",
+      "stages": [
+        {
+          "text": {
+            "fr": "Pose le coin d’une feuille sur chaque angle, puis compare les longueurs des 4 côtés avec une règle. Il faut réussir les deux tests.",
+            "en": "Match a paper corner to each angle, then compare all 4 side lengths with a ruler. Both tests must pass.",
+            "ar": "طابق ركن ورقة مع كل زاوية ثم قارن أطوال الأضلاع الـ 4 بمسطرة. يجب تحقق الشرطين."
+          },
+          "visual": {
+            "kind": "turn_square",
+            "spec": {
+              "skill_id": "g01_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "square",
+                "property": "right_angles",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "square",
+            "property": "right_angles",
+            "count": 1,
+            "angle": 0
+          }
+        },
+        {
+          "text": {
+            "fr": "Tourne la figure sans la déformer. Ses côtés et ses angles restent les mêmes. Un carré posé sur un coin est toujours un carré.",
+            "en": "Rotate the shape without stretching it. Sides and angles stay the same. A square standing on a corner is still a square.",
+            "ar": "أدر الشكل دون تشويهه. تبقى أضلاعه وزواياه نفسها. المربع الواقف على رأسه يبقى مربعًا."
+          },
+          "visual": {
+            "kind": "turn_square",
+            "spec": {
+              "skill_id": "g01_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "square",
+                "property": "right_angles",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "square",
+            "property": "right_angles",
+            "count": 1,
+            "angle": 45
+          },
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "text": {
+            "fr": "Compte les éléments demandés sur un seul modèle : 4. Pour 1 modèle(s) séparé(s), on obtient 4.",
+            "en": "Count requested elements on one model: 4. For 1 separate model(s), we get 4.",
+            "ar": "عدّ العناصر المطلوبة في نموذج واحد: 4. لعدد 1 من النماذج المنفصلة نحصل على 4."
+          },
+          "visual": {
+            "kind": "turn_square",
+            "spec": {
+              "skill_id": "g01_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "square",
+                "property": "right_angles",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "square",
+            "property": "right_angles",
+            "count": 1,
+            "angle": 0
+          }
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Combien de angles droits sur 1 modèle(s) séparé(s) de type carré ?",
+          "en": "How many right angles on 1 separate square model(s)?",
+          "ar": "كم عدد زوايا قائمة في 1 نموذج من نوع مربع؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "shape_compare",
+          "shape": "square",
+          "count": 1,
+          "property": "right_angles"
+        },
+        "review_mode": "finite_fact_recall"
+      },
+      "recap": {
+        "fr": "Tourne la dalle et teste les 4 angles et longueurs.",
+        "en": "Rotate the tile and test all 4 angles and lengths.",
+        "ar": "أدر البلاطة واختبر الزوايا والأطوال الـ 4."
+      },
+      "learning_outcome": {
+        "fr": "Reconnaître le carré",
+        "en": "Recognise a square",
+        "ar": "التعرف على المربع"
+      },
+      "review_status": "reference",
+      "variant_label": "shape_property_square_right_angles"
+    },
+    {
+      "id": "1.3",
+      "title": {
+        "fr": "Observer : carré, côtés égaux",
+        "en": "Explore: square, equal sides",
+        "ar": "لاحظ: مربع، أضلاع متساوية"
+      },
+      "introduction": {
+        "fr": "Un côté est un bord droit. Un sommet est un coin. Un angle droit a la forme du coin d’une feuille. Un carré a 4 côtés de même longueur et 4 angles droits.",
+        "en": "A side is a straight edge. A vertex is a corner. A right angle looks like the corner of paper. A square has 4 equal sides and 4 right angles.",
+        "ar": "الضلع حافة مستقيمة. الرأس ركن. الزاوية القائمة مثل ركن ورقة. للمربع 4 أضلاع متساوية و4 زوايا قائمة."
+      },
+      "problem": {
+        "fr": "Combien de côtés égaux sur 1 modèle(s) séparé(s) de type carré ?",
+        "en": "How many equal sides on 1 separate square model(s)?",
+        "ar": "كم عدد أضلاع متساوية في 1 نموذج من نوع مربع؟"
+      },
+      "skill_id": "g01_properties",
+      "operation": "shape_property",
+      "variant": "shape_property_square_equal",
+      "stages": [
+        {
+          "text": {
+            "fr": "Pose le coin d’une feuille sur chaque angle, puis compare les longueurs des 4 côtés avec une règle. Il faut réussir les deux tests.",
+            "en": "Match a paper corner to each angle, then compare all 4 side lengths with a ruler. Both tests must pass.",
+            "ar": "طابق ركن ورقة مع كل زاوية ثم قارن أطوال الأضلاع الـ 4 بمسطرة. يجب تحقق الشرطين."
+          },
+          "visual": {
+            "kind": "turn_square",
+            "spec": {
+              "skill_id": "g01_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "square",
+                "property": "equal",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "square",
+            "property": "equal",
+            "count": 1,
+            "angle": 0
+          }
+        },
+        {
+          "text": {
+            "fr": "Tourne la figure sans la déformer. Ses côtés et ses angles restent les mêmes. Un carré posé sur un coin est toujours un carré.",
+            "en": "Rotate the shape without stretching it. Sides and angles stay the same. A square standing on a corner is still a square.",
+            "ar": "أدر الشكل دون تشويهه. تبقى أضلاعه وزواياه نفسها. المربع الواقف على رأسه يبقى مربعًا."
+          },
+          "visual": {
+            "kind": "turn_square",
+            "spec": {
+              "skill_id": "g01_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "square",
+                "property": "equal",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "square",
+            "property": "equal",
+            "count": 1,
+            "angle": 45
+          },
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "text": {
+            "fr": "Compte les éléments demandés sur un seul modèle : 4. Pour 1 modèle(s) séparé(s), on obtient 4.",
+            "en": "Count requested elements on one model: 4. For 1 separate model(s), we get 4.",
+            "ar": "عدّ العناصر المطلوبة في نموذج واحد: 4. لعدد 1 من النماذج المنفصلة نحصل على 4."
+          },
+          "visual": {
+            "kind": "turn_square",
+            "spec": {
+              "skill_id": "g01_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "square",
+                "property": "equal",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "square",
+            "property": "equal",
+            "count": 1,
+            "angle": 0
+          }
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Combien de côtés égaux sur 1 modèle(s) séparé(s) de type carré ?",
+          "en": "How many equal sides on 1 separate square model(s)?",
+          "ar": "كم عدد أضلاع متساوية في 1 نموذج من نوع مربع؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "shape_compare",
+          "shape": "square",
+          "count": 1,
+          "property": "equal"
+        },
+        "review_mode": "finite_fact_recall"
+      },
+      "recap": {
+        "fr": "Tourne la dalle et teste les 4 angles et longueurs.",
+        "en": "Rotate the tile and test all 4 angles and lengths.",
+        "ar": "أدر البلاطة واختبر الزوايا والأطوال الـ 4."
+      },
+      "learning_outcome": {
+        "fr": "Reconnaître le carré",
+        "en": "Recognise a square",
+        "ar": "التعرف على المربع"
+      },
+      "review_status": "reference",
+      "variant_label": "shape_property_square_equal"
+    },
+    {
+      "id": "1.4",
+      "title": {
+        "fr": "Trouver le carré même tourné",
+        "en": "Find the square even rotated",
+        "ar": "إيجاد المربع حتى بعد تدويره"
+      },
+      "introduction": {
+        "fr": "Un côté est un bord droit. Un sommet est un coin. Un angle droit a la forme du coin d’une feuille. Un carré a 4 côtés de même longueur et 4 angles droits.",
+        "en": "A side is a straight edge. A vertex is a corner. A right angle looks like the corner of paper. A square has 4 equal sides and 4 right angles.",
+        "ar": "الضلع حافة مستقيمة. الرأس ركن. الزاوية القائمة مثل ركن ورقة. للمربع 4 أضلاع متساوية و4 زوايا قائمة."
+      },
+      "problem": {
+        "fr": "Choisis le carré, même s’il est tourné.",
+        "en": "Choose the square, even if it is rotated.",
+        "ar": "اختر المربع حتى إن كان مدوّرًا."
+      },
+      "skill_id": "g01_properties",
+      "operation": "identify_square",
+      "variant": "identify_square",
+      "stages": [
+        {
+          "text": {
+            "fr": "Pose le coin d’une feuille sur chaque angle, puis compare les longueurs des 4 côtés avec une règle. Il faut réussir les deux tests.",
+            "en": "Match a paper corner to each angle, then compare all 4 side lengths with a ruler. Both tests must pass.",
+            "ar": "طابق ركن ورقة مع كل زاوية ثم قارن أطوال الأضلاع الـ 4 بمسطرة. يجب تحقق الشرطين."
+          },
+          "visual": {
+            "kind": "turn_square",
+            "spec": {
+              "skill_id": "g01_properties",
+              "operation": "identify_square",
+              "params": {}
+            },
+            "fact_id": null,
+            "shape": "square",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          }
+        },
+        {
+          "text": {
+            "fr": "Tourne la figure sans la déformer. Ses côtés et ses angles restent les mêmes. Un carré posé sur un coin est toujours un carré.",
+            "en": "Rotate the shape without stretching it. Sides and angles stay the same. A square standing on a corner is still a square.",
+            "ar": "أدر الشكل دون تشويهه. تبقى أضلاعه وزواياه نفسها. المربع الواقف على رأسه يبقى مربعًا."
+          },
+          "visual": {
+            "kind": "turn_square",
+            "spec": {
+              "skill_id": "g01_properties",
+              "operation": "identify_square",
+              "params": {}
+            },
+            "fact_id": null,
+            "shape": "square",
+            "property": null,
+            "count": 1,
+            "angle": 45
+          },
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "text": {
+            "fr": "Un côté est un bord droit. Un sommet est un coin. Un angle droit a la forme du coin d’une feuille. Un carré a 4 côtés de même longueur et 4 angles droits.",
+            "en": "A side is a straight edge. A vertex is a corner. A right angle looks like the corner of paper. A square has 4 equal sides and 4 right angles.",
+            "ar": "الضلع حافة مستقيمة. الرأس ركن. الزاوية القائمة مثل ركن ورقة. للمربع 4 أضلاع متساوية و4 زوايا قائمة."
+          },
+          "visual": {
+            "kind": "turn_square",
+            "spec": {
+              "skill_id": "g01_properties",
+              "operation": "identify_square",
+              "params": {}
+            },
+            "fact_id": null,
+            "shape": "square",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          }
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Choisis le carré, même s’il est tourné.",
+          "en": "Choose the square, even if it is rotated.",
+          "ar": "اختر المربع حتى إن كان مدوّرًا."
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "triangle",
+            "label": {
+              "fr": "A",
+              "en": "A",
+              "ar": "A"
+            },
+            "visual": {
+              "shape": "triangle",
+              "angle": 0
+            }
+          },
+          {
+            "id": "rectangle",
+            "label": {
+              "fr": "B",
+              "en": "B",
+              "ar": "B"
+            },
+            "visual": {
+              "shape": "rectangle",
+              "angle": 0
+            }
+          },
+          {
+            "id": "square",
+            "label": {
+              "fr": "C",
+              "en": "C",
+              "ar": "C"
+            },
+            "visual": {
+              "shape": "square",
+              "angle": 45
+            }
+          },
+          {
+            "id": "rhombus",
+            "label": {
+              "fr": "D",
+              "en": "D",
+              "ar": "D"
+            },
+            "visual": {
+              "shape": "rhombus",
+              "angle": 0
+            }
+          }
+        ],
+        "interaction": {
+          "kind": "none"
+        },
+        "review_mode": "finite_fact_recall"
+      },
+      "recap": {
+        "fr": "Tourne la dalle et teste les 4 angles et longueurs.",
+        "en": "Rotate the tile and test all 4 angles and lengths.",
+        "ar": "أدر البلاطة واختبر الزوايا والأطوال الـ 4."
+      },
+      "learning_outcome": {
+        "fr": "Reconnaître le carré",
+        "en": "Recognise a square",
+        "ar": "التعرف على المربع"
+      },
+      "review_status": "reference"
+    },
+    {
+      "id": "1.5",
+      "title": {
+        "fr": "Mesurer le tour",
+        "en": "Measure around",
+        "ar": "قياس المحيط"
+      },
+      "introduction": {
+        "fr": "Le périmètre est la longueur du tour d’une figure, comme le ruban nécessaire pour entourer un cadre. Ce n’est pas la surface à l’intérieur.",
+        "en": "Perimeter is the distance around a shape, like the ribbon needed to surround a frame. It is not the surface inside.",
+        "ar": "المحيط طول المسار حول الشكل مثل شريط يحيط بإطار. ليس المساحة داخله."
+      },
+      "problem": {
+        "fr": "Un carré a un côté de 5 cm. Quel est son périmètre ?",
+        "en": "A square has side 5 cm. What is its perimeter?",
+        "ar": "مربع ضلعه 5 cm. ما محيطه؟"
+      },
+      "skill_id": "g01_perimeter",
+      "operation": "perimeter_square",
+      "variant": "perimeter_square",
+      "stages": [
+        {
+          "text": {
+            "fr": "Le périmètre est la longueur du tour d’une figure, comme le ruban nécessaire pour entourer un cadre. Ce n’est pas la surface à l’intérieur.",
+            "en": "Perimeter is the distance around a shape, like the ribbon needed to surround a frame. It is not the surface inside.",
+            "ar": "المحيط طول المسار حول الشكل مثل شريط يحيط بإطار. ليس المساحة داخله."
+          },
+          "visual": {
+            "kind": "polygon_lengths",
+            "spec": {
+              "skill_id": "g01_perimeter",
+              "operation": "perimeter_square",
+              "params": {
+                "side": 5
+              }
+            },
+            "shape": "square",
+            "lengths": [
+              5,
+              5,
+              5,
+              5
+            ],
+            "unit": "cm"
+          }
+        },
+        {
+          "text": {
+            "fr": "Suis le contour et additionne les longueurs des 4 côtés, une seule fois chacune.",
+            "en": "Trace the boundary and add all 4 side lengths once each.",
+            "ar": "تتبّع الحدود واجمع أطوال الأضلاع الـ 4 مرة واحدة لكل ضلع."
+          },
+          "visual": {
+            "kind": "polygon_lengths",
+            "spec": {
+              "skill_id": "g01_perimeter",
+              "operation": "perimeter_square",
+              "params": {
+                "side": 5
+              }
+            },
+            "shape": "square",
+            "lengths": [
+              5,
+              5,
+              5,
+              5
+            ],
+            "unit": "cm"
+          },
+          "equation": "5 + 5 + 5 + 5 = 20 cm",
+          "action": {
+            "kind": "trace_sides"
+          }
+        },
+        {
+          "text": {
+            "fr": "Repère les côtés de même longueur. Pour 4 côtés égaux, utilise 4 fois la longueur. Pour 2 paires égales, additionne les 2 longueurs différentes puis double.",
+            "en": "Find equal sides. For 4 equal sides use 4 times one length. For 2 equal pairs add the two different side lengths then double.",
+            "ar": "حدّد الأضلاع المتساوية. إذا تساوت الأضلاع الـ 4 فاضرب طول ضلع في 4. إذا وجدت زوجين متساويين فاجمع الطولين ثم ضاعف."
+          },
+          "visual": {
+            "kind": "polygon_lengths",
+            "spec": {
+              "skill_id": "g01_perimeter",
+              "operation": "perimeter_square",
+              "params": {
+                "side": 5
+              }
+            },
+            "shape": "square",
+            "lengths": [
+              5,
+              5,
+              5,
+              5
+            ],
+            "unit": "cm"
+          },
+          "equation": "4 × 5 = 20 cm"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Un carré a un côté de 7 cm. Quel est son périmètre ?",
+          "en": "A square has side 7 cm. What is its perimeter?",
+          "ar": "مربع ضلعه 7 cm. ما محيطه؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "polygon_lengths",
+          "shape": "square",
+          "lengths": [
+            7,
+            7,
+            7,
+            7
+          ]
+        }
+      },
+      "recap": {
+        "fr": "Suis seulement le contour et note chaque côté en cm.",
+        "en": "Trace only the boundary and label each side in cm.",
+        "ar": "تتبّع المحيط فقط وسجّل طول كل ضلع بـ cm."
+      },
+      "learning_outcome": {
+        "fr": "Mesurer le tour",
+        "en": "Measure around",
+        "ar": "قياس المحيط"
+      },
+      "review_status": "reference"
+    }
+  ],
+  "units": {},
+  "review_status": "reference"
+}

@@ -1,0 +1,219 @@
+{
+  "id": "numeria",
+  "title": {
+    "fr": "Numeria",
+    "en": "Numeria",
+    "ar": "نوميريا"
+  },
+  "description": {
+    "fr": "Village des nombres",
+    "en": "Village of numbers",
+    "ar": "قرية الأعداد"
+  },
+  "design_size": {
+    "width": 2400,
+    "height": 720
+  },
+  "coordinate_system": "normalized; x from left, y from top; building anchor bottom-center",
+  "spawn": {
+    "x": 0.045,
+    "y": 0.836111
+  },
+  "walk_bounds": {
+    "min_x": 0.035,
+    "max_x": 0.965,
+    "y": 0.836111
+  },
+  "avatar_suggested_height": 0.16,
+  "layers": [
+    {
+      "id": "sky",
+      "asset": "assets/worlds/numeria/01-sky.webp",
+      "z": 0,
+      "parallax": 1
+    },
+    {
+      "id": "distant",
+      "asset": "assets/worlds/numeria/02-distant.webp",
+      "z": 1,
+      "parallax": 1
+    },
+    {
+      "id": "ground",
+      "asset": "assets/worlds/numeria/03-ground.webp",
+      "z": 2,
+      "parallax": 1
+    },
+    {
+      "id": "foreground",
+      "asset": "assets/worlds/numeria/04-foreground.webp",
+      "z": 50,
+      "parallax": 1,
+      "pointer_events": "none"
+    }
+  ],
+  "building_z": 10,
+  "avatar_z": 30,
+  "ui_z": 100,
+  "points_of_interest": [
+    {
+      "id": "poi-N01",
+      "course_id": "N01",
+      "label": {
+        "fr": "Lire, écrire, décomposer, comparer et ordonner les nombres",
+        "en": "Read, write, decompose, compare and order numbers",
+        "ar": "قراءة الأعداد وكتابتها وتفكيكها ومقارنتها وترتيبها"
+      },
+      "asset": "assets/worlds/numeria/buildings/N01.webp",
+      "x": 0.1125,
+      "y": 0.727778,
+      "width": 0.133333,
+      "height": 0.444444,
+      "interaction_x": 0.1125,
+      "interaction_radius": 0.053,
+      "hitbox": {
+        "x": 0.045833,
+        "y": 0.283333,
+        "width": 0.133333,
+        "height": 0.444444
+      },
+      "availability": "reference"
+    },
+    {
+      "id": "poi-N02",
+      "course_id": "N02",
+      "label": {
+        "fr": "Addition et soustraction",
+        "en": "Addition and subtraction",
+        "ar": "الجمع والطرح"
+      },
+      "asset": "assets/worlds/numeria/buildings/N02.webp",
+      "x": 0.30625,
+      "y": 0.727778,
+      "width": 0.133333,
+      "height": 0.444444,
+      "interaction_x": 0.30625,
+      "interaction_radius": 0.053,
+      "hitbox": {
+        "x": 0.239583,
+        "y": 0.283333,
+        "width": 0.133333,
+        "height": 0.444444
+      },
+      "availability": "draft"
+    },
+    {
+      "id": "poi-N03",
+      "course_id": "N03",
+      "label": {
+        "fr": "Multiplication et division",
+        "en": "Multiplication and division",
+        "ar": "الضرب والقسمة"
+      },
+      "asset": "assets/worlds/numeria/buildings/N03.webp",
+      "x": 0.5,
+      "y": 0.727778,
+      "width": 0.133333,
+      "height": 0.444444,
+      "interaction_x": 0.5,
+      "interaction_radius": 0.053,
+      "hitbox": {
+        "x": 0.433333,
+        "y": 0.283333,
+        "width": 0.133333,
+        "height": 0.444444
+      },
+      "availability": "draft"
+    },
+    {
+      "id": "poi-N04",
+      "course_id": "N04",
+      "label": {
+        "fr": "Fractions",
+        "en": "Fractions",
+        "ar": "الكسور"
+      },
+      "asset": "assets/worlds/numeria/buildings/N04.webp",
+      "x": 0.69375,
+      "y": 0.727778,
+      "width": 0.133333,
+      "height": 0.444444,
+      "interaction_x": 0.69375,
+      "interaction_radius": 0.053,
+      "hitbox": {
+        "x": 0.627083,
+        "y": 0.283333,
+        "width": 0.133333,
+        "height": 0.444444
+      },
+      "availability": "draft"
+    },
+    {
+      "id": "poi-N05",
+      "course_id": "N05",
+      "label": {
+        "fr": "Nombres décimaux",
+        "en": "Decimals",
+        "ar": "الأعداد العشرية"
+      },
+      "asset": "assets/worlds/numeria/buildings/N05.webp",
+      "x": 0.8875,
+      "y": 0.727778,
+      "width": 0.133333,
+      "height": 0.444444,
+      "interaction_x": 0.8875,
+      "interaction_radius": 0.053,
+      "hitbox": {
+        "x": 0.820833,
+        "y": 0.283333,
+        "width": 0.133333,
+        "height": 0.444444
+      },
+      "availability": "draft"
+    }
+  ],
+  "stages": [
+    {
+      "min_percent": 0,
+      "asset": null
+    },
+    {
+      "min_percent": 25,
+      "asset": "assets/worlds/numeria/stage-1.svg",
+      "z": 5,
+      "cumulative": true
+    },
+    {
+      "min_percent": 50,
+      "asset": "assets/worlds/numeria/stage-2.svg",
+      "z": 5,
+      "cumulative": true
+    },
+    {
+      "min_percent": 75,
+      "asset": "assets/worlds/numeria/stage-3.svg",
+      "z": 5,
+      "cumulative": true
+    }
+  ],
+  "palette": {
+    "sky": "#88d8ff",
+    "light": "#fff4c4",
+    "mount": "#9fcdbd",
+    "mount2": "#5eafa0",
+    "hill": "#86c553",
+    "hill2": "#459a63",
+    "ground": "#f8d39a",
+    "edge": "#548b45",
+    "wall": "#fff0c5",
+    "shade": "#c99157",
+    "roof": "#e87941",
+    "roof2": "#a94b40",
+    "trim": "#703d39",
+    "accent": "#f4b83e",
+    "window": "#43b9d1",
+    "leaf": "#4ba657",
+    "leaf2": "#97d54c",
+    "flower": "#f78682"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "background": "assets/shared/home-panorama.webp",
+  "emblem": "assets/shared/emblem.svg",
+  "title": "LaMatho",
+  "slogan": {
+    "fr": "Trois mondes, mille découvertes !",
+    "en": "Three worlds, a thousand discoveries!",
+    "ar": "3 عوالم، و1000 اكتشاف!"
+  },
+  "worlds": [
+    {
+      "id": "numeria",
+      "title": {
+        "fr": "Numeria",
+        "en": "Numeria",
+        "ar": "نوميريا"
+      },
+      "description": {
+        "fr": "Village des nombres",
+        "en": "Village of numbers",
+        "ar": "قرية الأعداد"
+      },
+      "thumbnail": "assets/worlds/numeria/thumbnail.webp",
+      "course_count": 5
+    },
+    {
+      "id": "geometria",
+      "title": {
+        "fr": "Geometria",
+        "en": "Geometria",
+        "ar": "جيومتريا"
+      },
+      "description": {
+        "fr": "Cité des formes",
+        "en": "City of shapes",
+        "ar": "مدينة الأشكال"
+      },
+      "thumbnail": "assets/worlds/geometria/thumbnail.webp",
+      "course_count": 5
+    },
+    {
+      "id": "matheoria",
+      "title": {
+        "fr": "Mathéoria",
+        "en": "Mathéoria",
+        "ar": "ماثيوريا"
+      },
+      "description": {
+        "fr": "Château des énigmes",
+        "en": "Castle of riddles",
+        "ar": "قلعة الألغاز"
+      },
+      "thumbnail": "assets/worlds/matheoria/thumbnail.webp",
+      "course_count": 5
+    }
+  ],
+  "ui": {
+    "start": {
+      "fr": "Commencer l’aventure",
+      "en": "Start the adventure",
+      "ar": "ابدأ المغامرة"
+    },
+    "guest": {
+      "fr": "Mode invité",
+      "en": "Guest mode",
+      "ar": "وضع الضيف"
+    },
+    "register": {
+      "fr": "S’inscrire",
+      "en": "Sign up",
+      "ar": "إنشاء حساب"
+    },
+    "login": {
+      "fr": "Se connecter",
+      "en": "Log in",
+      "ar": "تسجيل الدخول"
+    },
+    "settings": {
+      "fr": "Paramètres",
+      "en": "Settings",
+      "ar": "الإعدادات"
+    }
+  },
+  "mobile": {
+    "background_position": "center",
+    "overlay": "rgba(21,35,74,0.32)",
+    "use_real_html_controls": true
+  }
+}

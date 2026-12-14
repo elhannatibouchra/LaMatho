@@ -1,0 +1,1918 @@
+{
+  "schema_version": "premium-1",
+  "id": "g05_pyramid",
+  "review_status": "draft",
+  "course_id": "G05",
+  "skill_id": "g05_pyramid",
+  "operations": [
+    "shape_property"
+  ],
+  "levels": [
+    1,
+    2,
+    3
+  ],
+  "prerequisite_ids": [],
+  "definition": {
+    "fr": "Une face est une surface plate d’un solide. Une arête est le bord où 2 faces se rencontrent. Un sommet est un coin. Le cube a 6 faces carrées, 12 arêtes et 8 sommets. La pyramide à base carrée a 1 face carrée, 4 faces triangulaires, 8 arêtes et 5 sommets.",
+    "en": "A face is a flat surface of a solid. An edge is where 2 faces meet. A vertex is a corner. A cube has 6 square faces, 12 edges and 8 vertices. A square-based pyramid has 1 square face, 4 triangular faces, 8 edges and 5 vertices.",
+    "ar": "الوجه سطح مستو للمجسم. الحرف مكان التقاء وجهين. الرأس ركن. للمكعب 6 أوجه مربعة و12 حرفًا و8 رؤوس. للهرم ذي القاعدة المربعة وجه مربع و4 أوجه مثلثة و8 أحرف و5 رؤوس."
+  },
+  "vocabulary": [
+    {
+      "term": {
+        "fr": "Faces, arêtes et sommets",
+        "en": "Faces, edges and vertices",
+        "ar": "الأوجه والأحرف والرؤوس"
+      },
+      "definition": {
+        "fr": "Une face est une surface plate d’un solide. Une arête est le bord où 2 faces se rencontrent. Un sommet est un coin. Le cube a 6 faces carrées, 12 arêtes et 8 sommets. La pyramide à base carrée a 1 face carrée, 4 faces triangulaires, 8 arêtes et 5 sommets.",
+        "en": "A face is a flat surface of a solid. An edge is where 2 faces meet. A vertex is a corner. A cube has 6 square faces, 12 edges and 8 vertices. A square-based pyramid has 1 square face, 4 triangular faces, 8 edges and 5 vertices.",
+        "ar": "الوجه سطح مستو للمجسم. الحرف مكان التقاء وجهين. الرأس ركن. للمكعب 6 أوجه مربعة و12 حرفًا و8 رؤوس. للهرم ذي القاعدة المربعة وجه مربع و4 أوجه مثلثة و8 أحرف و5 رؤوس."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "g05_pyramid.turn",
+      "representation": "solid_model",
+      "explanation": {
+        "fr": "Tourne le solide. Colorie ou marque chaque face, arête ou sommet demandé une seule fois, y compris ceux cachés au début.",
+        "en": "Rotate the solid. Mark each requested face, edge or vertex once, including ones hidden at first.",
+        "ar": "أدر المجسم. علّم كل وجه أو حرف أو رأس مطلوب مرة واحدة، حتى المخفي في البداية."
+      },
+      "conditions": {
+        "operations": [
+          "shape_property"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Une face cachée cesse-t-elle d’exister quand on tourne le solide ?",
+        "en": "Does a hidden face stop existing when the solid turns?",
+        "ar": "هل يختفي الوجه المخفي من المجسم عند تدويره؟"
+      }
+    },
+    {
+      "id": "g05_pyramid.layers",
+      "representation": "solid_model",
+      "explanation": {
+        "fr": "Compte séparément la base, le haut et les éléments entre les deux. Pour une pyramide, le haut est un seul sommet. Pour un cube, le haut est un carré.",
+        "en": "Count the base, top and elements between separately. A pyramid has a single vertex on top; a cube has a square top.",
+        "ar": "عدّ القاعدة والأعلى والعناصر بينهما كلًا على حدة. أعلى الهرم رأس واحد وأعلى المكعب مربع."
+      },
+      "conditions": {
+        "operations": [
+          "shape_property"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Une face cachée cesse-t-elle d’exister quand on tourne le solide ?",
+        "en": "Does a hidden face stop existing when the solid turns?",
+        "ar": "هل يختفي الوجه المخفي من المجسم عند تدويره؟"
+      }
+    },
+    {
+      "id": "g05_pyramid.net",
+      "representation": "solid_model",
+      "explanation": {
+        "fr": "Ouvre le solide comme une boîte pour observer les faces du patron. Pour les arêtes et sommets, replie-le : les bords qui se rejoignent ne se comptent qu’une fois.",
+        "en": "Open the solid like a box to see faces in its net. For edges and vertices fold it back: joined edges count only once.",
+        "ar": "افتح المجسم كعلبة لترى أوجه النشر. للأحرف والرؤوس أعد طيه: الحواف الملتقية تُعد مرة واحدة."
+      },
+      "conditions": {
+        "operations": [
+          "shape_property"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Une face cachée cesse-t-elle d’exister quand on tourne le solide ?",
+        "en": "Does a hidden face stop existing when the solid turns?",
+        "ar": "هل يختفي الوجه المخفي من المجسم عند تدويره؟"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "level": 1,
+      "concept_id": "1.5",
+      "operation": "shape_property",
+      "variant": "shape_property_square_pyramid_faces",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "faces",
+          "count": 1
+        }
+      },
+      "expected": "5",
+      "representation": "solid_model",
+      "method_id": "g05_pyramid.turn"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.6",
+      "operation": "shape_property",
+      "variant": "shape_property_square_pyramid_edges",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "edges",
+          "count": 1
+        }
+      },
+      "expected": "8",
+      "representation": "solid_model",
+      "method_id": "g05_pyramid.turn"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.7",
+      "operation": "shape_property",
+      "variant": "shape_property_square_pyramid_vertices",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "vertices",
+          "count": 1
+        }
+      },
+      "expected": "5",
+      "representation": "solid_model",
+      "method_id": "g05_pyramid.turn"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.8",
+      "operation": "shape_property",
+      "variant": "shape_property_square_pyramid_square_faces",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "square_faces",
+          "count": 1
+        }
+      },
+      "expected": "1",
+      "representation": "solid_model",
+      "method_id": "g05_pyramid.turn"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.9",
+      "operation": "shape_property",
+      "variant": "shape_property_square_pyramid_triangular_faces",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "triangular_faces",
+          "count": 1
+        }
+      },
+      "expected": "4",
+      "representation": "solid_model",
+      "method_id": "g05_pyramid.turn"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.5",
+      "operation": "shape_property",
+      "variant": "shape_property_square_pyramid_faces",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "faces",
+          "count": 1
+        }
+      },
+      "expected": "5",
+      "representation": "solid_model",
+      "method_id": "g05_pyramid.turn"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.6",
+      "operation": "shape_property",
+      "variant": "shape_property_square_pyramid_edges",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "edges",
+          "count": 1
+        }
+      },
+      "expected": "8",
+      "representation": "solid_model",
+      "method_id": "g05_pyramid.turn"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.7",
+      "operation": "shape_property",
+      "variant": "shape_property_square_pyramid_vertices",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "vertices",
+          "count": 1
+        }
+      },
+      "expected": "5",
+      "representation": "solid_model",
+      "method_id": "g05_pyramid.turn"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.8",
+      "operation": "shape_property",
+      "variant": "shape_property_square_pyramid_square_faces",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "square_faces",
+          "count": 1
+        }
+      },
+      "expected": "1",
+      "representation": "solid_model",
+      "method_id": "g05_pyramid.turn"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.9",
+      "operation": "shape_property",
+      "variant": "shape_property_square_pyramid_triangular_faces",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "triangular_faces",
+          "count": 1
+        }
+      },
+      "expected": "4",
+      "representation": "solid_model",
+      "method_id": "g05_pyramid.turn"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.5",
+      "operation": "shape_property",
+      "variant": "shape_property_square_pyramid_faces",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "faces",
+          "count": 2
+        }
+      },
+      "expected": "10",
+      "representation": "solid_model",
+      "method_id": "g05_pyramid.turn"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.6",
+      "operation": "shape_property",
+      "variant": "shape_property_square_pyramid_edges",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "edges",
+          "count": 2
+        }
+      },
+      "expected": "16",
+      "representation": "solid_model",
+      "method_id": "g05_pyramid.turn"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.7",
+      "operation": "shape_property",
+      "variant": "shape_property_square_pyramid_vertices",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "vertices",
+          "count": 2
+        }
+      },
+      "expected": "10",
+      "representation": "solid_model",
+      "method_id": "g05_pyramid.turn"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.8",
+      "operation": "shape_property",
+      "variant": "shape_property_square_pyramid_square_faces",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "square_faces",
+          "count": 2
+        }
+      },
+      "expected": "2",
+      "representation": "solid_model",
+      "method_id": "g05_pyramid.turn"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.9",
+      "operation": "shape_property",
+      "variant": "shape_property_square_pyramid_triangular_faces",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "triangular_faces",
+          "count": 2
+        }
+      },
+      "expected": "8",
+      "representation": "solid_model",
+      "method_id": "g05_pyramid.turn"
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "g05_pyramid.common",
+      "description": {
+        "fr": "Oublie la base ou les éléments cachés.",
+        "en": "Forgets the base or hidden elements.",
+        "ar": "ينسى القاعدة أو العناصر المخفية."
+      },
+      "not_a_diagnosis": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "g05_pyramid.check",
+      "question": {
+        "fr": "Une face cachée cesse-t-elle d’exister quand on tourne le solide ?",
+        "en": "Does a hidden face stop existing when the solid turns?",
+        "ar": "هل يختفي الوجه المخفي من المجسم عند تدويره؟"
+      },
+      "requires_server_check": true
+    }
+  ],
+  "remediation": [
+    {
+      "id": "g05_pyramid.remedy",
+      "text": {
+        "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+        "en": "Mark each element on a rotating model and check hidden ones.",
+        "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+      },
+      "practice_selection": "same_operation_and_level_distinct_candidate",
+      "no_score": true
+    }
+  ],
+  "reference_dialogues": [
+    {
+      "level": 1,
+      "concept_id": "1.5",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g05_pyramid.turn",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une face est une surface plate d’un solide. Une arête est le bord où 2 faces se rencontrent. Un sommet est un coin. Le cube a 6 faces carrées, 12 arêtes et 8 sommets. La pyramide à base carrée a 1 face carrée, 4 faces triangulaires, 8 arêtes et 5 sommets.",
+            "en": "A face is a flat surface of a solid. An edge is where 2 faces meet. A vertex is a corner. A cube has 6 square faces, 12 edges and 8 vertices. A square-based pyramid has 1 square face, 4 triangular faces, 8 edges and 5 vertices.",
+            "ar": "الوجه سطح مستو للمجسم. الحرف مكان التقاء وجهين. الرأس ركن. للمكعب 6 أوجه مربعة و12 حرفًا و8 رؤوس. للهرم ذي القاعدة المربعة وجه مربع و4 أوجه مثلثة و8 أحرف و5 رؤوس."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tourne le solide. Colorie ou marque chaque face, arête ou sommet demandé une seule fois, y compris ceux cachés au début.",
+            "en": "Rotate the solid. Mark each requested face, edge or vertex once, including ones hidden at first.",
+            "ar": "أدر المجسم. علّم كل وجه أو حرف أو رأس مطلوب مرة واحدة، حتى المخفي في البداية."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte séparément la base, le haut et les éléments entre les deux. Pour une pyramide, le haut est un seul sommet. Pour un cube, le haut est un carré.",
+            "en": "Count the base, top and elements between separately. A pyramid has a single vertex on top; a cube has a square top.",
+            "ar": "عدّ القاعدة والأعلى والعناصر بينهما كلًا على حدة. أعلى الهرم رأس واحد وأعلى المكعب مربع."
+          },
+          "equation": null,
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte les éléments demandés sur un seul modèle : 5. Pour 1 modèle(s) séparé(s), on obtient 5.",
+            "en": "Count requested elements on one model: 5. For 1 separate model(s), we get 5.",
+            "ar": "عدّ العناصر المطلوبة في نموذج واحد: 5. لعدد 1 من النماذج المنفصلة نحصل على 5."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Combien de faces sur 1 modèle(s) séparé(s) de type pyramide à base carrée ?",
+            "en": "How many faces on 1 separate square-based pyramid model(s)?",
+            "ar": "كم عدد أوجه في 1 نموذج من نوع هرم ذو قاعدة مربعة؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "5"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 1,
+      "concept_id": "1.6",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g05_pyramid.turn",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une face est une surface plate d’un solide. Une arête est le bord où 2 faces se rencontrent. Un sommet est un coin. Le cube a 6 faces carrées, 12 arêtes et 8 sommets. La pyramide à base carrée a 1 face carrée, 4 faces triangulaires, 8 arêtes et 5 sommets.",
+            "en": "A face is a flat surface of a solid. An edge is where 2 faces meet. A vertex is a corner. A cube has 6 square faces, 12 edges and 8 vertices. A square-based pyramid has 1 square face, 4 triangular faces, 8 edges and 5 vertices.",
+            "ar": "الوجه سطح مستو للمجسم. الحرف مكان التقاء وجهين. الرأس ركن. للمكعب 6 أوجه مربعة و12 حرفًا و8 رؤوس. للهرم ذي القاعدة المربعة وجه مربع و4 أوجه مثلثة و8 أحرف و5 رؤوس."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tourne le solide. Colorie ou marque chaque face, arête ou sommet demandé une seule fois, y compris ceux cachés au début.",
+            "en": "Rotate the solid. Mark each requested face, edge or vertex once, including ones hidden at first.",
+            "ar": "أدر المجسم. علّم كل وجه أو حرف أو رأس مطلوب مرة واحدة، حتى المخفي في البداية."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte séparément la base, le haut et les éléments entre les deux. Pour une pyramide, le haut est un seul sommet. Pour un cube, le haut est un carré.",
+            "en": "Count the base, top and elements between separately. A pyramid has a single vertex on top; a cube has a square top.",
+            "ar": "عدّ القاعدة والأعلى والعناصر بينهما كلًا على حدة. أعلى الهرم رأس واحد وأعلى المكعب مربع."
+          },
+          "equation": null,
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte les éléments demandés sur un seul modèle : 8. Pour 1 modèle(s) séparé(s), on obtient 8.",
+            "en": "Count requested elements on one model: 8. For 1 separate model(s), we get 8.",
+            "ar": "عدّ العناصر المطلوبة في نموذج واحد: 8. لعدد 1 من النماذج المنفصلة نحصل على 8."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Combien de arêtes sur 1 modèle(s) séparé(s) de type pyramide à base carrée ?",
+            "en": "How many edges on 1 separate square-based pyramid model(s)?",
+            "ar": "كم عدد أحرف في 1 نموذج من نوع هرم ذو قاعدة مربعة؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "8"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.5",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g05_pyramid.turn",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une face est une surface plate d’un solide. Une arête est le bord où 2 faces se rencontrent. Un sommet est un coin. Le cube a 6 faces carrées, 12 arêtes et 8 sommets. La pyramide à base carrée a 1 face carrée, 4 faces triangulaires, 8 arêtes et 5 sommets.",
+            "en": "A face is a flat surface of a solid. An edge is where 2 faces meet. A vertex is a corner. A cube has 6 square faces, 12 edges and 8 vertices. A square-based pyramid has 1 square face, 4 triangular faces, 8 edges and 5 vertices.",
+            "ar": "الوجه سطح مستو للمجسم. الحرف مكان التقاء وجهين. الرأس ركن. للمكعب 6 أوجه مربعة و12 حرفًا و8 رؤوس. للهرم ذي القاعدة المربعة وجه مربع و4 أوجه مثلثة و8 أحرف و5 رؤوس."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tourne le solide. Colorie ou marque chaque face, arête ou sommet demandé une seule fois, y compris ceux cachés au début.",
+            "en": "Rotate the solid. Mark each requested face, edge or vertex once, including ones hidden at first.",
+            "ar": "أدر المجسم. علّم كل وجه أو حرف أو رأس مطلوب مرة واحدة، حتى المخفي في البداية."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte séparément la base, le haut et les éléments entre les deux. Pour une pyramide, le haut est un seul sommet. Pour un cube, le haut est un carré.",
+            "en": "Count the base, top and elements between separately. A pyramid has a single vertex on top; a cube has a square top.",
+            "ar": "عدّ القاعدة والأعلى والعناصر بينهما كلًا على حدة. أعلى الهرم رأس واحد وأعلى المكعب مربع."
+          },
+          "equation": null,
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte les éléments demandés sur un seul modèle : 5. Pour 1 modèle(s) séparé(s), on obtient 5.",
+            "en": "Count requested elements on one model: 5. For 1 separate model(s), we get 5.",
+            "ar": "عدّ العناصر المطلوبة في نموذج واحد: 5. لعدد 1 من النماذج المنفصلة نحصل على 5."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Combien de faces sur 1 modèle(s) séparé(s) de type pyramide à base carrée ?",
+            "en": "How many faces on 1 separate square-based pyramid model(s)?",
+            "ar": "كم عدد أوجه في 1 نموذج من نوع هرم ذو قاعدة مربعة؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "5"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.6",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g05_pyramid.turn",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une face est une surface plate d’un solide. Une arête est le bord où 2 faces se rencontrent. Un sommet est un coin. Le cube a 6 faces carrées, 12 arêtes et 8 sommets. La pyramide à base carrée a 1 face carrée, 4 faces triangulaires, 8 arêtes et 5 sommets.",
+            "en": "A face is a flat surface of a solid. An edge is where 2 faces meet. A vertex is a corner. A cube has 6 square faces, 12 edges and 8 vertices. A square-based pyramid has 1 square face, 4 triangular faces, 8 edges and 5 vertices.",
+            "ar": "الوجه سطح مستو للمجسم. الحرف مكان التقاء وجهين. الرأس ركن. للمكعب 6 أوجه مربعة و12 حرفًا و8 رؤوس. للهرم ذي القاعدة المربعة وجه مربع و4 أوجه مثلثة و8 أحرف و5 رؤوس."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tourne le solide. Colorie ou marque chaque face, arête ou sommet demandé une seule fois, y compris ceux cachés au début.",
+            "en": "Rotate the solid. Mark each requested face, edge or vertex once, including ones hidden at first.",
+            "ar": "أدر المجسم. علّم كل وجه أو حرف أو رأس مطلوب مرة واحدة، حتى المخفي في البداية."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte séparément la base, le haut et les éléments entre les deux. Pour une pyramide, le haut est un seul sommet. Pour un cube, le haut est un carré.",
+            "en": "Count the base, top and elements between separately. A pyramid has a single vertex on top; a cube has a square top.",
+            "ar": "عدّ القاعدة والأعلى والعناصر بينهما كلًا على حدة. أعلى الهرم رأس واحد وأعلى المكعب مربع."
+          },
+          "equation": null,
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte les éléments demandés sur un seul modèle : 8. Pour 1 modèle(s) séparé(s), on obtient 8.",
+            "en": "Count requested elements on one model: 8. For 1 separate model(s), we get 8.",
+            "ar": "عدّ العناصر المطلوبة في نموذج واحد: 8. لعدد 1 من النماذج المنفصلة نحصل على 8."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Combien de arêtes sur 1 modèle(s) séparé(s) de type pyramide à base carrée ?",
+            "en": "How many edges on 1 separate square-based pyramid model(s)?",
+            "ar": "كم عدد أحرف في 1 نموذج من نوع هرم ذو قاعدة مربعة؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "8"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.5",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g05_pyramid.turn",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une face est une surface plate d’un solide. Une arête est le bord où 2 faces se rencontrent. Un sommet est un coin. Le cube a 6 faces carrées, 12 arêtes et 8 sommets. La pyramide à base carrée a 1 face carrée, 4 faces triangulaires, 8 arêtes et 5 sommets.",
+            "en": "A face is a flat surface of a solid. An edge is where 2 faces meet. A vertex is a corner. A cube has 6 square faces, 12 edges and 8 vertices. A square-based pyramid has 1 square face, 4 triangular faces, 8 edges and 5 vertices.",
+            "ar": "الوجه سطح مستو للمجسم. الحرف مكان التقاء وجهين. الرأس ركن. للمكعب 6 أوجه مربعة و12 حرفًا و8 رؤوس. للهرم ذي القاعدة المربعة وجه مربع و4 أوجه مثلثة و8 أحرف و5 رؤوس."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tourne le solide. Colorie ou marque chaque face, arête ou sommet demandé une seule fois, y compris ceux cachés au début.",
+            "en": "Rotate the solid. Mark each requested face, edge or vertex once, including ones hidden at first.",
+            "ar": "أدر المجسم. علّم كل وجه أو حرف أو رأس مطلوب مرة واحدة، حتى المخفي في البداية."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte séparément la base, le haut et les éléments entre les deux. Pour une pyramide, le haut est un seul sommet. Pour un cube, le haut est un carré.",
+            "en": "Count the base, top and elements between separately. A pyramid has a single vertex on top; a cube has a square top.",
+            "ar": "عدّ القاعدة والأعلى والعناصر بينهما كلًا على حدة. أعلى الهرم رأس واحد وأعلى المكعب مربع."
+          },
+          "equation": null,
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte les éléments demandés sur un seul modèle : 5. Pour 2 modèle(s) séparé(s), on obtient 10.",
+            "en": "Count requested elements on one model: 5. For 2 separate model(s), we get 10.",
+            "ar": "عدّ العناصر المطلوبة في نموذج واحد: 5. لعدد 2 من النماذج المنفصلة نحصل على 10."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Combien de faces sur 3 modèle(s) séparé(s) de type pyramide à base carrée ?",
+            "en": "How many faces on 3 separate square-based pyramid model(s)?",
+            "ar": "كم عدد أوجه في 3 نموذج من نوع هرم ذو قاعدة مربعة؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "15"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.6",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g05_pyramid.turn",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une face est une surface plate d’un solide. Une arête est le bord où 2 faces se rencontrent. Un sommet est un coin. Le cube a 6 faces carrées, 12 arêtes et 8 sommets. La pyramide à base carrée a 1 face carrée, 4 faces triangulaires, 8 arêtes et 5 sommets.",
+            "en": "A face is a flat surface of a solid. An edge is where 2 faces meet. A vertex is a corner. A cube has 6 square faces, 12 edges and 8 vertices. A square-based pyramid has 1 square face, 4 triangular faces, 8 edges and 5 vertices.",
+            "ar": "الوجه سطح مستو للمجسم. الحرف مكان التقاء وجهين. الرأس ركن. للمكعب 6 أوجه مربعة و12 حرفًا و8 رؤوس. للهرم ذي القاعدة المربعة وجه مربع و4 أوجه مثلثة و8 أحرف و5 رؤوس."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tourne le solide. Colorie ou marque chaque face, arête ou sommet demandé une seule fois, y compris ceux cachés au début.",
+            "en": "Rotate the solid. Mark each requested face, edge or vertex once, including ones hidden at first.",
+            "ar": "أدر المجسم. علّم كل وجه أو حرف أو رأس مطلوب مرة واحدة، حتى المخفي في البداية."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte séparément la base, le haut et les éléments entre les deux. Pour une pyramide, le haut est un seul sommet. Pour un cube, le haut est un carré.",
+            "en": "Count the base, top and elements between separately. A pyramid has a single vertex on top; a cube has a square top.",
+            "ar": "عدّ القاعدة والأعلى والعناصر بينهما كلًا على حدة. أعلى الهرم رأس واحد وأعلى المكعب مربع."
+          },
+          "equation": null,
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte les éléments demandés sur un seul modèle : 8. Pour 2 modèle(s) séparé(s), on obtient 16.",
+            "en": "Count requested elements on one model: 8. For 2 separate model(s), we get 16.",
+            "ar": "عدّ العناصر المطلوبة في نموذج واحد: 8. لعدد 2 من النماذج المنفصلة نحصل على 16."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Combien de arêtes sur 3 modèle(s) séparé(s) de type pyramide à base carrée ?",
+            "en": "How many edges on 3 separate square-based pyramid model(s)?",
+            "ar": "كم عدد أحرف في 3 نموذج من نوع هرم ذو قاعدة مربعة؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "24"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    }
+  ],
+  "reviewer": null,
+  "selection_rules": {
+    "current_hint": "use_exact_operation_values_and_scene_no_answer_leak",
+    "another": "distinct_example_same_operation_and_level",
+    "explain": "different_method_then_checkpoint",
+    "exhaustion": "state_no_new_valid_method_offer_review",
+    "local": "same_quality_requirements"
+  },
+  "guided_plans": [
+    {
+      "id": "g05_pyramid:1.5:guided",
+      "level": 1,
+      "concept_id": "1.5",
+      "variant": "shape_property_square_pyramid_faces",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "faces",
+          "count": 1
+        }
+      },
+      "method_id": "g05_pyramid.turn",
+      "intro": {
+        "fr": "Combien de faces sur 1 modèle(s) séparé(s) de type pyramide à base carrée ?",
+        "en": "How many faces on 1 separate square-based pyramid model(s)?",
+        "ar": "كم عدد أوجه في 1 نموذج من نوع هرم ذو قاعدة مربعة؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de faces ?",
+          "en": "On one model, how many faces do you count?",
+          "ar": "في نموذج واحد، كم عدد أوجه؟"
+        },
+        "answer_type": "integer",
+        "expected": "5",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.5",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de faces sur 1 modèle(s) séparé(s) de type pyramide à base carrée ?",
+          "en": "How many faces on 1 separate square-based pyramid model(s)?",
+          "ar": "كم عدد أوجه في 1 نموذج من نوع هرم ذو قاعدة مربعة؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "5",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_pyramid.layers",
+        "g05_pyramid.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_pyramid:1.6:guided",
+      "level": 1,
+      "concept_id": "1.6",
+      "variant": "shape_property_square_pyramid_edges",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "edges",
+          "count": 1
+        }
+      },
+      "method_id": "g05_pyramid.turn",
+      "intro": {
+        "fr": "Combien de arêtes sur 1 modèle(s) séparé(s) de type pyramide à base carrée ?",
+        "en": "How many edges on 1 separate square-based pyramid model(s)?",
+        "ar": "كم عدد أحرف في 1 نموذج من نوع هرم ذو قاعدة مربعة؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de arêtes ?",
+          "en": "On one model, how many edges do you count?",
+          "ar": "في نموذج واحد، كم عدد أحرف؟"
+        },
+        "answer_type": "integer",
+        "expected": "8",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.6",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de arêtes sur 1 modèle(s) séparé(s) de type pyramide à base carrée ?",
+          "en": "How many edges on 1 separate square-based pyramid model(s)?",
+          "ar": "كم عدد أحرف في 1 نموذج من نوع هرم ذو قاعدة مربعة؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "8",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_pyramid.layers",
+        "g05_pyramid.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_pyramid:1.7:guided",
+      "level": 1,
+      "concept_id": "1.7",
+      "variant": "shape_property_square_pyramid_vertices",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "vertices",
+          "count": 1
+        }
+      },
+      "method_id": "g05_pyramid.turn",
+      "intro": {
+        "fr": "Combien de sommets sur 1 modèle(s) séparé(s) de type pyramide à base carrée ?",
+        "en": "How many vertices on 1 separate square-based pyramid model(s)?",
+        "ar": "كم عدد رؤوس في 1 نموذج من نوع هرم ذو قاعدة مربعة؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de sommets ?",
+          "en": "On one model, how many vertices do you count?",
+          "ar": "في نموذج واحد، كم عدد رؤوس؟"
+        },
+        "answer_type": "integer",
+        "expected": "5",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.7",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de sommets sur 1 modèle(s) séparé(s) de type pyramide à base carrée ?",
+          "en": "How many vertices on 1 separate square-based pyramid model(s)?",
+          "ar": "كم عدد رؤوس في 1 نموذج من نوع هرم ذو قاعدة مربعة؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "5",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_pyramid.layers",
+        "g05_pyramid.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_pyramid:1.8:guided",
+      "level": 1,
+      "concept_id": "1.8",
+      "variant": "shape_property_square_pyramid_square_faces",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "square_faces",
+          "count": 1
+        }
+      },
+      "method_id": "g05_pyramid.turn",
+      "intro": {
+        "fr": "Combien de faces carrées sur 1 modèle(s) séparé(s) de type pyramide à base carrée ?",
+        "en": "How many square faces on 1 separate square-based pyramid model(s)?",
+        "ar": "كم عدد أوجه مربعة في 1 نموذج من نوع هرم ذو قاعدة مربعة؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de faces carrées ?",
+          "en": "On one model, how many square faces do you count?",
+          "ar": "في نموذج واحد، كم عدد أوجه مربعة؟"
+        },
+        "answer_type": "integer",
+        "expected": "1",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.8",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de faces carrées sur 1 modèle(s) séparé(s) de type pyramide à base carrée ?",
+          "en": "How many square faces on 1 separate square-based pyramid model(s)?",
+          "ar": "كم عدد أوجه مربعة في 1 نموذج من نوع هرم ذو قاعدة مربعة؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "1",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_pyramid.layers",
+        "g05_pyramid.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_pyramid:1.9:guided",
+      "level": 1,
+      "concept_id": "1.9",
+      "variant": "shape_property_square_pyramid_triangular_faces",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "triangular_faces",
+          "count": 1
+        }
+      },
+      "method_id": "g05_pyramid.turn",
+      "intro": {
+        "fr": "Combien de faces triangulaires sur 1 modèle(s) séparé(s) de type pyramide à base carrée ?",
+        "en": "How many triangular faces on 1 separate square-based pyramid model(s)?",
+        "ar": "كم عدد أوجه مثلثة في 1 نموذج من نوع هرم ذو قاعدة مربعة؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de faces triangulaires ?",
+          "en": "On one model, how many triangular faces do you count?",
+          "ar": "في نموذج واحد، كم عدد أوجه مثلثة؟"
+        },
+        "answer_type": "integer",
+        "expected": "4",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.9",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de faces triangulaires sur 1 modèle(s) séparé(s) de type pyramide à base carrée ?",
+          "en": "How many triangular faces on 1 separate square-based pyramid model(s)?",
+          "ar": "كم عدد أوجه مثلثة في 1 نموذج من نوع هرم ذو قاعدة مربعة؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "4",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_pyramid.layers",
+        "g05_pyramid.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_pyramid:2.5:guided",
+      "level": 2,
+      "concept_id": "2.5",
+      "variant": "shape_property_square_pyramid_faces",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "faces",
+          "count": 1
+        }
+      },
+      "method_id": "g05_pyramid.turn",
+      "intro": {
+        "fr": "Combien de faces sur 1 modèle(s) séparé(s) de type pyramide à base carrée ?",
+        "en": "How many faces on 1 separate square-based pyramid model(s)?",
+        "ar": "كم عدد أوجه في 1 نموذج من نوع هرم ذو قاعدة مربعة؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de faces ?",
+          "en": "On one model, how many faces do you count?",
+          "ar": "في نموذج واحد، كم عدد أوجه؟"
+        },
+        "answer_type": "integer",
+        "expected": "5",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.5",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de faces sur 1 modèle(s) séparé(s) de type pyramide à base carrée ?",
+          "en": "How many faces on 1 separate square-based pyramid model(s)?",
+          "ar": "كم عدد أوجه في 1 نموذج من نوع هرم ذو قاعدة مربعة؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "5",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_pyramid.layers",
+        "g05_pyramid.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_pyramid:2.6:guided",
+      "level": 2,
+      "concept_id": "2.6",
+      "variant": "shape_property_square_pyramid_edges",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "edges",
+          "count": 1
+        }
+      },
+      "method_id": "g05_pyramid.turn",
+      "intro": {
+        "fr": "Combien de arêtes sur 1 modèle(s) séparé(s) de type pyramide à base carrée ?",
+        "en": "How many edges on 1 separate square-based pyramid model(s)?",
+        "ar": "كم عدد أحرف في 1 نموذج من نوع هرم ذو قاعدة مربعة؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de arêtes ?",
+          "en": "On one model, how many edges do you count?",
+          "ar": "في نموذج واحد، كم عدد أحرف؟"
+        },
+        "answer_type": "integer",
+        "expected": "8",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.6",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de arêtes sur 1 modèle(s) séparé(s) de type pyramide à base carrée ?",
+          "en": "How many edges on 1 separate square-based pyramid model(s)?",
+          "ar": "كم عدد أحرف في 1 نموذج من نوع هرم ذو قاعدة مربعة؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "8",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_pyramid.layers",
+        "g05_pyramid.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_pyramid:2.7:guided",
+      "level": 2,
+      "concept_id": "2.7",
+      "variant": "shape_property_square_pyramid_vertices",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "vertices",
+          "count": 1
+        }
+      },
+      "method_id": "g05_pyramid.turn",
+      "intro": {
+        "fr": "Combien de sommets sur 1 modèle(s) séparé(s) de type pyramide à base carrée ?",
+        "en": "How many vertices on 1 separate square-based pyramid model(s)?",
+        "ar": "كم عدد رؤوس في 1 نموذج من نوع هرم ذو قاعدة مربعة؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de sommets ?",
+          "en": "On one model, how many vertices do you count?",
+          "ar": "في نموذج واحد، كم عدد رؤوس؟"
+        },
+        "answer_type": "integer",
+        "expected": "5",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.7",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de sommets sur 1 modèle(s) séparé(s) de type pyramide à base carrée ?",
+          "en": "How many vertices on 1 separate square-based pyramid model(s)?",
+          "ar": "كم عدد رؤوس في 1 نموذج من نوع هرم ذو قاعدة مربعة؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "5",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_pyramid.layers",
+        "g05_pyramid.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_pyramid:2.8:guided",
+      "level": 2,
+      "concept_id": "2.8",
+      "variant": "shape_property_square_pyramid_square_faces",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "square_faces",
+          "count": 1
+        }
+      },
+      "method_id": "g05_pyramid.turn",
+      "intro": {
+        "fr": "Combien de faces carrées sur 1 modèle(s) séparé(s) de type pyramide à base carrée ?",
+        "en": "How many square faces on 1 separate square-based pyramid model(s)?",
+        "ar": "كم عدد أوجه مربعة في 1 نموذج من نوع هرم ذو قاعدة مربعة؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de faces carrées ?",
+          "en": "On one model, how many square faces do you count?",
+          "ar": "في نموذج واحد، كم عدد أوجه مربعة؟"
+        },
+        "answer_type": "integer",
+        "expected": "1",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.8",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de faces carrées sur 1 modèle(s) séparé(s) de type pyramide à base carrée ?",
+          "en": "How many square faces on 1 separate square-based pyramid model(s)?",
+          "ar": "كم عدد أوجه مربعة في 1 نموذج من نوع هرم ذو قاعدة مربعة؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "1",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_pyramid.layers",
+        "g05_pyramid.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_pyramid:2.9:guided",
+      "level": 2,
+      "concept_id": "2.9",
+      "variant": "shape_property_square_pyramid_triangular_faces",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "triangular_faces",
+          "count": 1
+        }
+      },
+      "method_id": "g05_pyramid.turn",
+      "intro": {
+        "fr": "Combien de faces triangulaires sur 1 modèle(s) séparé(s) de type pyramide à base carrée ?",
+        "en": "How many triangular faces on 1 separate square-based pyramid model(s)?",
+        "ar": "كم عدد أوجه مثلثة في 1 نموذج من نوع هرم ذو قاعدة مربعة؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de faces triangulaires ?",
+          "en": "On one model, how many triangular faces do you count?",
+          "ar": "في نموذج واحد، كم عدد أوجه مثلثة؟"
+        },
+        "answer_type": "integer",
+        "expected": "4",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.9",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de faces triangulaires sur 1 modèle(s) séparé(s) de type pyramide à base carrée ?",
+          "en": "How many triangular faces on 1 separate square-based pyramid model(s)?",
+          "ar": "كم عدد أوجه مثلثة في 1 نموذج من نوع هرم ذو قاعدة مربعة؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "4",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_pyramid.layers",
+        "g05_pyramid.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_pyramid:3.5:guided",
+      "level": 3,
+      "concept_id": "3.5",
+      "variant": "shape_property_square_pyramid_faces",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "faces",
+          "count": 2
+        }
+      },
+      "method_id": "g05_pyramid.turn",
+      "intro": {
+        "fr": "Combien de faces sur 2 modèle(s) séparé(s) de type pyramide à base carrée ?",
+        "en": "How many faces on 2 separate square-based pyramid model(s)?",
+        "ar": "كم عدد أوجه في 2 نموذج من نوع هرم ذو قاعدة مربعة؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de faces ?",
+          "en": "On one model, how many faces do you count?",
+          "ar": "في نموذج واحد، كم عدد أوجه؟"
+        },
+        "answer_type": "integer",
+        "expected": "5",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.5",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de faces sur 3 modèle(s) séparé(s) de type pyramide à base carrée ?",
+          "en": "How many faces on 3 separate square-based pyramid model(s)?",
+          "ar": "كم عدد أوجه في 3 نموذج من نوع هرم ذو قاعدة مربعة؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "15",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_pyramid.layers",
+        "g05_pyramid.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_pyramid:3.6:guided",
+      "level": 3,
+      "concept_id": "3.6",
+      "variant": "shape_property_square_pyramid_edges",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "edges",
+          "count": 2
+        }
+      },
+      "method_id": "g05_pyramid.turn",
+      "intro": {
+        "fr": "Combien de arêtes sur 2 modèle(s) séparé(s) de type pyramide à base carrée ?",
+        "en": "How many edges on 2 separate square-based pyramid model(s)?",
+        "ar": "كم عدد أحرف في 2 نموذج من نوع هرم ذو قاعدة مربعة؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de arêtes ?",
+          "en": "On one model, how many edges do you count?",
+          "ar": "في نموذج واحد، كم عدد أحرف؟"
+        },
+        "answer_type": "integer",
+        "expected": "8",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.6",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de arêtes sur 3 modèle(s) séparé(s) de type pyramide à base carrée ?",
+          "en": "How many edges on 3 separate square-based pyramid model(s)?",
+          "ar": "كم عدد أحرف في 3 نموذج من نوع هرم ذو قاعدة مربعة؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "24",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_pyramid.layers",
+        "g05_pyramid.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_pyramid:3.7:guided",
+      "level": 3,
+      "concept_id": "3.7",
+      "variant": "shape_property_square_pyramid_vertices",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "vertices",
+          "count": 2
+        }
+      },
+      "method_id": "g05_pyramid.turn",
+      "intro": {
+        "fr": "Combien de sommets sur 2 modèle(s) séparé(s) de type pyramide à base carrée ?",
+        "en": "How many vertices on 2 separate square-based pyramid model(s)?",
+        "ar": "كم عدد رؤوس في 2 نموذج من نوع هرم ذو قاعدة مربعة؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de sommets ?",
+          "en": "On one model, how many vertices do you count?",
+          "ar": "في نموذج واحد، كم عدد رؤوس؟"
+        },
+        "answer_type": "integer",
+        "expected": "5",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.7",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de sommets sur 3 modèle(s) séparé(s) de type pyramide à base carrée ?",
+          "en": "How many vertices on 3 separate square-based pyramid model(s)?",
+          "ar": "كم عدد رؤوس في 3 نموذج من نوع هرم ذو قاعدة مربعة؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "15",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_pyramid.layers",
+        "g05_pyramid.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_pyramid:3.8:guided",
+      "level": 3,
+      "concept_id": "3.8",
+      "variant": "shape_property_square_pyramid_square_faces",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "square_faces",
+          "count": 2
+        }
+      },
+      "method_id": "g05_pyramid.turn",
+      "intro": {
+        "fr": "Combien de faces carrées sur 2 modèle(s) séparé(s) de type pyramide à base carrée ?",
+        "en": "How many square faces on 2 separate square-based pyramid model(s)?",
+        "ar": "كم عدد أوجه مربعة في 2 نموذج من نوع هرم ذو قاعدة مربعة؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de faces carrées ?",
+          "en": "On one model, how many square faces do you count?",
+          "ar": "في نموذج واحد، كم عدد أوجه مربعة؟"
+        },
+        "answer_type": "integer",
+        "expected": "1",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.8",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de faces carrées sur 3 modèle(s) séparé(s) de type pyramide à base carrée ?",
+          "en": "How many square faces on 3 separate square-based pyramid model(s)?",
+          "ar": "كم عدد أوجه مربعة في 3 نموذج من نوع هرم ذو قاعدة مربعة؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_pyramid.layers",
+        "g05_pyramid.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_pyramid:3.9:guided",
+      "level": 3,
+      "concept_id": "3.9",
+      "variant": "shape_property_square_pyramid_triangular_faces",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_pyramid",
+        "operation": "shape_property",
+        "params": {
+          "shape": "square_pyramid",
+          "property": "triangular_faces",
+          "count": 2
+        }
+      },
+      "method_id": "g05_pyramid.turn",
+      "intro": {
+        "fr": "Combien de faces triangulaires sur 2 modèle(s) séparé(s) de type pyramide à base carrée ?",
+        "en": "How many triangular faces on 2 separate square-based pyramid model(s)?",
+        "ar": "كم عدد أوجه مثلثة في 2 نموذج من نوع هرم ذو قاعدة مربعة؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de faces triangulaires ?",
+          "en": "On one model, how many triangular faces do you count?",
+          "ar": "في نموذج واحد، كم عدد أوجه مثلثة؟"
+        },
+        "answer_type": "integer",
+        "expected": "4",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.9",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de faces triangulaires sur 3 modèle(s) séparé(s) de type pyramide à base carrée ?",
+          "en": "How many triangular faces on 3 separate square-based pyramid model(s)?",
+          "ar": "كم عدد أوجه مثلثة في 3 نموذج من نوع هرم ذو قاعدة مربعة؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "12",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_pyramid.layers",
+        "g05_pyramid.net"
+      ],
+      "review_status": "reference"
+    }
+  ]
+}

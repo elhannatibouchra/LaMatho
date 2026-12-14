@@ -1,0 +1,717 @@
+{
+  "schema_version": "3.0.0",
+  "id": "M05",
+  "world_id": "matheoria",
+  "title": {
+    "fr": "Aires du carré et du rectangle",
+    "en": "Areas of squares and rectangles",
+    "ar": "مساحتا المربع والمستطيل"
+  },
+  "status": "reference",
+  "duration_minutes": 8,
+  "objectives": [
+    {
+      "fr": "Calculer l’aire du carré",
+      "en": "Calculate square area",
+      "ar": "حساب مساحة المربع"
+    },
+    {
+      "fr": "Calculer l’aire du rectangle",
+      "en": "Calculate rectangle area",
+      "ar": "حساب مساحة المستطيل"
+    }
+  ],
+  "skills": [
+    {
+      "id": "m05_square",
+      "label": {
+        "fr": "Calculer l’aire du carré",
+        "en": "Calculate square area",
+        "ar": "حساب مساحة المربع"
+      },
+      "essential": true
+    },
+    {
+      "id": "m05_rectangle",
+      "label": {
+        "fr": "Calculer l’aire du rectangle",
+        "en": "Calculate rectangle area",
+        "ar": "حساب مساحة المستطيل"
+      },
+      "essential": true
+    }
+  ],
+  "intro": {
+    "fr": "Le roi veut poser des carreaux sur le sol de deux salles.",
+    "en": "The king wants to tile two rooms.",
+    "ar": "يريد الملك تبليط أرضية قاعتين."
+  },
+  "examples": [
+    {
+      "question": {
+        "fr": "Observe cet exemple guidé.",
+        "en": "Follow this worked example.",
+        "ar": "تابع هذا المثال الموجه."
+      },
+      "solution": {
+        "fr": "Un rectangle a 5 colonnes et 3 lignes de carrés de 1 cm².\n5 × 3 = 15 cm²\nPour un carré de côté 4 cm, 4 × 4 = 16 cm².",
+        "en": "A rectangle has 5 columns and 3 rows of 1 cm² squares.\n5 × 3 = 15 cm²\nFor a square with side 4 cm, 4 × 4 = 16 cm².",
+        "ar": "مستطيل فيه 5 أعمدة و3 صفوف من مربعات مساحة كل منها 1 cm².\n5 × 3 = 15 cm²\nلمربع طول ضلعه 4 cm، مساحته 4 × 4 = 16 cm²."
+      }
+    }
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "label": {
+        "fr": "Facile",
+        "en": "Easy",
+        "ar": "سهل"
+      },
+      "exercises": [
+        {
+          "skill_id": "m05_square",
+          "operation": "area_square",
+          "params": {
+            "side": 3,
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un carré a un côté de 3 cm. Quelle est son aire en cm² ?",
+            "en": "A square has side 3 cm. What is its area in cm²?",
+            "ar": "مربع طول ضلعه 3 cm. ما مساحته بوحدة cm²؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "9"
+          },
+          "hint": {
+            "fr": "Compte les carrés de 1 cm² : nombre de colonnes × nombre de lignes.",
+            "en": "Count 1 cm² squares: columns × rows.",
+            "ar": "عد مربعات 1 cm²: عدد الأعمدة × عدد الصفوف."
+          },
+          "explanation": {
+            "fr": "3 × 3 = 9 cm²",
+            "en": "3 × 3 = 9 cm²",
+            "ar": "3 × 3 = 9 cm²"
+          },
+          "source": "reference",
+          "id": "m05_e01",
+          "level": 1
+        },
+        {
+          "skill_id": "m05_rectangle",
+          "operation": "area_rectangle",
+          "params": {
+            "length": 4,
+            "width": 3,
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un rectangle mesure 4 cm sur 3 cm. Quelle est son aire en cm² ?",
+            "en": "A rectangle measures 4 cm by 3 cm. What is its area in cm²?",
+            "ar": "مستطيل أبعاده 4 cm و3 cm. ما مساحته بوحدة cm²؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "12"
+          },
+          "hint": {
+            "fr": "Compte les carrés de 1 cm² : nombre de colonnes × nombre de lignes.",
+            "en": "Count 1 cm² squares: columns × rows.",
+            "ar": "عد مربعات 1 cm²: عدد الأعمدة × عدد الصفوف."
+          },
+          "explanation": {
+            "fr": "4 × 3 = 12 cm²",
+            "en": "4 × 3 = 12 cm²",
+            "ar": "4 × 3 = 12 cm²"
+          },
+          "source": "reference",
+          "id": "m05_e02",
+          "level": 1
+        },
+        {
+          "skill_id": "m05_square",
+          "operation": "area_square",
+          "params": {
+            "side": 5,
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un carré a un côté de 5 cm. Quelle est son aire en cm² ?",
+            "en": "A square has side 5 cm. What is its area in cm²?",
+            "ar": "مربع طول ضلعه 5 cm. ما مساحته بوحدة cm²؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "25"
+          },
+          "hint": {
+            "fr": "Compte les carrés de 1 cm² : nombre de colonnes × nombre de lignes.",
+            "en": "Count 1 cm² squares: columns × rows.",
+            "ar": "عد مربعات 1 cm²: عدد الأعمدة × عدد الصفوف."
+          },
+          "explanation": {
+            "fr": "5 × 5 = 25 cm²",
+            "en": "5 × 5 = 25 cm²",
+            "ar": "5 × 5 = 25 cm²"
+          },
+          "source": "reference",
+          "id": "m05_e03",
+          "level": 1
+        },
+        {
+          "skill_id": "m05_rectangle",
+          "operation": "area_rectangle",
+          "params": {
+            "length": 6,
+            "width": 2,
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un rectangle mesure 6 cm sur 2 cm. Quelle est son aire en cm² ?",
+            "en": "A rectangle measures 6 cm by 2 cm. What is its area in cm²?",
+            "ar": "مستطيل أبعاده 6 cm و2 cm. ما مساحته بوحدة cm²؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "12"
+          },
+          "hint": {
+            "fr": "Compte les carrés de 1 cm² : nombre de colonnes × nombre de lignes.",
+            "en": "Count 1 cm² squares: columns × rows.",
+            "ar": "عد مربعات 1 cm²: عدد الأعمدة × عدد الصفوف."
+          },
+          "explanation": {
+            "fr": "6 × 2 = 12 cm²",
+            "en": "6 × 2 = 12 cm²",
+            "ar": "6 × 2 = 12 cm²"
+          },
+          "source": "reference",
+          "id": "m05_e04",
+          "level": 1
+        },
+        {
+          "skill_id": "m05_square",
+          "operation": "area_square",
+          "params": {
+            "side": 7,
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un carré a un côté de 7 cm. Quelle est son aire en cm² ?",
+            "en": "A square has side 7 cm. What is its area in cm²?",
+            "ar": "مربع طول ضلعه 7 cm. ما مساحته بوحدة cm²؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "49"
+          },
+          "hint": {
+            "fr": "Compte les carrés de 1 cm² : nombre de colonnes × nombre de lignes.",
+            "en": "Count 1 cm² squares: columns × rows.",
+            "ar": "عد مربعات 1 cm²: عدد الأعمدة × عدد الصفوف."
+          },
+          "explanation": {
+            "fr": "7 × 7 = 49 cm²",
+            "en": "7 × 7 = 49 cm²",
+            "ar": "7 × 7 = 49 cm²"
+          },
+          "source": "reference",
+          "id": "m05_e05",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "label": {
+        "fr": "Intermédiaire",
+        "en": "Intermediate",
+        "ar": "متوسط"
+      },
+      "exercises": [
+        {
+          "skill_id": "m05_square",
+          "operation": "area_square",
+          "params": {
+            "side": 9,
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un carré a un côté de 9 cm. Quelle est son aire en cm² ?",
+            "en": "A square has side 9 cm. What is its area in cm²?",
+            "ar": "مربع طول ضلعه 9 cm. ما مساحته بوحدة cm²؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "81"
+          },
+          "hint": {
+            "fr": "Compte les carrés de 1 cm² : nombre de colonnes × nombre de lignes.",
+            "en": "Count 1 cm² squares: columns × rows.",
+            "ar": "عد مربعات 1 cm²: عدد الأعمدة × عدد الصفوف."
+          },
+          "explanation": {
+            "fr": "9 × 9 = 81 cm²",
+            "en": "9 × 9 = 81 cm²",
+            "ar": "9 × 9 = 81 cm²"
+          },
+          "source": "reference",
+          "id": "m05_e06",
+          "level": 2
+        },
+        {
+          "skill_id": "m05_rectangle",
+          "operation": "area_rectangle",
+          "params": {
+            "length": 8,
+            "width": 5,
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un rectangle mesure 8 cm sur 5 cm. Quelle est son aire en cm² ?",
+            "en": "A rectangle measures 8 cm by 5 cm. What is its area in cm²?",
+            "ar": "مستطيل أبعاده 8 cm و5 cm. ما مساحته بوحدة cm²؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "40"
+          },
+          "hint": {
+            "fr": "Compte les carrés de 1 cm² : nombre de colonnes × nombre de lignes.",
+            "en": "Count 1 cm² squares: columns × rows.",
+            "ar": "عد مربعات 1 cm²: عدد الأعمدة × عدد الصفوف."
+          },
+          "explanation": {
+            "fr": "8 × 5 = 40 cm²",
+            "en": "8 × 5 = 40 cm²",
+            "ar": "8 × 5 = 40 cm²"
+          },
+          "source": "reference",
+          "id": "m05_e07",
+          "level": 2
+        },
+        {
+          "skill_id": "m05_square",
+          "operation": "area_square",
+          "params": {
+            "side": 12,
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un carré a un côté de 12 cm. Quelle est son aire en cm² ?",
+            "en": "A square has side 12 cm. What is its area in cm²?",
+            "ar": "مربع طول ضلعه 12 cm. ما مساحته بوحدة cm²؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "144"
+          },
+          "hint": {
+            "fr": "Compte les carrés de 1 cm² : nombre de colonnes × nombre de lignes.",
+            "en": "Count 1 cm² squares: columns × rows.",
+            "ar": "عد مربعات 1 cm²: عدد الأعمدة × عدد الصفوف."
+          },
+          "explanation": {
+            "fr": "12 × 12 = 144 cm²",
+            "en": "12 × 12 = 144 cm²",
+            "ar": "12 × 12 = 144 cm²"
+          },
+          "source": "reference",
+          "id": "m05_e08",
+          "level": 2
+        },
+        {
+          "skill_id": "m05_rectangle",
+          "operation": "area_rectangle",
+          "params": {
+            "length": 11,
+            "width": 7,
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un rectangle mesure 11 cm sur 7 cm. Quelle est son aire en cm² ?",
+            "en": "A rectangle measures 11 cm by 7 cm. What is its area in cm²?",
+            "ar": "مستطيل أبعاده 11 cm و7 cm. ما مساحته بوحدة cm²؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "77"
+          },
+          "hint": {
+            "fr": "Compte les carrés de 1 cm² : nombre de colonnes × nombre de lignes.",
+            "en": "Count 1 cm² squares: columns × rows.",
+            "ar": "عد مربعات 1 cm²: عدد الأعمدة × عدد الصفوف."
+          },
+          "explanation": {
+            "fr": "11 × 7 = 77 cm²",
+            "en": "11 × 7 = 77 cm²",
+            "ar": "11 × 7 = 77 cm²"
+          },
+          "source": "reference",
+          "id": "m05_e09",
+          "level": 2
+        },
+        {
+          "skill_id": "m05_square",
+          "operation": "area_square",
+          "params": {
+            "side": 14,
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un carré a un côté de 14 cm. Quelle est son aire en cm² ?",
+            "en": "A square has side 14 cm. What is its area in cm²?",
+            "ar": "مربع طول ضلعه 14 cm. ما مساحته بوحدة cm²؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "196"
+          },
+          "hint": {
+            "fr": "Compte les carrés de 1 cm² : nombre de colonnes × nombre de lignes.",
+            "en": "Count 1 cm² squares: columns × rows.",
+            "ar": "عد مربعات 1 cm²: عدد الأعمدة × عدد الصفوف."
+          },
+          "explanation": {
+            "fr": "14 × 14 = 196 cm²",
+            "en": "14 × 14 = 196 cm²",
+            "ar": "14 × 14 = 196 cm²"
+          },
+          "source": "reference",
+          "id": "m05_e10",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "label": {
+        "fr": "Avancé",
+        "en": "Advanced",
+        "ar": "متقدم"
+      },
+      "exercises": [
+        {
+          "skill_id": "m05_square",
+          "operation": "area_square",
+          "params": {
+            "side": 18,
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un carré a un côté de 18 cm. Quelle est son aire en cm² ?",
+            "en": "A square has side 18 cm. What is its area in cm²?",
+            "ar": "مربع طول ضلعه 18 cm. ما مساحته بوحدة cm²؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "324"
+          },
+          "hint": {
+            "fr": "Compte les carrés de 1 cm² : nombre de colonnes × nombre de lignes.",
+            "en": "Count 1 cm² squares: columns × rows.",
+            "ar": "عد مربعات 1 cm²: عدد الأعمدة × عدد الصفوف."
+          },
+          "explanation": {
+            "fr": "18 × 18 = 324 cm²",
+            "en": "18 × 18 = 324 cm²",
+            "ar": "18 × 18 = 324 cm²"
+          },
+          "source": "reference",
+          "id": "m05_e11",
+          "level": 3
+        },
+        {
+          "skill_id": "m05_rectangle",
+          "operation": "area_rectangle",
+          "params": {
+            "length": 21,
+            "width": 12,
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un rectangle mesure 21 cm sur 12 cm. Quelle est son aire en cm² ?",
+            "en": "A rectangle measures 21 cm by 12 cm. What is its area in cm²?",
+            "ar": "مستطيل أبعاده 21 cm و12 cm. ما مساحته بوحدة cm²؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "252"
+          },
+          "hint": {
+            "fr": "Compte les carrés de 1 cm² : nombre de colonnes × nombre de lignes.",
+            "en": "Count 1 cm² squares: columns × rows.",
+            "ar": "عد مربعات 1 cm²: عدد الأعمدة × عدد الصفوف."
+          },
+          "explanation": {
+            "fr": "21 × 12 = 252 cm²",
+            "en": "21 × 12 = 252 cm²",
+            "ar": "21 × 12 = 252 cm²"
+          },
+          "source": "reference",
+          "id": "m05_e12",
+          "level": 3
+        },
+        {
+          "skill_id": "m05_square",
+          "operation": "area_square",
+          "params": {
+            "side": 25,
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un carré a un côté de 25 cm. Quelle est son aire en cm² ?",
+            "en": "A square has side 25 cm. What is its area in cm²?",
+            "ar": "مربع طول ضلعه 25 cm. ما مساحته بوحدة cm²؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "625"
+          },
+          "hint": {
+            "fr": "Compte les carrés de 1 cm² : nombre de colonnes × nombre de lignes.",
+            "en": "Count 1 cm² squares: columns × rows.",
+            "ar": "عد مربعات 1 cm²: عدد الأعمدة × عدد الصفوف."
+          },
+          "explanation": {
+            "fr": "25 × 25 = 625 cm²",
+            "en": "25 × 25 = 625 cm²",
+            "ar": "25 × 25 = 625 cm²"
+          },
+          "source": "reference",
+          "id": "m05_e13",
+          "level": 3
+        },
+        {
+          "skill_id": "m05_rectangle",
+          "operation": "area_rectangle",
+          "params": {
+            "length": 32,
+            "width": 15,
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un rectangle mesure 32 cm sur 15 cm. Quelle est son aire en cm² ?",
+            "en": "A rectangle measures 32 cm by 15 cm. What is its area in cm²?",
+            "ar": "مستطيل أبعاده 32 cm و15 cm. ما مساحته بوحدة cm²؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "480"
+          },
+          "hint": {
+            "fr": "Compte les carrés de 1 cm² : nombre de colonnes × nombre de lignes.",
+            "en": "Count 1 cm² squares: columns × rows.",
+            "ar": "عد مربعات 1 cm²: عدد الأعمدة × عدد الصفوف."
+          },
+          "explanation": {
+            "fr": "32 × 15 = 480 cm²",
+            "en": "32 × 15 = 480 cm²",
+            "ar": "32 × 15 = 480 cm²"
+          },
+          "source": "reference",
+          "id": "m05_e14",
+          "level": 3
+        },
+        {
+          "skill_id": "m05_square",
+          "operation": "area_square",
+          "params": {
+            "side": 35,
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un carré a un côté de 35 cm. Quelle est son aire en cm² ?",
+            "en": "A square has side 35 cm. What is its area in cm²?",
+            "ar": "مربع طول ضلعه 35 cm. ما مساحته بوحدة cm²؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "1225"
+          },
+          "hint": {
+            "fr": "Compte les carrés de 1 cm² : nombre de colonnes × nombre de lignes.",
+            "en": "Count 1 cm² squares: columns × rows.",
+            "ar": "عد مربعات 1 cm²: عدد الأعمدة × عدد الصفوف."
+          },
+          "explanation": {
+            "fr": "35 × 35 = 1225 cm²",
+            "en": "35 × 35 = 1225 cm²",
+            "ar": "35 × 35 = 1225 cm²"
+          },
+          "source": "reference",
+          "id": "m05_e15",
+          "level": 3
+        }
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "skill_id": "m05_square",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "Un carré de côté 2 cm a quelle aire en cm² ?",
+        "en": "What is the area in cm² of a square of side 2 cm?",
+        "ar": "ما مساحة مربع طول ضلعه 2 cm بوحدة cm²؟"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "4",
+            "en": "4",
+            "ar": "4"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "8",
+            "en": "8",
+            "ar": "8"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "fr": "2",
+            "en": "2",
+            "ar": "2"
+          }
+        }
+      ],
+      "correct_choice_id": "a",
+      "remediation": {
+        "fr": "2 × 2 = 4 cm²",
+        "en": "2 × 2 = 4 cm²",
+        "ar": "2 × 2 = 4 cm²"
+      }
+    },
+    {
+      "skill_id": "m05_rectangle",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "Un rectangle de 3 cm sur 2 cm a quelle aire en cm² ?",
+        "en": "What is the area in cm² of a 3 cm by 2 cm rectangle?",
+        "ar": "ما مساحة مستطيل أبعاده 3 cm و2 cm بوحدة cm²؟"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "5",
+            "en": "5",
+            "ar": "5"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "6",
+            "en": "6",
+            "ar": "6"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "fr": "10",
+            "en": "10",
+            "ar": "10"
+          }
+        }
+      ],
+      "correct_choice_id": "b",
+      "remediation": {
+        "fr": "3 × 2 = 6 cm²",
+        "en": "3 × 2 = 6 cm²",
+        "ar": "3 × 2 = 6 cm²"
+      }
+    }
+  ],
+  "bonus": {
+    "id": "bonus_m05",
+    "title": {
+      "fr": "Les salles du roi",
+      "en": "Royal rooms",
+      "ar": "قاعات الملك"
+    },
+    "instructions": {
+      "fr": "Résous les deux énigmes pour aider le monde et débloquer ta récompense.",
+      "en": "Solve both puzzles to help the world and unlock your reward.",
+      "ar": "حل اللغزين لمساعدة العالم وفتح مكافأتك."
+    },
+    "exercises": [
+      {
+        "skill_id": "m05_square",
+        "operation": "area_square",
+        "params": {
+          "side": 42,
+          "unit": "cm"
+        },
+        "question": {
+          "fr": "Un carré a un côté de 42 cm. Quelle est son aire en cm² ?",
+          "en": "A square has side 42 cm. What is its area in cm²?",
+          "ar": "مربع طول ضلعه 42 cm. ما مساحته بوحدة cm²؟"
+        },
+        "answer": {
+          "type": "integer",
+          "value": "1764"
+        },
+        "hint": {
+          "fr": "Compte les carrés de 1 cm² : nombre de colonnes × nombre de lignes.",
+          "en": "Count 1 cm² squares: columns × rows.",
+          "ar": "عد مربعات 1 cm²: عدد الأعمدة × عدد الصفوف."
+        },
+        "explanation": {
+          "fr": "42 × 42 = 1764 cm²",
+          "en": "42 × 42 = 1764 cm²",
+          "ar": "42 × 42 = 1764 cm²"
+        },
+        "source": "reference",
+        "id": "m05_e16",
+        "level": 3
+      },
+      {
+        "skill_id": "m05_rectangle",
+        "operation": "area_rectangle",
+        "params": {
+          "length": 45,
+          "width": 23,
+          "unit": "cm"
+        },
+        "question": {
+          "fr": "Un rectangle mesure 45 cm sur 23 cm. Quelle est son aire en cm² ?",
+          "en": "A rectangle measures 45 cm by 23 cm. What is its area in cm²?",
+          "ar": "مستطيل أبعاده 45 cm و23 cm. ما مساحته بوحدة cm²؟"
+        },
+        "answer": {
+          "type": "integer",
+          "value": "1035"
+        },
+        "hint": {
+          "fr": "Compte les carrés de 1 cm² : nombre de colonnes × nombre de lignes.",
+          "en": "Count 1 cm² squares: columns × rows.",
+          "ar": "عد مربعات 1 cm²: عدد الأعمدة × عدد الصفوف."
+        },
+        "explanation": {
+          "fr": "45 × 23 = 1035 cm²",
+          "en": "45 × 23 = 1035 cm²",
+          "ar": "45 × 23 = 1035 cm²"
+        },
+        "source": "reference",
+        "id": "m05_e17",
+        "level": 3
+      }
+    ],
+    "reward_id": "reward_m05",
+    "reward_name": {
+      "fr": "Architecte des aires",
+      "en": "Area architect",
+      "ar": "مهندس المساحات"
+    }
+  }
+}

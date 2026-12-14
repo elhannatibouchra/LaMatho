@@ -1,0 +1,766 @@
+{
+  "schema_version": "premium-1",
+  "id": "n04_compare",
+  "review_status": "reference",
+  "course_id": "N04",
+  "skill_id": "n04_compare",
+  "operations": [
+    "compare_fraction"
+  ],
+  "levels": [
+    1,
+    2,
+    3
+  ],
+  "prerequisite_ids": [],
+  "definition": {
+    "fr": "Une fraction décrit des parts égales d’un même tout. Le nombre en bas indique en combien de parts on le coupe (dénominateur). Celui du haut dit combien de parts on prend (numérateur).",
+    "en": "A fraction describes equal parts of the same whole. The bottom number says how many equal parts (denominator). The top number says how many we take (numerator).",
+    "ar": "يصف الكسر أجزاء متساوية من كل واحد. العدد أسفل الخط هو المقام ويبيّن عدد الأجزاء. العدد أعلاه هو البسط ويبيّن كم جزءًا نأخذ."
+  },
+  "vocabulary": [
+    {
+      "term": {
+        "fr": "Comparer des fractions",
+        "en": "Compare fractions",
+        "ar": "مقارنة الكسور"
+      },
+      "definition": {
+        "fr": "Une fraction décrit des parts égales d’un même tout. Le nombre en bas indique en combien de parts on le coupe (dénominateur). Celui du haut dit combien de parts on prend (numérateur).",
+        "en": "A fraction describes equal parts of the same whole. The bottom number says how many equal parts (denominator). The top number says how many we take (numerator).",
+        "ar": "يصف الكسر أجزاء متساوية من كل واحد. العدد أسفل الخط هو المقام ويبيّن عدد الأجزاء. العدد أعلاه هو البسط ويبيّن كم جزءًا نأخذ."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "n04_compare.equal_strips",
+      "representation": "fraction_pair",
+      "explanation": {
+        "fr": "Dessine deux bandes de même longueur et partage-les en parts égales. Pour comparer, recoupe les deux bandes en parts de même taille, puis regarde combien de parts sont coloriées.",
+        "en": "Draw two strips of the same length and split them equally. To compare, subdivide into pieces of the same size, then count coloured pieces.",
+        "ar": "ارسم شريطين متساويين وقسّمهما إلى أجزاء متساوية. للمقارنة اجعل الأجزاء من الحجم نفسه ثم عدّ الأجزاء الملوّنة."
+      },
+      "conditions": {
+        "operations": [
+          "compare_fraction"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Dans un même gâteau, une moitié est-elle plus grande ou plus petite qu’un quart ?",
+        "en": "In the same cake, is one half bigger or smaller than one quarter?",
+        "ar": "في الكعكة نفسها، هل النصف أكبر من الربع أم أصغر؟"
+      }
+    },
+    {
+      "id": "n04_compare.line",
+      "representation": "fraction_line",
+      "explanation": {
+        "fr": "Place 0 et 1 sur une droite. Marque les fractions entre les deux en utilisant des graduations égales. La plus à droite est la plus grande.",
+        "en": "Mark 0 and 1 on a line. Place the fractions using equal intervals. The one further right is greater.",
+        "ar": "ضع 0 و1 على مستقيم. مثّل الكسور بينهما بتدريجات متساوية. الكسر الموجود أكثر إلى اليمين هو الأكبر."
+      },
+      "conditions": {
+        "operations": [
+          "compare_fraction"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Dans un même gâteau, une moitié est-elle plus grande ou plus petite qu’un quart ?",
+        "en": "In the same cake, is one half bigger or smaller than one quarter?",
+        "ar": "في الكعكة نفسها، هل النصف أكبر من الربع أم أصغر؟"
+      }
+    },
+    {
+      "id": "n04_compare.same_denominator",
+      "representation": "fraction_pair",
+      "explanation": {
+        "fr": "Cherche un nombre de parts qui convient aux deux découpages. Multiplie le haut et le bas de chaque fraction par le même nombre. Compare seulement les numérateurs quand les dénominateurs sont égaux.",
+        "en": "Find a number of parts fitting both cuts. Multiply top and bottom of each fraction by the same number. Compare numerators only when denominators match.",
+        "ar": "ابحث عن عدد أجزاء يناسب التقسيمين. اضرب البسط والمقام لكل كسر في العدد نفسه. قارن البسطين عندما يتساوى المقامان."
+      },
+      "conditions": {
+        "operations": [
+          "compare_fraction"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Dans un même gâteau, une moitié est-elle plus grande ou plus petite qu’un quart ?",
+        "en": "In the same cake, is one half bigger or smaller than one quarter?",
+        "ar": "في الكعكة نفسها، هل النصف أكبر من الربع أم أصغر؟"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "level": 1,
+      "concept_id": "1.0",
+      "operation": "compare_fraction",
+      "variant": "compare_fraction",
+      "candidate": {
+        "skill": "n04_compare",
+        "kind": "compare_fraction",
+        "values": [
+          1,
+          4,
+          3,
+          4
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n04_compare",
+        "operation": "compare_fraction",
+        "params": {
+          "a": "1/4",
+          "b": "3/4"
+        }
+      },
+      "expected": "<",
+      "representation": "fraction_pair",
+      "method_id": "n04_compare.equal_strips"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.0",
+      "operation": "compare_fraction",
+      "variant": "compare_fraction",
+      "candidate": {
+        "skill": "n04_compare",
+        "kind": "compare_fraction",
+        "values": [
+          1,
+          2,
+          2,
+          4
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n04_compare",
+        "operation": "compare_fraction",
+        "params": {
+          "a": "1/2",
+          "b": "2/4"
+        }
+      },
+      "expected": "=",
+      "representation": "fraction_pair",
+      "method_id": "n04_compare.equal_strips"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.0",
+      "operation": "compare_fraction",
+      "variant": "compare_fraction",
+      "candidate": {
+        "skill": "n04_compare",
+        "kind": "compare_fraction",
+        "values": [
+          2,
+          3,
+          3,
+          5
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n04_compare",
+        "operation": "compare_fraction",
+        "params": {
+          "a": "2/3",
+          "b": "3/5"
+        }
+      },
+      "expected": ">",
+      "representation": "fraction_pair",
+      "method_id": "n04_compare.equal_strips"
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "n04_compare.common",
+      "description": {
+        "fr": "Compare seulement les dénominateurs.",
+        "en": "Compares only denominators.",
+        "ar": "يقارن المقامين فقط."
+      },
+      "not_a_diagnosis": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "n04_compare.check",
+      "question": {
+        "fr": "Dans un même gâteau, une moitié est-elle plus grande ou plus petite qu’un quart ?",
+        "en": "In the same cake, is one half bigger or smaller than one quarter?",
+        "ar": "في الكعكة نفسها، هل النصف أكبر من الربع أم أصغر؟"
+      },
+      "requires_server_check": true
+    }
+  ],
+  "remediation": [
+    {
+      "id": "n04_compare.remedy",
+      "text": {
+        "fr": "Superpose deux bandes de même taille puis compare les longueurs coloriées.",
+        "en": "Overlay equal-length strips and compare coloured lengths.",
+        "ar": "قارن شريطين متساويين حسب طول الجزء الملوّن."
+      },
+      "practice_selection": "same_operation_and_level_distinct_candidate",
+      "no_score": true
+    }
+  ],
+  "reference_dialogues": [
+    {
+      "level": 1,
+      "concept_id": "1.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n04_compare.equal_strips",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une fraction décrit des parts égales d’un même tout. Le nombre en bas indique en combien de parts on le coupe (dénominateur). Celui du haut dit combien de parts on prend (numérateur).",
+            "en": "A fraction describes equal parts of the same whole. The bottom number says how many equal parts (denominator). The top number says how many we take (numerator).",
+            "ar": "يصف الكسر أجزاء متساوية من كل واحد. العدد أسفل الخط هو المقام ويبيّن عدد الأجزاء. العدد أعلاه هو البسط ويبيّن كم جزءًا نأخذ."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une fraction décrit des parts égales d’un même tout. Le nombre en bas indique en combien de parts on le coupe (dénominateur). Celui du haut dit combien de parts on prend (numérateur).",
+            "en": "A fraction describes equal parts of the same whole. The bottom number says how many equal parts (denominator). The top number says how many we take (numerator).",
+            "ar": "يصف الكسر أجزاء متساوية من كل واحد. العدد أسفل الخط هو المقام ويبيّن عدد الأجزاء. العدد أعلاه هو البسط ويبيّن كم جزءًا نأخذ."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Les deux touts ont la même taille. Fais des parts de taille identique : 4 parts dans chaque tout. Le nombre de parts coloriées peut changer, mais pas la quantité.",
+            "en": "Both wholes are the same size. Make equal-sized pieces: 4 in each whole. The count of coloured parts may change, but the amount does not.",
+            "ar": "الكلان متساويان. كوّن أجزاء من الحجم نفسه: 4 جزءًا في كل واحد. قد يتغيّر عدد الأجزاء الملونة لكن الكمية ثابتة."
+          },
+          "equation": "1/4 = 1/4 ; 3/4 = 3/4",
+          "action": {
+            "kind": "partition_equal"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compare les quantités coloriées. Comme les parts sont de même taille, compare les nombres du haut.",
+            "en": "Compare shaded amounts. Since pieces have equal size, compare the top numbers.",
+            "ar": "قارن الكميات الملونة. بما أن الأجزاء متساوية الحجم فقارن البسطين."
+          },
+          "equation": "1/4 < 3/4",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compare 3/8 et 2/8. Choisis le signe.",
+            "en": "Compare 3/8 and 2/8. Choose the sign.",
+            "ar": "قارن 3/8 و2/8. اختر الرمز."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": ">"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n04_compare.equal_strips",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une fraction décrit des parts égales d’un même tout. Le nombre en bas indique en combien de parts on le coupe (dénominateur). Celui du haut dit combien de parts on prend (numérateur).",
+            "en": "A fraction describes equal parts of the same whole. The bottom number says how many equal parts (denominator). The top number says how many we take (numerator).",
+            "ar": "يصف الكسر أجزاء متساوية من كل واحد. العدد أسفل الخط هو المقام ويبيّن عدد الأجزاء. العدد أعلاه هو البسط ويبيّن كم جزءًا نأخذ."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une fraction décrit des parts égales d’un même tout. Le nombre en bas indique en combien de parts on le coupe (dénominateur). Celui du haut dit combien de parts on prend (numérateur).",
+            "en": "A fraction describes equal parts of the same whole. The bottom number says how many equal parts (denominator). The top number says how many we take (numerator).",
+            "ar": "يصف الكسر أجزاء متساوية من كل واحد. العدد أسفل الخط هو المقام ويبيّن عدد الأجزاء. العدد أعلاه هو البسط ويبيّن كم جزءًا نأخذ."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Les deux touts ont la même taille. Fais des parts de taille identique : 4 parts dans chaque tout. Le nombre de parts coloriées peut changer, mais pas la quantité.",
+            "en": "Both wholes are the same size. Make equal-sized pieces: 4 in each whole. The count of coloured parts may change, but the amount does not.",
+            "ar": "الكلان متساويان. كوّن أجزاء من الحجم نفسه: 4 جزءًا في كل واحد. قد يتغيّر عدد الأجزاء الملونة لكن الكمية ثابتة."
+          },
+          "equation": "1/2 = 2/4 ; 2/4 = 2/4",
+          "action": {
+            "kind": "partition_equal"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compare les quantités coloriées. Comme les parts sont de même taille, compare les nombres du haut.",
+            "en": "Compare shaded amounts. Since pieces have equal size, compare the top numbers.",
+            "ar": "قارن الكميات الملونة. بما أن الأجزاء متساوية الحجم فقارن البسطين."
+          },
+          "equation": "2/4 = 2/4",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compare 2/3 et 3/6. Choisis le signe.",
+            "en": "Compare 2/3 and 3/6. Choose the sign.",
+            "ar": "قارن 2/3 و3/6. اختر الرمز."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": ">"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n04_compare.equal_strips",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une fraction décrit des parts égales d’un même tout. Le nombre en bas indique en combien de parts on le coupe (dénominateur). Celui du haut dit combien de parts on prend (numérateur).",
+            "en": "A fraction describes equal parts of the same whole. The bottom number says how many equal parts (denominator). The top number says how many we take (numerator).",
+            "ar": "يصف الكسر أجزاء متساوية من كل واحد. العدد أسفل الخط هو المقام ويبيّن عدد الأجزاء. العدد أعلاه هو البسط ويبيّن كم جزءًا نأخذ."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une fraction décrit des parts égales d’un même tout. Le nombre en bas indique en combien de parts on le coupe (dénominateur). Celui du haut dit combien de parts on prend (numérateur).",
+            "en": "A fraction describes equal parts of the same whole. The bottom number says how many equal parts (denominator). The top number says how many we take (numerator).",
+            "ar": "يصف الكسر أجزاء متساوية من كل واحد. العدد أسفل الخط هو المقام ويبيّن عدد الأجزاء. العدد أعلاه هو البسط ويبيّن كم جزءًا نأخذ."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Les deux touts ont la même taille. Fais des parts de taille identique : 15 parts dans chaque tout. Le nombre de parts coloriées peut changer, mais pas la quantité.",
+            "en": "Both wholes are the same size. Make equal-sized pieces: 15 in each whole. The count of coloured parts may change, but the amount does not.",
+            "ar": "الكلان متساويان. كوّن أجزاء من الحجم نفسه: 15 جزءًا في كل واحد. قد يتغيّر عدد الأجزاء الملونة لكن الكمية ثابتة."
+          },
+          "equation": "2/3 = 10/15 ; 3/5 = 9/15",
+          "action": {
+            "kind": "partition_equal"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compare les quantités coloriées. Comme les parts sont de même taille, compare les nombres du haut.",
+            "en": "Compare shaded amounts. Since pieces have equal size, compare the top numbers.",
+            "ar": "قارن الكميات الملونة. بما أن الأجزاء متساوية الحجم فقارن البسطين."
+          },
+          "equation": "10/15 > 9/15",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compare 5/6 et 7/9. Choisis le signe.",
+            "en": "Compare 5/6 and 7/9. Choose the sign.",
+            "ar": "قارن 5/6 و7/9. اختر الرمز."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": ">"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    }
+  ],
+  "reviewer": null,
+  "selection_rules": {
+    "current_hint": "use_exact_operation_values_and_scene_no_answer_leak",
+    "another": "distinct_example_same_operation_and_level",
+    "explain": "different_method_then_checkpoint",
+    "exhaustion": "state_no_new_valid_method_offer_review",
+    "local": "same_quality_requirements"
+  },
+  "guided_plans": [
+    {
+      "id": "n04_compare:1.0:guided",
+      "level": 1,
+      "concept_id": "1.0",
+      "variant": "compare_fraction",
+      "operation": "compare_fraction",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n04_compare",
+        "operation": "compare_fraction",
+        "params": {
+          "a": "1/4",
+          "b": "3/4"
+        }
+      },
+      "method_id": "n04_compare.equal_strips",
+      "intro": {
+        "fr": "Compare 1/4 et 3/4. Choisis le signe.",
+        "en": "Compare 1/4 and 3/4. Choose the sign.",
+        "ar": "قارن 1/4 و3/4. اختر الرمز."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Découpons chaque tout en 4 parts égales. Combien de ces nouvelles parts représentent 1/4 ?",
+          "en": "Cut each whole into 4 equal parts. How many of these new parts represent 1/4?",
+          "ar": "قسّم كل واحد إلى 4 جزءًا متساويًا. كم جزءًا جديدًا يمثل 1/4؟"
+        },
+        "answer_type": "integer",
+        "expected": "1",
+        "on_error": {
+          "fr": "Superpose deux bandes de même taille puis compare les longueurs coloriées.",
+          "en": "Overlay equal-length strips and compare coloured lengths.",
+          "ar": "قارن شريطين متساويين حسب طول الجزء الملوّن."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Compare 3/8 et 2/8. Choisis le signe.",
+          "en": "Compare 3/8 and 2/8. Choose the sign.",
+          "ar": "قارن 3/8 و2/8. اختر الرمز."
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "<",
+            "label": {
+              "fr": "<",
+              "en": "<",
+              "ar": "<"
+            }
+          },
+          {
+            "id": "=",
+            "label": {
+              "fr": "=",
+              "en": "=",
+              "ar": "="
+            }
+          },
+          {
+            "id": ">",
+            "label": {
+              "fr": ">",
+              "en": ">",
+              "ar": ">"
+            }
+          }
+        ],
+        "expected": ">",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Superpose deux bandes de même taille puis compare les longueurs coloriées.",
+          "en": "Overlay equal-length strips and compare coloured lengths.",
+          "ar": "قارن شريطين متساويين حسب طول الجزء الملوّن."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n04_compare.line",
+        "n04_compare.same_denominator"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n04_compare:2.0:guided",
+      "level": 2,
+      "concept_id": "2.0",
+      "variant": "compare_fraction",
+      "operation": "compare_fraction",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n04_compare",
+        "operation": "compare_fraction",
+        "params": {
+          "a": "1/2",
+          "b": "2/4"
+        }
+      },
+      "method_id": "n04_compare.equal_strips",
+      "intro": {
+        "fr": "Compare 1/2 et 2/4. Choisis le signe.",
+        "en": "Compare 1/2 and 2/4. Choose the sign.",
+        "ar": "قارن 1/2 و2/4. اختر الرمز."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Découpons chaque tout en 4 parts égales. Combien de ces nouvelles parts représentent 1/2 ?",
+          "en": "Cut each whole into 4 equal parts. How many of these new parts represent 1/2?",
+          "ar": "قسّم كل واحد إلى 4 جزءًا متساويًا. كم جزءًا جديدًا يمثل 1/2؟"
+        },
+        "answer_type": "integer",
+        "expected": "2",
+        "on_error": {
+          "fr": "Superpose deux bandes de même taille puis compare les longueurs coloriées.",
+          "en": "Overlay equal-length strips and compare coloured lengths.",
+          "ar": "قارن شريطين متساويين حسب طول الجزء الملوّن."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Compare 2/3 et 3/6. Choisis le signe.",
+          "en": "Compare 2/3 and 3/6. Choose the sign.",
+          "ar": "قارن 2/3 و3/6. اختر الرمز."
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "<",
+            "label": {
+              "fr": "<",
+              "en": "<",
+              "ar": "<"
+            }
+          },
+          {
+            "id": "=",
+            "label": {
+              "fr": "=",
+              "en": "=",
+              "ar": "="
+            }
+          },
+          {
+            "id": ">",
+            "label": {
+              "fr": ">",
+              "en": ">",
+              "ar": ">"
+            }
+          }
+        ],
+        "expected": ">",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Superpose deux bandes de même taille puis compare les longueurs coloriées.",
+          "en": "Overlay equal-length strips and compare coloured lengths.",
+          "ar": "قارن شريطين متساويين حسب طول الجزء الملوّن."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n04_compare.line",
+        "n04_compare.same_denominator"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n04_compare:3.0:guided",
+      "level": 3,
+      "concept_id": "3.0",
+      "variant": "compare_fraction",
+      "operation": "compare_fraction",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n04_compare",
+        "operation": "compare_fraction",
+        "params": {
+          "a": "2/3",
+          "b": "3/5"
+        }
+      },
+      "method_id": "n04_compare.equal_strips",
+      "intro": {
+        "fr": "Compare 2/3 et 3/5. Choisis le signe.",
+        "en": "Compare 2/3 and 3/5. Choose the sign.",
+        "ar": "قارن 2/3 و3/5. اختر الرمز."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Découpons chaque tout en 15 parts égales. Combien de ces nouvelles parts représentent 2/3 ?",
+          "en": "Cut each whole into 15 equal parts. How many of these new parts represent 2/3?",
+          "ar": "قسّم كل واحد إلى 15 جزءًا متساويًا. كم جزءًا جديدًا يمثل 2/3؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Superpose deux bandes de même taille puis compare les longueurs coloriées.",
+          "en": "Overlay equal-length strips and compare coloured lengths.",
+          "ar": "قارن شريطين متساويين حسب طول الجزء الملوّن."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Compare 5/6 et 7/9. Choisis le signe.",
+          "en": "Compare 5/6 and 7/9. Choose the sign.",
+          "ar": "قارن 5/6 و7/9. اختر الرمز."
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "<",
+            "label": {
+              "fr": "<",
+              "en": "<",
+              "ar": "<"
+            }
+          },
+          {
+            "id": "=",
+            "label": {
+              "fr": "=",
+              "en": "=",
+              "ar": "="
+            }
+          },
+          {
+            "id": ">",
+            "label": {
+              "fr": ">",
+              "en": ">",
+              "ar": ">"
+            }
+          }
+        ],
+        "expected": ">",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Superpose deux bandes de même taille puis compare les longueurs coloriées.",
+          "en": "Overlay equal-length strips and compare coloured lengths.",
+          "ar": "قارن شريطين متساويين حسب طول الجزء الملوّن."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n04_compare.line",
+        "n04_compare.same_denominator"
+      ],
+      "review_status": "reference"
+    }
+  ]
+}

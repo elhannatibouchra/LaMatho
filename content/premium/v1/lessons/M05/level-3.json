@@ -1,0 +1,250 @@
+{
+  "schema_version": "premium-1",
+  "course_id": "M05",
+  "level": 3,
+  "concepts": [
+    {
+      "id": "3.0",
+      "title": {
+        "fr": "Aire du carré",
+        "en": "Square area",
+        "ar": "مساحة المربع"
+      },
+      "introduction": {
+        "fr": "L’aire mesure la place à l’intérieur d’une figure. Un carré de 1 cm de côté occupe 1 cm². Pour couvrir un rectangle, on peut compter des cases de 1 cm², sans trou ni chevauchement.",
+        "en": "Area measures space inside a shape. A square with 1 cm sides covers 1 cm². Cover a rectangle with 1 cm² tiles without gaps or overlaps.",
+        "ar": "المساحة تقيس الحيز داخل الشكل. مربع ضلعه 1 cm مساحته 1 cm². نغطّي المستطيل بمربعات 1 cm² دون فراغ أو تداخل."
+      },
+      "problem": {
+        "fr": "Quelle est l’aire en cm² d’un carré de côté 18 cm ?",
+        "en": "What is the area in cm² of a square with side 18 cm?",
+        "ar": "ما مساحة مربع ضلعه 18 cm بوحدة cm²؟"
+      },
+      "skill_id": "m05_square",
+      "operation": "area_square",
+      "variant": "area_square",
+      "stages": [
+        {
+          "text": {
+            "fr": "L’aire mesure la place à l’intérieur d’une figure. Un carré de 1 cm de côté occupe 1 cm². Pour couvrir un rectangle, on peut compter des cases de 1 cm², sans trou ni chevauchement.",
+            "en": "Area measures space inside a shape. A square with 1 cm sides covers 1 cm². Cover a rectangle with 1 cm² tiles without gaps or overlaps.",
+            "ar": "المساحة تقيس الحيز داخل الشكل. مربع ضلعه 1 cm مساحته 1 cm². نغطّي المستطيل بمربعات 1 cm² دون فراغ أو تداخل."
+          },
+          "visual": {
+            "kind": "area_grid",
+            "spec": {
+              "skill_id": "m05_square",
+              "operation": "area_square",
+              "params": {
+                "side": 18,
+                "unit": "cm"
+              }
+            },
+            "length": 18,
+            "width": 18,
+            "unit": "cm",
+            "cell_area": "1 cm²"
+          }
+        },
+        {
+          "text": {
+            "fr": "Trace 18 lignes de 18 cases. Chaque case représente 1 cm². Multiplie le nombre de lignes par le nombre de cases dans une ligne.",
+            "en": "Draw 18 rows of 18 cells. Each cell represents 1 cm². Multiply rows by cells in a row.",
+            "ar": "ارسم 18 صفوف في كل منها 18 خانات. تمثّل كل خانة 1 cm². اضرب الصفوف في عدد الخانات في الصف."
+          },
+          "visual": {
+            "kind": "area_grid",
+            "spec": {
+              "skill_id": "m05_square",
+              "operation": "area_square",
+              "params": {
+                "side": 18,
+                "unit": "cm"
+              }
+            },
+            "length": 18,
+            "width": 18,
+            "unit": "cm",
+            "cell_area": "1 cm²"
+          },
+          "equation": "18 × 18 = 324 cm²",
+          "action": {
+            "kind": "fill_grid"
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifie en comptant les groupes de cases. L’aire s’exprime en cm², pas en cm.",
+            "en": "Check by counting groups of cells. Area is in cm², not cm.",
+            "ar": "تحقّق بعدّ مجموعات الخانات. المساحة بوحدة cm² لا cm."
+          },
+          "visual": {
+            "kind": "area_grid",
+            "spec": {
+              "skill_id": "m05_square",
+              "operation": "area_square",
+              "params": {
+                "side": 18,
+                "unit": "cm"
+              }
+            },
+            "length": 18,
+            "width": 18,
+            "unit": "cm",
+            "cell_area": "1 cm²"
+          },
+          "equation": "324 cm²"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Quelle est l’aire en cm² d’un carré de côté 25 cm ?",
+          "en": "What is the area in cm² of a square with side 25 cm?",
+          "ar": "ما مساحة مربع ضلعه 25 cm بوحدة cm²؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "area_grid",
+          "length": 25,
+          "width": 25
+        }
+      },
+      "recap": {
+        "fr": "Colorie une ligne, puis reproduis-la sur toutes les lignes et compte les cases.",
+        "en": "Shade one row, repeat it on all rows and count cells.",
+        "ar": "لوّن صفًا ثم كرّره في جميع الصفوف وعدّ الخانات."
+      },
+      "learning_outcome": {
+        "fr": "Mesurer une surface",
+        "en": "Measure area",
+        "ar": "قياس المساحة"
+      },
+      "review_status": "draft"
+    },
+    {
+      "id": "3.1",
+      "title": {
+        "fr": "Aire du rectangle",
+        "en": "Rectangle area",
+        "ar": "مساحة المستطيل"
+      },
+      "introduction": {
+        "fr": "L’aire mesure la place à l’intérieur d’une figure. Un carré de 1 cm de côté occupe 1 cm². Pour couvrir un rectangle, on peut compter des cases de 1 cm², sans trou ni chevauchement.",
+        "en": "Area measures space inside a shape. A square with 1 cm sides covers 1 cm². Cover a rectangle with 1 cm² tiles without gaps or overlaps.",
+        "ar": "المساحة تقيس الحيز داخل الشكل. مربع ضلعه 1 cm مساحته 1 cm². نغطّي المستطيل بمربعات 1 cm² دون فراغ أو تداخل."
+      },
+      "problem": {
+        "fr": "Quelle est l’aire en cm² d’un rectangle de 21 cm sur 12 cm ?",
+        "en": "What is the area in cm² of a 21 cm by 12 cm rectangle?",
+        "ar": "ما مساحة مستطيل طوله 21 cm وعرضه 12 cm بوحدة cm²؟"
+      },
+      "skill_id": "m05_rectangle",
+      "operation": "area_rectangle",
+      "variant": "area_rectangle",
+      "stages": [
+        {
+          "text": {
+            "fr": "L’aire mesure la place à l’intérieur d’une figure. Un carré de 1 cm de côté occupe 1 cm². Pour couvrir un rectangle, on peut compter des cases de 1 cm², sans trou ni chevauchement.",
+            "en": "Area measures space inside a shape. A square with 1 cm sides covers 1 cm². Cover a rectangle with 1 cm² tiles without gaps or overlaps.",
+            "ar": "المساحة تقيس الحيز داخل الشكل. مربع ضلعه 1 cm مساحته 1 cm². نغطّي المستطيل بمربعات 1 cm² دون فراغ أو تداخل."
+          },
+          "visual": {
+            "kind": "area_grid",
+            "spec": {
+              "skill_id": "m05_rectangle",
+              "operation": "area_rectangle",
+              "params": {
+                "length": 21,
+                "width": 12,
+                "unit": "cm"
+              }
+            },
+            "length": 21,
+            "width": 12,
+            "unit": "cm",
+            "cell_area": "1 cm²"
+          }
+        },
+        {
+          "text": {
+            "fr": "Trace 12 lignes de 21 cases. Chaque case représente 1 cm². Multiplie le nombre de lignes par le nombre de cases dans une ligne.",
+            "en": "Draw 12 rows of 21 cells. Each cell represents 1 cm². Multiply rows by cells in a row.",
+            "ar": "ارسم 12 صفوف في كل منها 21 خانات. تمثّل كل خانة 1 cm². اضرب الصفوف في عدد الخانات في الصف."
+          },
+          "visual": {
+            "kind": "area_grid",
+            "spec": {
+              "skill_id": "m05_rectangle",
+              "operation": "area_rectangle",
+              "params": {
+                "length": 21,
+                "width": 12,
+                "unit": "cm"
+              }
+            },
+            "length": 21,
+            "width": 12,
+            "unit": "cm",
+            "cell_area": "1 cm²"
+          },
+          "equation": "21 × 12 = 252 cm²",
+          "action": {
+            "kind": "fill_grid"
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifie en comptant les groupes de cases. L’aire s’exprime en cm², pas en cm.",
+            "en": "Check by counting groups of cells. Area is in cm², not cm.",
+            "ar": "تحقّق بعدّ مجموعات الخانات. المساحة بوحدة cm² لا cm."
+          },
+          "visual": {
+            "kind": "area_grid",
+            "spec": {
+              "skill_id": "m05_rectangle",
+              "operation": "area_rectangle",
+              "params": {
+                "length": 21,
+                "width": 12,
+                "unit": "cm"
+              }
+            },
+            "length": 21,
+            "width": 12,
+            "unit": "cm",
+            "cell_area": "1 cm²"
+          },
+          "equation": "252 cm²"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Quelle est l’aire en cm² d’un rectangle de 22 cm sur 12 cm ?",
+          "en": "What is the area in cm² of a 22 cm by 12 cm rectangle?",
+          "ar": "ما مساحة مستطيل طوله 22 cm وعرضه 12 cm بوحدة cm²؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "area_grid",
+          "length": 22,
+          "width": 12
+        }
+      },
+      "recap": {
+        "fr": "Colorie une ligne, puis reproduis-la sur toutes les lignes et compte les cases.",
+        "en": "Shade one row, repeat it on all rows and count cells.",
+        "ar": "لوّن صفًا ثم كرّره في جميع الصفوف وعدّ الخانات."
+      },
+      "learning_outcome": {
+        "fr": "Mesurer une surface",
+        "en": "Measure area",
+        "ar": "قياس المساحة"
+      },
+      "review_status": "draft"
+    }
+  ],
+  "units": {},
+  "review_status": "draft"
+}

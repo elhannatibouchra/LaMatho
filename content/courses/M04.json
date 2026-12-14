@@ -1,0 +1,751 @@
+{
+  "schema_version": "3.0.0",
+  "id": "M04",
+  "world_id": "matheoria",
+  "title": {
+    "fr": "Temps et durées",
+    "en": "Time and durations",
+    "ar": "الوقت والمدد"
+  },
+  "status": "reference",
+  "duration_minutes": 8,
+  "objectives": [
+    {
+      "fr": "Convertir les unités de temps",
+      "en": "Convert time units",
+      "ar": "تحويل وحدات الزمن"
+    },
+    {
+      "fr": "Calculer une durée",
+      "en": "Calculate elapsed time",
+      "ar": "حساب مدة"
+    }
+  ],
+  "skills": [
+    {
+      "id": "m04_convert",
+      "label": {
+        "fr": "Convertir les unités de temps",
+        "en": "Convert time units",
+        "ar": "تحويل وحدات الزمن"
+      },
+      "essential": true
+    },
+    {
+      "id": "m04_duration",
+      "label": {
+        "fr": "Calculer une durée",
+        "en": "Calculate elapsed time",
+        "ar": "حساب مدة"
+      },
+      "essential": true
+    }
+  ],
+  "intro": {
+    "fr": "Le gardien doit ouvrir la porte à l’heure prévue.",
+    "en": "The keeper must open the gate at the scheduled time.",
+    "ar": "على الحارس فتح الباب في الوقت المحدد."
+  },
+  "examples": [
+    {
+      "question": {
+        "fr": "Observe cet exemple guidé.",
+        "en": "Follow this worked example.",
+        "ar": "تابع هذا المثال الموجه."
+      },
+      "solution": {
+        "fr": "La visite commence à 9:45 et finit à 10:15.\nDe 9:45 à 10:00 : 15 min.\nPuis 15 min : la durée totale est 30 min.",
+        "en": "The visit starts at 9:45 and ends at 10:15.\nFrom 9:45 to 10:00: 15 min.\nThen 15 min: total duration is 30 min.",
+        "ar": "تبدأ الزيارة في 9:45 وتنتهي في 10:15.\nمن 9:45 إلى 10:00: 15 min.\nثم 15 min: المدة الكلية 30 min."
+      }
+    }
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "label": {
+        "fr": "Facile",
+        "en": "Easy",
+        "ar": "سهل"
+      },
+      "exercises": [
+        {
+          "skill_id": "m04_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "2",
+            "from_unit": "h",
+            "to_unit": "min",
+            "dimension": "time"
+          },
+          "question": {
+            "fr": "Convertis 2 h en min.",
+            "en": "Convert 2 h to min.",
+            "ar": "حول 2 h إلى min."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "120"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "2 h = 120 min",
+            "en": "2 h = 120 min",
+            "ar": "2 h = 120 min"
+          },
+          "source": "reference",
+          "id": "m04_e01",
+          "level": 1
+        },
+        {
+          "skill_id": "m04_duration",
+          "operation": "subtract",
+          "params": {
+            "a": 510,
+            "b": 480,
+            "context": "elapsed_minutes",
+            "start_minute": 480,
+            "end_minute": 510
+          },
+          "question": {
+            "fr": "Un trajet commence à 8:00 et finit à 8:30 le même jour. Combien de minutes dure-t-il ?",
+            "en": "A trip starts at 8:00 and ends at 8:30 on the same day. How many minutes does it last?",
+            "ar": "تبدأ الرحلة في 8:00 وتنتهي في 8:30 في اليوم نفسه. كم دقيقة تستغرق؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "30"
+          },
+          "hint": {
+            "fr": "Compte les minutes jusqu’à l’heure suivante, puis celles qui restent.",
+            "en": "Count minutes to the next hour, then the remaining minutes.",
+            "ar": "عد الدقائق إلى الساعة التالية ثم الدقائق المتبقية."
+          },
+          "explanation": {
+            "fr": "510 - 480 = 30 min",
+            "en": "510 - 480 = 30 min",
+            "ar": "510 - 480 = 30 min"
+          },
+          "source": "reference",
+          "id": "m04_e02",
+          "level": 1
+        },
+        {
+          "skill_id": "m04_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "3",
+            "from_unit": "min",
+            "to_unit": "s",
+            "dimension": "time"
+          },
+          "question": {
+            "fr": "Convertis 3 min en s.",
+            "en": "Convert 3 min to s.",
+            "ar": "حول 3 min إلى s."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "180"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "3 min = 180 s",
+            "en": "3 min = 180 s",
+            "ar": "3 min = 180 s"
+          },
+          "source": "reference",
+          "id": "m04_e03",
+          "level": 1
+        },
+        {
+          "skill_id": "m04_duration",
+          "operation": "subtract",
+          "params": {
+            "a": 595,
+            "b": 550,
+            "context": "elapsed_minutes",
+            "start_minute": 550,
+            "end_minute": 595
+          },
+          "question": {
+            "fr": "Un trajet commence à 9:10 et finit à 9:55 le même jour. Combien de minutes dure-t-il ?",
+            "en": "A trip starts at 9:10 and ends at 9:55 on the same day. How many minutes does it last?",
+            "ar": "تبدأ الرحلة في 9:10 وتنتهي في 9:55 في اليوم نفسه. كم دقيقة تستغرق؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "45"
+          },
+          "hint": {
+            "fr": "Compte les minutes jusqu’à l’heure suivante, puis celles qui restent.",
+            "en": "Count minutes to the next hour, then the remaining minutes.",
+            "ar": "عد الدقائق إلى الساعة التالية ثم الدقائق المتبقية."
+          },
+          "explanation": {
+            "fr": "595 - 550 = 45 min",
+            "en": "595 - 550 = 45 min",
+            "ar": "595 - 550 = 45 min"
+          },
+          "source": "reference",
+          "id": "m04_e04",
+          "level": 1
+        },
+        {
+          "skill_id": "m04_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "4",
+            "from_unit": "h",
+            "to_unit": "min",
+            "dimension": "time"
+          },
+          "question": {
+            "fr": "Convertis 4 h en min.",
+            "en": "Convert 4 h to min.",
+            "ar": "حول 4 h إلى min."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "240"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "4 h = 240 min",
+            "en": "4 h = 240 min",
+            "ar": "4 h = 240 min"
+          },
+          "source": "reference",
+          "id": "m04_e05",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "label": {
+        "fr": "Intermédiaire",
+        "en": "Intermediate",
+        "ar": "متوسط"
+      },
+      "exercises": [
+        {
+          "skill_id": "m04_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "180",
+            "from_unit": "min",
+            "to_unit": "h",
+            "dimension": "time"
+          },
+          "question": {
+            "fr": "Convertis 180 min en h.",
+            "en": "Convert 180 min to h.",
+            "ar": "حول 180 min إلى h."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "3"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "180 min = 3 h",
+            "en": "180 min = 3 h",
+            "ar": "180 min = 3 h"
+          },
+          "source": "reference",
+          "id": "m04_e06",
+          "level": 2
+        },
+        {
+          "skill_id": "m04_duration",
+          "operation": "subtract",
+          "params": {
+            "a": 630,
+            "b": 585,
+            "context": "elapsed_minutes",
+            "start_minute": 585,
+            "end_minute": 630
+          },
+          "question": {
+            "fr": "Un trajet commence à 9:45 et finit à 10:30 le même jour. Combien de minutes dure-t-il ?",
+            "en": "A trip starts at 9:45 and ends at 10:30 on the same day. How many minutes does it last?",
+            "ar": "تبدأ الرحلة في 9:45 وتنتهي في 10:30 في اليوم نفسه. كم دقيقة تستغرق؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "45"
+          },
+          "hint": {
+            "fr": "Compte les minutes jusqu’à l’heure suivante, puis celles qui restent.",
+            "en": "Count minutes to the next hour, then the remaining minutes.",
+            "ar": "عد الدقائق إلى الساعة التالية ثم الدقائق المتبقية."
+          },
+          "explanation": {
+            "fr": "630 - 585 = 45 min",
+            "en": "630 - 585 = 45 min",
+            "ar": "630 - 585 = 45 min"
+          },
+          "source": "reference",
+          "id": "m04_e07",
+          "level": 2
+        },
+        {
+          "skill_id": "m04_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "420",
+            "from_unit": "s",
+            "to_unit": "min",
+            "dimension": "time"
+          },
+          "question": {
+            "fr": "Convertis 420 s en min.",
+            "en": "Convert 420 s to min.",
+            "ar": "حول 420 s إلى min."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "7"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "420 s = 7 min",
+            "en": "420 s = 7 min",
+            "ar": "420 s = 7 min"
+          },
+          "source": "reference",
+          "id": "m04_e08",
+          "level": 2
+        },
+        {
+          "skill_id": "m04_duration",
+          "operation": "subtract",
+          "params": {
+            "a": 775,
+            "b": 715,
+            "context": "elapsed_minutes",
+            "start_minute": 715,
+            "end_minute": 775
+          },
+          "question": {
+            "fr": "Un trajet commence à 11:55 et finit à 12:55 le même jour. Combien de minutes dure-t-il ?",
+            "en": "A trip starts at 11:55 and ends at 12:55 on the same day. How many minutes does it last?",
+            "ar": "تبدأ الرحلة في 11:55 وتنتهي في 12:55 في اليوم نفسه. كم دقيقة تستغرق؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "60"
+          },
+          "hint": {
+            "fr": "Compte les minutes jusqu’à l’heure suivante, puis celles qui restent.",
+            "en": "Count minutes to the next hour, then the remaining minutes.",
+            "ar": "عد الدقائق إلى الساعة التالية ثم الدقائق المتبقية."
+          },
+          "explanation": {
+            "fr": "775 - 715 = 60 min",
+            "en": "775 - 715 = 60 min",
+            "ar": "775 - 715 = 60 min"
+          },
+          "source": "reference",
+          "id": "m04_e09",
+          "level": 2
+        },
+        {
+          "skill_id": "m04_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "8",
+            "from_unit": "min",
+            "to_unit": "s",
+            "dimension": "time"
+          },
+          "question": {
+            "fr": "Convertis 8 min en s.",
+            "en": "Convert 8 min to s.",
+            "ar": "حول 8 min إلى s."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "480"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "8 min = 480 s",
+            "en": "8 min = 480 s",
+            "ar": "8 min = 480 s"
+          },
+          "source": "reference",
+          "id": "m04_e10",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "label": {
+        "fr": "Avancé",
+        "en": "Advanced",
+        "ar": "متقدم"
+      },
+      "exercises": [
+        {
+          "skill_id": "m04_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "3",
+            "from_unit": "h",
+            "to_unit": "s",
+            "dimension": "time"
+          },
+          "question": {
+            "fr": "Convertis 3 h en s.",
+            "en": "Convert 3 h to s.",
+            "ar": "حول 3 h إلى s."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "10800"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "3 h = 10800 s",
+            "en": "3 h = 10800 s",
+            "ar": "3 h = 10800 s"
+          },
+          "source": "reference",
+          "id": "m04_e11",
+          "level": 3
+        },
+        {
+          "skill_id": "m04_duration",
+          "operation": "subtract",
+          "params": {
+            "a": 720,
+            "b": 555,
+            "context": "elapsed_minutes",
+            "start_minute": 555,
+            "end_minute": 720
+          },
+          "question": {
+            "fr": "Un trajet commence à 9:15 et finit à 12:00 le même jour. Combien de minutes dure-t-il ?",
+            "en": "A trip starts at 9:15 and ends at 12:00 on the same day. How many minutes does it last?",
+            "ar": "تبدأ الرحلة في 9:15 وتنتهي في 12:00 في اليوم نفسه. كم دقيقة تستغرق؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "165"
+          },
+          "hint": {
+            "fr": "Compte les minutes jusqu’à l’heure suivante, puis celles qui restent.",
+            "en": "Count minutes to the next hour, then the remaining minutes.",
+            "ar": "عد الدقائق إلى الساعة التالية ثم الدقائق المتبقية."
+          },
+          "explanation": {
+            "fr": "720 - 555 = 165 min",
+            "en": "720 - 555 = 165 min",
+            "ar": "720 - 555 = 165 min"
+          },
+          "source": "reference",
+          "id": "m04_e12",
+          "level": 3
+        },
+        {
+          "skill_id": "m04_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "7200",
+            "from_unit": "s",
+            "to_unit": "h",
+            "dimension": "time"
+          },
+          "question": {
+            "fr": "Convertis 7200 s en h.",
+            "en": "Convert 7200 s to h.",
+            "ar": "حول 7200 s إلى h."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "2"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "7200 s = 2 h",
+            "en": "7200 s = 2 h",
+            "ar": "7200 s = 2 h"
+          },
+          "source": "reference",
+          "id": "m04_e13",
+          "level": 3
+        },
+        {
+          "skill_id": "m04_duration",
+          "operation": "subtract",
+          "params": {
+            "a": 1285,
+            "b": 1130,
+            "context": "elapsed_minutes",
+            "start_minute": 1130,
+            "end_minute": 1285
+          },
+          "question": {
+            "fr": "Un trajet commence à 18:50 et finit à 21:25 le même jour. Combien de minutes dure-t-il ?",
+            "en": "A trip starts at 18:50 and ends at 21:25 on the same day. How many minutes does it last?",
+            "ar": "تبدأ الرحلة في 18:50 وتنتهي في 21:25 في اليوم نفسه. كم دقيقة تستغرق؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "155"
+          },
+          "hint": {
+            "fr": "Compte les minutes jusqu’à l’heure suivante, puis celles qui restent.",
+            "en": "Count minutes to the next hour, then the remaining minutes.",
+            "ar": "عد الدقائق إلى الساعة التالية ثم الدقائق المتبقية."
+          },
+          "explanation": {
+            "fr": "1285 - 1130 = 155 min",
+            "en": "1285 - 1130 = 155 min",
+            "ar": "1285 - 1130 = 155 min"
+          },
+          "source": "reference",
+          "id": "m04_e14",
+          "level": 3
+        },
+        {
+          "skill_id": "m04_convert",
+          "operation": "unit_convert",
+          "params": {
+            "value": "540",
+            "from_unit": "min",
+            "to_unit": "h",
+            "dimension": "time"
+          },
+          "question": {
+            "fr": "Convertis 540 min en h.",
+            "en": "Convert 540 min to h.",
+            "ar": "حول 540 min إلى h."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "9"
+          },
+          "hint": {
+            "fr": "Utilise le facteur exact entre les deux unités.",
+            "en": "Use the exact factor between the two units.",
+            "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+          },
+          "explanation": {
+            "fr": "540 min = 9 h",
+            "en": "540 min = 9 h",
+            "ar": "540 min = 9 h"
+          },
+          "source": "reference",
+          "id": "m04_e15",
+          "level": 3
+        }
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "skill_id": "m04_convert",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "1 h = ? min",
+        "en": "1 h = ? min",
+        "ar": "1 h = ? min"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "60",
+            "en": "60",
+            "ar": "60"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "100",
+            "en": "100",
+            "ar": "100"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "fr": "3600",
+            "en": "3600",
+            "ar": "3600"
+          }
+        }
+      ],
+      "correct_choice_id": "a",
+      "remediation": {
+        "fr": "1 h = 60 min",
+        "en": "1 h = 60 min",
+        "ar": "1 h = 60 min"
+      }
+    },
+    {
+      "skill_id": "m04_duration",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "De 10:50 à 11:10, combien de minutes ?",
+        "en": "From 10:50 to 11:10, how many minutes?",
+        "ar": "من 10:50 إلى 11:10، كم دقيقة؟"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "20",
+            "en": "20",
+            "ar": "20"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "60",
+            "en": "60",
+            "ar": "60"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "fr": "40",
+            "en": "40",
+            "ar": "40"
+          }
+        }
+      ],
+      "correct_choice_id": "a",
+      "remediation": {
+        "fr": "10 + 10 = 20 min",
+        "en": "10 + 10 = 20 min",
+        "ar": "10 + 10 = 20 min"
+      }
+    }
+  ],
+  "bonus": {
+    "id": "bonus_m04",
+    "title": {
+      "fr": "La tour des horloges",
+      "en": "Clock tower",
+      "ar": "برج الساعات"
+    },
+    "instructions": {
+      "fr": "Résous les deux énigmes pour aider le monde et débloquer ta récompense.",
+      "en": "Solve both puzzles to help the world and unlock your reward.",
+      "ar": "حل اللغزين لمساعدة العالم وفتح مكافأتك."
+    },
+    "exercises": [
+      {
+        "skill_id": "m04_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "4",
+          "from_unit": "h",
+          "to_unit": "s",
+          "dimension": "time"
+        },
+        "question": {
+          "fr": "Convertis 4 h en s.",
+          "en": "Convert 4 h to s.",
+          "ar": "حول 4 h إلى s."
+        },
+        "answer": {
+          "type": "integer",
+          "value": "14400"
+        },
+        "hint": {
+          "fr": "Utilise le facteur exact entre les deux unités.",
+          "en": "Use the exact factor between the two units.",
+          "ar": "استعمل معامل التحويل الدقيق بين الوحدتين."
+        },
+        "explanation": {
+          "fr": "4 h = 14400 s",
+          "en": "4 h = 14400 s",
+          "ar": "4 h = 14400 s"
+        },
+        "source": "reference",
+        "id": "m04_e16",
+        "level": 3
+      },
+      {
+        "skill_id": "m04_duration",
+        "operation": "subtract",
+        "params": {
+          "a": 870,
+          "b": 695,
+          "context": "elapsed_minutes",
+          "start_minute": 695,
+          "end_minute": 870
+        },
+        "question": {
+          "fr": "Un trajet commence à 11:35 et finit à 14:30 le même jour. Combien de minutes dure-t-il ?",
+          "en": "A trip starts at 11:35 and ends at 14:30 on the same day. How many minutes does it last?",
+          "ar": "تبدأ الرحلة في 11:35 وتنتهي في 14:30 في اليوم نفسه. كم دقيقة تستغرق؟"
+        },
+        "answer": {
+          "type": "integer",
+          "value": "175"
+        },
+        "hint": {
+          "fr": "Compte les minutes jusqu’à l’heure suivante, puis celles qui restent.",
+          "en": "Count minutes to the next hour, then the remaining minutes.",
+          "ar": "عد الدقائق إلى الساعة التالية ثم الدقائق المتبقية."
+        },
+        "explanation": {
+          "fr": "870 - 695 = 175 min",
+          "en": "870 - 695 = 175 min",
+          "ar": "870 - 695 = 175 min"
+        },
+        "source": "reference",
+        "id": "m04_e17",
+        "level": 3
+      }
+    ],
+    "reward_id": "reward_m04",
+    "reward_name": {
+      "fr": "Gardien du temps",
+      "en": "Time guardian",
+      "ar": "حارس الوقت"
+    }
+  }
+}

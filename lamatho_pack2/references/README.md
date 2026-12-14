@@ -1,0 +1,1 @@
+Maquettes originales de direction artistique. Références visuelles uniquement : jamais comme interface interactive ni comme preuve du rendu réel. Les textes/valeurs et le nombre de cours des anciennes maquettes ne sont pas contractuels. Le Master Prompt V3 (5+5+5) prévaut.

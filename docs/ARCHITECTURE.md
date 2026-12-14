@@ -1,0 +1,9 @@
+# Architecture de la V0.1
+
+- **Frontend**. React Router et i18next portent les parcours communs. `pack-assets.js` raccorde les deux packs. `worlds.jsx` regroupe les scènes et leur caméra. `guides.jsx` et `guides-data.js` mutualisent le cours guidé. `learning.jsx` gère les essais et les défis. `voice.js` adapte les API Web Speech.
+- **Backend**. FastAPI sert l’application compilée et l’API sous la même origine. Pydantic filtre les données reçues. `math_engine.py` valide les paramètres et calcule les réponses. `learning.py` contrôle les transitions, la remédiation et les attributions. `groq_pool.py` ne reçoit que des paramètres pédagogiques.
+- **Données**. `content/` contient le catalogue et les 3 fichiers cours importés sans modification du Pack 6. Les fichiers privés restent côté serveur. L’API projette seulement métadonnées, objectifs, explications et exemples guidés du contenu de cours. La correction privée d’un exercice est renvoyée après tentative selon la règle de tutorat.
+- **SQLite**. La migration 2 ajoute la reprise du parcours initial et l’achèvement des leçons guidées. Les comptes de la V0.1 reprennent directement, et leurs données sont conservées. Les états pédagogiques appartiennent au compte SQL. Les tentatives, gains et récompenses ont des clés uniques. Les hashes récents réduisent la répétition. Le pool est persistant et indépendant des utilisateurs.
+- **Identité**. Argon2id, cookies opaques avec expiration, révocation, hash du jeton stocké et contrôle d’origine sur les mutations. Un invité peut transformer son profil en compte sans perdre ses gains. Pour un déploiement futur, configurer HTTPS, `LAMATHO_SECURE_COOKIE=1`, une liste d’origines explicite et une base persistante.
+
+Lancer la démo depuis la racine du projet. Elle lie le serveur à `127.0.0.1`. La version stable a un dossier, une DB et un port distincts.

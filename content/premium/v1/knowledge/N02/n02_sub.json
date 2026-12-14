@@ -1,0 +1,1369 @@
+{
+  "schema_version": "premium-1",
+  "id": "n02_sub",
+  "review_status": "reference",
+  "course_id": "N02",
+  "skill_id": "n02_sub",
+  "operations": [
+    "subtract"
+  ],
+  "levels": [
+    1,
+    2,
+    3
+  ],
+  "prerequisite_ids": [],
+  "definition": {
+    "fr": "Tu donnes des objets et tu cherches ce qui reste. Si les unités ne suffisent pas, tu peux ouvrir un paquet de 10. Tu gardes la même quantité totale avant de retirer les objets.",
+    "en": "You give away objects and find what is left. If there are too few ones, open a bundle of 10. The total stays the same before taking objects away.",
+    "ar": "تعطي أشياء وتبحث عمّا بقي. إذا لم تكف الآحاد فافتح حزمة من 10. تبقى الكمية نفسها قبل الطرح."
+  },
+  "vocabulary": [
+    {
+      "term": {
+        "fr": "Soustraire",
+        "en": "Subtract",
+        "ar": "الطرح"
+      },
+      "definition": {
+        "fr": "Tu donnes des objets et tu cherches ce qui reste. Si les unités ne suffisent pas, tu peux ouvrir un paquet de 10. Tu gardes la même quantité totale avant de retirer les objets.",
+        "en": "You give away objects and find what is left. If there are too few ones, open a bundle of 10. The total stays the same before taking objects away.",
+        "ar": "تعطي أشياء وتبحث عمّا بقي. إذا لم تكف الآحاد فافتح حزمة من 10. تبقى الكمية نفسها قبل الطرح."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "n02_sub.exchange_columns",
+      "representation": "integer_columns",
+      "explanation": {
+        "fr": "Commence par les unités. Si le chiffre du haut est trop petit, transforme 1 dizaine en 10 unités. Barre les anciens chiffres et écris les nouveaux. Retire ensuite les unités puis les dizaines restantes.",
+        "en": "Start with ones. If the top digit is too small, exchange 1 ten for 10 ones. Cross out old digits and write new ones. Then subtract ones and the remaining tens.",
+        "ar": "ابدأ بالآحاد. إذا كان الرقم الأعلى صغيرًا، بدّل عشرة واحدة بـ 10 آحاد. اشطب الأرقام القديمة واكتب الجديدة. اطرح الآحاد ثم العشرات الباقية."
+      },
+      "conditions": {
+        "operations": [
+          "subtract"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Dans 84 − 68, peut-on retirer 8 unités de 4 unités sans ouvrir de paquet ?",
+        "en": "In 84 − 68, can we remove 8 ones from 4 without opening a bundle?",
+        "ar": "في 84 − 68، هل نطرح 8 آحاد من 4 دون فتح حزمة؟"
+      }
+    },
+    {
+      "id": "n02_sub.unbundle",
+      "representation": "base10_groups",
+      "explanation": {
+        "fr": "Construis le premier nombre avec des paquets et des objets seuls. Ouvre un paquet si nécessaire, puis retire exactement la quantité demandée. Compte ce qui reste.",
+        "en": "Build the first number with bundles and loose objects. Open a bundle if needed, remove exactly the requested amount and count what is left.",
+        "ar": "مثّل العدد الأول بالحزم والأشياء المنفردة. افتح حزمة عند الحاجة ثم احذف الكمية المطلوبة بالضبط وعدّ ما بقي."
+      },
+      "conditions": {
+        "operations": [
+          "subtract"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Dans 84 − 68, peut-on retirer 8 unités de 4 unités sans ouvrir de paquet ?",
+        "en": "In 84 − 68, can we remove 8 ones from 4 without opening a bundle?",
+        "ar": "في 84 − 68، هل نطرح 8 آحاد من 4 دون فتح حزمة؟"
+      }
+    },
+    {
+      "id": "n02_sub.count_up",
+      "representation": "number_line",
+      "explanation": {
+        "fr": "Pars du nombre que tu enlèves. Avance jusqu’au grand nombre en passant par des dizaines rondes. Additionne les longueurs de tes sauts : c’est la différence.",
+        "en": "Start at the number being removed. Jump up to the larger number using round tens. Add the jump lengths to find the difference.",
+        "ar": "ابدأ بالعدد المطروح. اقفز حتى العدد الأكبر مرورًا بالعشرات الكاملة. اجمع أطوال القفزات لتحصل على الفرق."
+      },
+      "conditions": {
+        "operations": [
+          "subtract"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Dans 84 − 68, peut-on retirer 8 unités de 4 unités sans ouvrir de paquet ?",
+        "en": "In 84 − 68, can we remove 8 ones from 4 without opening a bundle?",
+        "ar": "في 84 − 68، هل نطرح 8 آحاد من 4 دون فتح حزمة؟"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "level": 1,
+      "concept_id": "1.2",
+      "operation": "subtract",
+      "variant": "subtract_plain",
+      "candidate": {
+        "skill": "n02_sub",
+        "kind": "subtract",
+        "values": [
+          76,
+          32
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n02_sub",
+        "operation": "subtract",
+        "params": {
+          "a": 76,
+          "b": 32
+        }
+      },
+      "expected": "44",
+      "representation": "integer_columns",
+      "method_id": "n02_sub.exchange_columns"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.3",
+      "operation": "subtract",
+      "variant": "subtract_exchange",
+      "candidate": {
+        "skill": "n02_sub",
+        "kind": "subtract",
+        "values": [
+          84,
+          68
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n02_sub",
+        "operation": "subtract",
+        "params": {
+          "a": 84,
+          "b": 68
+        }
+      },
+      "expected": "16",
+      "representation": "integer_columns",
+      "method_id": "n02_sub.exchange_columns"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.2",
+      "operation": "subtract",
+      "variant": "subtract_plain",
+      "candidate": {
+        "skill": "n02_sub",
+        "kind": "subtract",
+        "values": [
+          786,
+          321
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n02_sub",
+        "operation": "subtract",
+        "params": {
+          "a": 786,
+          "b": 321
+        }
+      },
+      "expected": "465",
+      "representation": "integer_columns",
+      "method_id": "n02_sub.exchange_columns"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.3",
+      "operation": "subtract",
+      "variant": "subtract_exchange",
+      "candidate": {
+        "skill": "n02_sub",
+        "kind": "subtract",
+        "values": [
+          502,
+          187
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n02_sub",
+        "operation": "subtract",
+        "params": {
+          "a": 502,
+          "b": 187
+        }
+      },
+      "expected": "315",
+      "representation": "integer_columns",
+      "method_id": "n02_sub.exchange_columns"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.2",
+      "operation": "subtract",
+      "variant": "subtract_plain",
+      "candidate": {
+        "skill": "n02_sub",
+        "kind": "subtract",
+        "values": [
+          7864,
+          3212
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n02_sub",
+        "operation": "subtract",
+        "params": {
+          "a": 7864,
+          "b": 3212
+        }
+      },
+      "expected": "4652",
+      "representation": "integer_columns",
+      "method_id": "n02_sub.exchange_columns"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.3",
+      "operation": "subtract",
+      "variant": "subtract_exchange",
+      "candidate": {
+        "skill": "n02_sub",
+        "kind": "subtract",
+        "values": [
+          6002,
+          2879
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n02_sub",
+        "operation": "subtract",
+        "params": {
+          "a": 6002,
+          "b": 2879
+        }
+      },
+      "expected": "3123",
+      "representation": "integer_columns",
+      "method_id": "n02_sub.exchange_columns"
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "n02_sub.common",
+      "description": {
+        "fr": "Retire le plus petit chiffre du plus grand dans chaque colonne sans échange.",
+        "en": "Subtracts the smaller digit from the larger in each column without exchanging.",
+        "ar": "يطرح الرقم الأصغر من الأكبر في كل منزلة دون تبديل."
+      },
+      "not_a_diagnosis": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "n02_sub.check",
+      "question": {
+        "fr": "Dans 84 − 68, peut-on retirer 8 unités de 4 unités sans ouvrir de paquet ?",
+        "en": "In 84 − 68, can we remove 8 ones from 4 without opening a bundle?",
+        "ar": "في 84 − 68، هل نطرح 8 آحاد من 4 دون فتح حزمة؟"
+      },
+      "requires_server_check": true
+    }
+  ],
+  "remediation": [
+    {
+      "id": "n02_sub.remedy",
+      "text": {
+        "fr": "Échange 1 dizaine, vérifie que 7 dizaines et 14 unités valent toujours 84.",
+        "en": "Exchange 1 ten, and check that 7 tens and 14 ones still equal 84.",
+        "ar": "بدّل عشرة واحدة وتحقّق أن 7 عشرات و14 آحادًا تساوي 84."
+      },
+      "practice_selection": "same_operation_and_level_distinct_candidate",
+      "no_score": true
+    }
+  ],
+  "reference_dialogues": [
+    {
+      "level": 1,
+      "concept_id": "1.2",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n02_sub.exchange_columns",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tu donnes des objets et tu cherches ce qui reste. Si les unités ne suffisent pas, tu peux ouvrir un paquet de 10. Tu gardes la même quantité totale avant de retirer les objets.",
+            "en": "You give away objects and find what is left. If there are too few ones, open a bundle of 10. The total stays the same before taking objects away.",
+            "ar": "تعطي أشياء وتبحث عمّا بقي. إذا لم تكف الآحاد فافتح حزمة من 10. تبقى الكمية نفسها قبل الطرح."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Pose les nombres l’un sous l’autre. Les unités sont à droite. Aligne aussi les dizaines et les autres colonnes.",
+            "en": "Write numbers one under the other. Ones go on the right. Align tens and all other columns too.",
+            "ar": "اكتب العددين أحدهما تحت الآخر. الآحاد يمينًا. حاذ العشرات وباقي المنازل."
+          },
+          "equation": "76 − 32",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les unités, retire 2 de 6. Il reste 4. Écris 4 dans cette colonne.",
+            "en": "In the ones column, take 2 from 6. That leaves 4. Write 4 in this column.",
+            "ar": "في منزلة الآحاد اطرح 2 من 6. يبقى 4. اكتبه في هذه المنزلة."
+          },
+          "equation": "6 − 2 = 4",
+          "action": {
+            "kind": "reveal_column",
+            "column": 0
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les dizaines, retire 3 de 7. Il reste 4. Écris 4 dans cette colonne.",
+            "en": "In the tens column, take 3 from 7. That leaves 4. Write 4 in this column.",
+            "ar": "في منزلة العشرات اطرح 3 من 7. يبقى 4. اكتبه في هذه المنزلة."
+          },
+          "equation": "7 − 3 = 4",
+          "action": {
+            "kind": "reveal_column",
+            "column": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Lis le résultat. Vérifie avec l’opération inverse : tu dois retrouver le nombre de départ.",
+            "en": "Read the result. Check using the inverse operation: you should get the starting number back.",
+            "ar": "اقرأ الناتج. تحقّق بالعملية العكسية: يجب استعادة العدد الأول."
+          },
+          "equation": "76 − 32 = 44",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 65 − 21.",
+            "en": "Work out 65 − 21.",
+            "ar": "احسب 65 − 21."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "44"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 1,
+      "concept_id": "1.3",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n02_sub.exchange_columns",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tu donnes des objets et tu cherches ce qui reste. Si les unités ne suffisent pas, tu peux ouvrir un paquet de 10. Tu gardes la même quantité totale avant de retirer les objets.",
+            "en": "You give away objects and find what is left. If there are too few ones, open a bundle of 10. The total stays the same before taking objects away.",
+            "ar": "تعطي أشياء وتبحث عمّا بقي. إذا لم تكف الآحاد فافتح حزمة من 10. تبقى الكمية نفسها قبل الطرح."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Pose les nombres l’un sous l’autre. Les unités sont à droite. Aligne aussi les dizaines et les autres colonnes.",
+            "en": "Write numbers one under the other. Ones go on the right. Align tens and all other columns too.",
+            "ar": "اكتب العددين أحدهما تحت الآخر. الآحاد يمينًا. حاذ العشرات وباقي المنازل."
+          },
+          "equation": "84 − 68",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les unités, 4 ne suffit pas pour retirer 8. Échange depuis la gauche : chaque groupe prêté donne 10 dans la colonne voisine. Regarde les chiffres barrés et remplacés. Tu as 14 ici sans changer le nombre de départ. Retire 8, il reste 6.",
+            "en": "In the ones column, 4 is too small to remove 8. Exchange from the left: each borrowed group gives 10 in its neighbouring column. Watch the crossed-out and replaced digits. You have 14 here without changing the starting number. Remove 8, leaving 6.",
+            "ar": "في منزلة الآحاد لا يكفي 4 لطرح 8. بدّل من اليسار: كل مجموعة تعطي 10 في المنزلة المجاورة. لاحظ الأرقام المشطوبة والمعدّلة. لديك 14 هنا دون تغيير العدد الأول. اطرح 8 فيبقى 6."
+          },
+          "equation": "14 − 8 = 6",
+          "action": {
+            "kind": "reveal_column",
+            "column": 0
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les dizaines, retire 6 de 7. Il reste 1. Écris 1 dans cette colonne.",
+            "en": "In the tens column, take 6 from 7. That leaves 1. Write 1 in this column.",
+            "ar": "في منزلة العشرات اطرح 6 من 7. يبقى 1. اكتبه في هذه المنزلة."
+          },
+          "equation": "7 − 6 = 1",
+          "action": {
+            "kind": "reveal_column",
+            "column": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Lis le résultat. Vérifie avec l’opération inverse : tu dois retrouver le nombre de départ.",
+            "en": "Read the result. Check using the inverse operation: you should get the starting number back.",
+            "ar": "اقرأ الناتج. تحقّق بالعملية العكسية: يجب استعادة العدد الأول."
+          },
+          "equation": "84 − 68 = 16",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 73 − 45.",
+            "en": "Work out 73 − 45.",
+            "ar": "احسب 73 − 45."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "28"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.2",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n02_sub.exchange_columns",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tu donnes des objets et tu cherches ce qui reste. Si les unités ne suffisent pas, tu peux ouvrir un paquet de 10. Tu gardes la même quantité totale avant de retirer les objets.",
+            "en": "You give away objects and find what is left. If there are too few ones, open a bundle of 10. The total stays the same before taking objects away.",
+            "ar": "تعطي أشياء وتبحث عمّا بقي. إذا لم تكف الآحاد فافتح حزمة من 10. تبقى الكمية نفسها قبل الطرح."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Pose les nombres l’un sous l’autre. Les unités sont à droite. Aligne aussi les dizaines et les autres colonnes.",
+            "en": "Write numbers one under the other. Ones go on the right. Align tens and all other columns too.",
+            "ar": "اكتب العددين أحدهما تحت الآخر. الآحاد يمينًا. حاذ العشرات وباقي المنازل."
+          },
+          "equation": "786 − 321",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les unités, retire 1 de 6. Il reste 5. Écris 5 dans cette colonne.",
+            "en": "In the ones column, take 1 from 6. That leaves 5. Write 5 in this column.",
+            "ar": "في منزلة الآحاد اطرح 1 من 6. يبقى 5. اكتبه في هذه المنزلة."
+          },
+          "equation": "6 − 1 = 5",
+          "action": {
+            "kind": "reveal_column",
+            "column": 0
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les dizaines, retire 2 de 8. Il reste 6. Écris 6 dans cette colonne.",
+            "en": "In the tens column, take 2 from 8. That leaves 6. Write 6 in this column.",
+            "ar": "في منزلة العشرات اطرح 2 من 8. يبقى 6. اكتبه في هذه المنزلة."
+          },
+          "equation": "8 − 2 = 6",
+          "action": {
+            "kind": "reveal_column",
+            "column": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les centaines, retire 3 de 7. Il reste 4. Écris 4 dans cette colonne.",
+            "en": "In the hundreds column, take 3 from 7. That leaves 4. Write 4 in this column.",
+            "ar": "في منزلة المئات اطرح 3 من 7. يبقى 4. اكتبه في هذه المنزلة."
+          },
+          "equation": "7 − 3 = 4",
+          "action": {
+            "kind": "reveal_column",
+            "column": 2
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Lis le résultat. Vérifie avec l’opération inverse : tu dois retrouver le nombre de départ.",
+            "en": "Read the result. Check using the inverse operation: you should get the starting number back.",
+            "ar": "اقرأ الناتج. تحقّق بالعملية العكسية: يجب استعادة العدد الأول."
+          },
+          "equation": "786 − 321 = 465",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 654 − 213.",
+            "en": "Work out 654 − 213.",
+            "ar": "احسب 654 − 213."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "441"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.3",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n02_sub.exchange_columns",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tu donnes des objets et tu cherches ce qui reste. Si les unités ne suffisent pas, tu peux ouvrir un paquet de 10. Tu gardes la même quantité totale avant de retirer les objets.",
+            "en": "You give away objects and find what is left. If there are too few ones, open a bundle of 10. The total stays the same before taking objects away.",
+            "ar": "تعطي أشياء وتبحث عمّا بقي. إذا لم تكف الآحاد فافتح حزمة من 10. تبقى الكمية نفسها قبل الطرح."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Pose les nombres l’un sous l’autre. Les unités sont à droite. Aligne aussi les dizaines et les autres colonnes.",
+            "en": "Write numbers one under the other. Ones go on the right. Align tens and all other columns too.",
+            "ar": "اكتب العددين أحدهما تحت الآخر. الآحاد يمينًا. حاذ العشرات وباقي المنازل."
+          },
+          "equation": "502 − 187",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les unités, 2 ne suffit pas pour retirer 7. Échange depuis la gauche : chaque groupe prêté donne 10 dans la colonne voisine. Regarde les chiffres barrés et remplacés. Tu as 12 ici sans changer le nombre de départ. Retire 7, il reste 5.",
+            "en": "In the ones column, 2 is too small to remove 7. Exchange from the left: each borrowed group gives 10 in its neighbouring column. Watch the crossed-out and replaced digits. You have 12 here without changing the starting number. Remove 7, leaving 5.",
+            "ar": "في منزلة الآحاد لا يكفي 2 لطرح 7. بدّل من اليسار: كل مجموعة تعطي 10 في المنزلة المجاورة. لاحظ الأرقام المشطوبة والمعدّلة. لديك 12 هنا دون تغيير العدد الأول. اطرح 7 فيبقى 5."
+          },
+          "equation": "12 − 7 = 5",
+          "action": {
+            "kind": "reveal_column",
+            "column": 0
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les dizaines, retire 8 de 9. Il reste 1. Écris 1 dans cette colonne.",
+            "en": "In the tens column, take 8 from 9. That leaves 1. Write 1 in this column.",
+            "ar": "في منزلة العشرات اطرح 8 من 9. يبقى 1. اكتبه في هذه المنزلة."
+          },
+          "equation": "9 − 8 = 1",
+          "action": {
+            "kind": "reveal_column",
+            "column": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les centaines, retire 1 de 4. Il reste 3. Écris 3 dans cette colonne.",
+            "en": "In the hundreds column, take 1 from 4. That leaves 3. Write 3 in this column.",
+            "ar": "في منزلة المئات اطرح 1 من 4. يبقى 3. اكتبه في هذه المنزلة."
+          },
+          "equation": "4 − 1 = 3",
+          "action": {
+            "kind": "reveal_column",
+            "column": 2
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Lis le résultat. Vérifie avec l’opération inverse : tu dois retrouver le nombre de départ.",
+            "en": "Read the result. Check using the inverse operation: you should get the starting number back.",
+            "ar": "اقرأ الناتج. تحقّق بالعملية العكسية: يجب استعادة العدد الأول."
+          },
+          "equation": "502 − 187 = 315",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 810 − 365.",
+            "en": "Work out 810 − 365.",
+            "ar": "احسب 810 − 365."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "445"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.2",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n02_sub.exchange_columns",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tu donnes des objets et tu cherches ce qui reste. Si les unités ne suffisent pas, tu peux ouvrir un paquet de 10. Tu gardes la même quantité totale avant de retirer les objets.",
+            "en": "You give away objects and find what is left. If there are too few ones, open a bundle of 10. The total stays the same before taking objects away.",
+            "ar": "تعطي أشياء وتبحث عمّا بقي. إذا لم تكف الآحاد فافتح حزمة من 10. تبقى الكمية نفسها قبل الطرح."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Pose les nombres l’un sous l’autre. Les unités sont à droite. Aligne aussi les dizaines et les autres colonnes.",
+            "en": "Write numbers one under the other. Ones go on the right. Align tens and all other columns too.",
+            "ar": "اكتب العددين أحدهما تحت الآخر. الآحاد يمينًا. حاذ العشرات وباقي المنازل."
+          },
+          "equation": "7864 − 3212",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les unités, retire 2 de 4. Il reste 2. Écris 2 dans cette colonne.",
+            "en": "In the ones column, take 2 from 4. That leaves 2. Write 2 in this column.",
+            "ar": "في منزلة الآحاد اطرح 2 من 4. يبقى 2. اكتبه في هذه المنزلة."
+          },
+          "equation": "4 − 2 = 2",
+          "action": {
+            "kind": "reveal_column",
+            "column": 0
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les dizaines, retire 1 de 6. Il reste 5. Écris 5 dans cette colonne.",
+            "en": "In the tens column, take 1 from 6. That leaves 5. Write 5 in this column.",
+            "ar": "في منزلة العشرات اطرح 1 من 6. يبقى 5. اكتبه في هذه المنزلة."
+          },
+          "equation": "6 − 1 = 5",
+          "action": {
+            "kind": "reveal_column",
+            "column": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les centaines, retire 2 de 8. Il reste 6. Écris 6 dans cette colonne.",
+            "en": "In the hundreds column, take 2 from 8. That leaves 6. Write 6 in this column.",
+            "ar": "في منزلة المئات اطرح 2 من 8. يبقى 6. اكتبه في هذه المنزلة."
+          },
+          "equation": "8 − 2 = 6",
+          "action": {
+            "kind": "reveal_column",
+            "column": 2
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les milliers, retire 3 de 7. Il reste 4. Écris 4 dans cette colonne.",
+            "en": "In the thousands column, take 3 from 7. That leaves 4. Write 4 in this column.",
+            "ar": "في منزلة الآلاف اطرح 3 من 7. يبقى 4. اكتبه في هذه المنزلة."
+          },
+          "equation": "7 − 3 = 4",
+          "action": {
+            "kind": "reveal_column",
+            "column": 3
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Lis le résultat. Vérifie avec l’opération inverse : tu dois retrouver le nombre de départ.",
+            "en": "Read the result. Check using the inverse operation: you should get the starting number back.",
+            "ar": "اقرأ الناتج. تحقّق بالعملية العكسية: يجب استعادة العدد الأول."
+          },
+          "equation": "7864 − 3212 = 4652",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 6543 − 2132.",
+            "en": "Work out 6543 − 2132.",
+            "ar": "احسب 6543 − 2132."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "4411"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.3",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n02_sub.exchange_columns",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tu donnes des objets et tu cherches ce qui reste. Si les unités ne suffisent pas, tu peux ouvrir un paquet de 10. Tu gardes la même quantité totale avant de retirer les objets.",
+            "en": "You give away objects and find what is left. If there are too few ones, open a bundle of 10. The total stays the same before taking objects away.",
+            "ar": "تعطي أشياء وتبحث عمّا بقي. إذا لم تكف الآحاد فافتح حزمة من 10. تبقى الكمية نفسها قبل الطرح."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Pose les nombres l’un sous l’autre. Les unités sont à droite. Aligne aussi les dizaines et les autres colonnes.",
+            "en": "Write numbers one under the other. Ones go on the right. Align tens and all other columns too.",
+            "ar": "اكتب العددين أحدهما تحت الآخر. الآحاد يمينًا. حاذ العشرات وباقي المنازل."
+          },
+          "equation": "6002 − 2879",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les unités, 2 ne suffit pas pour retirer 9. Échange depuis la gauche : chaque groupe prêté donne 10 dans la colonne voisine. Regarde les chiffres barrés et remplacés. Tu as 12 ici sans changer le nombre de départ. Retire 9, il reste 3.",
+            "en": "In the ones column, 2 is too small to remove 9. Exchange from the left: each borrowed group gives 10 in its neighbouring column. Watch the crossed-out and replaced digits. You have 12 here without changing the starting number. Remove 9, leaving 3.",
+            "ar": "في منزلة الآحاد لا يكفي 2 لطرح 9. بدّل من اليسار: كل مجموعة تعطي 10 في المنزلة المجاورة. لاحظ الأرقام المشطوبة والمعدّلة. لديك 12 هنا دون تغيير العدد الأول. اطرح 9 فيبقى 3."
+          },
+          "equation": "12 − 9 = 3",
+          "action": {
+            "kind": "reveal_column",
+            "column": 0
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les dizaines, retire 7 de 9. Il reste 2. Écris 2 dans cette colonne.",
+            "en": "In the tens column, take 7 from 9. That leaves 2. Write 2 in this column.",
+            "ar": "في منزلة العشرات اطرح 7 من 9. يبقى 2. اكتبه في هذه المنزلة."
+          },
+          "equation": "9 − 7 = 2",
+          "action": {
+            "kind": "reveal_column",
+            "column": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les centaines, retire 8 de 9. Il reste 1. Écris 1 dans cette colonne.",
+            "en": "In the hundreds column, take 8 from 9. That leaves 1. Write 1 in this column.",
+            "ar": "في منزلة المئات اطرح 8 من 9. يبقى 1. اكتبه في هذه المنزلة."
+          },
+          "equation": "9 − 8 = 1",
+          "action": {
+            "kind": "reveal_column",
+            "column": 2
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les milliers, retire 2 de 5. Il reste 3. Écris 3 dans cette colonne.",
+            "en": "In the thousands column, take 2 from 5. That leaves 3. Write 3 in this column.",
+            "ar": "في منزلة الآلاف اطرح 2 من 5. يبقى 3. اكتبه في هذه المنزلة."
+          },
+          "equation": "5 − 2 = 3",
+          "action": {
+            "kind": "reveal_column",
+            "column": 3
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Lis le résultat. Vérifie avec l’opération inverse : tu dois retrouver le nombre de départ.",
+            "en": "Read the result. Check using the inverse operation: you should get the starting number back.",
+            "ar": "اقرأ الناتج. تحقّق بالعملية العكسية: يجب استعادة العدد الأول."
+          },
+          "equation": "6002 − 2879 = 3123",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 9200 − 4785.",
+            "en": "Work out 9200 − 4785.",
+            "ar": "احسب 9200 − 4785."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "4415"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    }
+  ],
+  "reviewer": null,
+  "selection_rules": {
+    "current_hint": "use_exact_operation_values_and_scene_no_answer_leak",
+    "another": "distinct_example_same_operation_and_level",
+    "explain": "different_method_then_checkpoint",
+    "exhaustion": "state_no_new_valid_method_offer_review",
+    "local": "same_quality_requirements"
+  },
+  "guided_plans": [
+    {
+      "id": "n02_sub:1.2:guided",
+      "level": 1,
+      "concept_id": "1.2",
+      "variant": "subtract_plain",
+      "operation": "subtract",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n02_sub",
+        "operation": "subtract",
+        "params": {
+          "a": 76,
+          "b": 32
+        }
+      },
+      "method_id": "n02_sub.exchange_columns",
+      "intro": {
+        "fr": "Calcule 76 − 32.",
+        "en": "Work out 76 − 32.",
+        "ar": "احسب 76 − 32."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Combien reste-t-il si on retire 2 de 6 ?",
+          "en": "How many remain if we take 2 from 6?",
+          "ar": "كم يبقى إذا طرحنا 2 من 6؟"
+        },
+        "answer_type": "integer",
+        "expected": "4",
+        "on_error": {
+          "fr": "Échange 1 dizaine, vérifie que 7 dizaines et 14 unités valent toujours 84.",
+          "en": "Exchange 1 ten, and check that 7 tens and 14 ones still equal 84.",
+          "ar": "بدّل عشرة واحدة وتحقّق أن 7 عشرات و14 آحادًا تساوي 84."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 65 − 21.",
+          "en": "Work out 65 − 21.",
+          "ar": "احسب 65 − 21."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "44",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Échange 1 dizaine, vérifie que 7 dizaines et 14 unités valent toujours 84.",
+          "en": "Exchange 1 ten, and check that 7 tens and 14 ones still equal 84.",
+          "ar": "بدّل عشرة واحدة وتحقّق أن 7 عشرات و14 آحادًا تساوي 84."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n02_sub.unbundle",
+        "n02_sub.count_up"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n02_sub:1.3:guided",
+      "level": 1,
+      "concept_id": "1.3",
+      "variant": "subtract_exchange",
+      "operation": "subtract",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n02_sub",
+        "operation": "subtract",
+        "params": {
+          "a": 84,
+          "b": 68
+        }
+      },
+      "method_id": "n02_sub.exchange_columns",
+      "intro": {
+        "fr": "Calcule 84 − 68.",
+        "en": "Work out 84 − 68.",
+        "ar": "احسب 84 − 68."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Nous avons 4 dans cette colonne. Après l’échange de 1 groupe de la colonne voisine, combien en avons-nous ici ?",
+          "en": "We have 4 in this column. After exchanging 1 group from the next column, how many are here?",
+          "ar": "لدينا 4 في هذه المنزلة. بعد تبديل مجموعة واحدة من المنزلة المجاورة، كم لدينا هنا؟"
+        },
+        "answer_type": "integer",
+        "expected": "14",
+        "on_error": {
+          "fr": "Un groupe de la colonne voisine donne 10 ici. Ajoute 10 à 4.",
+          "en": "One group from the next column gives 10 here. Add 10 to 4.",
+          "ar": "تعطي مجموعة من المنزلة المجاورة 10 هنا. أضف 10 إلى 4."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.3",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 73 − 45.",
+          "en": "Work out 73 − 45.",
+          "ar": "احسب 73 − 45."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "28",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Échange 1 dizaine, vérifie que 7 dizaines et 14 unités valent toujours 84.",
+          "en": "Exchange 1 ten, and check that 7 tens and 14 ones still equal 84.",
+          "ar": "بدّل عشرة واحدة وتحقّق أن 7 عشرات و14 آحادًا تساوي 84."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n02_sub.unbundle",
+        "n02_sub.count_up"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n02_sub:2.2:guided",
+      "level": 2,
+      "concept_id": "2.2",
+      "variant": "subtract_plain",
+      "operation": "subtract",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n02_sub",
+        "operation": "subtract",
+        "params": {
+          "a": 786,
+          "b": 321
+        }
+      },
+      "method_id": "n02_sub.exchange_columns",
+      "intro": {
+        "fr": "Calcule 786 − 321.",
+        "en": "Work out 786 − 321.",
+        "ar": "احسب 786 − 321."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Combien reste-t-il si on retire 1 de 6 ?",
+          "en": "How many remain if we take 1 from 6?",
+          "ar": "كم يبقى إذا طرحنا 1 من 6؟"
+        },
+        "answer_type": "integer",
+        "expected": "5",
+        "on_error": {
+          "fr": "Échange 1 dizaine, vérifie que 7 dizaines et 14 unités valent toujours 84.",
+          "en": "Exchange 1 ten, and check that 7 tens and 14 ones still equal 84.",
+          "ar": "بدّل عشرة واحدة وتحقّق أن 7 عشرات و14 آحادًا تساوي 84."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 654 − 213.",
+          "en": "Work out 654 − 213.",
+          "ar": "احسب 654 − 213."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "441",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Échange 1 dizaine, vérifie que 7 dizaines et 14 unités valent toujours 84.",
+          "en": "Exchange 1 ten, and check that 7 tens and 14 ones still equal 84.",
+          "ar": "بدّل عشرة واحدة وتحقّق أن 7 عشرات و14 آحادًا تساوي 84."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n02_sub.unbundle",
+        "n02_sub.count_up"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n02_sub:2.3:guided",
+      "level": 2,
+      "concept_id": "2.3",
+      "variant": "subtract_exchange",
+      "operation": "subtract",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n02_sub",
+        "operation": "subtract",
+        "params": {
+          "a": 502,
+          "b": 187
+        }
+      },
+      "method_id": "n02_sub.exchange_columns",
+      "intro": {
+        "fr": "Calcule 502 − 187.",
+        "en": "Work out 502 − 187.",
+        "ar": "احسب 502 − 187."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Nous avons 2 dans cette colonne. Après l’échange de 1 groupe de la colonne voisine, combien en avons-nous ici ?",
+          "en": "We have 2 in this column. After exchanging 1 group from the next column, how many are here?",
+          "ar": "لدينا 2 في هذه المنزلة. بعد تبديل مجموعة واحدة من المنزلة المجاورة، كم لدينا هنا؟"
+        },
+        "answer_type": "integer",
+        "expected": "12",
+        "on_error": {
+          "fr": "Un groupe de la colonne voisine donne 10 ici. Ajoute 10 à 2.",
+          "en": "One group from the next column gives 10 here. Add 10 to 2.",
+          "ar": "تعطي مجموعة من المنزلة المجاورة 10 هنا. أضف 10 إلى 2."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.3",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 810 − 365.",
+          "en": "Work out 810 − 365.",
+          "ar": "احسب 810 − 365."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "445",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Échange 1 dizaine, vérifie que 7 dizaines et 14 unités valent toujours 84.",
+          "en": "Exchange 1 ten, and check that 7 tens and 14 ones still equal 84.",
+          "ar": "بدّل عشرة واحدة وتحقّق أن 7 عشرات و14 آحادًا تساوي 84."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n02_sub.unbundle",
+        "n02_sub.count_up"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n02_sub:3.2:guided",
+      "level": 3,
+      "concept_id": "3.2",
+      "variant": "subtract_plain",
+      "operation": "subtract",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n02_sub",
+        "operation": "subtract",
+        "params": {
+          "a": 7864,
+          "b": 3212
+        }
+      },
+      "method_id": "n02_sub.exchange_columns",
+      "intro": {
+        "fr": "Calcule 7864 − 3212.",
+        "en": "Work out 7864 − 3212.",
+        "ar": "احسب 7864 − 3212."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Combien reste-t-il si on retire 2 de 4 ?",
+          "en": "How many remain if we take 2 from 4?",
+          "ar": "كم يبقى إذا طرحنا 2 من 4؟"
+        },
+        "answer_type": "integer",
+        "expected": "2",
+        "on_error": {
+          "fr": "Échange 1 dizaine, vérifie que 7 dizaines et 14 unités valent toujours 84.",
+          "en": "Exchange 1 ten, and check that 7 tens and 14 ones still equal 84.",
+          "ar": "بدّل عشرة واحدة وتحقّق أن 7 عشرات و14 آحادًا تساوي 84."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 6543 − 2132.",
+          "en": "Work out 6543 − 2132.",
+          "ar": "احسب 6543 − 2132."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "4411",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Échange 1 dizaine, vérifie que 7 dizaines et 14 unités valent toujours 84.",
+          "en": "Exchange 1 ten, and check that 7 tens and 14 ones still equal 84.",
+          "ar": "بدّل عشرة واحدة وتحقّق أن 7 عشرات و14 آحادًا تساوي 84."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n02_sub.unbundle",
+        "n02_sub.count_up"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n02_sub:3.3:guided",
+      "level": 3,
+      "concept_id": "3.3",
+      "variant": "subtract_exchange",
+      "operation": "subtract",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n02_sub",
+        "operation": "subtract",
+        "params": {
+          "a": 6002,
+          "b": 2879
+        }
+      },
+      "method_id": "n02_sub.exchange_columns",
+      "intro": {
+        "fr": "Calcule 6002 − 2879.",
+        "en": "Work out 6002 − 2879.",
+        "ar": "احسب 6002 − 2879."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Nous avons 2 dans cette colonne. Après l’échange de 1 groupe de la colonne voisine, combien en avons-nous ici ?",
+          "en": "We have 2 in this column. After exchanging 1 group from the next column, how many are here?",
+          "ar": "لدينا 2 في هذه المنزلة. بعد تبديل مجموعة واحدة من المنزلة المجاورة، كم لدينا هنا؟"
+        },
+        "answer_type": "integer",
+        "expected": "12",
+        "on_error": {
+          "fr": "Un groupe de la colonne voisine donne 10 ici. Ajoute 10 à 2.",
+          "en": "One group from the next column gives 10 here. Add 10 to 2.",
+          "ar": "تعطي مجموعة من المنزلة المجاورة 10 هنا. أضف 10 إلى 2."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.3",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 9200 − 4785.",
+          "en": "Work out 9200 − 4785.",
+          "ar": "احسب 9200 − 4785."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "4415",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Échange 1 dizaine, vérifie que 7 dizaines et 14 unités valent toujours 84.",
+          "en": "Exchange 1 ten, and check that 7 tens and 14 ones still equal 84.",
+          "ar": "بدّل عشرة واحدة وتحقّق أن 7 عشرات و14 آحادًا تساوي 84."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n02_sub.unbundle",
+        "n02_sub.count_up"
+      ],
+      "review_status": "reference"
+    }
+  ]
+}

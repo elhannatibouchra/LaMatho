@@ -1,0 +1,710 @@
+{
+  "schema_version": "3.0.0",
+  "id": "N02",
+  "world_id": "numeria",
+  "title": {
+    "fr": "Addition et soustraction",
+    "en": "Addition and subtraction",
+    "ar": "الجمع والطرح"
+  },
+  "status": "reference",
+  "duration_minutes": 10,
+  "objectives": [
+    {
+      "fr": "Additionner",
+      "en": "Add",
+      "ar": "الجمع"
+    },
+    {
+      "fr": "Soustraire",
+      "en": "Subtract",
+      "ar": "الطرح"
+    }
+  ],
+  "skills": [
+    {
+      "id": "n02_add",
+      "label": {
+        "fr": "Additionner",
+        "en": "Add",
+        "ar": "الجمع"
+      },
+      "essential": true
+    },
+    {
+      "id": "n02_sub",
+      "label": {
+        "fr": "Soustraire",
+        "en": "Subtract",
+        "ar": "الطرح"
+      },
+      "essential": true
+    }
+  ],
+  "intro": {
+    "fr": "Le marché prépare les paniers. Aide à compter les fruits reçus et ceux vendus.",
+    "en": "The market is preparing baskets. Count the fruit delivered and sold.",
+    "ar": "يجهز السوق السلال. ساعد في حساب الفواكه الواردة والمبيعة."
+  },
+  "examples": [
+    {
+      "question": {
+        "fr": "Observe cet exemple guidé.",
+        "en": "Follow this worked example.",
+        "ar": "تابع هذا المثال الموجه."
+      },
+      "solution": {
+        "fr": "Le marché a 27 pommes et reçoit 15 pommes.\n7 + 5 = 12 : échange 10 unités contre 1 dizaine.\n2 + 1 + 1 = 4 dizaines : 42. Vérifie : 42 - 15 = 27.",
+        "en": "The market has 27 apples and receives 15 more.\n7 + 5 = 12: trade 10 ones for 1 ten.\n2 + 1 + 1 = 4 tens: 42. Check: 42 - 15 = 27.",
+        "ar": "في السوق 27 تفاحة وتصل 15 تفاحة أخرى.\n7 + 5 = 12: استبدل 10 آحاد بعشرة واحدة.\n2 + 1 + 1 = 4 عشرات: 42. تحقق: 42 - 15 = 27."
+      }
+    }
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "label": {
+        "fr": "Facile",
+        "en": "Easy",
+        "ar": "سهل"
+      },
+      "exercises": [
+        {
+          "skill_id": "n02_add",
+          "operation": "add",
+          "params": {
+            "a": 27,
+            "b": 15
+          },
+          "question": {
+            "fr": "27 + 15 = ?",
+            "en": "27 + 15 = ?",
+            "ar": "27 + 15 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "42"
+          },
+          "hint": {
+            "fr": "Réunis les quantités en alignant les positions.",
+            "en": "Join the amounts, lining up place values.",
+            "ar": "اجمع الكميات مع ترتيب المنازل."
+          },
+          "explanation": {
+            "fr": "27 + 15 = 42",
+            "en": "27 + 15 = 42",
+            "ar": "27 + 15 = 42"
+          },
+          "source": "reference",
+          "id": "n02_e01",
+          "level": 1
+        },
+        {
+          "skill_id": "n02_sub",
+          "operation": "subtract",
+          "params": {
+            "a": 42,
+            "b": 18
+          },
+          "question": {
+            "fr": "42 - 18 = ?",
+            "en": "42 - 18 = ?",
+            "ar": "42 - 18 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "24"
+          },
+          "hint": {
+            "fr": "Retire la deuxième quantité. Vérifie en additionnant.",
+            "en": "Remove the second amount. Check by adding.",
+            "ar": "اطرح الكمية الثانية وتحقق بالجمع."
+          },
+          "explanation": {
+            "fr": "42 - 18 = 24 ; 24 + 18 = 42.",
+            "en": "42 - 18 = 24; 24 + 18 = 42.",
+            "ar": "42 - 18 = 24 ؛ 24 + 18 = 42."
+          },
+          "source": "reference",
+          "id": "n02_e02",
+          "level": 1
+        },
+        {
+          "skill_id": "n02_add",
+          "operation": "add",
+          "params": {
+            "a": 56,
+            "b": 37
+          },
+          "question": {
+            "fr": "56 + 37 = ?",
+            "en": "56 + 37 = ?",
+            "ar": "56 + 37 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "93"
+          },
+          "hint": {
+            "fr": "Réunis les quantités en alignant les positions.",
+            "en": "Join the amounts, lining up place values.",
+            "ar": "اجمع الكميات مع ترتيب المنازل."
+          },
+          "explanation": {
+            "fr": "56 + 37 = 93",
+            "en": "56 + 37 = 93",
+            "ar": "56 + 37 = 93"
+          },
+          "source": "reference",
+          "id": "n02_e03",
+          "level": 1
+        },
+        {
+          "skill_id": "n02_sub",
+          "operation": "subtract",
+          "params": {
+            "a": 85,
+            "b": 29
+          },
+          "question": {
+            "fr": "85 - 29 = ?",
+            "en": "85 - 29 = ?",
+            "ar": "85 - 29 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "56"
+          },
+          "hint": {
+            "fr": "Retire la deuxième quantité. Vérifie en additionnant.",
+            "en": "Remove the second amount. Check by adding.",
+            "ar": "اطرح الكمية الثانية وتحقق بالجمع."
+          },
+          "explanation": {
+            "fr": "85 - 29 = 56 ; 56 + 29 = 85.",
+            "en": "85 - 29 = 56; 56 + 29 = 85.",
+            "ar": "85 - 29 = 56 ؛ 56 + 29 = 85."
+          },
+          "source": "reference",
+          "id": "n02_e04",
+          "level": 1
+        },
+        {
+          "skill_id": "n02_add",
+          "operation": "add",
+          "params": {
+            "a": 68,
+            "b": 14
+          },
+          "question": {
+            "fr": "68 + 14 = ?",
+            "en": "68 + 14 = ?",
+            "ar": "68 + 14 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "82"
+          },
+          "hint": {
+            "fr": "Réunis les quantités en alignant les positions.",
+            "en": "Join the amounts, lining up place values.",
+            "ar": "اجمع الكميات مع ترتيب المنازل."
+          },
+          "explanation": {
+            "fr": "68 + 14 = 82",
+            "en": "68 + 14 = 82",
+            "ar": "68 + 14 = 82"
+          },
+          "source": "reference",
+          "id": "n02_e05",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "label": {
+        "fr": "Intermédiaire",
+        "en": "Intermediate",
+        "ar": "متوسط"
+      },
+      "exercises": [
+        {
+          "skill_id": "n02_add",
+          "operation": "add",
+          "params": {
+            "a": 268,
+            "b": 157
+          },
+          "question": {
+            "fr": "268 + 157 = ?",
+            "en": "268 + 157 = ?",
+            "ar": "268 + 157 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "425"
+          },
+          "hint": {
+            "fr": "Réunis les quantités en alignant les positions.",
+            "en": "Join the amounts, lining up place values.",
+            "ar": "اجمع الكميات مع ترتيب المنازل."
+          },
+          "explanation": {
+            "fr": "268 + 157 = 425",
+            "en": "268 + 157 = 425",
+            "ar": "268 + 157 = 425"
+          },
+          "source": "reference",
+          "id": "n02_e06",
+          "level": 2
+        },
+        {
+          "skill_id": "n02_sub",
+          "operation": "subtract",
+          "params": {
+            "a": 502,
+            "b": 187
+          },
+          "question": {
+            "fr": "502 - 187 = ?",
+            "en": "502 - 187 = ?",
+            "ar": "502 - 187 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "315"
+          },
+          "hint": {
+            "fr": "Retire la deuxième quantité. Vérifie en additionnant.",
+            "en": "Remove the second amount. Check by adding.",
+            "ar": "اطرح الكمية الثانية وتحقق بالجمع."
+          },
+          "explanation": {
+            "fr": "502 - 187 = 315 ; 315 + 187 = 502.",
+            "en": "502 - 187 = 315; 315 + 187 = 502.",
+            "ar": "502 - 187 = 315 ؛ 315 + 187 = 502."
+          },
+          "source": "reference",
+          "id": "n02_e07",
+          "level": 2
+        },
+        {
+          "skill_id": "n02_add",
+          "operation": "add",
+          "params": {
+            "a": 376,
+            "b": 248
+          },
+          "question": {
+            "fr": "376 + 248 = ?",
+            "en": "376 + 248 = ?",
+            "ar": "376 + 248 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "624"
+          },
+          "hint": {
+            "fr": "Réunis les quantités en alignant les positions.",
+            "en": "Join the amounts, lining up place values.",
+            "ar": "اجمع الكميات مع ترتيب المنازل."
+          },
+          "explanation": {
+            "fr": "376 + 248 = 624",
+            "en": "376 + 248 = 624",
+            "ar": "376 + 248 = 624"
+          },
+          "source": "reference",
+          "id": "n02_e08",
+          "level": 2
+        },
+        {
+          "skill_id": "n02_sub",
+          "operation": "subtract",
+          "params": {
+            "a": 810,
+            "b": 365
+          },
+          "question": {
+            "fr": "810 - 365 = ?",
+            "en": "810 - 365 = ?",
+            "ar": "810 - 365 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "445"
+          },
+          "hint": {
+            "fr": "Retire la deuxième quantité. Vérifie en additionnant.",
+            "en": "Remove the second amount. Check by adding.",
+            "ar": "اطرح الكمية الثانية وتحقق بالجمع."
+          },
+          "explanation": {
+            "fr": "810 - 365 = 445 ; 445 + 365 = 810.",
+            "en": "810 - 365 = 445; 445 + 365 = 810.",
+            "ar": "810 - 365 = 445 ؛ 445 + 365 = 810."
+          },
+          "source": "reference",
+          "id": "n02_e09",
+          "level": 2
+        },
+        {
+          "skill_id": "n02_add",
+          "operation": "add",
+          "params": {
+            "a": 485,
+            "b": 129
+          },
+          "question": {
+            "fr": "485 + 129 = ?",
+            "en": "485 + 129 = ?",
+            "ar": "485 + 129 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "614"
+          },
+          "hint": {
+            "fr": "Réunis les quantités en alignant les positions.",
+            "en": "Join the amounts, lining up place values.",
+            "ar": "اجمع الكميات مع ترتيب المنازل."
+          },
+          "explanation": {
+            "fr": "485 + 129 = 614",
+            "en": "485 + 129 = 614",
+            "ar": "485 + 129 = 614"
+          },
+          "source": "reference",
+          "id": "n02_e10",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "label": {
+        "fr": "Avancé",
+        "en": "Advanced",
+        "ar": "متقدم"
+      },
+      "exercises": [
+        {
+          "skill_id": "n02_add",
+          "operation": "add",
+          "params": {
+            "a": 2845,
+            "b": 1768
+          },
+          "question": {
+            "fr": "2845 + 1768 = ?",
+            "en": "2845 + 1768 = ?",
+            "ar": "2845 + 1768 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "4613"
+          },
+          "hint": {
+            "fr": "Réunis les quantités en alignant les positions.",
+            "en": "Join the amounts, lining up place values.",
+            "ar": "اجمع الكميات مع ترتيب المنازل."
+          },
+          "explanation": {
+            "fr": "2845 + 1768 = 4613",
+            "en": "2845 + 1768 = 4613",
+            "ar": "2845 + 1768 = 4613"
+          },
+          "source": "reference",
+          "id": "n02_e11",
+          "level": 3
+        },
+        {
+          "skill_id": "n02_sub",
+          "operation": "subtract",
+          "params": {
+            "a": 6002,
+            "b": 2879
+          },
+          "question": {
+            "fr": "6002 - 2879 = ?",
+            "en": "6002 - 2879 = ?",
+            "ar": "6002 - 2879 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "3123"
+          },
+          "hint": {
+            "fr": "Retire la deuxième quantité. Vérifie en additionnant.",
+            "en": "Remove the second amount. Check by adding.",
+            "ar": "اطرح الكمية الثانية وتحقق بالجمع."
+          },
+          "explanation": {
+            "fr": "6002 - 2879 = 3123 ; 3123 + 2879 = 6002.",
+            "en": "6002 - 2879 = 3123; 3123 + 2879 = 6002.",
+            "ar": "6002 - 2879 = 3123 ؛ 3123 + 2879 = 6002."
+          },
+          "source": "reference",
+          "id": "n02_e12",
+          "level": 3
+        },
+        {
+          "skill_id": "n02_add",
+          "operation": "add",
+          "params": {
+            "a": 4398,
+            "b": 2807
+          },
+          "question": {
+            "fr": "4398 + 2807 = ?",
+            "en": "4398 + 2807 = ?",
+            "ar": "4398 + 2807 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "7205"
+          },
+          "hint": {
+            "fr": "Réunis les quantités en alignant les positions.",
+            "en": "Join the amounts, lining up place values.",
+            "ar": "اجمع الكميات مع ترتيب المنازل."
+          },
+          "explanation": {
+            "fr": "4398 + 2807 = 7205",
+            "en": "4398 + 2807 = 7205",
+            "ar": "4398 + 2807 = 7205"
+          },
+          "source": "reference",
+          "id": "n02_e13",
+          "level": 3
+        },
+        {
+          "skill_id": "n02_sub",
+          "operation": "subtract",
+          "params": {
+            "a": 9200,
+            "b": 4785
+          },
+          "question": {
+            "fr": "9200 - 4785 = ?",
+            "en": "9200 - 4785 = ?",
+            "ar": "9200 - 4785 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "4415"
+          },
+          "hint": {
+            "fr": "Retire la deuxième quantité. Vérifie en additionnant.",
+            "en": "Remove the second amount. Check by adding.",
+            "ar": "اطرح الكمية الثانية وتحقق بالجمع."
+          },
+          "explanation": {
+            "fr": "9200 - 4785 = 4415 ; 4415 + 4785 = 9200.",
+            "en": "9200 - 4785 = 4415; 4415 + 4785 = 9200.",
+            "ar": "9200 - 4785 = 4415 ؛ 4415 + 4785 = 9200."
+          },
+          "source": "reference",
+          "id": "n02_e14",
+          "level": 3
+        },
+        {
+          "skill_id": "n02_add",
+          "operation": "add",
+          "params": {
+            "a": 5607,
+            "b": 3489
+          },
+          "question": {
+            "fr": "5607 + 3489 = ?",
+            "en": "5607 + 3489 = ?",
+            "ar": "5607 + 3489 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "9096"
+          },
+          "hint": {
+            "fr": "Réunis les quantités en alignant les positions.",
+            "en": "Join the amounts, lining up place values.",
+            "ar": "اجمع الكميات مع ترتيب المنازل."
+          },
+          "explanation": {
+            "fr": "5607 + 3489 = 9096",
+            "en": "5607 + 3489 = 9096",
+            "ar": "5607 + 3489 = 9096"
+          },
+          "source": "reference",
+          "id": "n02_e15",
+          "level": 3
+        }
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "skill_id": "n02_add",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "8 + 7 = ?",
+        "en": "8 + 7 = ?",
+        "ar": "8 + 7 = ?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "15",
+            "en": "15",
+            "ar": "15"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "1",
+            "en": "1",
+            "ar": "1"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "fr": "14",
+            "en": "14",
+            "ar": "14"
+          }
+        }
+      ],
+      "correct_choice_id": "a",
+      "remediation": {
+        "fr": "Réunis 8 et 7 : 8 + 2 = 10, puis 5 de plus = 15.",
+        "en": "Join 8 and 7: 8 + 2 = 10, then 5 more = 15.",
+        "ar": "اجمع 8 و7: 8 + 2 = 10 ثم 5 أخرى = 15."
+      }
+    },
+    {
+      "skill_id": "n02_sub",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "16 - 9 = ?",
+        "en": "16 - 9 = ?",
+        "ar": "16 - 9 = ?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "7",
+            "en": "7",
+            "ar": "7"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "9",
+            "en": "9",
+            "ar": "9"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "fr": "25",
+            "en": "25",
+            "ar": "25"
+          }
+        }
+      ],
+      "correct_choice_id": "a",
+      "remediation": {
+        "fr": "Retire 6 pour atteindre 10, puis 3 : il reste 7.",
+        "en": "Remove 6 to reach 10, then 3: 7 remains.",
+        "ar": "اطرح 6 لتصل إلى 10 ثم 3: يبقى 7."
+      }
+    }
+  ],
+  "bonus": {
+    "id": "bonus_n02",
+    "title": {
+      "fr": "Les paniers du marché",
+      "en": "Market baskets",
+      "ar": "سلال السوق"
+    },
+    "instructions": {
+      "fr": "Résous les deux énigmes pour aider le monde et débloquer ta récompense.",
+      "en": "Solve both puzzles to help the world and unlock your reward.",
+      "ar": "حل اللغزين لمساعدة العالم وفتح مكافأتك."
+    },
+    "exercises": [
+      {
+        "skill_id": "n02_add",
+        "operation": "add",
+        "params": {
+          "a": 3456,
+          "b": 2789
+        },
+        "question": {
+          "fr": "3456 + 2789 = ?",
+          "en": "3456 + 2789 = ?",
+          "ar": "3456 + 2789 = ?"
+        },
+        "answer": {
+          "type": "integer",
+          "value": "6245"
+        },
+        "hint": {
+          "fr": "Réunis les quantités en alignant les positions.",
+          "en": "Join the amounts, lining up place values.",
+          "ar": "اجمع الكميات مع ترتيب المنازل."
+        },
+        "explanation": {
+          "fr": "3456 + 2789 = 6245",
+          "en": "3456 + 2789 = 6245",
+          "ar": "3456 + 2789 = 6245"
+        },
+        "source": "reference",
+        "id": "n02_e16",
+        "level": 3
+      },
+      {
+        "skill_id": "n02_sub",
+        "operation": "subtract",
+        "params": {
+          "a": 7010,
+          "b": 3956
+        },
+        "question": {
+          "fr": "7010 - 3956 = ?",
+          "en": "7010 - 3956 = ?",
+          "ar": "7010 - 3956 = ?"
+        },
+        "answer": {
+          "type": "integer",
+          "value": "3054"
+        },
+        "hint": {
+          "fr": "Retire la deuxième quantité. Vérifie en additionnant.",
+          "en": "Remove the second amount. Check by adding.",
+          "ar": "اطرح الكمية الثانية وتحقق بالجمع."
+        },
+        "explanation": {
+          "fr": "7010 - 3956 = 3054 ; 3054 + 3956 = 7010.",
+          "en": "7010 - 3956 = 3054; 3054 + 3956 = 7010.",
+          "ar": "7010 - 3956 = 3054 ؛ 3054 + 3956 = 7010."
+        },
+        "source": "reference",
+        "id": "n02_e17",
+        "level": 3
+      }
+    ],
+    "reward_id": "reward_n02",
+    "reward_name": {
+      "fr": "Maître des opérations",
+      "en": "Operation master",
+      "ar": "خبير العمليات"
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0.0",
+  "view_box": [
+    0,
+    0,
+    192,
+    224
+  ],
+  "avatar": {
+    "shapes": [
+      "square",
+      "circle",
+      "triangle",
+      "rectangle",
+      "hexagon"
+    ],
+    "colors": [
+      "purple",
+      "gold",
+      "blue",
+      "green",
+      "coral",
+      "teal"
+    ],
+    "eyes": [
+      "round",
+      "oval",
+      "sparkle"
+    ],
+    "expressions": [
+      "happy",
+      "thinking",
+      "encouraging",
+      "celebrate",
+      "speaking"
+    ],
+    "accessory_ids": [
+      "cap",
+      "backpack",
+      "glasses",
+      "bow",
+      "scarf",
+      "crown"
+    ],
+    "default": {
+      "shape": "square",
+      "color": "purple",
+      "accessory_ids": [
+        "cap",
+        "backpack"
+      ]
+    }
+  },
+  "companions": [
+    {
+      "id": "spark",
+      "expressions": [
+        "happy",
+        "thinking",
+        "encouraging",
+        "celebrate",
+        "speaking"
+      ]
+    },
+    {
+      "id": "prism",
+      "expressions": [
+        "happy",
+        "thinking",
+        "encouraging",
+        "celebrate",
+        "speaking"
+      ]
+    },
+    {
+      "id": "orbit",
+      "expressions": [
+        "happy",
+        "thinking",
+        "encouraging",
+        "celebrate",
+        "speaking"
+      ]
+    }
+  ],
+  "animations": [
+    "idle",
+    "walk",
+    "celebrate",
+    "float",
+    "speaking"
+  ],
+  "api_note": "shape, color, accessory_ids are API v1 fields; eyes and companion are visual preferences, integrate using existing storage or documented compatible extension."
+}

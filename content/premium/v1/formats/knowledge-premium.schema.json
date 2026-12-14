@@ -1,0 +1,8 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "type":"object","required":["schema_version","id","review_status","course_id","skill_id","operations","levels","prerequisite_ids","definition","vocabulary","methods","examples","misconceptions","diagnostics","remediation","reference_dialogues","guided_plans","reviewer","selection_rules"],
+  "properties":{
+    "schema_version":{"const":"premium-1"},"id":{"type":"string"},"skill_id":{"type":"string"},"course_id":{"pattern":"^[NGM]0[1-5]$"},"review_status":{"enum":["draft","reference"]},"operations":{"type":"array","minItems":1,"uniqueItems":true,"items":{"type":"string"}},"levels":{"const":[1,2,3]},"prerequisite_ids":{"type":"array"},"definition":{"$ref":"#/$defs/tr"},"vocabulary":{"type":"array","minItems":1},"methods":{"type":"array","minItems":3,"maxItems":3,"items":{"type":"object","required":["id","representation","explanation","conditions","verification"],"properties":{"id":{"type":"string"},"representation":{"type":"string"},"explanation":{"$ref":"#/$defs/tr"},"conditions":{"type":"object"},"verification":{"$ref":"#/$defs/tr"}},"additionalProperties":false}},"examples":{"type":"array","minItems":1},"misconceptions":{"type":"array","minItems":1},"diagnostics":{"type":"array","minItems":1},"remediation":{"type":"array","minItems":1},"reference_dialogues":{"type":"array","minItems":1},"guided_plans":{"type":"array","minItems":1},"reviewer":{"type":"null"},"selection_rules":{"type":"object"}
+  },"additionalProperties":false,
+  "$defs":{"tr":{"type":"object","required":["fr","en","ar"],"additionalProperties":false,"properties":{"fr":{"type":"string","minLength":1},"en":{"type":"string","minLength":1},"ar":{"type":"string","minLength":1}}}}
+}

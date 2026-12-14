@@ -1,0 +1,970 @@
+{
+  "schema_version": "3.0.0",
+  "id": "N05",
+  "world_id": "numeria",
+  "title": {
+    "fr": "Nombres décimaux",
+    "en": "Decimals",
+    "ar": "الأعداد العشرية"
+  },
+  "status": "reference",
+  "duration_minutes": 10,
+  "objectives": [
+    {
+      "fr": "Comparer les décimaux",
+      "en": "Compare decimals",
+      "ar": "مقارنة الأعداد العشرية"
+    },
+    {
+      "fr": "Calculer avec les décimaux",
+      "en": "Calculate with decimals",
+      "ar": "الحساب بالأعداد العشرية"
+    }
+  ],
+  "skills": [
+    {
+      "id": "n05_compare",
+      "label": {
+        "fr": "Comparer les décimaux",
+        "en": "Compare decimals",
+        "ar": "مقارنة الأعداد العشرية"
+      },
+      "essential": true
+    },
+    {
+      "id": "n05_calculate",
+      "label": {
+        "fr": "Calculer avec les décimaux",
+        "en": "Calculate with decimals",
+        "ar": "الحساب بالأعداد العشرية"
+      },
+      "essential": true
+    }
+  ],
+  "intro": {
+    "fr": "Le marchand mesure des rubans au dixième de mètre.",
+    "en": "The merchant measures ribbons to tenths of a metre.",
+    "ar": "يقيس التاجر الأشرطة بأعشار المتر."
+  },
+  "examples": [
+    {
+      "question": {
+        "fr": "Observe cet exemple guidé.",
+        "en": "Follow this worked example.",
+        "ar": "تابع هذا المثال الموجه."
+      },
+      "solution": {
+        "fr": "2.5 = 2.50\nCompare 2.50 et 2.35 : les unités sont égales, mais 5 dixièmes sont plus grands que 3.\n2.50 + 0.35 = 2.85",
+        "en": "2.5 = 2.50\nCompare 2.50 and 2.35: the ones match, but 5 tenths are greater than 3.\n2.50 + 0.35 = 2.85",
+        "ar": "2.5 = 2.50\nقارن 2.50 و2.35: الآحاد متساوية لكن 5 أعشار أكبر من 3.\n2.50 + 0.35 = 2.85"
+      }
+    }
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "label": {
+        "fr": "Facile",
+        "en": "Easy",
+        "ar": "سهل"
+      },
+      "exercises": [
+        {
+          "skill_id": "n05_compare",
+          "operation": "compare_decimal",
+          "params": {
+            "a": "2.5",
+            "b": "2.3"
+          },
+          "question": {
+            "fr": "Choisis le signe : 2.5 ? 2.3",
+            "en": "Choose the sign: 2.5 ? 2.3",
+            "ar": "اختر العلامة: 2.5 ? 2.3"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "c"
+          },
+          "hint": {
+            "fr": "Aligne unités, dixièmes et centièmes.",
+            "en": "Align ones, tenths and hundredths.",
+            "ar": "رتب الآحاد والأعشار والأجزاء من مئة."
+          },
+          "explanation": {
+            "fr": "2.5 > 2.3",
+            "en": "2.5 > 2.3",
+            "ar": "2.5 > 2.3"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "<",
+                "en": "<",
+                "ar": "<"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "=",
+                "en": "=",
+                "ar": "="
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "fr": ">",
+                "en": ">",
+                "ar": ">"
+              }
+            }
+          ],
+          "id": "n05_e01",
+          "level": 1
+        },
+        {
+          "skill_id": "n05_calculate",
+          "operation": "decimal_add",
+          "params": {
+            "a": "1.4",
+            "b": "2.3"
+          },
+          "question": {
+            "fr": "1.4 + 2.3 = ?",
+            "en": "1.4 + 2.3 = ?",
+            "ar": "1.4 + 2.3 = ?"
+          },
+          "answer": {
+            "type": "decimal",
+            "value": "3.7"
+          },
+          "hint": {
+            "fr": "Aligne les séparateurs décimaux avant de calculer.",
+            "en": "Align decimal points before calculating.",
+            "ar": "حاذ الفواصل العشرية قبل الحساب."
+          },
+          "explanation": {
+            "fr": "1.4 + 2.3 = 3.7",
+            "en": "1.4 + 2.3 = 3.7",
+            "ar": "1.4 + 2.3 = 3.7"
+          },
+          "source": "reference",
+          "id": "n05_e02",
+          "level": 1
+        },
+        {
+          "skill_id": "n05_compare",
+          "operation": "compare_decimal",
+          "params": {
+            "a": "4.2",
+            "b": "4.20"
+          },
+          "question": {
+            "fr": "Choisis le signe : 4.2 ? 4.20",
+            "en": "Choose the sign: 4.2 ? 4.20",
+            "ar": "اختر العلامة: 4.2 ? 4.20"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "b"
+          },
+          "hint": {
+            "fr": "Aligne unités, dixièmes et centièmes.",
+            "en": "Align ones, tenths and hundredths.",
+            "ar": "رتب الآحاد والأعشار والأجزاء من مئة."
+          },
+          "explanation": {
+            "fr": "4.20 = 4.20",
+            "en": "4.20 = 4.20",
+            "ar": "4.20 = 4.20"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "<",
+                "en": "<",
+                "ar": "<"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "=",
+                "en": "=",
+                "ar": "="
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "fr": ">",
+                "en": ">",
+                "ar": ">"
+              }
+            }
+          ],
+          "id": "n05_e03",
+          "level": 1
+        },
+        {
+          "skill_id": "n05_calculate",
+          "operation": "decimal_subtract",
+          "params": {
+            "a": "5.8",
+            "b": "2.6"
+          },
+          "question": {
+            "fr": "5.8 - 2.6 = ?",
+            "en": "5.8 - 2.6 = ?",
+            "ar": "5.8 - 2.6 = ?"
+          },
+          "answer": {
+            "type": "decimal",
+            "value": "3.2"
+          },
+          "hint": {
+            "fr": "Aligne les séparateurs décimaux avant de calculer.",
+            "en": "Align decimal points before calculating.",
+            "ar": "حاذ الفواصل العشرية قبل الحساب."
+          },
+          "explanation": {
+            "fr": "5.8 - 2.6 = 3.2",
+            "en": "5.8 - 2.6 = 3.2",
+            "ar": "5.8 - 2.6 = 3.2"
+          },
+          "source": "reference",
+          "id": "n05_e04",
+          "level": 1
+        },
+        {
+          "skill_id": "n05_compare",
+          "operation": "compare_decimal",
+          "params": {
+            "a": "0.9",
+            "b": "1.0"
+          },
+          "question": {
+            "fr": "Choisis le signe : 0.9 ? 1.0",
+            "en": "Choose the sign: 0.9 ? 1.0",
+            "ar": "اختر العلامة: 0.9 ? 1.0"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "a"
+          },
+          "hint": {
+            "fr": "Aligne unités, dixièmes et centièmes.",
+            "en": "Align ones, tenths and hundredths.",
+            "ar": "رتب الآحاد والأعشار والأجزاء من مئة."
+          },
+          "explanation": {
+            "fr": "0.9 < 1.0",
+            "en": "0.9 < 1.0",
+            "ar": "0.9 < 1.0"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "<",
+                "en": "<",
+                "ar": "<"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "=",
+                "en": "=",
+                "ar": "="
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "fr": ">",
+                "en": ">",
+                "ar": ">"
+              }
+            }
+          ],
+          "id": "n05_e05",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "label": {
+        "fr": "Intermédiaire",
+        "en": "Intermediate",
+        "ar": "متوسط"
+      },
+      "exercises": [
+        {
+          "skill_id": "n05_compare",
+          "operation": "compare_decimal",
+          "params": {
+            "a": "3.05",
+            "b": "3.50"
+          },
+          "question": {
+            "fr": "Choisis le signe : 3.05 ? 3.50",
+            "en": "Choose the sign: 3.05 ? 3.50",
+            "ar": "اختر العلامة: 3.05 ? 3.50"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "a"
+          },
+          "hint": {
+            "fr": "Aligne unités, dixièmes et centièmes.",
+            "en": "Align ones, tenths and hundredths.",
+            "ar": "رتب الآحاد والأعشار والأجزاء من مئة."
+          },
+          "explanation": {
+            "fr": "3.05 < 3.50",
+            "en": "3.05 < 3.50",
+            "ar": "3.05 < 3.50"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "<",
+                "en": "<",
+                "ar": "<"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "=",
+                "en": "=",
+                "ar": "="
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "fr": ">",
+                "en": ">",
+                "ar": ">"
+              }
+            }
+          ],
+          "id": "n05_e06",
+          "level": 2
+        },
+        {
+          "skill_id": "n05_calculate",
+          "operation": "decimal_add",
+          "params": {
+            "a": "4.25",
+            "b": "1.36"
+          },
+          "question": {
+            "fr": "4.25 + 1.36 = ?",
+            "en": "4.25 + 1.36 = ?",
+            "ar": "4.25 + 1.36 = ?"
+          },
+          "answer": {
+            "type": "decimal",
+            "value": "5.61"
+          },
+          "hint": {
+            "fr": "Aligne les séparateurs décimaux avant de calculer.",
+            "en": "Align decimal points before calculating.",
+            "ar": "حاذ الفواصل العشرية قبل الحساب."
+          },
+          "explanation": {
+            "fr": "4.25 + 1.36 = 5.61",
+            "en": "4.25 + 1.36 = 5.61",
+            "ar": "4.25 + 1.36 = 5.61"
+          },
+          "source": "reference",
+          "id": "n05_e07",
+          "level": 2
+        },
+        {
+          "skill_id": "n05_compare",
+          "operation": "compare_decimal",
+          "params": {
+            "a": "2.7",
+            "b": "2.69"
+          },
+          "question": {
+            "fr": "Choisis le signe : 2.7 ? 2.69",
+            "en": "Choose the sign: 2.7 ? 2.69",
+            "ar": "اختر العلامة: 2.7 ? 2.69"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "c"
+          },
+          "hint": {
+            "fr": "Aligne unités, dixièmes et centièmes.",
+            "en": "Align ones, tenths and hundredths.",
+            "ar": "رتب الآحاد والأعشار والأجزاء من مئة."
+          },
+          "explanation": {
+            "fr": "2.70 > 2.69",
+            "en": "2.70 > 2.69",
+            "ar": "2.70 > 2.69"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "<",
+                "en": "<",
+                "ar": "<"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "=",
+                "en": "=",
+                "ar": "="
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "fr": ">",
+                "en": ">",
+                "ar": ">"
+              }
+            }
+          ],
+          "id": "n05_e08",
+          "level": 2
+        },
+        {
+          "skill_id": "n05_calculate",
+          "operation": "decimal_subtract",
+          "params": {
+            "a": "7.20",
+            "b": "3.45"
+          },
+          "question": {
+            "fr": "7.20 - 3.45 = ?",
+            "en": "7.20 - 3.45 = ?",
+            "ar": "7.20 - 3.45 = ?"
+          },
+          "answer": {
+            "type": "decimal",
+            "value": "3.75"
+          },
+          "hint": {
+            "fr": "Aligne les séparateurs décimaux avant de calculer.",
+            "en": "Align decimal points before calculating.",
+            "ar": "حاذ الفواصل العشرية قبل الحساب."
+          },
+          "explanation": {
+            "fr": "7.20 - 3.45 = 3.75",
+            "en": "7.20 - 3.45 = 3.75",
+            "ar": "7.20 - 3.45 = 3.75"
+          },
+          "source": "reference",
+          "id": "n05_e09",
+          "level": 2
+        },
+        {
+          "skill_id": "n05_compare",
+          "operation": "compare_decimal",
+          "params": {
+            "a": "8.09",
+            "b": "8.10"
+          },
+          "question": {
+            "fr": "Choisis le signe : 8.09 ? 8.10",
+            "en": "Choose the sign: 8.09 ? 8.10",
+            "ar": "اختر العلامة: 8.09 ? 8.10"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "a"
+          },
+          "hint": {
+            "fr": "Aligne unités, dixièmes et centièmes.",
+            "en": "Align ones, tenths and hundredths.",
+            "ar": "رتب الآحاد والأعشار والأجزاء من مئة."
+          },
+          "explanation": {
+            "fr": "8.09 < 8.10",
+            "en": "8.09 < 8.10",
+            "ar": "8.09 < 8.10"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "<",
+                "en": "<",
+                "ar": "<"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "=",
+                "en": "=",
+                "ar": "="
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "fr": ">",
+                "en": ">",
+                "ar": ">"
+              }
+            }
+          ],
+          "id": "n05_e10",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "label": {
+        "fr": "Avancé",
+        "en": "Advanced",
+        "ar": "متقدم"
+      },
+      "exercises": [
+        {
+          "skill_id": "n05_compare",
+          "operation": "compare_decimal",
+          "params": {
+            "a": "12.05",
+            "b": "12.5"
+          },
+          "question": {
+            "fr": "Choisis le signe : 12.05 ? 12.5",
+            "en": "Choose the sign: 12.05 ? 12.5",
+            "ar": "اختر العلامة: 12.05 ? 12.5"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "a"
+          },
+          "hint": {
+            "fr": "Aligne unités, dixièmes et centièmes.",
+            "en": "Align ones, tenths and hundredths.",
+            "ar": "رتب الآحاد والأعشار والأجزاء من مئة."
+          },
+          "explanation": {
+            "fr": "12.05 < 12.50",
+            "en": "12.05 < 12.50",
+            "ar": "12.05 < 12.50"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "<",
+                "en": "<",
+                "ar": "<"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "=",
+                "en": "=",
+                "ar": "="
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "fr": ">",
+                "en": ">",
+                "ar": ">"
+              }
+            }
+          ],
+          "id": "n05_e11",
+          "level": 3
+        },
+        {
+          "skill_id": "n05_calculate",
+          "operation": "decimal_add",
+          "params": {
+            "a": "18.75",
+            "b": "9.68"
+          },
+          "question": {
+            "fr": "18.75 + 9.68 = ?",
+            "en": "18.75 + 9.68 = ?",
+            "ar": "18.75 + 9.68 = ?"
+          },
+          "answer": {
+            "type": "decimal",
+            "value": "28.43"
+          },
+          "hint": {
+            "fr": "Aligne les séparateurs décimaux avant de calculer.",
+            "en": "Align decimal points before calculating.",
+            "ar": "حاذ الفواصل العشرية قبل الحساب."
+          },
+          "explanation": {
+            "fr": "18.75 + 9.68 = 28.43",
+            "en": "18.75 + 9.68 = 28.43",
+            "ar": "18.75 + 9.68 = 28.43"
+          },
+          "source": "reference",
+          "id": "n05_e12",
+          "level": 3
+        },
+        {
+          "skill_id": "n05_compare",
+          "operation": "compare_decimal",
+          "params": {
+            "a": "0.99",
+            "b": "1.01"
+          },
+          "question": {
+            "fr": "Choisis le signe : 0.99 ? 1.01",
+            "en": "Choose the sign: 0.99 ? 1.01",
+            "ar": "اختر العلامة: 0.99 ? 1.01"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "a"
+          },
+          "hint": {
+            "fr": "Aligne unités, dixièmes et centièmes.",
+            "en": "Align ones, tenths and hundredths.",
+            "ar": "رتب الآحاد والأعشار والأجزاء من مئة."
+          },
+          "explanation": {
+            "fr": "0.99 < 1.01",
+            "en": "0.99 < 1.01",
+            "ar": "0.99 < 1.01"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "<",
+                "en": "<",
+                "ar": "<"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "=",
+                "en": "=",
+                "ar": "="
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "fr": ">",
+                "en": ">",
+                "ar": ">"
+              }
+            }
+          ],
+          "id": "n05_e13",
+          "level": 3
+        },
+        {
+          "skill_id": "n05_calculate",
+          "operation": "decimal_subtract",
+          "params": {
+            "a": "30.00",
+            "b": "12.48"
+          },
+          "question": {
+            "fr": "30.00 - 12.48 = ?",
+            "en": "30.00 - 12.48 = ?",
+            "ar": "30.00 - 12.48 = ?"
+          },
+          "answer": {
+            "type": "decimal",
+            "value": "17.52"
+          },
+          "hint": {
+            "fr": "Aligne les séparateurs décimaux avant de calculer.",
+            "en": "Align decimal points before calculating.",
+            "ar": "حاذ الفواصل العشرية قبل الحساب."
+          },
+          "explanation": {
+            "fr": "30.00 - 12.48 = 17.52",
+            "en": "30.00 - 12.48 = 17.52",
+            "ar": "30.00 - 12.48 = 17.52"
+          },
+          "source": "reference",
+          "id": "n05_e14",
+          "level": 3
+        },
+        {
+          "skill_id": "n05_compare",
+          "operation": "compare_decimal",
+          "params": {
+            "a": "6.07",
+            "b": "6.70"
+          },
+          "question": {
+            "fr": "Choisis le signe : 6.07 ? 6.70",
+            "en": "Choose the sign: 6.07 ? 6.70",
+            "ar": "اختر العلامة: 6.07 ? 6.70"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "a"
+          },
+          "hint": {
+            "fr": "Aligne unités, dixièmes et centièmes.",
+            "en": "Align ones, tenths and hundredths.",
+            "ar": "رتب الآحاد والأعشار والأجزاء من مئة."
+          },
+          "explanation": {
+            "fr": "6.07 < 6.70",
+            "en": "6.07 < 6.70",
+            "ar": "6.07 < 6.70"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "<",
+                "en": "<",
+                "ar": "<"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "=",
+                "en": "=",
+                "ar": "="
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "fr": ">",
+                "en": ">",
+                "ar": ">"
+              }
+            }
+          ],
+          "id": "n05_e15",
+          "level": 3
+        }
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "skill_id": "n05_compare",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "1.2 ? 1.02",
+        "en": "1.2 ? 1.02",
+        "ar": "1.2 ? 1.02"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "<",
+            "en": "<",
+            "ar": "<"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "=",
+            "en": "=",
+            "ar": "="
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "fr": ">",
+            "en": ">",
+            "ar": ">"
+          }
+        }
+      ],
+      "correct_choice_id": "c",
+      "remediation": {
+        "fr": "1.2 = 1.20. Compare 20 centièmes à 2 centièmes.",
+        "en": "1.2 = 1.20. Compare 20 hundredths to 2 hundredths.",
+        "ar": "1.2 = 1.20. قارن 20 جزءا من مئة مع 2 من مئة."
+      }
+    },
+    {
+      "skill_id": "n05_calculate",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "0.3 + 0.4 = ?",
+        "en": "0.3 + 0.4 = ?",
+        "ar": "0.3 + 0.4 = ?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "0.7",
+            "en": "0.7",
+            "ar": "0.7"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "0.07",
+            "en": "0.07",
+            "ar": "0.07"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "fr": "7",
+            "en": "7",
+            "ar": "7"
+          }
+        }
+      ],
+      "correct_choice_id": "a",
+      "remediation": {
+        "fr": "3 dixièmes + 4 dixièmes = 7 dixièmes.",
+        "en": "3 tenths + 4 tenths = 7 tenths.",
+        "ar": "3 أعشار + 4 أعشار = 7 أعشار."
+      }
+    }
+  ],
+  "bonus": {
+    "id": "bonus_n05",
+    "title": {
+      "fr": "Les rubans du marchand",
+      "en": "Merchant ribbons",
+      "ar": "أشرطة التاجر"
+    },
+    "instructions": {
+      "fr": "Résous les deux énigmes pour aider le monde et débloquer ta récompense.",
+      "en": "Solve both puzzles to help the world and unlock your reward.",
+      "ar": "حل اللغزين لمساعدة العالم وفتح مكافأتك."
+    },
+    "exercises": [
+      {
+        "skill_id": "n05_compare",
+        "operation": "compare_decimal",
+        "params": {
+          "a": "15.05",
+          "b": "15.5"
+        },
+        "question": {
+          "fr": "Choisis le signe : 15.05 ? 15.5",
+          "en": "Choose the sign: 15.05 ? 15.5",
+          "ar": "اختر العلامة: 15.05 ? 15.5"
+        },
+        "answer": {
+          "type": "choice",
+          "value": "a"
+        },
+        "hint": {
+          "fr": "Aligne unités, dixièmes et centièmes.",
+          "en": "Align ones, tenths and hundredths.",
+          "ar": "رتب الآحاد والأعشار والأجزاء من مئة."
+        },
+        "explanation": {
+          "fr": "15.05 < 15.50",
+          "en": "15.05 < 15.50",
+          "ar": "15.05 < 15.50"
+        },
+        "source": "reference",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "<",
+              "en": "<",
+              "ar": "<"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "=",
+              "en": "=",
+              "ar": "="
+            }
+          },
+          {
+            "id": "c",
+            "label": {
+              "fr": ">",
+              "en": ">",
+              "ar": ">"
+            }
+          }
+        ],
+        "id": "n05_e16",
+        "level": 3
+      },
+      {
+        "skill_id": "n05_calculate",
+        "operation": "decimal_add",
+        "params": {
+          "a": "23.46",
+          "b": "8.79"
+        },
+        "question": {
+          "fr": "23.46 + 8.79 = ?",
+          "en": "23.46 + 8.79 = ?",
+          "ar": "23.46 + 8.79 = ?"
+        },
+        "answer": {
+          "type": "decimal",
+          "value": "32.25"
+        },
+        "hint": {
+          "fr": "Aligne les séparateurs décimaux avant de calculer.",
+          "en": "Align decimal points before calculating.",
+          "ar": "حاذ الفواصل العشرية قبل الحساب."
+        },
+        "explanation": {
+          "fr": "23.46 + 8.79 = 32.25",
+          "en": "23.46 + 8.79 = 32.25",
+          "ar": "23.46 + 8.79 = 32.25"
+        },
+        "source": "reference",
+        "id": "n05_e17",
+        "level": 3
+      }
+    ],
+    "reward_id": "reward_n05",
+    "reward_name": {
+      "fr": "Étoile des décimaux",
+      "en": "Decimal star",
+      "ar": "نجمة الأعداد العشرية"
+    }
+  }
+}

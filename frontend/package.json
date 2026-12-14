@@ -1,0 +1,6 @@
+{
+  "name": "lamatho", "version": "0.2.2", "private": true, "type": "module",
+  "scripts": {"dev":"vite --host 127.0.0.1 --configLoader native","build":"vite build --configLoader native","test":"vitest run src --configLoader native","e2e":"playwright test"},
+  "dependencies":{"react":"19.2.7","react-dom":"19.2.7","react-router-dom":"7.18.7","i18next":"26.3.4","react-i18next":"16.3.5","@fontsource-variable/nunito":"5.2.7"},
+  "devDependencies":{"vite":"7.3.8","@vitejs/plugin-react":"5.1.0","tailwindcss":"4.1.17","@tailwindcss/vite":"4.1.17","vitest":"4.1.12","@playwright/test":"1.58.2"}
+}

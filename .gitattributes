@@ -1,0 +1,12 @@
+*.md text eol=lf
+*.py text eol=lf
+*.jsx text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+lamatho_pack6/** -text
+lamatho_pack1/** -text
+lamatho_pack2/** -text
+content/premium/** -text whitespace=cr-at-eol
+docs/SPECIFICATION.md -text

@@ -1,0 +1,306 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_version": "3.0.0",
+  "rewards": [
+    {
+      "course_id": "N01",
+      "reward_id": "reward_n01",
+      "title": {
+        "fr": "Gardien des nombres",
+        "en": "Number guardian",
+        "ar": "حارس الأعداد"
+      },
+      "asset": "assets/rewards/reward_n01.svg",
+      "status": "reference",
+      "grant_rule": "server_confirmed_bonus_only",
+      "avatar_preset": {
+        "shape": "square",
+        "color": "gold",
+        "accessory_ids": [
+          "cap"
+        ],
+        "eyes": "sparkle"
+      }
+    },
+    {
+      "course_id": "N02",
+      "reward_id": "reward_n02",
+      "title": {
+        "fr": "Maître des opérations",
+        "en": "Operation master",
+        "ar": "خبير العمليات"
+      },
+      "asset": "assets/rewards/reward_n02.svg",
+      "status": "proposed",
+      "grant_rule": "server_confirmed_bonus_only",
+      "avatar_preset": {
+        "shape": "circle",
+        "color": "blue",
+        "accessory_ids": [
+          "glasses"
+        ],
+        "eyes": "sparkle"
+      }
+    },
+    {
+      "course_id": "N03",
+      "reward_id": "reward_n03",
+      "title": {
+        "fr": "Explorateur des calculs",
+        "en": "Calculation explorer",
+        "ar": "مستكشف الحساب"
+      },
+      "asset": "assets/rewards/reward_n03.svg",
+      "status": "proposed",
+      "grant_rule": "server_confirmed_bonus_only",
+      "avatar_preset": {
+        "shape": "triangle",
+        "color": "purple",
+        "accessory_ids": [
+          "crown"
+        ],
+        "eyes": "sparkle"
+      }
+    },
+    {
+      "course_id": "N04",
+      "reward_id": "reward_n04",
+      "title": {
+        "fr": "Gardien des fractions",
+        "en": "Fraction guardian",
+        "ar": "حارس الكسور"
+      },
+      "asset": "assets/rewards/reward_n04.svg",
+      "status": "proposed",
+      "grant_rule": "server_confirmed_bonus_only",
+      "avatar_preset": {
+        "shape": "rectangle",
+        "color": "coral",
+        "accessory_ids": [
+          "scarf"
+        ],
+        "eyes": "sparkle"
+      }
+    },
+    {
+      "course_id": "N05",
+      "reward_id": "reward_n05",
+      "title": {
+        "fr": "Étoile des décimaux",
+        "en": "Decimal star",
+        "ar": "نجمة الأعداد العشرية"
+      },
+      "asset": "assets/rewards/reward_n05.svg",
+      "status": "proposed",
+      "grant_rule": "server_confirmed_bonus_only",
+      "avatar_preset": {
+        "shape": "hexagon",
+        "color": "teal",
+        "accessory_ids": [
+          "bow"
+        ],
+        "eyes": "sparkle"
+      }
+    },
+    {
+      "course_id": "G01",
+      "reward_id": "reward_g01",
+      "title": {
+        "fr": "Architecte du carré",
+        "en": "Square architect",
+        "ar": "مهندس المربع"
+      },
+      "asset": "assets/rewards/reward_g01.svg",
+      "status": "reference",
+      "grant_rule": "server_confirmed_bonus_only",
+      "avatar_preset": {
+        "shape": "square",
+        "color": "gold",
+        "accessory_ids": [
+          "glasses"
+        ],
+        "eyes": "oval"
+      }
+    },
+    {
+      "course_id": "G02",
+      "reward_id": "reward_g02",
+      "title": {
+        "fr": "Bâtisseur du rectangle",
+        "en": "Rectangle builder",
+        "ar": "باني المستطيل"
+      },
+      "asset": "assets/rewards/reward_g02.svg",
+      "status": "proposed",
+      "grant_rule": "server_confirmed_bonus_only",
+      "avatar_preset": {
+        "shape": "circle",
+        "color": "blue",
+        "accessory_ids": [
+          "crown"
+        ],
+        "eyes": "oval"
+      }
+    },
+    {
+      "course_id": "G03",
+      "reward_id": "reward_g03",
+      "title": {
+        "fr": "Cristal des quadrilatères",
+        "en": "Quadrilateral crystal",
+        "ar": "بلورة الأشكال الرباعية"
+      },
+      "asset": "assets/rewards/reward_g03.svg",
+      "status": "proposed",
+      "grant_rule": "server_confirmed_bonus_only",
+      "avatar_preset": {
+        "shape": "triangle",
+        "color": "purple",
+        "accessory_ids": [
+          "scarf"
+        ],
+        "eyes": "oval"
+      }
+    },
+    {
+      "course_id": "G04",
+      "reward_id": "reward_g04",
+      "title": {
+        "fr": "Gardien du cercle",
+        "en": "Circle guardian",
+        "ar": "حارس الدائرة"
+      },
+      "asset": "assets/rewards/reward_g04.svg",
+      "status": "proposed",
+      "grant_rule": "server_confirmed_bonus_only",
+      "avatar_preset": {
+        "shape": "rectangle",
+        "color": "coral",
+        "accessory_ids": [
+          "bow"
+        ],
+        "eyes": "oval"
+      }
+    },
+    {
+      "course_id": "G05",
+      "reward_id": "reward_g05",
+      "title": {
+        "fr": "Explorateur des solides",
+        "en": "Solid explorer",
+        "ar": "مستكشف المجسمات"
+      },
+      "asset": "assets/rewards/reward_g05.svg",
+      "status": "proposed",
+      "grant_rule": "server_confirmed_bonus_only",
+      "avatar_preset": {
+        "shape": "hexagon",
+        "color": "teal",
+        "accessory_ids": [
+          "backpack"
+        ],
+        "eyes": "oval"
+      }
+    },
+    {
+      "course_id": "M01",
+      "reward_id": "reward_m01",
+      "title": {
+        "fr": "Maître des mesures",
+        "en": "Master of measures",
+        "ar": "خبير القياسات"
+      },
+      "asset": "assets/rewards/reward_m01.svg",
+      "status": "reference",
+      "grant_rule": "server_confirmed_bonus_only",
+      "avatar_preset": {
+        "shape": "square",
+        "color": "gold",
+        "accessory_ids": [
+          "crown"
+        ],
+        "eyes": "round"
+      }
+    },
+    {
+      "course_id": "M02",
+      "reward_id": "reward_m02",
+      "title": {
+        "fr": "Gardien des masses",
+        "en": "Mass guardian",
+        "ar": "حارس الكتل"
+      },
+      "asset": "assets/rewards/reward_m02.svg",
+      "status": "proposed",
+      "grant_rule": "server_confirmed_bonus_only",
+      "avatar_preset": {
+        "shape": "circle",
+        "color": "blue",
+        "accessory_ids": [
+          "scarf"
+        ],
+        "eyes": "round"
+      }
+    },
+    {
+      "course_id": "M03",
+      "reward_id": "reward_m03",
+      "title": {
+        "fr": "Cristal des capacités",
+        "en": "Capacity crystal",
+        "ar": "بلورة السعات"
+      },
+      "asset": "assets/rewards/reward_m03.svg",
+      "status": "proposed",
+      "grant_rule": "server_confirmed_bonus_only",
+      "avatar_preset": {
+        "shape": "triangle",
+        "color": "purple",
+        "accessory_ids": [
+          "bow"
+        ],
+        "eyes": "round"
+      }
+    },
+    {
+      "course_id": "M04",
+      "reward_id": "reward_m04",
+      "title": {
+        "fr": "Gardien du temps",
+        "en": "Time guardian",
+        "ar": "حارس الوقت"
+      },
+      "asset": "assets/rewards/reward_m04.svg",
+      "status": "proposed",
+      "grant_rule": "server_confirmed_bonus_only",
+      "avatar_preset": {
+        "shape": "rectangle",
+        "color": "coral",
+        "accessory_ids": [
+          "backpack"
+        ],
+        "eyes": "round"
+      }
+    },
+    {
+      "course_id": "M05",
+      "reward_id": "reward_m05",
+      "title": {
+        "fr": "Architecte des aires",
+        "en": "Area architect",
+        "ar": "مهندس المساحات"
+      },
+      "asset": "assets/rewards/reward_m05.svg",
+      "status": "proposed",
+      "grant_rule": "server_confirmed_bonus_only",
+      "avatar_preset": {
+        "shape": "hexagon",
+        "color": "teal",
+        "accessory_ids": [
+          "cap"
+        ],
+        "eyes": "round"
+      }
+    }
+  ]
+}

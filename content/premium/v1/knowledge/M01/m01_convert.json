@@ -1,0 +1,2504 @@
+{
+  "schema_version": "premium-1",
+  "id": "m01_convert",
+  "review_status": "reference",
+  "course_id": "M01",
+  "skill_id": "m01_convert",
+  "operations": [
+    "convert"
+  ],
+  "levels": [
+    1,
+    2,
+    3
+  ],
+  "prerequisite_ids": [],
+  "definition": {
+    "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+    "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+    "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+  },
+  "vocabulary": [
+    {
+      "term": {
+        "fr": "Mesurer des longueurs",
+        "en": "Measure lengths",
+        "ar": "قياس الأطوال"
+      },
+      "definition": {
+        "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+        "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+        "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "m01_convert.ladder",
+      "representation": "unit_ladder",
+      "explanation": {
+        "fr": "Repère l’unité de départ et celle d’arrivée sur le tableau km, hm, dam, m, dm, cm, mm. Chaque pas vers une unité plus petite multiplie par 10 ; chaque pas vers une plus grande divise par 10.",
+        "en": "Find start and target on km, hm, dam, m, dm, cm, mm. Every step to a smaller unit multiplies by 10; every step to a larger one divides by 10.",
+        "ar": "حدّد وحدة البداية والهدف في جدول km, hm, dam, m, dm, cm, mm. كل خطوة نحو وحدة أصغر تضرب في 10 ونحو أكبر تقسم على 10."
+      },
+      "conditions": {
+        "operations": [
+          "convert"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Faut-il plus de centimètres ou de mètres pour mesurer le même ruban ?",
+        "en": "Do we need more centimetres or metres for the same ribbon?",
+        "ar": "هل نحتاج سنتيمترات أكثر أم أمتارًا أكثر لقياس الشريط نفسه؟"
+      }
+    },
+    {
+      "id": "m01_convert.segments",
+      "representation": "unit_groups",
+      "explanation": {
+        "fr": "Découpe mentalement une grande unité en 10 petites unités voisines. Pour des unités non voisines, répète le découpage. Dans l’autre sens, forme des groupes de 10.",
+        "en": "Imagine cutting a large unit into 10 neighbouring smaller units. Repeat for non-neighbouring units. In reverse, make groups of 10.",
+        "ar": "تخيّل تقسيم وحدة كبيرة إلى 10 وحدات أصغر مجاورة. كرّر للوحدات غير المتجاورة. في الاتجاه العكسي كوّن مجموعات من 10."
+      },
+      "conditions": {
+        "operations": [
+          "convert"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Faut-il plus de centimètres ou de mètres pour mesurer le même ruban ?",
+        "en": "Do we need more centimetres or metres for the same ribbon?",
+        "ar": "هل نحتاج سنتيمترات أكثر أم أمتارًا أكثر لقياس الشريط نفسه؟"
+      }
+    },
+    {
+      "id": "m01_convert.factor",
+      "representation": "unit_ladder",
+      "explanation": {
+        "fr": "Écris d’abord une égalité pour 1 grande unité. Trouve combien de petites unités elle contient. Multiplie ou divise par ce facteur, puis vérifie dans le sens inverse.",
+        "en": "First write an equality for 1 large unit. Find how many small units it contains. Multiply or divide by that factor, then check in reverse.",
+        "ar": "اكتب أولًا مساواة لوحدة كبيرة واحدة. اعرف عدد الوحدات الصغيرة فيها. اضرب أو اقسم على هذا العامل ثم تحقّق بالعكس."
+      },
+      "conditions": {
+        "operations": [
+          "convert"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Faut-il plus de centimètres ou de mètres pour mesurer le même ruban ?",
+        "en": "Do we need more centimetres or metres for the same ribbon?",
+        "ar": "هل نحتاج سنتيمترات أكثر أم أمتارًا أكثر لقياس الشريط نفسه؟"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "level": 1,
+      "concept_id": "1.0",
+      "operation": "convert",
+      "variant": "unit_convert_cm_mm",
+      "candidate": {
+        "skill": "m01_convert",
+        "kind": "convert",
+        "values": [
+          2,
+          1,
+          0
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "cm",
+          "to_unit": "mm",
+          "dimension": "length"
+        }
+      },
+      "expected": "20",
+      "representation": "unit_ladder",
+      "method_id": "m01_convert.ladder"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.1",
+      "operation": "convert",
+      "variant": "unit_convert_dm_cm",
+      "candidate": {
+        "skill": "m01_convert",
+        "kind": "convert",
+        "values": [
+          9,
+          2,
+          1
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "9",
+          "from_unit": "dm",
+          "to_unit": "cm",
+          "dimension": "length"
+        }
+      },
+      "expected": "90",
+      "representation": "unit_ladder",
+      "method_id": "m01_convert.ladder"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.2",
+      "operation": "convert",
+      "variant": "unit_convert_m_dm",
+      "candidate": {
+        "skill": "m01_convert",
+        "kind": "convert",
+        "values": [
+          2,
+          3,
+          2
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "m",
+          "to_unit": "dm",
+          "dimension": "length"
+        }
+      },
+      "expected": "20",
+      "representation": "unit_ladder",
+      "method_id": "m01_convert.ladder"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.3",
+      "operation": "convert",
+      "variant": "unit_convert_m_cm",
+      "candidate": {
+        "skill": "m01_convert",
+        "kind": "convert",
+        "values": [
+          2,
+          3,
+          1
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "m",
+          "to_unit": "cm",
+          "dimension": "length"
+        }
+      },
+      "expected": "200",
+      "representation": "unit_ladder",
+      "method_id": "m01_convert.ladder"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.4",
+      "operation": "convert",
+      "variant": "unit_convert_km_m",
+      "candidate": {
+        "skill": "m01_convert",
+        "kind": "convert",
+        "values": [
+          5,
+          4,
+          3
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "5",
+          "from_unit": "km",
+          "to_unit": "m",
+          "dimension": "length"
+        }
+      },
+      "expected": "5000",
+      "representation": "unit_ladder",
+      "method_id": "m01_convert.ladder"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.0",
+      "operation": "convert",
+      "variant": "unit_convert_cm_m",
+      "candidate": {
+        "skill": "m01_convert",
+        "kind": "convert",
+        "values": [
+          200,
+          1,
+          3
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "200",
+          "from_unit": "cm",
+          "to_unit": "m",
+          "dimension": "length"
+        }
+      },
+      "expected": "2",
+      "representation": "unit_ladder",
+      "method_id": "m01_convert.ladder"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.1",
+      "operation": "convert",
+      "variant": "unit_convert_mm_cm",
+      "candidate": {
+        "skill": "m01_convert",
+        "kind": "convert",
+        "values": [
+          20,
+          0,
+          1
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "20",
+          "from_unit": "mm",
+          "to_unit": "cm",
+          "dimension": "length"
+        }
+      },
+      "expected": "2",
+      "representation": "unit_ladder",
+      "method_id": "m01_convert.ladder"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.2",
+      "operation": "convert",
+      "variant": "unit_convert_dm_m",
+      "candidate": {
+        "skill": "m01_convert",
+        "kind": "convert",
+        "values": [
+          20,
+          2,
+          3
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "20",
+          "from_unit": "dm",
+          "to_unit": "m",
+          "dimension": "length"
+        }
+      },
+      "expected": "2",
+      "representation": "unit_ladder",
+      "method_id": "m01_convert.ladder"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.3",
+      "operation": "convert",
+      "variant": "unit_convert_m_km",
+      "candidate": {
+        "skill": "m01_convert",
+        "kind": "convert",
+        "values": [
+          2000,
+          3,
+          4
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2000",
+          "from_unit": "m",
+          "to_unit": "km",
+          "dimension": "length"
+        }
+      },
+      "expected": "2",
+      "representation": "unit_ladder",
+      "method_id": "m01_convert.ladder"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.4",
+      "operation": "convert",
+      "variant": "unit_convert_m_mm",
+      "candidate": {
+        "skill": "m01_convert",
+        "kind": "convert",
+        "values": [
+          2,
+          3,
+          0
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "m",
+          "to_unit": "mm",
+          "dimension": "length"
+        }
+      },
+      "expected": "2000",
+      "representation": "unit_ladder",
+      "method_id": "m01_convert.ladder"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.5",
+      "operation": "convert",
+      "variant": "unit_convert_dam_m",
+      "candidate": {
+        "skill": "m01_convert",
+        "kind": "convert",
+        "values": [
+          2,
+          5,
+          3
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "dam",
+          "to_unit": "m",
+          "dimension": "length"
+        }
+      },
+      "expected": "20",
+      "representation": "unit_ladder",
+      "method_id": "m01_convert.ladder"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.6",
+      "operation": "convert",
+      "variant": "unit_convert_m_hm",
+      "candidate": {
+        "skill": "m01_convert",
+        "kind": "convert",
+        "values": [
+          200,
+          3,
+          6
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "200",
+          "from_unit": "m",
+          "to_unit": "hm",
+          "dimension": "length"
+        }
+      },
+      "expected": "2",
+      "representation": "unit_ladder",
+      "method_id": "m01_convert.ladder"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.0",
+      "operation": "convert",
+      "variant": "unit_convert_cm_m",
+      "candidate": {
+        "skill": "m01_convert",
+        "kind": "convert",
+        "values": [
+          200,
+          1,
+          3
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "200",
+          "from_unit": "cm",
+          "to_unit": "m",
+          "dimension": "length"
+        }
+      },
+      "expected": "2",
+      "representation": "unit_ladder",
+      "method_id": "m01_convert.ladder"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.1",
+      "operation": "convert",
+      "variant": "unit_convert_mm_dm",
+      "candidate": {
+        "skill": "m01_convert",
+        "kind": "convert",
+        "values": [
+          200,
+          0,
+          2
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "200",
+          "from_unit": "mm",
+          "to_unit": "dm",
+          "dimension": "length"
+        }
+      },
+      "expected": "2",
+      "representation": "unit_ladder",
+      "method_id": "m01_convert.ladder"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.2",
+      "operation": "convert",
+      "variant": "unit_convert_km_cm",
+      "candidate": {
+        "skill": "m01_convert",
+        "kind": "convert",
+        "values": [
+          2,
+          4,
+          1
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "km",
+          "to_unit": "cm",
+          "dimension": "length"
+        }
+      },
+      "expected": "200000",
+      "representation": "unit_ladder",
+      "method_id": "m01_convert.ladder"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.3",
+      "operation": "convert",
+      "variant": "unit_convert_mm_m",
+      "candidate": {
+        "skill": "m01_convert",
+        "kind": "convert",
+        "values": [
+          2000,
+          0,
+          3
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2000",
+          "from_unit": "mm",
+          "to_unit": "m",
+          "dimension": "length"
+        }
+      },
+      "expected": "2",
+      "representation": "unit_ladder",
+      "method_id": "m01_convert.ladder"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.4",
+      "operation": "convert",
+      "variant": "unit_convert_dm_cm",
+      "candidate": {
+        "skill": "m01_convert",
+        "kind": "convert",
+        "values": [
+          2,
+          2,
+          1
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "dm",
+          "to_unit": "cm",
+          "dimension": "length"
+        }
+      },
+      "expected": "20",
+      "representation": "unit_ladder",
+      "method_id": "m01_convert.ladder"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.5",
+      "operation": "convert",
+      "variant": "unit_convert_hm_cm",
+      "candidate": {
+        "skill": "m01_convert",
+        "kind": "convert",
+        "values": [
+          2,
+          6,
+          1
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "hm",
+          "to_unit": "cm",
+          "dimension": "length"
+        }
+      },
+      "expected": "20000",
+      "representation": "unit_ladder",
+      "method_id": "m01_convert.ladder"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.6",
+      "operation": "convert",
+      "variant": "unit_convert_km_dam",
+      "candidate": {
+        "skill": "m01_convert",
+        "kind": "convert",
+        "values": [
+          2,
+          4,
+          5
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "km",
+          "to_unit": "dam",
+          "dimension": "length"
+        }
+      },
+      "expected": "200",
+      "representation": "unit_ladder",
+      "method_id": "m01_convert.ladder"
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "m01_convert.common",
+      "description": {
+        "fr": "Inverse le sens de conversion.",
+        "en": "Reverses the conversion direction.",
+        "ar": "يعكس اتجاه التحويل."
+      },
+      "not_a_diagnosis": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "m01_convert.check",
+      "question": {
+        "fr": "Faut-il plus de centimètres ou de mètres pour mesurer le même ruban ?",
+        "en": "Do we need more centimetres or metres for the same ribbon?",
+        "ar": "هل نحتاج سنتيمترات أكثر أم أمتارًا أكثر لقياس الشريط نفسه؟"
+      },
+      "requires_server_check": true
+    }
+  ],
+  "remediation": [
+    {
+      "id": "m01_convert.remedy",
+      "text": {
+        "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+        "en": "Compare unit sizes, then take one step at a time.",
+        "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+      },
+      "practice_selection": "same_operation_and_level_distinct_candidate",
+      "no_score": true
+    }
+  ],
+  "reference_dialogues": [
+    {
+      "level": 1,
+      "concept_id": "1.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "m01_convert.ladder",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+            "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+            "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+            "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+            "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une unité cm contient 10 unités mm. Pour passer de cm à mm, multiplie par 10. La quantité mesurée ne change pas.",
+            "en": "One cm unit contains 10 mm units. To go from cm to mm, multiply by 10. The measured amount stays the same.",
+            "ar": "وحدة cm تحتوي على 10 وحدات mm. للانتقال من cm إلى mm اضرب على 10. الكمية المقاسة ثابتة."
+          },
+          "equation": "2 cm → 20 mm",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "equation": "2 cm = 20 mm",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Convertis 3 cm en mm.",
+            "en": "Convert 3 cm to mm.",
+            "ar": "حوّل 3 cm إلى mm."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "30"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 1,
+      "concept_id": "1.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "m01_convert.ladder",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+            "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+            "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+            "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+            "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une unité dm contient 10 unités cm. Pour passer de dm à cm, multiplie par 10. La quantité mesurée ne change pas.",
+            "en": "One dm unit contains 10 cm units. To go from dm to cm, multiply by 10. The measured amount stays the same.",
+            "ar": "وحدة dm تحتوي على 10 وحدات cm. للانتقال من dm إلى cm اضرب على 10. الكمية المقاسة ثابتة."
+          },
+          "equation": "9 dm → 90 cm",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "equation": "9 dm = 90 cm",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Convertis 3 dm en cm.",
+            "en": "Convert 3 dm to cm.",
+            "ar": "حوّل 3 dm إلى cm."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "30"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "m01_convert.ladder",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+            "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+            "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+            "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+            "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une unité dm contient 10 unités cm. Pour passer de cm à dm, divise par 10. La quantité mesurée ne change pas.",
+            "en": "One dm unit contains 10 cm units. To go from cm to dm, divide by 10. The measured amount stays the same.",
+            "ar": "وحدة dm تحتوي على 10 وحدات cm. للانتقال من cm إلى dm اقسم على 10. الكمية المقاسة ثابتة."
+          },
+          "equation": "200 cm → 20 dm",
+          "action": {
+            "kind": "move_unit",
+            "direction": -1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une unité m contient 10 unités dm. Pour passer de dm à m, divise par 10. La quantité mesurée ne change pas.",
+            "en": "One m unit contains 10 dm units. To go from dm to m, divide by 10. The measured amount stays the same.",
+            "ar": "وحدة m تحتوي على 10 وحدات dm. للانتقال من dm إلى m اقسم على 10. الكمية المقاسة ثابتة."
+          },
+          "equation": "20 dm → 2 m",
+          "action": {
+            "kind": "move_unit",
+            "direction": -1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "equation": "200 cm = 2 m",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Convertis 300 cm en m.",
+            "en": "Convert 300 cm to m.",
+            "ar": "حوّل 300 cm إلى m."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "3"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "m01_convert.ladder",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+            "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+            "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+            "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+            "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une unité cm contient 10 unités mm. Pour passer de mm à cm, divise par 10. La quantité mesurée ne change pas.",
+            "en": "One cm unit contains 10 mm units. To go from mm to cm, divide by 10. The measured amount stays the same.",
+            "ar": "وحدة cm تحتوي على 10 وحدات mm. للانتقال من mm إلى cm اقسم على 10. الكمية المقاسة ثابتة."
+          },
+          "equation": "20 mm → 2 cm",
+          "action": {
+            "kind": "move_unit",
+            "direction": -1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "equation": "20 mm = 2 cm",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Convertis 30 mm en cm.",
+            "en": "Convert 30 mm to cm.",
+            "ar": "حوّل 30 mm إلى cm."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "3"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "m01_convert.ladder",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+            "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+            "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+            "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+            "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une unité dm contient 10 unités cm. Pour passer de cm à dm, divise par 10. La quantité mesurée ne change pas.",
+            "en": "One dm unit contains 10 cm units. To go from cm to dm, divide by 10. The measured amount stays the same.",
+            "ar": "وحدة dm تحتوي على 10 وحدات cm. للانتقال من cm إلى dm اقسم على 10. الكمية المقاسة ثابتة."
+          },
+          "equation": "200 cm → 20 dm",
+          "action": {
+            "kind": "move_unit",
+            "direction": -1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une unité m contient 10 unités dm. Pour passer de dm à m, divise par 10. La quantité mesurée ne change pas.",
+            "en": "One m unit contains 10 dm units. To go from dm to m, divide by 10. The measured amount stays the same.",
+            "ar": "وحدة m تحتوي على 10 وحدات dm. للانتقال من dm إلى m اقسم على 10. الكمية المقاسة ثابتة."
+          },
+          "equation": "20 dm → 2 m",
+          "action": {
+            "kind": "move_unit",
+            "direction": -1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "equation": "200 cm = 2 m",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Convertis 300 cm en m.",
+            "en": "Convert 300 cm to m.",
+            "ar": "حوّل 300 cm إلى m."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "3"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "m01_convert.ladder",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+            "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+            "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+            "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+            "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une unité cm contient 10 unités mm. Pour passer de mm à cm, divise par 10. La quantité mesurée ne change pas.",
+            "en": "One cm unit contains 10 mm units. To go from mm to cm, divide by 10. The measured amount stays the same.",
+            "ar": "وحدة cm تحتوي على 10 وحدات mm. للانتقال من mm إلى cm اقسم على 10. الكمية المقاسة ثابتة."
+          },
+          "equation": "200 mm → 20 cm",
+          "action": {
+            "kind": "move_unit",
+            "direction": -1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une unité dm contient 10 unités cm. Pour passer de cm à dm, divise par 10. La quantité mesurée ne change pas.",
+            "en": "One dm unit contains 10 cm units. To go from cm to dm, divide by 10. The measured amount stays the same.",
+            "ar": "وحدة dm تحتوي على 10 وحدات cm. للانتقال من cm إلى dm اقسم على 10. الكمية المقاسة ثابتة."
+          },
+          "equation": "20 cm → 2 dm",
+          "action": {
+            "kind": "move_unit",
+            "direction": -1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "equation": "200 mm = 2 dm",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Convertis 300 mm en dm.",
+            "en": "Convert 300 mm to dm.",
+            "ar": "حوّل 300 mm إلى dm."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "3"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    }
+  ],
+  "reviewer": null,
+  "selection_rules": {
+    "current_hint": "use_exact_operation_values_and_scene_no_answer_leak",
+    "another": "distinct_example_same_operation_and_level",
+    "explain": "different_method_then_checkpoint",
+    "exhaustion": "state_no_new_valid_method_offer_review",
+    "local": "same_quality_requirements"
+  },
+  "guided_plans": [
+    {
+      "id": "m01_convert:1.0:guided",
+      "level": 1,
+      "concept_id": "1.0",
+      "variant": "unit_convert_cm_mm",
+      "operation": "convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "cm",
+          "to_unit": "mm",
+          "dimension": "length"
+        }
+      },
+      "method_id": "m01_convert.ladder",
+      "intro": {
+        "fr": "Convertis 2 cm en mm.",
+        "en": "Convert 2 cm to mm.",
+        "ar": "حوّل 2 cm إلى mm."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre cm et mm, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from cm to mm, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من cm إلى mm، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 cm en mm.",
+          "en": "Convert 3 cm to mm.",
+          "ar": "حوّل 3 cm إلى mm."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "30",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m01_convert.segments",
+        "m01_convert.factor"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m01_convert:1.1:guided",
+      "level": 1,
+      "concept_id": "1.1",
+      "variant": "unit_convert_dm_cm",
+      "operation": "convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "9",
+          "from_unit": "dm",
+          "to_unit": "cm",
+          "dimension": "length"
+        }
+      },
+      "method_id": "m01_convert.ladder",
+      "intro": {
+        "fr": "Convertis 9 dm en cm.",
+        "en": "Convert 9 dm to cm.",
+        "ar": "حوّل 9 dm إلى cm."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre dm et cm, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from dm to cm, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من dm إلى cm، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 dm en cm.",
+          "en": "Convert 3 dm to cm.",
+          "ar": "حوّل 3 dm إلى cm."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "30",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m01_convert.segments",
+        "m01_convert.factor"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m01_convert:1.2:guided",
+      "level": 1,
+      "concept_id": "1.2",
+      "variant": "unit_convert_m_dm",
+      "operation": "convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "m",
+          "to_unit": "dm",
+          "dimension": "length"
+        }
+      },
+      "method_id": "m01_convert.ladder",
+      "intro": {
+        "fr": "Convertis 2 m en dm.",
+        "en": "Convert 2 m to dm.",
+        "ar": "حوّل 2 m إلى dm."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre m et dm, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from m to dm, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من m إلى dm، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 m en dm.",
+          "en": "Convert 3 m to dm.",
+          "ar": "حوّل 3 m إلى dm."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "30",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m01_convert.segments",
+        "m01_convert.factor"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m01_convert:1.3:guided",
+      "level": 1,
+      "concept_id": "1.3",
+      "variant": "unit_convert_m_cm",
+      "operation": "convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "m",
+          "to_unit": "cm",
+          "dimension": "length"
+        }
+      },
+      "method_id": "m01_convert.ladder",
+      "intro": {
+        "fr": "Convertis 2 m en cm.",
+        "en": "Convert 2 m to cm.",
+        "ar": "حوّل 2 m إلى cm."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre m et dm, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from m to dm, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من m إلى dm، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.3",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 m en cm.",
+          "en": "Convert 3 m to cm.",
+          "ar": "حوّل 3 m إلى cm."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "300",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m01_convert.segments",
+        "m01_convert.factor"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m01_convert:1.4:guided",
+      "level": 1,
+      "concept_id": "1.4",
+      "variant": "unit_convert_km_m",
+      "operation": "convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "5",
+          "from_unit": "km",
+          "to_unit": "m",
+          "dimension": "length"
+        }
+      },
+      "method_id": "m01_convert.ladder",
+      "intro": {
+        "fr": "Convertis 5 km en m.",
+        "en": "Convert 5 km to m.",
+        "ar": "حوّل 5 km إلى m."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre km et hm, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from km to hm, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من km إلى hm، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.4",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 km en m.",
+          "en": "Convert 3 km to m.",
+          "ar": "حوّل 3 km إلى m."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3000",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m01_convert.segments",
+        "m01_convert.factor"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m01_convert:2.0:guided",
+      "level": 2,
+      "concept_id": "2.0",
+      "variant": "unit_convert_cm_m",
+      "operation": "convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "200",
+          "from_unit": "cm",
+          "to_unit": "m",
+          "dimension": "length"
+        }
+      },
+      "method_id": "m01_convert.ladder",
+      "intro": {
+        "fr": "Convertis 200 cm en m.",
+        "en": "Convert 200 cm to m.",
+        "ar": "حوّل 200 cm إلى m."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre cm et dm, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from cm to dm, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من cm إلى dm، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 300 cm en m.",
+          "en": "Convert 300 cm to m.",
+          "ar": "حوّل 300 cm إلى m."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m01_convert.segments",
+        "m01_convert.factor"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m01_convert:2.1:guided",
+      "level": 2,
+      "concept_id": "2.1",
+      "variant": "unit_convert_mm_cm",
+      "operation": "convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "20",
+          "from_unit": "mm",
+          "to_unit": "cm",
+          "dimension": "length"
+        }
+      },
+      "method_id": "m01_convert.ladder",
+      "intro": {
+        "fr": "Convertis 20 mm en cm.",
+        "en": "Convert 20 mm to cm.",
+        "ar": "حوّل 20 mm إلى cm."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre mm et cm, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from mm to cm, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من mm إلى cm، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 30 mm en cm.",
+          "en": "Convert 30 mm to cm.",
+          "ar": "حوّل 30 mm إلى cm."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m01_convert.segments",
+        "m01_convert.factor"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m01_convert:2.2:guided",
+      "level": 2,
+      "concept_id": "2.2",
+      "variant": "unit_convert_dm_m",
+      "operation": "convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "20",
+          "from_unit": "dm",
+          "to_unit": "m",
+          "dimension": "length"
+        }
+      },
+      "method_id": "m01_convert.ladder",
+      "intro": {
+        "fr": "Convertis 20 dm en m.",
+        "en": "Convert 20 dm to m.",
+        "ar": "حوّل 20 dm إلى m."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre dm et m, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from dm to m, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من dm إلى m، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 30 dm en m.",
+          "en": "Convert 30 dm to m.",
+          "ar": "حوّل 30 dm إلى m."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m01_convert.segments",
+        "m01_convert.factor"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m01_convert:2.3:guided",
+      "level": 2,
+      "concept_id": "2.3",
+      "variant": "unit_convert_m_km",
+      "operation": "convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2000",
+          "from_unit": "m",
+          "to_unit": "km",
+          "dimension": "length"
+        }
+      },
+      "method_id": "m01_convert.ladder",
+      "intro": {
+        "fr": "Convertis 2000 m en km.",
+        "en": "Convert 2000 m to km.",
+        "ar": "حوّل 2000 m إلى km."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre m et dam, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from m to dam, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من m إلى dam، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.3",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3000 m en km.",
+          "en": "Convert 3000 m to km.",
+          "ar": "حوّل 3000 m إلى km."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m01_convert.segments",
+        "m01_convert.factor"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m01_convert:2.4:guided",
+      "level": 2,
+      "concept_id": "2.4",
+      "variant": "unit_convert_m_mm",
+      "operation": "convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "m",
+          "to_unit": "mm",
+          "dimension": "length"
+        }
+      },
+      "method_id": "m01_convert.ladder",
+      "intro": {
+        "fr": "Convertis 2 m en mm.",
+        "en": "Convert 2 m to mm.",
+        "ar": "حوّل 2 m إلى mm."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre m et dm, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from m to dm, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من m إلى dm، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.4",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 m en mm.",
+          "en": "Convert 3 m to mm.",
+          "ar": "حوّل 3 m إلى mm."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3000",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m01_convert.segments",
+        "m01_convert.factor"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m01_convert:2.5:guided",
+      "level": 2,
+      "concept_id": "2.5",
+      "variant": "unit_convert_dam_m",
+      "operation": "convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "dam",
+          "to_unit": "m",
+          "dimension": "length"
+        }
+      },
+      "method_id": "m01_convert.ladder",
+      "intro": {
+        "fr": "Convertis 2 dam en m.",
+        "en": "Convert 2 dam to m.",
+        "ar": "حوّل 2 dam إلى m."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre dam et m, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from dam to m, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من dam إلى m، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.5",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 dam en m.",
+          "en": "Convert 3 dam to m.",
+          "ar": "حوّل 3 dam إلى m."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "30",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m01_convert.segments",
+        "m01_convert.factor"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m01_convert:2.6:guided",
+      "level": 2,
+      "concept_id": "2.6",
+      "variant": "unit_convert_m_hm",
+      "operation": "convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "200",
+          "from_unit": "m",
+          "to_unit": "hm",
+          "dimension": "length"
+        }
+      },
+      "method_id": "m01_convert.ladder",
+      "intro": {
+        "fr": "Convertis 200 m en hm.",
+        "en": "Convert 200 m to hm.",
+        "ar": "حوّل 200 m إلى hm."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre m et dam, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from m to dam, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من m إلى dam، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.6",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 300 m en hm.",
+          "en": "Convert 300 m to hm.",
+          "ar": "حوّل 300 m إلى hm."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m01_convert.segments",
+        "m01_convert.factor"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m01_convert:3.0:guided",
+      "level": 3,
+      "concept_id": "3.0",
+      "variant": "unit_convert_cm_m",
+      "operation": "convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "200",
+          "from_unit": "cm",
+          "to_unit": "m",
+          "dimension": "length"
+        }
+      },
+      "method_id": "m01_convert.ladder",
+      "intro": {
+        "fr": "Convertis 200 cm en m.",
+        "en": "Convert 200 cm to m.",
+        "ar": "حوّل 200 cm إلى m."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre cm et dm, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from cm to dm, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من cm إلى dm، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 300 cm en m.",
+          "en": "Convert 300 cm to m.",
+          "ar": "حوّل 300 cm إلى m."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m01_convert.segments",
+        "m01_convert.factor"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m01_convert:3.1:guided",
+      "level": 3,
+      "concept_id": "3.1",
+      "variant": "unit_convert_mm_dm",
+      "operation": "convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "200",
+          "from_unit": "mm",
+          "to_unit": "dm",
+          "dimension": "length"
+        }
+      },
+      "method_id": "m01_convert.ladder",
+      "intro": {
+        "fr": "Convertis 200 mm en dm.",
+        "en": "Convert 200 mm to dm.",
+        "ar": "حوّل 200 mm إلى dm."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre mm et cm, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from mm to cm, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من mm إلى cm، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 300 mm en dm.",
+          "en": "Convert 300 mm to dm.",
+          "ar": "حوّل 300 mm إلى dm."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m01_convert.segments",
+        "m01_convert.factor"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m01_convert:3.2:guided",
+      "level": 3,
+      "concept_id": "3.2",
+      "variant": "unit_convert_km_cm",
+      "operation": "convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "km",
+          "to_unit": "cm",
+          "dimension": "length"
+        }
+      },
+      "method_id": "m01_convert.ladder",
+      "intro": {
+        "fr": "Convertis 2 km en cm.",
+        "en": "Convert 2 km to cm.",
+        "ar": "حوّل 2 km إلى cm."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre km et hm, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from km to hm, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من km إلى hm، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 km en cm.",
+          "en": "Convert 3 km to cm.",
+          "ar": "حوّل 3 km إلى cm."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "300000",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m01_convert.segments",
+        "m01_convert.factor"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m01_convert:3.3:guided",
+      "level": 3,
+      "concept_id": "3.3",
+      "variant": "unit_convert_mm_m",
+      "operation": "convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2000",
+          "from_unit": "mm",
+          "to_unit": "m",
+          "dimension": "length"
+        }
+      },
+      "method_id": "m01_convert.ladder",
+      "intro": {
+        "fr": "Convertis 2000 mm en m.",
+        "en": "Convert 2000 mm to m.",
+        "ar": "حوّل 2000 mm إلى m."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre mm et cm, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from mm to cm, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من mm إلى cm، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.3",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3000 mm en m.",
+          "en": "Convert 3000 mm to m.",
+          "ar": "حوّل 3000 mm إلى m."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m01_convert.segments",
+        "m01_convert.factor"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m01_convert:3.4:guided",
+      "level": 3,
+      "concept_id": "3.4",
+      "variant": "unit_convert_dm_cm",
+      "operation": "convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "dm",
+          "to_unit": "cm",
+          "dimension": "length"
+        }
+      },
+      "method_id": "m01_convert.ladder",
+      "intro": {
+        "fr": "Convertis 2 dm en cm.",
+        "en": "Convert 2 dm to cm.",
+        "ar": "حوّل 2 dm إلى cm."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre dm et cm, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from dm to cm, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من dm إلى cm، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.4",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 dm en cm.",
+          "en": "Convert 3 dm to cm.",
+          "ar": "حوّل 3 dm إلى cm."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "30",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m01_convert.segments",
+        "m01_convert.factor"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m01_convert:3.5:guided",
+      "level": 3,
+      "concept_id": "3.5",
+      "variant": "unit_convert_hm_cm",
+      "operation": "convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "hm",
+          "to_unit": "cm",
+          "dimension": "length"
+        }
+      },
+      "method_id": "m01_convert.ladder",
+      "intro": {
+        "fr": "Convertis 2 hm en cm.",
+        "en": "Convert 2 hm to cm.",
+        "ar": "حوّل 2 hm إلى cm."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre hm et dam, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from hm to dam, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من hm إلى dam، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.5",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 hm en cm.",
+          "en": "Convert 3 hm to cm.",
+          "ar": "حوّل 3 hm إلى cm."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "30000",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m01_convert.segments",
+        "m01_convert.factor"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m01_convert:3.6:guided",
+      "level": 3,
+      "concept_id": "3.6",
+      "variant": "unit_convert_km_dam",
+      "operation": "convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m01_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "km",
+          "to_unit": "dam",
+          "dimension": "length"
+        }
+      },
+      "method_id": "m01_convert.ladder",
+      "intro": {
+        "fr": "Convertis 2 km en dam.",
+        "en": "Convert 2 km to dam.",
+        "ar": "حوّل 2 km إلى dam."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre km et hm, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from km to hm, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من km إلى hm، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.6",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 km en dam.",
+          "en": "Convert 3 km to dam.",
+          "ar": "حوّل 3 km إلى dam."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "300",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+          "en": "Compare unit sizes, then take one step at a time.",
+          "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m01_convert.segments",
+        "m01_convert.factor"
+      ],
+      "review_status": "reference"
+    }
+  ]
+}

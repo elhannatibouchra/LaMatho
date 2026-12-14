@@ -1,0 +1,1918 @@
+{
+  "schema_version": "premium-1",
+  "id": "g05_cube",
+  "review_status": "draft",
+  "course_id": "G05",
+  "skill_id": "g05_cube",
+  "operations": [
+    "shape_property"
+  ],
+  "levels": [
+    1,
+    2,
+    3
+  ],
+  "prerequisite_ids": [],
+  "definition": {
+    "fr": "Une face est une surface plate d’un solide. Une arête est le bord où 2 faces se rencontrent. Un sommet est un coin. Le cube a 6 faces carrées, 12 arêtes et 8 sommets. La pyramide à base carrée a 1 face carrée, 4 faces triangulaires, 8 arêtes et 5 sommets.",
+    "en": "A face is a flat surface of a solid. An edge is where 2 faces meet. A vertex is a corner. A cube has 6 square faces, 12 edges and 8 vertices. A square-based pyramid has 1 square face, 4 triangular faces, 8 edges and 5 vertices.",
+    "ar": "الوجه سطح مستو للمجسم. الحرف مكان التقاء وجهين. الرأس ركن. للمكعب 6 أوجه مربعة و12 حرفًا و8 رؤوس. للهرم ذي القاعدة المربعة وجه مربع و4 أوجه مثلثة و8 أحرف و5 رؤوس."
+  },
+  "vocabulary": [
+    {
+      "term": {
+        "fr": "Faces, arêtes et sommets",
+        "en": "Faces, edges and vertices",
+        "ar": "الأوجه والأحرف والرؤوس"
+      },
+      "definition": {
+        "fr": "Une face est une surface plate d’un solide. Une arête est le bord où 2 faces se rencontrent. Un sommet est un coin. Le cube a 6 faces carrées, 12 arêtes et 8 sommets. La pyramide à base carrée a 1 face carrée, 4 faces triangulaires, 8 arêtes et 5 sommets.",
+        "en": "A face is a flat surface of a solid. An edge is where 2 faces meet. A vertex is a corner. A cube has 6 square faces, 12 edges and 8 vertices. A square-based pyramid has 1 square face, 4 triangular faces, 8 edges and 5 vertices.",
+        "ar": "الوجه سطح مستو للمجسم. الحرف مكان التقاء وجهين. الرأس ركن. للمكعب 6 أوجه مربعة و12 حرفًا و8 رؤوس. للهرم ذي القاعدة المربعة وجه مربع و4 أوجه مثلثة و8 أحرف و5 رؤوس."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "g05_cube.turn",
+      "representation": "solid_model",
+      "explanation": {
+        "fr": "Tourne le solide. Colorie ou marque chaque face, arête ou sommet demandé une seule fois, y compris ceux cachés au début.",
+        "en": "Rotate the solid. Mark each requested face, edge or vertex once, including ones hidden at first.",
+        "ar": "أدر المجسم. علّم كل وجه أو حرف أو رأس مطلوب مرة واحدة، حتى المخفي في البداية."
+      },
+      "conditions": {
+        "operations": [
+          "shape_property"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Une face cachée cesse-t-elle d’exister quand on tourne le solide ?",
+        "en": "Does a hidden face stop existing when the solid turns?",
+        "ar": "هل يختفي الوجه المخفي من المجسم عند تدويره؟"
+      }
+    },
+    {
+      "id": "g05_cube.layers",
+      "representation": "solid_model",
+      "explanation": {
+        "fr": "Compte séparément la base, le haut et les éléments entre les deux. Pour une pyramide, le haut est un seul sommet. Pour un cube, le haut est un carré.",
+        "en": "Count the base, top and elements between separately. A pyramid has a single vertex on top; a cube has a square top.",
+        "ar": "عدّ القاعدة والأعلى والعناصر بينهما كلًا على حدة. أعلى الهرم رأس واحد وأعلى المكعب مربع."
+      },
+      "conditions": {
+        "operations": [
+          "shape_property"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Une face cachée cesse-t-elle d’exister quand on tourne le solide ?",
+        "en": "Does a hidden face stop existing when the solid turns?",
+        "ar": "هل يختفي الوجه المخفي من المجسم عند تدويره؟"
+      }
+    },
+    {
+      "id": "g05_cube.net",
+      "representation": "solid_model",
+      "explanation": {
+        "fr": "Ouvre le solide comme une boîte pour observer les faces du patron. Pour les arêtes et sommets, replie-le : les bords qui se rejoignent ne se comptent qu’une fois.",
+        "en": "Open the solid like a box to see faces in its net. For edges and vertices fold it back: joined edges count only once.",
+        "ar": "افتح المجسم كعلبة لترى أوجه النشر. للأحرف والرؤوس أعد طيه: الحواف الملتقية تُعد مرة واحدة."
+      },
+      "conditions": {
+        "operations": [
+          "shape_property"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Une face cachée cesse-t-elle d’exister quand on tourne le solide ?",
+        "en": "Does a hidden face stop existing when the solid turns?",
+        "ar": "هل يختفي الوجه المخفي من المجسم عند تدويره؟"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "level": 1,
+      "concept_id": "1.0",
+      "operation": "shape_property",
+      "variant": "shape_property_cube_faces",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "faces",
+          "count": 1
+        }
+      },
+      "expected": "6",
+      "representation": "solid_model",
+      "method_id": "g05_cube.turn"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.1",
+      "operation": "shape_property",
+      "variant": "shape_property_cube_edges",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "edges",
+          "count": 1
+        }
+      },
+      "expected": "12",
+      "representation": "solid_model",
+      "method_id": "g05_cube.turn"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.2",
+      "operation": "shape_property",
+      "variant": "shape_property_cube_vertices",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "vertices",
+          "count": 1
+        }
+      },
+      "expected": "8",
+      "representation": "solid_model",
+      "method_id": "g05_cube.turn"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.3",
+      "operation": "shape_property",
+      "variant": "shape_property_cube_square_faces",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "square_faces",
+          "count": 1
+        }
+      },
+      "expected": "6",
+      "representation": "solid_model",
+      "method_id": "g05_cube.turn"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.4",
+      "operation": "shape_property",
+      "variant": "shape_property_cube_triangular_faces",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "triangular_faces",
+          "count": 1
+        }
+      },
+      "expected": "0",
+      "representation": "solid_model",
+      "method_id": "g05_cube.turn"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.0",
+      "operation": "shape_property",
+      "variant": "shape_property_cube_faces",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "faces",
+          "count": 1
+        }
+      },
+      "expected": "6",
+      "representation": "solid_model",
+      "method_id": "g05_cube.turn"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.1",
+      "operation": "shape_property",
+      "variant": "shape_property_cube_edges",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "edges",
+          "count": 1
+        }
+      },
+      "expected": "12",
+      "representation": "solid_model",
+      "method_id": "g05_cube.turn"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.2",
+      "operation": "shape_property",
+      "variant": "shape_property_cube_vertices",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "vertices",
+          "count": 1
+        }
+      },
+      "expected": "8",
+      "representation": "solid_model",
+      "method_id": "g05_cube.turn"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.3",
+      "operation": "shape_property",
+      "variant": "shape_property_cube_square_faces",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "square_faces",
+          "count": 1
+        }
+      },
+      "expected": "6",
+      "representation": "solid_model",
+      "method_id": "g05_cube.turn"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.4",
+      "operation": "shape_property",
+      "variant": "shape_property_cube_triangular_faces",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "triangular_faces",
+          "count": 1
+        }
+      },
+      "expected": "0",
+      "representation": "solid_model",
+      "method_id": "g05_cube.turn"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.0",
+      "operation": "shape_property",
+      "variant": "shape_property_cube_faces",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "faces",
+          "count": 2
+        }
+      },
+      "expected": "12",
+      "representation": "solid_model",
+      "method_id": "g05_cube.turn"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.1",
+      "operation": "shape_property",
+      "variant": "shape_property_cube_edges",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "edges",
+          "count": 2
+        }
+      },
+      "expected": "24",
+      "representation": "solid_model",
+      "method_id": "g05_cube.turn"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.2",
+      "operation": "shape_property",
+      "variant": "shape_property_cube_vertices",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "vertices",
+          "count": 2
+        }
+      },
+      "expected": "16",
+      "representation": "solid_model",
+      "method_id": "g05_cube.turn"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.3",
+      "operation": "shape_property",
+      "variant": "shape_property_cube_square_faces",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "square_faces",
+          "count": 2
+        }
+      },
+      "expected": "12",
+      "representation": "solid_model",
+      "method_id": "g05_cube.turn"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.4",
+      "operation": "shape_property",
+      "variant": "shape_property_cube_triangular_faces",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "triangular_faces",
+          "count": 2
+        }
+      },
+      "expected": "0",
+      "representation": "solid_model",
+      "method_id": "g05_cube.turn"
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "g05_cube.common",
+      "description": {
+        "fr": "Oublie la base ou les éléments cachés.",
+        "en": "Forgets the base or hidden elements.",
+        "ar": "ينسى القاعدة أو العناصر المخفية."
+      },
+      "not_a_diagnosis": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "g05_cube.check",
+      "question": {
+        "fr": "Une face cachée cesse-t-elle d’exister quand on tourne le solide ?",
+        "en": "Does a hidden face stop existing when the solid turns?",
+        "ar": "هل يختفي الوجه المخفي من المجسم عند تدويره؟"
+      },
+      "requires_server_check": true
+    }
+  ],
+  "remediation": [
+    {
+      "id": "g05_cube.remedy",
+      "text": {
+        "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+        "en": "Mark each element on a rotating model and check hidden ones.",
+        "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+      },
+      "practice_selection": "same_operation_and_level_distinct_candidate",
+      "no_score": true
+    }
+  ],
+  "reference_dialogues": [
+    {
+      "level": 1,
+      "concept_id": "1.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g05_cube.turn",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une face est une surface plate d’un solide. Une arête est le bord où 2 faces se rencontrent. Un sommet est un coin. Le cube a 6 faces carrées, 12 arêtes et 8 sommets. La pyramide à base carrée a 1 face carrée, 4 faces triangulaires, 8 arêtes et 5 sommets.",
+            "en": "A face is a flat surface of a solid. An edge is where 2 faces meet. A vertex is a corner. A cube has 6 square faces, 12 edges and 8 vertices. A square-based pyramid has 1 square face, 4 triangular faces, 8 edges and 5 vertices.",
+            "ar": "الوجه سطح مستو للمجسم. الحرف مكان التقاء وجهين. الرأس ركن. للمكعب 6 أوجه مربعة و12 حرفًا و8 رؤوس. للهرم ذي القاعدة المربعة وجه مربع و4 أوجه مثلثة و8 أحرف و5 رؤوس."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tourne le solide. Colorie ou marque chaque face, arête ou sommet demandé une seule fois, y compris ceux cachés au début.",
+            "en": "Rotate the solid. Mark each requested face, edge or vertex once, including ones hidden at first.",
+            "ar": "أدر المجسم. علّم كل وجه أو حرف أو رأس مطلوب مرة واحدة، حتى المخفي في البداية."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte séparément la base, le haut et les éléments entre les deux. Pour une pyramide, le haut est un seul sommet. Pour un cube, le haut est un carré.",
+            "en": "Count the base, top and elements between separately. A pyramid has a single vertex on top; a cube has a square top.",
+            "ar": "عدّ القاعدة والأعلى والعناصر بينهما كلًا على حدة. أعلى الهرم رأس واحد وأعلى المكعب مربع."
+          },
+          "equation": null,
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte les éléments demandés sur un seul modèle : 6. Pour 1 modèle(s) séparé(s), on obtient 6.",
+            "en": "Count requested elements on one model: 6. For 1 separate model(s), we get 6.",
+            "ar": "عدّ العناصر المطلوبة في نموذج واحد: 6. لعدد 1 من النماذج المنفصلة نحصل على 6."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Combien de faces sur 1 modèle(s) séparé(s) de type cube ?",
+            "en": "How many faces on 1 separate cube model(s)?",
+            "ar": "كم عدد أوجه في 1 نموذج من نوع مكعب؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "6"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 1,
+      "concept_id": "1.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g05_cube.turn",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une face est une surface plate d’un solide. Une arête est le bord où 2 faces se rencontrent. Un sommet est un coin. Le cube a 6 faces carrées, 12 arêtes et 8 sommets. La pyramide à base carrée a 1 face carrée, 4 faces triangulaires, 8 arêtes et 5 sommets.",
+            "en": "A face is a flat surface of a solid. An edge is where 2 faces meet. A vertex is a corner. A cube has 6 square faces, 12 edges and 8 vertices. A square-based pyramid has 1 square face, 4 triangular faces, 8 edges and 5 vertices.",
+            "ar": "الوجه سطح مستو للمجسم. الحرف مكان التقاء وجهين. الرأس ركن. للمكعب 6 أوجه مربعة و12 حرفًا و8 رؤوس. للهرم ذي القاعدة المربعة وجه مربع و4 أوجه مثلثة و8 أحرف و5 رؤوس."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tourne le solide. Colorie ou marque chaque face, arête ou sommet demandé une seule fois, y compris ceux cachés au début.",
+            "en": "Rotate the solid. Mark each requested face, edge or vertex once, including ones hidden at first.",
+            "ar": "أدر المجسم. علّم كل وجه أو حرف أو رأس مطلوب مرة واحدة، حتى المخفي في البداية."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte séparément la base, le haut et les éléments entre les deux. Pour une pyramide, le haut est un seul sommet. Pour un cube, le haut est un carré.",
+            "en": "Count the base, top and elements between separately. A pyramid has a single vertex on top; a cube has a square top.",
+            "ar": "عدّ القاعدة والأعلى والعناصر بينهما كلًا على حدة. أعلى الهرم رأس واحد وأعلى المكعب مربع."
+          },
+          "equation": null,
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte les éléments demandés sur un seul modèle : 12. Pour 1 modèle(s) séparé(s), on obtient 12.",
+            "en": "Count requested elements on one model: 12. For 1 separate model(s), we get 12.",
+            "ar": "عدّ العناصر المطلوبة في نموذج واحد: 12. لعدد 1 من النماذج المنفصلة نحصل على 12."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Combien de arêtes sur 1 modèle(s) séparé(s) de type cube ?",
+            "en": "How many edges on 1 separate cube model(s)?",
+            "ar": "كم عدد أحرف في 1 نموذج من نوع مكعب؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "12"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g05_cube.turn",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une face est une surface plate d’un solide. Une arête est le bord où 2 faces se rencontrent. Un sommet est un coin. Le cube a 6 faces carrées, 12 arêtes et 8 sommets. La pyramide à base carrée a 1 face carrée, 4 faces triangulaires, 8 arêtes et 5 sommets.",
+            "en": "A face is a flat surface of a solid. An edge is where 2 faces meet. A vertex is a corner. A cube has 6 square faces, 12 edges and 8 vertices. A square-based pyramid has 1 square face, 4 triangular faces, 8 edges and 5 vertices.",
+            "ar": "الوجه سطح مستو للمجسم. الحرف مكان التقاء وجهين. الرأس ركن. للمكعب 6 أوجه مربعة و12 حرفًا و8 رؤوس. للهرم ذي القاعدة المربعة وجه مربع و4 أوجه مثلثة و8 أحرف و5 رؤوس."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tourne le solide. Colorie ou marque chaque face, arête ou sommet demandé une seule fois, y compris ceux cachés au début.",
+            "en": "Rotate the solid. Mark each requested face, edge or vertex once, including ones hidden at first.",
+            "ar": "أدر المجسم. علّم كل وجه أو حرف أو رأس مطلوب مرة واحدة، حتى المخفي في البداية."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte séparément la base, le haut et les éléments entre les deux. Pour une pyramide, le haut est un seul sommet. Pour un cube, le haut est un carré.",
+            "en": "Count the base, top and elements between separately. A pyramid has a single vertex on top; a cube has a square top.",
+            "ar": "عدّ القاعدة والأعلى والعناصر بينهما كلًا على حدة. أعلى الهرم رأس واحد وأعلى المكعب مربع."
+          },
+          "equation": null,
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte les éléments demandés sur un seul modèle : 6. Pour 1 modèle(s) séparé(s), on obtient 6.",
+            "en": "Count requested elements on one model: 6. For 1 separate model(s), we get 6.",
+            "ar": "عدّ العناصر المطلوبة في نموذج واحد: 6. لعدد 1 من النماذج المنفصلة نحصل على 6."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Combien de faces sur 1 modèle(s) séparé(s) de type cube ?",
+            "en": "How many faces on 1 separate cube model(s)?",
+            "ar": "كم عدد أوجه في 1 نموذج من نوع مكعب؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "6"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g05_cube.turn",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une face est une surface plate d’un solide. Une arête est le bord où 2 faces se rencontrent. Un sommet est un coin. Le cube a 6 faces carrées, 12 arêtes et 8 sommets. La pyramide à base carrée a 1 face carrée, 4 faces triangulaires, 8 arêtes et 5 sommets.",
+            "en": "A face is a flat surface of a solid. An edge is where 2 faces meet. A vertex is a corner. A cube has 6 square faces, 12 edges and 8 vertices. A square-based pyramid has 1 square face, 4 triangular faces, 8 edges and 5 vertices.",
+            "ar": "الوجه سطح مستو للمجسم. الحرف مكان التقاء وجهين. الرأس ركن. للمكعب 6 أوجه مربعة و12 حرفًا و8 رؤوس. للهرم ذي القاعدة المربعة وجه مربع و4 أوجه مثلثة و8 أحرف و5 رؤوس."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tourne le solide. Colorie ou marque chaque face, arête ou sommet demandé une seule fois, y compris ceux cachés au début.",
+            "en": "Rotate the solid. Mark each requested face, edge or vertex once, including ones hidden at first.",
+            "ar": "أدر المجسم. علّم كل وجه أو حرف أو رأس مطلوب مرة واحدة، حتى المخفي في البداية."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte séparément la base, le haut et les éléments entre les deux. Pour une pyramide, le haut est un seul sommet. Pour un cube, le haut est un carré.",
+            "en": "Count the base, top and elements between separately. A pyramid has a single vertex on top; a cube has a square top.",
+            "ar": "عدّ القاعدة والأعلى والعناصر بينهما كلًا على حدة. أعلى الهرم رأس واحد وأعلى المكعب مربع."
+          },
+          "equation": null,
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte les éléments demandés sur un seul modèle : 12. Pour 1 modèle(s) séparé(s), on obtient 12.",
+            "en": "Count requested elements on one model: 12. For 1 separate model(s), we get 12.",
+            "ar": "عدّ العناصر المطلوبة في نموذج واحد: 12. لعدد 1 من النماذج المنفصلة نحصل على 12."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Combien de arêtes sur 1 modèle(s) séparé(s) de type cube ?",
+            "en": "How many edges on 1 separate cube model(s)?",
+            "ar": "كم عدد أحرف في 1 نموذج من نوع مكعب؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "12"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g05_cube.turn",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une face est une surface plate d’un solide. Une arête est le bord où 2 faces se rencontrent. Un sommet est un coin. Le cube a 6 faces carrées, 12 arêtes et 8 sommets. La pyramide à base carrée a 1 face carrée, 4 faces triangulaires, 8 arêtes et 5 sommets.",
+            "en": "A face is a flat surface of a solid. An edge is where 2 faces meet. A vertex is a corner. A cube has 6 square faces, 12 edges and 8 vertices. A square-based pyramid has 1 square face, 4 triangular faces, 8 edges and 5 vertices.",
+            "ar": "الوجه سطح مستو للمجسم. الحرف مكان التقاء وجهين. الرأس ركن. للمكعب 6 أوجه مربعة و12 حرفًا و8 رؤوس. للهرم ذي القاعدة المربعة وجه مربع و4 أوجه مثلثة و8 أحرف و5 رؤوس."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tourne le solide. Colorie ou marque chaque face, arête ou sommet demandé une seule fois, y compris ceux cachés au début.",
+            "en": "Rotate the solid. Mark each requested face, edge or vertex once, including ones hidden at first.",
+            "ar": "أدر المجسم. علّم كل وجه أو حرف أو رأس مطلوب مرة واحدة، حتى المخفي في البداية."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte séparément la base, le haut et les éléments entre les deux. Pour une pyramide, le haut est un seul sommet. Pour un cube, le haut est un carré.",
+            "en": "Count the base, top and elements between separately. A pyramid has a single vertex on top; a cube has a square top.",
+            "ar": "عدّ القاعدة والأعلى والعناصر بينهما كلًا على حدة. أعلى الهرم رأس واحد وأعلى المكعب مربع."
+          },
+          "equation": null,
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte les éléments demandés sur un seul modèle : 6. Pour 2 modèle(s) séparé(s), on obtient 12.",
+            "en": "Count requested elements on one model: 6. For 2 separate model(s), we get 12.",
+            "ar": "عدّ العناصر المطلوبة في نموذج واحد: 6. لعدد 2 من النماذج المنفصلة نحصل على 12."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Combien de faces sur 3 modèle(s) séparé(s) de type cube ?",
+            "en": "How many faces on 3 separate cube model(s)?",
+            "ar": "كم عدد أوجه في 3 نموذج من نوع مكعب؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "18"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g05_cube.turn",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une face est une surface plate d’un solide. Une arête est le bord où 2 faces se rencontrent. Un sommet est un coin. Le cube a 6 faces carrées, 12 arêtes et 8 sommets. La pyramide à base carrée a 1 face carrée, 4 faces triangulaires, 8 arêtes et 5 sommets.",
+            "en": "A face is a flat surface of a solid. An edge is where 2 faces meet. A vertex is a corner. A cube has 6 square faces, 12 edges and 8 vertices. A square-based pyramid has 1 square face, 4 triangular faces, 8 edges and 5 vertices.",
+            "ar": "الوجه سطح مستو للمجسم. الحرف مكان التقاء وجهين. الرأس ركن. للمكعب 6 أوجه مربعة و12 حرفًا و8 رؤوس. للهرم ذي القاعدة المربعة وجه مربع و4 أوجه مثلثة و8 أحرف و5 رؤوس."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tourne le solide. Colorie ou marque chaque face, arête ou sommet demandé une seule fois, y compris ceux cachés au début.",
+            "en": "Rotate the solid. Mark each requested face, edge or vertex once, including ones hidden at first.",
+            "ar": "أدر المجسم. علّم كل وجه أو حرف أو رأس مطلوب مرة واحدة، حتى المخفي في البداية."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte séparément la base, le haut et les éléments entre les deux. Pour une pyramide, le haut est un seul sommet. Pour un cube, le haut est un carré.",
+            "en": "Count the base, top and elements between separately. A pyramid has a single vertex on top; a cube has a square top.",
+            "ar": "عدّ القاعدة والأعلى والعناصر بينهما كلًا على حدة. أعلى الهرم رأس واحد وأعلى المكعب مربع."
+          },
+          "equation": null,
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Compte les éléments demandés sur un seul modèle : 12. Pour 2 modèle(s) séparé(s), on obtient 24.",
+            "en": "Count requested elements on one model: 12. For 2 separate model(s), we get 24.",
+            "ar": "عدّ العناصر المطلوبة في نموذج واحد: 12. لعدد 2 من النماذج المنفصلة نحصل على 24."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Combien de arêtes sur 3 modèle(s) séparé(s) de type cube ?",
+            "en": "How many edges on 3 separate cube model(s)?",
+            "ar": "كم عدد أحرف في 3 نموذج من نوع مكعب؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "36"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    }
+  ],
+  "reviewer": null,
+  "selection_rules": {
+    "current_hint": "use_exact_operation_values_and_scene_no_answer_leak",
+    "another": "distinct_example_same_operation_and_level",
+    "explain": "different_method_then_checkpoint",
+    "exhaustion": "state_no_new_valid_method_offer_review",
+    "local": "same_quality_requirements"
+  },
+  "guided_plans": [
+    {
+      "id": "g05_cube:1.0:guided",
+      "level": 1,
+      "concept_id": "1.0",
+      "variant": "shape_property_cube_faces",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "faces",
+          "count": 1
+        }
+      },
+      "method_id": "g05_cube.turn",
+      "intro": {
+        "fr": "Combien de faces sur 1 modèle(s) séparé(s) de type cube ?",
+        "en": "How many faces on 1 separate cube model(s)?",
+        "ar": "كم عدد أوجه في 1 نموذج من نوع مكعب؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de faces ?",
+          "en": "On one model, how many faces do you count?",
+          "ar": "في نموذج واحد، كم عدد أوجه؟"
+        },
+        "answer_type": "integer",
+        "expected": "6",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de faces sur 1 modèle(s) séparé(s) de type cube ?",
+          "en": "How many faces on 1 separate cube model(s)?",
+          "ar": "كم عدد أوجه في 1 نموذج من نوع مكعب؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "6",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_cube.layers",
+        "g05_cube.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_cube:1.1:guided",
+      "level": 1,
+      "concept_id": "1.1",
+      "variant": "shape_property_cube_edges",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "edges",
+          "count": 1
+        }
+      },
+      "method_id": "g05_cube.turn",
+      "intro": {
+        "fr": "Combien de arêtes sur 1 modèle(s) séparé(s) de type cube ?",
+        "en": "How many edges on 1 separate cube model(s)?",
+        "ar": "كم عدد أحرف في 1 نموذج من نوع مكعب؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de arêtes ?",
+          "en": "On one model, how many edges do you count?",
+          "ar": "في نموذج واحد، كم عدد أحرف؟"
+        },
+        "answer_type": "integer",
+        "expected": "12",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de arêtes sur 1 modèle(s) séparé(s) de type cube ?",
+          "en": "How many edges on 1 separate cube model(s)?",
+          "ar": "كم عدد أحرف في 1 نموذج من نوع مكعب؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "12",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_cube.layers",
+        "g05_cube.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_cube:1.2:guided",
+      "level": 1,
+      "concept_id": "1.2",
+      "variant": "shape_property_cube_vertices",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "vertices",
+          "count": 1
+        }
+      },
+      "method_id": "g05_cube.turn",
+      "intro": {
+        "fr": "Combien de sommets sur 1 modèle(s) séparé(s) de type cube ?",
+        "en": "How many vertices on 1 separate cube model(s)?",
+        "ar": "كم عدد رؤوس في 1 نموذج من نوع مكعب؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de sommets ?",
+          "en": "On one model, how many vertices do you count?",
+          "ar": "في نموذج واحد، كم عدد رؤوس؟"
+        },
+        "answer_type": "integer",
+        "expected": "8",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de sommets sur 1 modèle(s) séparé(s) de type cube ?",
+          "en": "How many vertices on 1 separate cube model(s)?",
+          "ar": "كم عدد رؤوس في 1 نموذج من نوع مكعب؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "8",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_cube.layers",
+        "g05_cube.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_cube:1.3:guided",
+      "level": 1,
+      "concept_id": "1.3",
+      "variant": "shape_property_cube_square_faces",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "square_faces",
+          "count": 1
+        }
+      },
+      "method_id": "g05_cube.turn",
+      "intro": {
+        "fr": "Combien de faces carrées sur 1 modèle(s) séparé(s) de type cube ?",
+        "en": "How many square faces on 1 separate cube model(s)?",
+        "ar": "كم عدد أوجه مربعة في 1 نموذج من نوع مكعب؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de faces carrées ?",
+          "en": "On one model, how many square faces do you count?",
+          "ar": "في نموذج واحد، كم عدد أوجه مربعة؟"
+        },
+        "answer_type": "integer",
+        "expected": "6",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.3",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de faces carrées sur 1 modèle(s) séparé(s) de type cube ?",
+          "en": "How many square faces on 1 separate cube model(s)?",
+          "ar": "كم عدد أوجه مربعة في 1 نموذج من نوع مكعب؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "6",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_cube.layers",
+        "g05_cube.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_cube:1.4:guided",
+      "level": 1,
+      "concept_id": "1.4",
+      "variant": "shape_property_cube_triangular_faces",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "triangular_faces",
+          "count": 1
+        }
+      },
+      "method_id": "g05_cube.turn",
+      "intro": {
+        "fr": "Combien de faces triangulaires sur 1 modèle(s) séparé(s) de type cube ?",
+        "en": "How many triangular faces on 1 separate cube model(s)?",
+        "ar": "كم عدد أوجه مثلثة في 1 نموذج من نوع مكعب؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de faces triangulaires ?",
+          "en": "On one model, how many triangular faces do you count?",
+          "ar": "في نموذج واحد، كم عدد أوجه مثلثة؟"
+        },
+        "answer_type": "integer",
+        "expected": "0",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.4",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de faces triangulaires sur 1 modèle(s) séparé(s) de type cube ?",
+          "en": "How many triangular faces on 1 separate cube model(s)?",
+          "ar": "كم عدد أوجه مثلثة في 1 نموذج من نوع مكعب؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "0",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_cube.layers",
+        "g05_cube.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_cube:2.0:guided",
+      "level": 2,
+      "concept_id": "2.0",
+      "variant": "shape_property_cube_faces",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "faces",
+          "count": 1
+        }
+      },
+      "method_id": "g05_cube.turn",
+      "intro": {
+        "fr": "Combien de faces sur 1 modèle(s) séparé(s) de type cube ?",
+        "en": "How many faces on 1 separate cube model(s)?",
+        "ar": "كم عدد أوجه في 1 نموذج من نوع مكعب؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de faces ?",
+          "en": "On one model, how many faces do you count?",
+          "ar": "في نموذج واحد، كم عدد أوجه؟"
+        },
+        "answer_type": "integer",
+        "expected": "6",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de faces sur 1 modèle(s) séparé(s) de type cube ?",
+          "en": "How many faces on 1 separate cube model(s)?",
+          "ar": "كم عدد أوجه في 1 نموذج من نوع مكعب؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "6",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_cube.layers",
+        "g05_cube.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_cube:2.1:guided",
+      "level": 2,
+      "concept_id": "2.1",
+      "variant": "shape_property_cube_edges",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "edges",
+          "count": 1
+        }
+      },
+      "method_id": "g05_cube.turn",
+      "intro": {
+        "fr": "Combien de arêtes sur 1 modèle(s) séparé(s) de type cube ?",
+        "en": "How many edges on 1 separate cube model(s)?",
+        "ar": "كم عدد أحرف في 1 نموذج من نوع مكعب؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de arêtes ?",
+          "en": "On one model, how many edges do you count?",
+          "ar": "في نموذج واحد، كم عدد أحرف؟"
+        },
+        "answer_type": "integer",
+        "expected": "12",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de arêtes sur 1 modèle(s) séparé(s) de type cube ?",
+          "en": "How many edges on 1 separate cube model(s)?",
+          "ar": "كم عدد أحرف في 1 نموذج من نوع مكعب؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "12",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_cube.layers",
+        "g05_cube.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_cube:2.2:guided",
+      "level": 2,
+      "concept_id": "2.2",
+      "variant": "shape_property_cube_vertices",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "vertices",
+          "count": 1
+        }
+      },
+      "method_id": "g05_cube.turn",
+      "intro": {
+        "fr": "Combien de sommets sur 1 modèle(s) séparé(s) de type cube ?",
+        "en": "How many vertices on 1 separate cube model(s)?",
+        "ar": "كم عدد رؤوس في 1 نموذج من نوع مكعب؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de sommets ?",
+          "en": "On one model, how many vertices do you count?",
+          "ar": "في نموذج واحد، كم عدد رؤوس؟"
+        },
+        "answer_type": "integer",
+        "expected": "8",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de sommets sur 1 modèle(s) séparé(s) de type cube ?",
+          "en": "How many vertices on 1 separate cube model(s)?",
+          "ar": "كم عدد رؤوس في 1 نموذج من نوع مكعب؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "8",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_cube.layers",
+        "g05_cube.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_cube:2.3:guided",
+      "level": 2,
+      "concept_id": "2.3",
+      "variant": "shape_property_cube_square_faces",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "square_faces",
+          "count": 1
+        }
+      },
+      "method_id": "g05_cube.turn",
+      "intro": {
+        "fr": "Combien de faces carrées sur 1 modèle(s) séparé(s) de type cube ?",
+        "en": "How many square faces on 1 separate cube model(s)?",
+        "ar": "كم عدد أوجه مربعة في 1 نموذج من نوع مكعب؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de faces carrées ?",
+          "en": "On one model, how many square faces do you count?",
+          "ar": "في نموذج واحد، كم عدد أوجه مربعة؟"
+        },
+        "answer_type": "integer",
+        "expected": "6",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.3",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de faces carrées sur 1 modèle(s) séparé(s) de type cube ?",
+          "en": "How many square faces on 1 separate cube model(s)?",
+          "ar": "كم عدد أوجه مربعة في 1 نموذج من نوع مكعب؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "6",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_cube.layers",
+        "g05_cube.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_cube:2.4:guided",
+      "level": 2,
+      "concept_id": "2.4",
+      "variant": "shape_property_cube_triangular_faces",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "triangular_faces",
+          "count": 1
+        }
+      },
+      "method_id": "g05_cube.turn",
+      "intro": {
+        "fr": "Combien de faces triangulaires sur 1 modèle(s) séparé(s) de type cube ?",
+        "en": "How many triangular faces on 1 separate cube model(s)?",
+        "ar": "كم عدد أوجه مثلثة في 1 نموذج من نوع مكعب؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de faces triangulaires ?",
+          "en": "On one model, how many triangular faces do you count?",
+          "ar": "في نموذج واحد، كم عدد أوجه مثلثة؟"
+        },
+        "answer_type": "integer",
+        "expected": "0",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.4",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de faces triangulaires sur 1 modèle(s) séparé(s) de type cube ?",
+          "en": "How many triangular faces on 1 separate cube model(s)?",
+          "ar": "كم عدد أوجه مثلثة في 1 نموذج من نوع مكعب؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "0",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_cube.layers",
+        "g05_cube.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_cube:3.0:guided",
+      "level": 3,
+      "concept_id": "3.0",
+      "variant": "shape_property_cube_faces",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "faces",
+          "count": 2
+        }
+      },
+      "method_id": "g05_cube.turn",
+      "intro": {
+        "fr": "Combien de faces sur 2 modèle(s) séparé(s) de type cube ?",
+        "en": "How many faces on 2 separate cube model(s)?",
+        "ar": "كم عدد أوجه في 2 نموذج من نوع مكعب؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de faces ?",
+          "en": "On one model, how many faces do you count?",
+          "ar": "في نموذج واحد، كم عدد أوجه؟"
+        },
+        "answer_type": "integer",
+        "expected": "6",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de faces sur 3 modèle(s) séparé(s) de type cube ?",
+          "en": "How many faces on 3 separate cube model(s)?",
+          "ar": "كم عدد أوجه في 3 نموذج من نوع مكعب؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "18",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_cube.layers",
+        "g05_cube.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_cube:3.1:guided",
+      "level": 3,
+      "concept_id": "3.1",
+      "variant": "shape_property_cube_edges",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "edges",
+          "count": 2
+        }
+      },
+      "method_id": "g05_cube.turn",
+      "intro": {
+        "fr": "Combien de arêtes sur 2 modèle(s) séparé(s) de type cube ?",
+        "en": "How many edges on 2 separate cube model(s)?",
+        "ar": "كم عدد أحرف في 2 نموذج من نوع مكعب؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de arêtes ?",
+          "en": "On one model, how many edges do you count?",
+          "ar": "في نموذج واحد، كم عدد أحرف؟"
+        },
+        "answer_type": "integer",
+        "expected": "12",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de arêtes sur 3 modèle(s) séparé(s) de type cube ?",
+          "en": "How many edges on 3 separate cube model(s)?",
+          "ar": "كم عدد أحرف في 3 نموذج من نوع مكعب؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "36",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_cube.layers",
+        "g05_cube.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_cube:3.2:guided",
+      "level": 3,
+      "concept_id": "3.2",
+      "variant": "shape_property_cube_vertices",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "vertices",
+          "count": 2
+        }
+      },
+      "method_id": "g05_cube.turn",
+      "intro": {
+        "fr": "Combien de sommets sur 2 modèle(s) séparé(s) de type cube ?",
+        "en": "How many vertices on 2 separate cube model(s)?",
+        "ar": "كم عدد رؤوس في 2 نموذج من نوع مكعب؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de sommets ?",
+          "en": "On one model, how many vertices do you count?",
+          "ar": "في نموذج واحد، كم عدد رؤوس؟"
+        },
+        "answer_type": "integer",
+        "expected": "8",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de sommets sur 3 modèle(s) séparé(s) de type cube ?",
+          "en": "How many vertices on 3 separate cube model(s)?",
+          "ar": "كم عدد رؤوس في 3 نموذج من نوع مكعب؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "24",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_cube.layers",
+        "g05_cube.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_cube:3.3:guided",
+      "level": 3,
+      "concept_id": "3.3",
+      "variant": "shape_property_cube_square_faces",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "square_faces",
+          "count": 2
+        }
+      },
+      "method_id": "g05_cube.turn",
+      "intro": {
+        "fr": "Combien de faces carrées sur 2 modèle(s) séparé(s) de type cube ?",
+        "en": "How many square faces on 2 separate cube model(s)?",
+        "ar": "كم عدد أوجه مربعة في 2 نموذج من نوع مكعب؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de faces carrées ?",
+          "en": "On one model, how many square faces do you count?",
+          "ar": "في نموذج واحد، كم عدد أوجه مربعة؟"
+        },
+        "answer_type": "integer",
+        "expected": "6",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.3",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de faces carrées sur 3 modèle(s) séparé(s) de type cube ?",
+          "en": "How many square faces on 3 separate cube model(s)?",
+          "ar": "كم عدد أوجه مربعة في 3 نموذج من نوع مكعب؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "18",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_cube.layers",
+        "g05_cube.net"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g05_cube:3.4:guided",
+      "level": 3,
+      "concept_id": "3.4",
+      "variant": "shape_property_cube_triangular_faces",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g05_cube",
+        "operation": "shape_property",
+        "params": {
+          "shape": "cube",
+          "property": "triangular_faces",
+          "count": 2
+        }
+      },
+      "method_id": "g05_cube.turn",
+      "intro": {
+        "fr": "Combien de faces triangulaires sur 2 modèle(s) séparé(s) de type cube ?",
+        "en": "How many triangular faces on 2 separate cube model(s)?",
+        "ar": "كم عدد أوجه مثلثة في 2 نموذج من نوع مكعب؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de faces triangulaires ?",
+          "en": "On one model, how many triangular faces do you count?",
+          "ar": "في نموذج واحد، كم عدد أوجه مثلثة؟"
+        },
+        "answer_type": "integer",
+        "expected": "0",
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.4",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de faces triangulaires sur 3 modèle(s) séparé(s) de type cube ?",
+          "en": "How many triangular faces on 3 separate cube model(s)?",
+          "ar": "كم عدد أوجه مثلثة في 3 نموذج من نوع مكعب؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "0",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Marque chaque élément dans un modèle tournant et vérifie les éléments cachés.",
+          "en": "Mark each element on a rotating model and check hidden ones.",
+          "ar": "علّم كل عنصر على مجسم قابل للدوران وتحقّق من المخفي."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g05_cube.layers",
+        "g05_cube.net"
+      ],
+      "review_status": "reference"
+    }
+  ]
+}

@@ -1,0 +1,970 @@
+{
+  "schema_version": "3.0.0",
+  "id": "N04",
+  "world_id": "numeria",
+  "title": {
+    "fr": "Fractions",
+    "en": "Fractions",
+    "ar": "الكسور"
+  },
+  "status": "reference",
+  "duration_minutes": 10,
+  "objectives": [
+    {
+      "fr": "Comparer des fractions",
+      "en": "Compare fractions",
+      "ar": "مقارنة الكسور"
+    },
+    {
+      "fr": "Additionner et soustraire des fractions",
+      "en": "Add and subtract fractions",
+      "ar": "جمع الكسور وطرحها"
+    }
+  ],
+  "skills": [
+    {
+      "id": "n04_compare",
+      "label": {
+        "fr": "Comparer des fractions",
+        "en": "Compare fractions",
+        "ar": "مقارنة الكسور"
+      },
+      "essential": true
+    },
+    {
+      "id": "n04_calculate",
+      "label": {
+        "fr": "Additionner et soustraire des fractions",
+        "en": "Add and subtract fractions",
+        "ar": "جمع الكسور وطرحها"
+      },
+      "essential": true
+    }
+  ],
+  "intro": {
+    "fr": "Partage les galettes du banquet en parts égales.",
+    "en": "Share the feast’s flatbreads into equal pieces.",
+    "ar": "قسم فطائر الوليمة إلى أجزاء متساوية."
+  },
+  "examples": [
+    {
+      "question": {
+        "fr": "Observe cet exemple guidé.",
+        "en": "Follow this worked example.",
+        "ar": "تابع هذا المثال الموجه."
+      },
+      "solution": {
+        "fr": "Une galette en 4 parts : prends 1 part, soit 1/4.\n1/2 = 2/4 : les deux quantités sont égales.\n1/2 + 1/4 = 2/4 + 1/4 = 3/4",
+        "en": "A flatbread has 4 equal pieces; take 1, or 1/4.\n1/2 = 2/4: both amounts are equal.\n1/2 + 1/4 = 2/4 + 1/4 = 3/4",
+        "ar": "فطيرة مقسمة إلى 4 أجزاء متساوية: خذ جزءا أي 1/4.\n1/2 = 2/4: الكميتان متساويتان.\n1/2 + 1/4 = 2/4 + 1/4 = 3/4"
+      }
+    }
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "label": {
+        "fr": "Facile",
+        "en": "Easy",
+        "ar": "سهل"
+      },
+      "exercises": [
+        {
+          "skill_id": "n04_compare",
+          "operation": "compare_fraction",
+          "params": {
+            "a": "1/4",
+            "b": "3/4"
+          },
+          "question": {
+            "fr": "Choisis le signe : 1/4 ? 3/4",
+            "en": "Choose the sign: 1/4 ? 3/4",
+            "ar": "اختر العلامة: 1/4 ? 3/4"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "a"
+          },
+          "hint": {
+            "fr": "Compare des parts du même tout, en utilisant un dénominateur commun.",
+            "en": "Compare parts of the same whole using a common denominator.",
+            "ar": "قارن أجزاء من نفس الكل باستعمال مقام مشترك."
+          },
+          "explanation": {
+            "fr": "1/4 < 3/4",
+            "en": "1/4 < 3/4",
+            "ar": "1/4 < 3/4"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "<",
+                "en": "<",
+                "ar": "<"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "=",
+                "en": "=",
+                "ar": "="
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "fr": ">",
+                "en": ">",
+                "ar": ">"
+              }
+            }
+          ],
+          "id": "n04_e01",
+          "level": 1
+        },
+        {
+          "skill_id": "n04_calculate",
+          "operation": "fraction_add",
+          "params": {
+            "a": "1/5",
+            "b": "2/5"
+          },
+          "question": {
+            "fr": "1/5 + 2/5 = ?",
+            "en": "1/5 + 2/5 = ?",
+            "ar": "1/5 + 2/5 = ?"
+          },
+          "answer": {
+            "type": "fraction",
+            "value": "3/5"
+          },
+          "hint": {
+            "fr": "Mets au même dénominateur puis calcule les numérateurs.",
+            "en": "Use a common denominator, then calculate the numerators.",
+            "ar": "وحد المقامات ثم احسب البسطين."
+          },
+          "explanation": {
+            "fr": "1/5 + 2/5 = 3/5",
+            "en": "1/5 + 2/5 = 3/5",
+            "ar": "1/5 + 2/5 = 3/5"
+          },
+          "source": "reference",
+          "id": "n04_e02",
+          "level": 1
+        },
+        {
+          "skill_id": "n04_compare",
+          "operation": "compare_fraction",
+          "params": {
+            "a": "3/8",
+            "b": "2/8"
+          },
+          "question": {
+            "fr": "Choisis le signe : 3/8 ? 2/8",
+            "en": "Choose the sign: 3/8 ? 2/8",
+            "ar": "اختر العلامة: 3/8 ? 2/8"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "c"
+          },
+          "hint": {
+            "fr": "Compare des parts du même tout, en utilisant un dénominateur commun.",
+            "en": "Compare parts of the same whole using a common denominator.",
+            "ar": "قارن أجزاء من نفس الكل باستعمال مقام مشترك."
+          },
+          "explanation": {
+            "fr": "3/8 > 2/8",
+            "en": "3/8 > 2/8",
+            "ar": "3/8 > 2/8"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "<",
+                "en": "<",
+                "ar": "<"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "=",
+                "en": "=",
+                "ar": "="
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "fr": ">",
+                "en": ">",
+                "ar": ">"
+              }
+            }
+          ],
+          "id": "n04_e03",
+          "level": 1
+        },
+        {
+          "skill_id": "n04_calculate",
+          "operation": "fraction_subtract",
+          "params": {
+            "a": "4/7",
+            "b": "1/7"
+          },
+          "question": {
+            "fr": "4/7 - 1/7 = ?",
+            "en": "4/7 - 1/7 = ?",
+            "ar": "4/7 - 1/7 = ?"
+          },
+          "answer": {
+            "type": "fraction",
+            "value": "3/7"
+          },
+          "hint": {
+            "fr": "Mets au même dénominateur puis calcule les numérateurs.",
+            "en": "Use a common denominator, then calculate the numerators.",
+            "ar": "وحد المقامات ثم احسب البسطين."
+          },
+          "explanation": {
+            "fr": "4/7 - 1/7 = 3/7",
+            "en": "4/7 - 1/7 = 3/7",
+            "ar": "4/7 - 1/7 = 3/7"
+          },
+          "source": "reference",
+          "id": "n04_e04",
+          "level": 1
+        },
+        {
+          "skill_id": "n04_compare",
+          "operation": "compare_fraction",
+          "params": {
+            "a": "2/6",
+            "b": "4/6"
+          },
+          "question": {
+            "fr": "Choisis le signe : 2/6 ? 4/6",
+            "en": "Choose the sign: 2/6 ? 4/6",
+            "ar": "اختر العلامة: 2/6 ? 4/6"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "a"
+          },
+          "hint": {
+            "fr": "Compare des parts du même tout, en utilisant un dénominateur commun.",
+            "en": "Compare parts of the same whole using a common denominator.",
+            "ar": "قارن أجزاء من نفس الكل باستعمال مقام مشترك."
+          },
+          "explanation": {
+            "fr": "1/3 < 2/3",
+            "en": "1/3 < 2/3",
+            "ar": "1/3 < 2/3"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "<",
+                "en": "<",
+                "ar": "<"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "=",
+                "en": "=",
+                "ar": "="
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "fr": ">",
+                "en": ">",
+                "ar": ">"
+              }
+            }
+          ],
+          "id": "n04_e05",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "label": {
+        "fr": "Intermédiaire",
+        "en": "Intermediate",
+        "ar": "متوسط"
+      },
+      "exercises": [
+        {
+          "skill_id": "n04_compare",
+          "operation": "compare_fraction",
+          "params": {
+            "a": "1/2",
+            "b": "2/4"
+          },
+          "question": {
+            "fr": "Choisis le signe : 1/2 ? 2/4",
+            "en": "Choose the sign: 1/2 ? 2/4",
+            "ar": "اختر العلامة: 1/2 ? 2/4"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "b"
+          },
+          "hint": {
+            "fr": "Compare des parts du même tout, en utilisant un dénominateur commun.",
+            "en": "Compare parts of the same whole using a common denominator.",
+            "ar": "قارن أجزاء من نفس الكل باستعمال مقام مشترك."
+          },
+          "explanation": {
+            "fr": "1/2 = 1/2",
+            "en": "1/2 = 1/2",
+            "ar": "1/2 = 1/2"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "<",
+                "en": "<",
+                "ar": "<"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "=",
+                "en": "=",
+                "ar": "="
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "fr": ">",
+                "en": ">",
+                "ar": ">"
+              }
+            }
+          ],
+          "id": "n04_e06",
+          "level": 2
+        },
+        {
+          "skill_id": "n04_calculate",
+          "operation": "fraction_add",
+          "params": {
+            "a": "1/2",
+            "b": "1/4"
+          },
+          "question": {
+            "fr": "1/2 + 1/4 = ?",
+            "en": "1/2 + 1/4 = ?",
+            "ar": "1/2 + 1/4 = ?"
+          },
+          "answer": {
+            "type": "fraction",
+            "value": "3/4"
+          },
+          "hint": {
+            "fr": "Mets au même dénominateur puis calcule les numérateurs.",
+            "en": "Use a common denominator, then calculate the numerators.",
+            "ar": "وحد المقامات ثم احسب البسطين."
+          },
+          "explanation": {
+            "fr": "2/4 + 1/4 = 3/4",
+            "en": "2/4 + 1/4 = 3/4",
+            "ar": "2/4 + 1/4 = 3/4"
+          },
+          "source": "reference",
+          "id": "n04_e07",
+          "level": 2
+        },
+        {
+          "skill_id": "n04_compare",
+          "operation": "compare_fraction",
+          "params": {
+            "a": "2/3",
+            "b": "3/6"
+          },
+          "question": {
+            "fr": "Choisis le signe : 2/3 ? 3/6",
+            "en": "Choose the sign: 2/3 ? 3/6",
+            "ar": "اختر العلامة: 2/3 ? 3/6"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "c"
+          },
+          "hint": {
+            "fr": "Compare des parts du même tout, en utilisant un dénominateur commun.",
+            "en": "Compare parts of the same whole using a common denominator.",
+            "ar": "قارن أجزاء من نفس الكل باستعمال مقام مشترك."
+          },
+          "explanation": {
+            "fr": "4/6 > 3/6",
+            "en": "4/6 > 3/6",
+            "ar": "4/6 > 3/6"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "<",
+                "en": "<",
+                "ar": "<"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "=",
+                "en": "=",
+                "ar": "="
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "fr": ">",
+                "en": ">",
+                "ar": ">"
+              }
+            }
+          ],
+          "id": "n04_e08",
+          "level": 2
+        },
+        {
+          "skill_id": "n04_calculate",
+          "operation": "fraction_subtract",
+          "params": {
+            "a": "5/6",
+            "b": "1/3"
+          },
+          "question": {
+            "fr": "5/6 - 1/3 = ?",
+            "en": "5/6 - 1/3 = ?",
+            "ar": "5/6 - 1/3 = ?"
+          },
+          "answer": {
+            "type": "fraction",
+            "value": "1/2"
+          },
+          "hint": {
+            "fr": "Mets au même dénominateur puis calcule les numérateurs.",
+            "en": "Use a common denominator, then calculate the numerators.",
+            "ar": "وحد المقامات ثم احسب البسطين."
+          },
+          "explanation": {
+            "fr": "5/6 - 2/6 = 1/2",
+            "en": "5/6 - 2/6 = 1/2",
+            "ar": "5/6 - 2/6 = 1/2"
+          },
+          "source": "reference",
+          "id": "n04_e09",
+          "level": 2
+        },
+        {
+          "skill_id": "n04_compare",
+          "operation": "compare_fraction",
+          "params": {
+            "a": "3/4",
+            "b": "4/8"
+          },
+          "question": {
+            "fr": "Choisis le signe : 3/4 ? 4/8",
+            "en": "Choose the sign: 3/4 ? 4/8",
+            "ar": "اختر العلامة: 3/4 ? 4/8"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "c"
+          },
+          "hint": {
+            "fr": "Compare des parts du même tout, en utilisant un dénominateur commun.",
+            "en": "Compare parts of the same whole using a common denominator.",
+            "ar": "قارن أجزاء من نفس الكل باستعمال مقام مشترك."
+          },
+          "explanation": {
+            "fr": "3/4 > 2/4",
+            "en": "3/4 > 2/4",
+            "ar": "3/4 > 2/4"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "<",
+                "en": "<",
+                "ar": "<"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "=",
+                "en": "=",
+                "ar": "="
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "fr": ">",
+                "en": ">",
+                "ar": ">"
+              }
+            }
+          ],
+          "id": "n04_e10",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "label": {
+        "fr": "Avancé",
+        "en": "Advanced",
+        "ar": "متقدم"
+      },
+      "exercises": [
+        {
+          "skill_id": "n04_compare",
+          "operation": "compare_fraction",
+          "params": {
+            "a": "2/3",
+            "b": "3/5"
+          },
+          "question": {
+            "fr": "Choisis le signe : 2/3 ? 3/5",
+            "en": "Choose the sign: 2/3 ? 3/5",
+            "ar": "اختر العلامة: 2/3 ? 3/5"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "c"
+          },
+          "hint": {
+            "fr": "Compare des parts du même tout, en utilisant un dénominateur commun.",
+            "en": "Compare parts of the same whole using a common denominator.",
+            "ar": "قارن أجزاء من نفس الكل باستعمال مقام مشترك."
+          },
+          "explanation": {
+            "fr": "10/15 > 9/15",
+            "en": "10/15 > 9/15",
+            "ar": "10/15 > 9/15"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "<",
+                "en": "<",
+                "ar": "<"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "=",
+                "en": "=",
+                "ar": "="
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "fr": ">",
+                "en": ">",
+                "ar": ">"
+              }
+            }
+          ],
+          "id": "n04_e11",
+          "level": 3
+        },
+        {
+          "skill_id": "n04_calculate",
+          "operation": "fraction_add",
+          "params": {
+            "a": "2/5",
+            "b": "1/10"
+          },
+          "question": {
+            "fr": "2/5 + 1/10 = ?",
+            "en": "2/5 + 1/10 = ?",
+            "ar": "2/5 + 1/10 = ?"
+          },
+          "answer": {
+            "type": "fraction",
+            "value": "1/2"
+          },
+          "hint": {
+            "fr": "Mets au même dénominateur puis calcule les numérateurs.",
+            "en": "Use a common denominator, then calculate the numerators.",
+            "ar": "وحد المقامات ثم احسب البسطين."
+          },
+          "explanation": {
+            "fr": "4/10 + 1/10 = 1/2",
+            "en": "4/10 + 1/10 = 1/2",
+            "ar": "4/10 + 1/10 = 1/2"
+          },
+          "source": "reference",
+          "id": "n04_e12",
+          "level": 3
+        },
+        {
+          "skill_id": "n04_compare",
+          "operation": "compare_fraction",
+          "params": {
+            "a": "3/8",
+            "b": "2/5"
+          },
+          "question": {
+            "fr": "Choisis le signe : 3/8 ? 2/5",
+            "en": "Choose the sign: 3/8 ? 2/5",
+            "ar": "اختر العلامة: 3/8 ? 2/5"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "a"
+          },
+          "hint": {
+            "fr": "Compare des parts du même tout, en utilisant un dénominateur commun.",
+            "en": "Compare parts of the same whole using a common denominator.",
+            "ar": "قارن أجزاء من نفس الكل باستعمال مقام مشترك."
+          },
+          "explanation": {
+            "fr": "15/40 < 16/40",
+            "en": "15/40 < 16/40",
+            "ar": "15/40 < 16/40"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "<",
+                "en": "<",
+                "ar": "<"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "=",
+                "en": "=",
+                "ar": "="
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "fr": ">",
+                "en": ">",
+                "ar": ">"
+              }
+            }
+          ],
+          "id": "n04_e13",
+          "level": 3
+        },
+        {
+          "skill_id": "n04_calculate",
+          "operation": "fraction_subtract",
+          "params": {
+            "a": "7/8",
+            "b": "1/4"
+          },
+          "question": {
+            "fr": "7/8 - 1/4 = ?",
+            "en": "7/8 - 1/4 = ?",
+            "ar": "7/8 - 1/4 = ?"
+          },
+          "answer": {
+            "type": "fraction",
+            "value": "5/8"
+          },
+          "hint": {
+            "fr": "Mets au même dénominateur puis calcule les numérateurs.",
+            "en": "Use a common denominator, then calculate the numerators.",
+            "ar": "وحد المقامات ثم احسب البسطين."
+          },
+          "explanation": {
+            "fr": "7/8 - 2/8 = 5/8",
+            "en": "7/8 - 2/8 = 5/8",
+            "ar": "7/8 - 2/8 = 5/8"
+          },
+          "source": "reference",
+          "id": "n04_e14",
+          "level": 3
+        },
+        {
+          "skill_id": "n04_compare",
+          "operation": "compare_fraction",
+          "params": {
+            "a": "5/6",
+            "b": "7/9"
+          },
+          "question": {
+            "fr": "Choisis le signe : 5/6 ? 7/9",
+            "en": "Choose the sign: 5/6 ? 7/9",
+            "ar": "اختر العلامة: 5/6 ? 7/9"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "c"
+          },
+          "hint": {
+            "fr": "Compare des parts du même tout, en utilisant un dénominateur commun.",
+            "en": "Compare parts of the same whole using a common denominator.",
+            "ar": "قارن أجزاء من نفس الكل باستعمال مقام مشترك."
+          },
+          "explanation": {
+            "fr": "15/18 > 14/18",
+            "en": "15/18 > 14/18",
+            "ar": "15/18 > 14/18"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "<",
+                "en": "<",
+                "ar": "<"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "=",
+                "en": "=",
+                "ar": "="
+              }
+            },
+            {
+              "id": "c",
+              "label": {
+                "fr": ">",
+                "en": ">",
+                "ar": ">"
+              }
+            }
+          ],
+          "id": "n04_e15",
+          "level": 3
+        }
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "skill_id": "n04_compare",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "1/2 ? 1/4",
+        "en": "1/2 ? 1/4",
+        "ar": "1/2 ? 1/4"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "<",
+            "en": "<",
+            "ar": "<"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "=",
+            "en": "=",
+            "ar": "="
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "fr": ">",
+            "en": ">",
+            "ar": ">"
+          }
+        }
+      ],
+      "correct_choice_id": "c",
+      "remediation": {
+        "fr": "Sur le même tout, 1/2 correspond à 2/4.",
+        "en": "On the same whole, 1/2 equals 2/4.",
+        "ar": "في نفس الكل، 1/2 يساوي 2/4."
+      }
+    },
+    {
+      "skill_id": "n04_calculate",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "1/6 + 2/6 = ?",
+        "en": "1/6 + 2/6 = ?",
+        "ar": "1/6 + 2/6 = ?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "3/6",
+            "en": "3/6",
+            "ar": "3/6"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "3/12",
+            "en": "3/12",
+            "ar": "3/12"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "fr": "2/6",
+            "en": "2/6",
+            "ar": "2/6"
+          }
+        }
+      ],
+      "correct_choice_id": "a",
+      "remediation": {
+        "fr": "Les parts ont la même taille : on additionne les numérateurs.",
+        "en": "The pieces are the same size: add the numerators.",
+        "ar": "الأجزاء بنفس الحجم: نجمع البسطين."
+      }
+    }
+  ],
+  "bonus": {
+    "id": "bonus_n04",
+    "title": {
+      "fr": "Le banquet des fractions",
+      "en": "Fraction feast",
+      "ar": "وليمة الكسور"
+    },
+    "instructions": {
+      "fr": "Résous les deux énigmes pour aider le monde et débloquer ta récompense.",
+      "en": "Solve both puzzles to help the world and unlock your reward.",
+      "ar": "حل اللغزين لمساعدة العالم وفتح مكافأتك."
+    },
+    "exercises": [
+      {
+        "skill_id": "n04_compare",
+        "operation": "compare_fraction",
+        "params": {
+          "a": "5/8",
+          "b": "3/4"
+        },
+        "question": {
+          "fr": "Choisis le signe : 5/8 ? 3/4",
+          "en": "Choose the sign: 5/8 ? 3/4",
+          "ar": "اختر العلامة: 5/8 ? 3/4"
+        },
+        "answer": {
+          "type": "choice",
+          "value": "a"
+        },
+        "hint": {
+          "fr": "Compare des parts du même tout, en utilisant un dénominateur commun.",
+          "en": "Compare parts of the same whole using a common denominator.",
+          "ar": "قارن أجزاء من نفس الكل باستعمال مقام مشترك."
+        },
+        "explanation": {
+          "fr": "5/8 < 6/8",
+          "en": "5/8 < 6/8",
+          "ar": "5/8 < 6/8"
+        },
+        "source": "reference",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "<",
+              "en": "<",
+              "ar": "<"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "=",
+              "en": "=",
+              "ar": "="
+            }
+          },
+          {
+            "id": "c",
+            "label": {
+              "fr": ">",
+              "en": ">",
+              "ar": ">"
+            }
+          }
+        ],
+        "id": "n04_e16",
+        "level": 3
+      },
+      {
+        "skill_id": "n04_calculate",
+        "operation": "fraction_add",
+        "params": {
+          "a": "3/4",
+          "b": "1/6"
+        },
+        "question": {
+          "fr": "3/4 + 1/6 = ?",
+          "en": "3/4 + 1/6 = ?",
+          "ar": "3/4 + 1/6 = ?"
+        },
+        "answer": {
+          "type": "fraction",
+          "value": "11/12"
+        },
+        "hint": {
+          "fr": "Mets au même dénominateur puis calcule les numérateurs.",
+          "en": "Use a common denominator, then calculate the numerators.",
+          "ar": "وحد المقامات ثم احسب البسطين."
+        },
+        "explanation": {
+          "fr": "9/12 + 2/12 = 11/12",
+          "en": "9/12 + 2/12 = 11/12",
+          "ar": "9/12 + 2/12 = 11/12"
+        },
+        "source": "reference",
+        "id": "n04_e17",
+        "level": 3
+      }
+    ],
+    "reward_id": "reward_n04",
+    "reward_name": {
+      "fr": "Gardien des fractions",
+      "en": "Fraction guardian",
+      "ar": "حارس الكسور"
+    }
+  }
+}

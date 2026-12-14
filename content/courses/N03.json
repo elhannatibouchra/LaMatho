@@ -1,0 +1,714 @@
+{
+  "schema_version": "3.0.0",
+  "id": "N03",
+  "world_id": "numeria",
+  "title": {
+    "fr": "Multiplication et division",
+    "en": "Multiplication and division",
+    "ar": "الضرب والقسمة"
+  },
+  "status": "reference",
+  "duration_minutes": 10,
+  "objectives": [
+    {
+      "fr": "Multiplier",
+      "en": "Multiply",
+      "ar": "الضرب"
+    },
+    {
+      "fr": "Diviser et trouver le reste",
+      "en": "Divide and find the remainder",
+      "ar": "القسمة وإيجاد الباقي"
+    }
+  ],
+  "skills": [
+    {
+      "id": "n03_multiply",
+      "label": {
+        "fr": "Multiplier",
+        "en": "Multiply",
+        "ar": "الضرب"
+      },
+      "essential": true
+    },
+    {
+      "id": "n03_divide",
+      "label": {
+        "fr": "Diviser et trouver le reste",
+        "en": "Divide and find the remainder",
+        "ar": "القسمة وإيجاد الباقي"
+      },
+      "essential": true
+    }
+  ],
+  "intro": {
+    "fr": "Le boulanger range ses pains dans des paniers identiques.",
+    "en": "The baker arranges bread in equal baskets.",
+    "ar": "يرتب الخباز الخبز في سلال متساوية."
+  },
+  "examples": [
+    {
+      "question": {
+        "fr": "Observe cet exemple guidé.",
+        "en": "Follow this worked example.",
+        "ar": "تابع هذا المثال الموجه."
+      },
+      "solution": {
+        "fr": "3 paniers de 4 pains donnent 3 × 4 = 12.\nPartage 14 pains dans 3 paniers : 4 dans chacun.\n3 × 4 + 2 = 14 : quotient 4, reste 2.",
+        "en": "3 baskets of 4 loaves give 3 × 4 = 12.\nShare 14 loaves into 3 baskets: 4 in each.\n3 × 4 + 2 = 14: quotient 4, remainder 2.",
+        "ar": "3 سلال بكل منها 4 أرغفة تعطي 3 × 4 = 12.\nوزع 14 رغيفا على 3 سلال: 4 في كل سلة.\n3 × 4 + 2 = 14: الخارج 4 والباقي 2."
+      }
+    }
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "label": {
+        "fr": "Facile",
+        "en": "Easy",
+        "ar": "سهل"
+      },
+      "exercises": [
+        {
+          "skill_id": "n03_multiply",
+          "operation": "multiply",
+          "params": {
+            "a": 3,
+            "b": 7
+          },
+          "question": {
+            "fr": "3 × 7 = ?",
+            "en": "3 × 7 = ?",
+            "ar": "3 × 7 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "21"
+          },
+          "hint": {
+            "fr": "Compte des groupes égaux.",
+            "en": "Count equal groups.",
+            "ar": "عد مجموعات متساوية."
+          },
+          "explanation": {
+            "fr": "3 × 7 = 21",
+            "en": "3 × 7 = 21",
+            "ar": "3 × 7 = 21"
+          },
+          "source": "reference",
+          "id": "n03_e01",
+          "level": 1
+        },
+        {
+          "skill_id": "n03_divide",
+          "operation": "divide_exact",
+          "params": {
+            "a": 24,
+            "b": 6
+          },
+          "question": {
+            "fr": "24 ÷ 6 = ?",
+            "en": "24 ÷ 6 = ?",
+            "ar": "24 ÷ 6 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "4"
+          },
+          "hint": {
+            "fr": "Cherche combien de groupes égaux sont possibles.",
+            "en": "Find how many equal groups are possible.",
+            "ar": "ابحث عن عدد المجموعات المتساوية."
+          },
+          "explanation": {
+            "fr": "24 ÷ 6 = 4 ; 6 × 4 = 24",
+            "en": "24 ÷ 6 = 4 ; 6 × 4 = 24",
+            "ar": "24 ÷ 6 = 4 ; 6 × 4 = 24"
+          },
+          "source": "reference",
+          "id": "n03_e02",
+          "level": 1
+        },
+        {
+          "skill_id": "n03_multiply",
+          "operation": "multiply",
+          "params": {
+            "a": 8,
+            "b": 4
+          },
+          "question": {
+            "fr": "8 × 4 = ?",
+            "en": "8 × 4 = ?",
+            "ar": "8 × 4 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "32"
+          },
+          "hint": {
+            "fr": "Compte des groupes égaux.",
+            "en": "Count equal groups.",
+            "ar": "عد مجموعات متساوية."
+          },
+          "explanation": {
+            "fr": "8 × 4 = 32",
+            "en": "8 × 4 = 32",
+            "ar": "8 × 4 = 32"
+          },
+          "source": "reference",
+          "id": "n03_e03",
+          "level": 1
+        },
+        {
+          "skill_id": "n03_divide",
+          "operation": "division_remainder",
+          "params": {
+            "a": 29,
+            "b": 5,
+            "part": "remainder"
+          },
+          "question": {
+            "fr": "Dans 29 ÷ 5, quel est le reste ?",
+            "en": "In 29 ÷ 5, what is the remainder?",
+            "ar": "في 29 ÷ 5، ما الباقي؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "4"
+          },
+          "hint": {
+            "fr": "Cherche le plus grand multiple du diviseur qui ne dépasse pas le dividende.",
+            "en": "Find the largest multiple of the divisor not exceeding the dividend.",
+            "ar": "ابحث عن أكبر مضاعف للمقسوم عليه لا يتجاوز المقسوم."
+          },
+          "explanation": {
+            "fr": "29 = 5 × 5 + 4",
+            "en": "29 = 5 × 5 + 4",
+            "ar": "29 = 5 × 5 + 4"
+          },
+          "source": "reference",
+          "id": "n03_e04",
+          "level": 1
+        },
+        {
+          "skill_id": "n03_multiply",
+          "operation": "multiply",
+          "params": {
+            "a": 9,
+            "b": 6
+          },
+          "question": {
+            "fr": "9 × 6 = ?",
+            "en": "9 × 6 = ?",
+            "ar": "9 × 6 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "54"
+          },
+          "hint": {
+            "fr": "Compte des groupes égaux.",
+            "en": "Count equal groups.",
+            "ar": "عد مجموعات متساوية."
+          },
+          "explanation": {
+            "fr": "9 × 6 = 54",
+            "en": "9 × 6 = 54",
+            "ar": "9 × 6 = 54"
+          },
+          "source": "reference",
+          "id": "n03_e05",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "label": {
+        "fr": "Intermédiaire",
+        "en": "Intermediate",
+        "ar": "متوسط"
+      },
+      "exercises": [
+        {
+          "skill_id": "n03_multiply",
+          "operation": "multiply",
+          "params": {
+            "a": 12,
+            "b": 7
+          },
+          "question": {
+            "fr": "12 × 7 = ?",
+            "en": "12 × 7 = ?",
+            "ar": "12 × 7 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "84"
+          },
+          "hint": {
+            "fr": "Compte des groupes égaux.",
+            "en": "Count equal groups.",
+            "ar": "عد مجموعات متساوية."
+          },
+          "explanation": {
+            "fr": "12 × 7 = 84",
+            "en": "12 × 7 = 84",
+            "ar": "12 × 7 = 84"
+          },
+          "source": "reference",
+          "id": "n03_e06",
+          "level": 2
+        },
+        {
+          "skill_id": "n03_divide",
+          "operation": "divide_exact",
+          "params": {
+            "a": 96,
+            "b": 8
+          },
+          "question": {
+            "fr": "96 ÷ 8 = ?",
+            "en": "96 ÷ 8 = ?",
+            "ar": "96 ÷ 8 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "12"
+          },
+          "hint": {
+            "fr": "Cherche combien de groupes égaux sont possibles.",
+            "en": "Find how many equal groups are possible.",
+            "ar": "ابحث عن عدد المجموعات المتساوية."
+          },
+          "explanation": {
+            "fr": "96 ÷ 8 = 12 ; 8 × 12 = 96",
+            "en": "96 ÷ 8 = 12 ; 8 × 12 = 96",
+            "ar": "96 ÷ 8 = 12 ; 8 × 12 = 96"
+          },
+          "source": "reference",
+          "id": "n03_e07",
+          "level": 2
+        },
+        {
+          "skill_id": "n03_multiply",
+          "operation": "multiply",
+          "params": {
+            "a": 23,
+            "b": 4
+          },
+          "question": {
+            "fr": "23 × 4 = ?",
+            "en": "23 × 4 = ?",
+            "ar": "23 × 4 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "92"
+          },
+          "hint": {
+            "fr": "Compte des groupes égaux.",
+            "en": "Count equal groups.",
+            "ar": "عد مجموعات متساوية."
+          },
+          "explanation": {
+            "fr": "23 × 4 = 92",
+            "en": "23 × 4 = 92",
+            "ar": "23 × 4 = 92"
+          },
+          "source": "reference",
+          "id": "n03_e08",
+          "level": 2
+        },
+        {
+          "skill_id": "n03_divide",
+          "operation": "division_remainder",
+          "params": {
+            "a": 83,
+            "b": 7,
+            "part": "quotient"
+          },
+          "question": {
+            "fr": "Dans 83 ÷ 7, quel est le quotient entier ?",
+            "en": "In 83 ÷ 7, what is the whole-number quotient?",
+            "ar": "في 83 ÷ 7، ما الخارج الصحيح؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "11"
+          },
+          "hint": {
+            "fr": "Cherche le plus grand multiple du diviseur qui ne dépasse pas le dividende.",
+            "en": "Find the largest multiple of the divisor not exceeding the dividend.",
+            "ar": "ابحث عن أكبر مضاعف للمقسوم عليه لا يتجاوز المقسوم."
+          },
+          "explanation": {
+            "fr": "83 = 7 × 11 + 6",
+            "en": "83 = 7 × 11 + 6",
+            "ar": "83 = 7 × 11 + 6"
+          },
+          "source": "reference",
+          "id": "n03_e09",
+          "level": 2
+        },
+        {
+          "skill_id": "n03_multiply",
+          "operation": "multiply",
+          "params": {
+            "a": 16,
+            "b": 9
+          },
+          "question": {
+            "fr": "16 × 9 = ?",
+            "en": "16 × 9 = ?",
+            "ar": "16 × 9 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "144"
+          },
+          "hint": {
+            "fr": "Compte des groupes égaux.",
+            "en": "Count equal groups.",
+            "ar": "عد مجموعات متساوية."
+          },
+          "explanation": {
+            "fr": "16 × 9 = 144",
+            "en": "16 × 9 = 144",
+            "ar": "16 × 9 = 144"
+          },
+          "source": "reference",
+          "id": "n03_e10",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "label": {
+        "fr": "Avancé",
+        "en": "Advanced",
+        "ar": "متقدم"
+      },
+      "exercises": [
+        {
+          "skill_id": "n03_multiply",
+          "operation": "multiply",
+          "params": {
+            "a": 24,
+            "b": 13
+          },
+          "question": {
+            "fr": "24 × 13 = ?",
+            "en": "24 × 13 = ?",
+            "ar": "24 × 13 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "312"
+          },
+          "hint": {
+            "fr": "Compte des groupes égaux.",
+            "en": "Count equal groups.",
+            "ar": "عد مجموعات متساوية."
+          },
+          "explanation": {
+            "fr": "24 × 13 = 312",
+            "en": "24 × 13 = 312",
+            "ar": "24 × 13 = 312"
+          },
+          "source": "reference",
+          "id": "n03_e11",
+          "level": 3
+        },
+        {
+          "skill_id": "n03_divide",
+          "operation": "divide_exact",
+          "params": {
+            "a": 144,
+            "b": 12
+          },
+          "question": {
+            "fr": "144 ÷ 12 = ?",
+            "en": "144 ÷ 12 = ?",
+            "ar": "144 ÷ 12 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "12"
+          },
+          "hint": {
+            "fr": "Cherche combien de groupes égaux sont possibles.",
+            "en": "Find how many equal groups are possible.",
+            "ar": "ابحث عن عدد المجموعات المتساوية."
+          },
+          "explanation": {
+            "fr": "144 ÷ 12 = 12 ; 12 × 12 = 144",
+            "en": "144 ÷ 12 = 12 ; 12 × 12 = 144",
+            "ar": "144 ÷ 12 = 12 ; 12 × 12 = 144"
+          },
+          "source": "reference",
+          "id": "n03_e12",
+          "level": 3
+        },
+        {
+          "skill_id": "n03_multiply",
+          "operation": "multiply",
+          "params": {
+            "a": 32,
+            "b": 15
+          },
+          "question": {
+            "fr": "32 × 15 = ?",
+            "en": "32 × 15 = ?",
+            "ar": "32 × 15 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "480"
+          },
+          "hint": {
+            "fr": "Compte des groupes égaux.",
+            "en": "Count equal groups.",
+            "ar": "عد مجموعات متساوية."
+          },
+          "explanation": {
+            "fr": "32 × 15 = 480",
+            "en": "32 × 15 = 480",
+            "ar": "32 × 15 = 480"
+          },
+          "source": "reference",
+          "id": "n03_e13",
+          "level": 3
+        },
+        {
+          "skill_id": "n03_divide",
+          "operation": "division_remainder",
+          "params": {
+            "a": 157,
+            "b": 12,
+            "part": "remainder"
+          },
+          "question": {
+            "fr": "Dans 157 ÷ 12, quel est le reste ?",
+            "en": "In 157 ÷ 12, what is the remainder?",
+            "ar": "في 157 ÷ 12، ما الباقي؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "1"
+          },
+          "hint": {
+            "fr": "Cherche le plus grand multiple du diviseur qui ne dépasse pas le dividende.",
+            "en": "Find the largest multiple of the divisor not exceeding the dividend.",
+            "ar": "ابحث عن أكبر مضاعف للمقسوم عليه لا يتجاوز المقسوم."
+          },
+          "explanation": {
+            "fr": "157 = 12 × 13 + 1",
+            "en": "157 = 12 × 13 + 1",
+            "ar": "157 = 12 × 13 + 1"
+          },
+          "source": "reference",
+          "id": "n03_e14",
+          "level": 3
+        },
+        {
+          "skill_id": "n03_multiply",
+          "operation": "multiply",
+          "params": {
+            "a": 27,
+            "b": 14
+          },
+          "question": {
+            "fr": "27 × 14 = ?",
+            "en": "27 × 14 = ?",
+            "ar": "27 × 14 = ?"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "378"
+          },
+          "hint": {
+            "fr": "Compte des groupes égaux.",
+            "en": "Count equal groups.",
+            "ar": "عد مجموعات متساوية."
+          },
+          "explanation": {
+            "fr": "27 × 14 = 378",
+            "en": "27 × 14 = 378",
+            "ar": "27 × 14 = 378"
+          },
+          "source": "reference",
+          "id": "n03_e15",
+          "level": 3
+        }
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "skill_id": "n03_multiply",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "3 groupes de 2 objets : combien d’objets ?",
+        "en": "3 groups of 2 objects: how many objects?",
+        "ar": "3 مجموعات في كل منها عنصران: كم عنصرا؟"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "5",
+            "en": "5",
+            "ar": "5"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "6",
+            "en": "6",
+            "ar": "6"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "fr": "8",
+            "en": "8",
+            "ar": "8"
+          }
+        }
+      ],
+      "correct_choice_id": "b",
+      "remediation": {
+        "fr": "2 + 2 + 2 = 6",
+        "en": "2 + 2 + 2 = 6",
+        "ar": "2 + 2 + 2 = 6"
+      }
+    },
+    {
+      "skill_id": "n03_divide",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "Partage 11 objets entre 3 paniers. Combien reste-t-il ?",
+        "en": "Share 11 objects into 3 baskets. How many remain?",
+        "ar": "وزع 11 عنصرا على 3 سلال. كم يبقى؟"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "1",
+            "en": "1",
+            "ar": "1"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "2",
+            "en": "2",
+            "ar": "2"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "fr": "3",
+            "en": "3",
+            "ar": "3"
+          }
+        }
+      ],
+      "correct_choice_id": "b",
+      "remediation": {
+        "fr": "11 = 3 × 3 + 2",
+        "en": "11 = 3 × 3 + 2",
+        "ar": "11 = 3 × 3 + 2"
+      }
+    }
+  ],
+  "bonus": {
+    "id": "bonus_n03",
+    "title": {
+      "fr": "La boulangerie enchantée",
+      "en": "Enchanted bakery",
+      "ar": "المخبزة المسحورة"
+    },
+    "instructions": {
+      "fr": "Résous les deux énigmes pour aider le monde et débloquer ta récompense.",
+      "en": "Solve both puzzles to help the world and unlock your reward.",
+      "ar": "حل اللغزين لمساعدة العالم وفتح مكافأتك."
+    },
+    "exercises": [
+      {
+        "skill_id": "n03_multiply",
+        "operation": "multiply",
+        "params": {
+          "a": 35,
+          "b": 16
+        },
+        "question": {
+          "fr": "35 × 16 = ?",
+          "en": "35 × 16 = ?",
+          "ar": "35 × 16 = ?"
+        },
+        "answer": {
+          "type": "integer",
+          "value": "560"
+        },
+        "hint": {
+          "fr": "Compte des groupes égaux.",
+          "en": "Count equal groups.",
+          "ar": "عد مجموعات متساوية."
+        },
+        "explanation": {
+          "fr": "35 × 16 = 560",
+          "en": "35 × 16 = 560",
+          "ar": "35 × 16 = 560"
+        },
+        "source": "reference",
+        "id": "n03_e16",
+        "level": 3
+      },
+      {
+        "skill_id": "n03_divide",
+        "operation": "division_remainder",
+        "params": {
+          "a": 209,
+          "b": 13,
+          "part": "quotient"
+        },
+        "question": {
+          "fr": "Dans 209 ÷ 13, quel est le quotient entier ?",
+          "en": "In 209 ÷ 13, what is the whole-number quotient?",
+          "ar": "في 209 ÷ 13، ما الخارج الصحيح؟"
+        },
+        "answer": {
+          "type": "integer",
+          "value": "16"
+        },
+        "hint": {
+          "fr": "Cherche le plus grand multiple du diviseur qui ne dépasse pas le dividende.",
+          "en": "Find the largest multiple of the divisor not exceeding the dividend.",
+          "ar": "ابحث عن أكبر مضاعف للمقسوم عليه لا يتجاوز المقسوم."
+        },
+        "explanation": {
+          "fr": "209 = 13 × 16 + 1",
+          "en": "209 = 13 × 16 + 1",
+          "ar": "209 = 13 × 16 + 1"
+        },
+        "source": "reference",
+        "id": "n03_e17",
+        "level": 3
+      }
+    ],
+    "reward_id": "reward_n03",
+    "reward_name": {
+      "fr": "Explorateur des calculs",
+      "en": "Calculation explorer",
+      "ar": "مستكشف الحساب"
+    }
+  }
+}

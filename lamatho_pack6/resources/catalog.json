@@ -1,0 +1,268 @@
+{
+  "schema_version": "3.0.0",
+  "worlds": [
+    {
+      "id": "numeria",
+      "title": {
+        "fr": "Numeria",
+        "en": "Numeria",
+        "ar": "نوميريا"
+      },
+      "description": {
+        "fr": "Village des nombres",
+        "en": "Village of numbers",
+        "ar": "قرية الأعداد"
+      },
+      "course_count": 5
+    },
+    {
+      "id": "geometria",
+      "title": {
+        "fr": "Geometria",
+        "en": "Geometria",
+        "ar": "جيومتريا"
+      },
+      "description": {
+        "fr": "Cité des formes",
+        "en": "City of shapes",
+        "ar": "مدينة الأشكال"
+      },
+      "course_count": 5
+    },
+    {
+      "id": "matheoria",
+      "title": {
+        "fr": "Mathéoria",
+        "en": "Mathéoria",
+        "ar": "ماثيوريا"
+      },
+      "description": {
+        "fr": "Château des énigmes",
+        "en": "Castle of riddles",
+        "ar": "قلعة الألغاز"
+      },
+      "course_count": 5
+    }
+  ],
+  "courses": [
+    {
+      "id": "N01",
+      "world_id": "numeria",
+      "order": 1,
+      "title": {
+        "fr": "Lire, écrire, décomposer, comparer et ordonner les nombres",
+        "en": "Read, write, decompose, compare and order numbers",
+        "ar": "قراءة الأعداد وكتابتها وتفكيكها ومقارنتها وترتيبها"
+      },
+      "prerequisites": [],
+      "status": "reference",
+      "file": "courses/N01.json"
+    },
+    {
+      "id": "N02",
+      "world_id": "numeria",
+      "order": 2,
+      "title": {
+        "fr": "Addition et soustraction",
+        "en": "Addition and subtraction",
+        "ar": "الجمع والطرح"
+      },
+      "prerequisites": [
+        "N01"
+      ],
+      "status": "draft",
+      "file": null
+    },
+    {
+      "id": "N03",
+      "world_id": "numeria",
+      "order": 3,
+      "title": {
+        "fr": "Multiplication et division",
+        "en": "Multiplication and division",
+        "ar": "الضرب والقسمة"
+      },
+      "prerequisites": [
+        "N02"
+      ],
+      "status": "draft",
+      "file": null
+    },
+    {
+      "id": "N04",
+      "world_id": "numeria",
+      "order": 4,
+      "title": {
+        "fr": "Fractions",
+        "en": "Fractions",
+        "ar": "الكسور"
+      },
+      "prerequisites": [
+        "N03"
+      ],
+      "status": "draft",
+      "file": null
+    },
+    {
+      "id": "N05",
+      "world_id": "numeria",
+      "order": 5,
+      "title": {
+        "fr": "Nombres décimaux",
+        "en": "Decimals",
+        "ar": "الأعداد العشرية"
+      },
+      "prerequisites": [
+        "N04"
+      ],
+      "status": "draft",
+      "file": null
+    },
+    {
+      "id": "G01",
+      "world_id": "geometria",
+      "order": 1,
+      "title": {
+        "fr": "Le carré",
+        "en": "The square",
+        "ar": "المربع"
+      },
+      "prerequisites": [],
+      "status": "reference",
+      "file": "courses/G01.json"
+    },
+    {
+      "id": "G02",
+      "world_id": "geometria",
+      "order": 2,
+      "title": {
+        "fr": "Le rectangle",
+        "en": "The rectangle",
+        "ar": "المستطيل"
+      },
+      "prerequisites": [
+        "G01"
+      ],
+      "status": "draft",
+      "file": null
+    },
+    {
+      "id": "G03",
+      "world_id": "geometria",
+      "order": 3,
+      "title": {
+        "fr": "Le losange et le parallélogramme",
+        "en": "The rhombus and parallelogram",
+        "ar": "المعين ومتوازي الأضلاع"
+      },
+      "prerequisites": [
+        "G02"
+      ],
+      "status": "draft",
+      "file": null
+    },
+    {
+      "id": "G04",
+      "world_id": "geometria",
+      "order": 4,
+      "title": {
+        "fr": "Le cercle et le disque",
+        "en": "The circle and disk",
+        "ar": "الدائرة والقرص"
+      },
+      "prerequisites": [
+        "G03"
+      ],
+      "status": "draft",
+      "file": null
+    },
+    {
+      "id": "G05",
+      "world_id": "geometria",
+      "order": 5,
+      "title": {
+        "fr": "Le cube et la pyramide",
+        "en": "The cube and pyramid",
+        "ar": "المكعب والهرم"
+      },
+      "prerequisites": [
+        "G04"
+      ],
+      "status": "draft",
+      "file": null
+    },
+    {
+      "id": "M01",
+      "world_id": "matheoria",
+      "order": 1,
+      "title": {
+        "fr": "Longueurs et conversions",
+        "en": "Lengths and conversions",
+        "ar": "الأطوال والتحويلات"
+      },
+      "prerequisites": [],
+      "status": "reference",
+      "file": "courses/M01.json"
+    },
+    {
+      "id": "M02",
+      "world_id": "matheoria",
+      "order": 2,
+      "title": {
+        "fr": "Masses",
+        "en": "Masses",
+        "ar": "الكتل"
+      },
+      "prerequisites": [
+        "M01"
+      ],
+      "status": "draft",
+      "file": null
+    },
+    {
+      "id": "M03",
+      "world_id": "matheoria",
+      "order": 3,
+      "title": {
+        "fr": "Capacités",
+        "en": "Capacities",
+        "ar": "السعات"
+      },
+      "prerequisites": [
+        "M02"
+      ],
+      "status": "draft",
+      "file": null
+    },
+    {
+      "id": "M04",
+      "world_id": "matheoria",
+      "order": 4,
+      "title": {
+        "fr": "Temps et durées",
+        "en": "Time and durations",
+        "ar": "الوقت والمدد"
+      },
+      "prerequisites": [
+        "M03"
+      ],
+      "status": "draft",
+      "file": null
+    },
+    {
+      "id": "M05",
+      "world_id": "matheoria",
+      "order": 5,
+      "title": {
+        "fr": "Aires du carré et du rectangle",
+        "en": "Areas of squares and rectangles",
+        "ar": "مساحتا المربع والمستطيل"
+      },
+      "prerequisites": [
+        "M04"
+      ],
+      "status": "draft",
+      "file": null
+    }
+  ]
+}

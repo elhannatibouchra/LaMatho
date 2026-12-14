@@ -1,0 +1,42 @@
+.venv/
+.cache/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Secrets and local data
+.env
+.env.*
+*.env
+!.env.example
+*.sqlite*
+*.db
+*.db-*
+*.db.*
+*.sql
+*.sql.*
+!schema.sql
+!**/migrations/**/*.sql
+*.dump
+*.dump.*
+.pgpass
+pgpass.conf
+.pg_service.conf
+pgdata/
+db-exports/
+database-exports/
+*.log
+
+# Build artifacts and local releases
+node_modules/
+dist/
+playwright-report/
+test-results/
+releases/
+
+# Pack sources and reference exports kept outside the application
+/lamatho_pack3/
+/LaMatho_Pack_3_V2_Premium/
+/LaMatho_Pack_5_Premium/
+/LaMatho_Reference_*.zip
+/in

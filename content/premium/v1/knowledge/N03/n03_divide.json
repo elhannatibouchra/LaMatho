@@ -1,0 +1,1496 @@
+{
+  "schema_version": "premium-1",
+  "id": "n03_divide",
+  "review_status": "reference",
+  "course_id": "N03",
+  "skill_id": "n03_divide",
+  "operations": [
+    "divide_exact",
+    "division_remainder"
+  ],
+  "levels": [
+    1,
+    2,
+    3
+  ],
+  "prerequisite_ids": [],
+  "definition": {
+    "fr": "Diviser, c’est partager en parts égales ou former des groupes de même taille. Le quotient est le nombre de groupes dans un regroupement. Le reste est ce qui ne suffit pas à former un groupe entier.",
+    "en": "Division means sharing equally or making equal-size groups. In grouping, the quotient is the number of full groups. The remainder is what is left, too little for another group.",
+    "ar": "القسمة تعني التوزيع بالتساوي أو تكوين مجموعات متساوية. خارج القسمة هو عدد المجموعات الكاملة عند التجميع. الباقي لا يكفي لتكوين مجموعة جديدة."
+  },
+  "vocabulary": [
+    {
+      "term": {
+        "fr": "Partager et trouver le reste",
+        "en": "Share and find the remainder",
+        "ar": "القسمة وإيجاد الباقي"
+      },
+      "definition": {
+        "fr": "Diviser, c’est partager en parts égales ou former des groupes de même taille. Le quotient est le nombre de groupes dans un regroupement. Le reste est ce qui ne suffit pas à former un groupe entier.",
+        "en": "Division means sharing equally or making equal-size groups. In grouping, the quotient is the number of full groups. The remainder is what is left, too little for another group.",
+        "ar": "القسمة تعني التوزيع بالتساوي أو تكوين مجموعات متساوية. خارج القسمة هو عدد المجموعات الكاملة عند التجميع. الباقي لا يكفي لتكوين مجموعة جديدة."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "n03_divide.grouping",
+      "representation": "group_calculation",
+      "explanation": {
+        "fr": "Prends des groupes de la taille demandée jusqu’à ce que tu ne puisses plus en former. Compte les groupes complets puis les objets qui restent.",
+        "en": "Make groups of the requested size until no more full groups can be made. Count full groups and leftover objects.",
+        "ar": "كوّن مجموعات بالحجم المطلوب حتى لا تستطيع تكوين مجموعة كاملة أخرى. عدّ المجموعات الكاملة والأشياء المتبقية."
+      },
+      "conditions": {
+        "operations": [
+          "divide_exact",
+          "division_remainder"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Avec 14 objets et des groupes de 3, peut-on laisser 3 objets non groupés ?",
+        "en": "With 14 objects in groups of 3, can we leave 3 ungrouped?",
+        "ar": "لدينا 14 شيئًا في مجموعات من 3، هل نترك 3 دون تجميع؟"
+      }
+    },
+    {
+      "id": "n03_divide.sharing",
+      "representation": "group_calculation",
+      "explanation": {
+        "fr": "Distribue un objet à chaque destinataire, tour après tour. Arrête quand il ne reste pas assez pour un tour complet. Chaque destinataire reçoit la même quantité.",
+        "en": "Give one object to each recipient, round after round. Stop when there are too few for another full round. Everyone gets the same amount.",
+        "ar": "وزّع شيئًا واحدًا على كل مستفيد في كل دورة. توقّف عندما لا تكفي الأشياء لدورة كاملة. يحصل الجميع على الكمية نفسها."
+      },
+      "conditions": {
+        "operations": [
+          "divide_exact",
+          "division_remainder"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Avec 14 objets et des groupes de 3, peut-on laisser 3 objets non groupés ?",
+        "en": "With 14 objects in groups of 3, can we leave 3 ungrouped?",
+        "ar": "لدينا 14 شيئًا في مجموعات من 3، هل نترك 3 دون تجميع؟"
+      }
+    },
+    {
+      "id": "n03_divide.inverse",
+      "representation": "number_line",
+      "explanation": {
+        "fr": "Cherche le plus grand multiple du diviseur qui ne dépasse pas le nombre de départ. Le nombre de fois donne le quotient. La différence donne le reste.",
+        "en": "Find the greatest multiple of the divisor not exceeding the starting number. The multiplier is the quotient; the difference is the remainder.",
+        "ar": "ابحث عن أكبر مضاعف للمقسوم عليه لا يتجاوز العدد الأول. عدد المرات هو الخارج، والفرق هو الباقي."
+      },
+      "conditions": {
+        "operations": [
+          "divide_exact",
+          "division_remainder"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Avec 14 objets et des groupes de 3, peut-on laisser 3 objets non groupés ?",
+        "en": "With 14 objects in groups of 3, can we leave 3 ungrouped?",
+        "ar": "لدينا 14 شيئًا في مجموعات من 3، هل نترك 3 دون تجميع؟"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "level": 1,
+      "concept_id": "1.1",
+      "operation": "divide_exact",
+      "variant": "divide_exact",
+      "candidate": {
+        "skill": "n03_divide",
+        "kind": "divide_exact",
+        "values": [
+          24,
+          6
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n03_divide",
+        "operation": "divide_exact",
+        "params": {
+          "a": 24,
+          "b": 6
+        }
+      },
+      "expected": "4",
+      "representation": "group_calculation",
+      "method_id": "n03_divide.grouping"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.2",
+      "operation": "division_remainder",
+      "variant": "division_remainder_quotient",
+      "candidate": {
+        "skill": "n03_divide",
+        "kind": "division_remainder",
+        "values": [
+          29,
+          5,
+          0
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n03_divide",
+        "operation": "division_remainder",
+        "params": {
+          "a": 29,
+          "b": 5,
+          "part": "quotient"
+        }
+      },
+      "expected": "5",
+      "representation": "group_calculation",
+      "method_id": "n03_divide.grouping"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.3",
+      "operation": "division_remainder",
+      "variant": "division_remainder_remainder",
+      "candidate": {
+        "skill": "n03_divide",
+        "kind": "division_remainder",
+        "values": [
+          29,
+          5,
+          1
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n03_divide",
+        "operation": "division_remainder",
+        "params": {
+          "a": 29,
+          "b": 5,
+          "part": "remainder"
+        }
+      },
+      "expected": "4",
+      "representation": "group_calculation",
+      "method_id": "n03_divide.grouping"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.1",
+      "operation": "divide_exact",
+      "variant": "divide_exact",
+      "candidate": {
+        "skill": "n03_divide",
+        "kind": "divide_exact",
+        "values": [
+          96,
+          8
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n03_divide",
+        "operation": "divide_exact",
+        "params": {
+          "a": 96,
+          "b": 8
+        }
+      },
+      "expected": "12",
+      "representation": "group_calculation",
+      "method_id": "n03_divide.grouping"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.2",
+      "operation": "division_remainder",
+      "variant": "division_remainder_quotient",
+      "candidate": {
+        "skill": "n03_divide",
+        "kind": "division_remainder",
+        "values": [
+          83,
+          7,
+          0
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n03_divide",
+        "operation": "division_remainder",
+        "params": {
+          "a": 83,
+          "b": 7,
+          "part": "quotient"
+        }
+      },
+      "expected": "11",
+      "representation": "group_calculation",
+      "method_id": "n03_divide.grouping"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.3",
+      "operation": "division_remainder",
+      "variant": "division_remainder_remainder",
+      "candidate": {
+        "skill": "n03_divide",
+        "kind": "division_remainder",
+        "values": [
+          83,
+          7,
+          1
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n03_divide",
+        "operation": "division_remainder",
+        "params": {
+          "a": 83,
+          "b": 7,
+          "part": "remainder"
+        }
+      },
+      "expected": "6",
+      "representation": "group_calculation",
+      "method_id": "n03_divide.grouping"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.1",
+      "operation": "divide_exact",
+      "variant": "divide_exact",
+      "candidate": {
+        "skill": "n03_divide",
+        "kind": "divide_exact",
+        "values": [
+          144,
+          12
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n03_divide",
+        "operation": "divide_exact",
+        "params": {
+          "a": 144,
+          "b": 12
+        }
+      },
+      "expected": "12",
+      "representation": "group_calculation",
+      "method_id": "n03_divide.grouping"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.2",
+      "operation": "division_remainder",
+      "variant": "division_remainder_quotient",
+      "candidate": {
+        "skill": "n03_divide",
+        "kind": "division_remainder",
+        "values": [
+          157,
+          12,
+          0
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n03_divide",
+        "operation": "division_remainder",
+        "params": {
+          "a": 157,
+          "b": 12,
+          "part": "quotient"
+        }
+      },
+      "expected": "13",
+      "representation": "group_calculation",
+      "method_id": "n03_divide.grouping"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.3",
+      "operation": "division_remainder",
+      "variant": "division_remainder_remainder",
+      "candidate": {
+        "skill": "n03_divide",
+        "kind": "division_remainder",
+        "values": [
+          157,
+          12,
+          1
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n03_divide",
+        "operation": "division_remainder",
+        "params": {
+          "a": 157,
+          "b": 12,
+          "part": "remainder"
+        }
+      },
+      "expected": "1",
+      "representation": "group_calculation",
+      "method_id": "n03_divide.grouping"
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "n03_divide.common",
+      "description": {
+        "fr": "Confond quotient et reste, ou laisse un reste trop grand.",
+        "en": "Confuses quotient and remainder, or leaves too large a remainder.",
+        "ar": "يخلط بين الخارج والباقي أو يترك باقيًا كبيرًا."
+      },
+      "not_a_diagnosis": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "n03_divide.check",
+      "question": {
+        "fr": "Avec 14 objets et des groupes de 3, peut-on laisser 3 objets non groupés ?",
+        "en": "With 14 objects in groups of 3, can we leave 3 ungrouped?",
+        "ar": "لدينا 14 شيئًا في مجموعات من 3، هل نترك 3 دون تجميع؟"
+      },
+      "requires_server_check": true
+    }
+  ],
+  "remediation": [
+    {
+      "id": "n03_divide.remedy",
+      "text": {
+        "fr": "Forme encore un groupe si le reste atteint la taille d’un groupe.",
+        "en": "Make another group if the remainder reaches the group size.",
+        "ar": "كوّن مجموعة إضافية إذا بلغ الباقي حجم المجموعة."
+      },
+      "practice_selection": "same_operation_and_level_distinct_candidate",
+      "no_score": true
+    }
+  ],
+  "reference_dialogues": [
+    {
+      "level": 1,
+      "concept_id": "1.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n03_divide.grouping",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Diviser, c’est partager en parts égales ou former des groupes de même taille. Le quotient est le nombre de groupes dans un regroupement. Le reste est ce qui ne suffit pas à former un groupe entier.",
+            "en": "Division means sharing equally or making equal-size groups. In grouping, the quotient is the number of full groups. The remainder is what is left, too little for another group.",
+            "ar": "القسمة تعني التوزيع بالتساوي أو تكوين مجموعات متساوية. خارج القسمة هو عدد المجموعات الكاملة عند التجميع. الباقي لا يكفي لتكوين مجموعة جديدة."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tu as 24 objets. Fais des groupes de 6 objets.",
+            "en": "You have 24 objects. Make groups of 6 objects.",
+            "ar": "لديك 24 أشياء. كوّن مجموعات من 6 أشياء."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tu peux former 4 groupes complets. Ils utilisent 24 objets. Il reste 0 objets seuls.",
+            "en": "You can make 4 full groups. They use 24 objects. 0 objects are left.",
+            "ar": "يمكن تكوين 4 مجموعات كاملة تستعمل 24 أشياء. يبقى 0 أشياء منفردة."
+          },
+          "equation": "24 = 6 × 4 + 0",
+          "action": {
+            "kind": "build_groups"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le quotient compte les groupes, le reste compte les objets seuls. Le reste doit être plus petit que la taille d’un groupe.",
+            "en": "The quotient counts groups, the remainder loose objects. The remainder must be smaller than a group.",
+            "ar": "الخارج يعدّ المجموعات والباقي يعدّ الأشياء المنفردة. يجب أن يكون الباقي أصغر من حجم المجموعة."
+          },
+          "equation": "0 < 6",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 35 ÷ 5.",
+            "en": "Work out 35 ÷ 5.",
+            "ar": "احسب 35 ÷ 5."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "7"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 1,
+      "concept_id": "1.2",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n03_divide.grouping",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Diviser, c’est partager en parts égales ou former des groupes de même taille. Le quotient est le nombre de groupes dans un regroupement. Le reste est ce qui ne suffit pas à former un groupe entier.",
+            "en": "Division means sharing equally or making equal-size groups. In grouping, the quotient is the number of full groups. The remainder is what is left, too little for another group.",
+            "ar": "القسمة تعني التوزيع بالتساوي أو تكوين مجموعات متساوية. خارج القسمة هو عدد المجموعات الكاملة عند التجميع. الباقي لا يكفي لتكوين مجموعة جديدة."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tu as 29 objets. Fais des groupes de 5 objets.",
+            "en": "You have 29 objects. Make groups of 5 objects.",
+            "ar": "لديك 29 أشياء. كوّن مجموعات من 5 أشياء."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tu peux former 5 groupes complets. Ils utilisent 25 objets. Il reste 4 objets seuls.",
+            "en": "You can make 5 full groups. They use 25 objects. 4 objects are left.",
+            "ar": "يمكن تكوين 5 مجموعات كاملة تستعمل 25 أشياء. يبقى 4 أشياء منفردة."
+          },
+          "equation": "29 = 5 × 5 + 4",
+          "action": {
+            "kind": "build_groups"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le quotient compte les groupes, le reste compte les objets seuls. Le reste doit être plus petit que la taille d’un groupe.",
+            "en": "The quotient counts groups, the remainder loose objects. The remainder must be smaller than a group.",
+            "ar": "الخارج يعدّ المجموعات والباقي يعدّ الأشياء المنفردة. يجب أن يكون الباقي أصغر من حجم المجموعة."
+          },
+          "equation": "4 < 5",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Combien de groupes complets de 4 dans 23 ?",
+            "en": "How many full groups of 4 in 23?",
+            "ar": "كم مجموعة كاملة من 4 في 23؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "5"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n03_divide.grouping",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Diviser, c’est partager en parts égales ou former des groupes de même taille. Le quotient est le nombre de groupes dans un regroupement. Le reste est ce qui ne suffit pas à former un groupe entier.",
+            "en": "Division means sharing equally or making equal-size groups. In grouping, the quotient is the number of full groups. The remainder is what is left, too little for another group.",
+            "ar": "القسمة تعني التوزيع بالتساوي أو تكوين مجموعات متساوية. خارج القسمة هو عدد المجموعات الكاملة عند التجميع. الباقي لا يكفي لتكوين مجموعة جديدة."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tu as 96 objets. Fais des groupes de 8 objets.",
+            "en": "You have 96 objects. Make groups of 8 objects.",
+            "ar": "لديك 96 أشياء. كوّن مجموعات من 8 أشياء."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tu peux former 12 groupes complets. Ils utilisent 96 objets. Il reste 0 objets seuls.",
+            "en": "You can make 12 full groups. They use 96 objects. 0 objects are left.",
+            "ar": "يمكن تكوين 12 مجموعات كاملة تستعمل 96 أشياء. يبقى 0 أشياء منفردة."
+          },
+          "equation": "96 = 8 × 12 + 0",
+          "action": {
+            "kind": "build_groups"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le quotient compte les groupes, le reste compte les objets seuls. Le reste doit être plus petit que la taille d’un groupe.",
+            "en": "The quotient counts groups, the remainder loose objects. The remainder must be smaller than a group.",
+            "ar": "الخارج يعدّ المجموعات والباقي يعدّ الأشياء المنفردة. يجب أن يكون الباقي أصغر من حجم المجموعة."
+          },
+          "equation": "0 < 8",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 84 ÷ 7.",
+            "en": "Work out 84 ÷ 7.",
+            "ar": "احسب 84 ÷ 7."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "12"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.2",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n03_divide.grouping",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Diviser, c’est partager en parts égales ou former des groupes de même taille. Le quotient est le nombre de groupes dans un regroupement. Le reste est ce qui ne suffit pas à former un groupe entier.",
+            "en": "Division means sharing equally or making equal-size groups. In grouping, the quotient is the number of full groups. The remainder is what is left, too little for another group.",
+            "ar": "القسمة تعني التوزيع بالتساوي أو تكوين مجموعات متساوية. خارج القسمة هو عدد المجموعات الكاملة عند التجميع. الباقي لا يكفي لتكوين مجموعة جديدة."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tu as 83 objets. Fais des groupes de 7 objets.",
+            "en": "You have 83 objects. Make groups of 7 objects.",
+            "ar": "لديك 83 أشياء. كوّن مجموعات من 7 أشياء."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tu peux former 11 groupes complets. Ils utilisent 77 objets. Il reste 6 objets seuls.",
+            "en": "You can make 11 full groups. They use 77 objects. 6 objects are left.",
+            "ar": "يمكن تكوين 11 مجموعات كاملة تستعمل 77 أشياء. يبقى 6 أشياء منفردة."
+          },
+          "equation": "83 = 7 × 11 + 6",
+          "action": {
+            "kind": "build_groups"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le quotient compte les groupes, le reste compte les objets seuls. Le reste doit être plus petit que la taille d’un groupe.",
+            "en": "The quotient counts groups, the remainder loose objects. The remainder must be smaller than a group.",
+            "ar": "الخارج يعدّ المجموعات والباقي يعدّ الأشياء المنفردة. يجب أن يكون الباقي أصغر من حجم المجموعة."
+          },
+          "equation": "6 < 7",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Combien de groupes complets de 8 dans 99 ?",
+            "en": "How many full groups of 8 in 99?",
+            "ar": "كم مجموعة كاملة من 8 في 99؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "12"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n03_divide.grouping",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Diviser, c’est partager en parts égales ou former des groupes de même taille. Le quotient est le nombre de groupes dans un regroupement. Le reste est ce qui ne suffit pas à former un groupe entier.",
+            "en": "Division means sharing equally or making equal-size groups. In grouping, the quotient is the number of full groups. The remainder is what is left, too little for another group.",
+            "ar": "القسمة تعني التوزيع بالتساوي أو تكوين مجموعات متساوية. خارج القسمة هو عدد المجموعات الكاملة عند التجميع. الباقي لا يكفي لتكوين مجموعة جديدة."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tu as 144 objets. Fais des groupes de 12 objets.",
+            "en": "You have 144 objects. Make groups of 12 objects.",
+            "ar": "لديك 144 أشياء. كوّن مجموعات من 12 أشياء."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tu peux former 12 groupes complets. Ils utilisent 144 objets. Il reste 0 objets seuls.",
+            "en": "You can make 12 full groups. They use 144 objects. 0 objects are left.",
+            "ar": "يمكن تكوين 12 مجموعات كاملة تستعمل 144 أشياء. يبقى 0 أشياء منفردة."
+          },
+          "equation": "144 = 12 × 12 + 0",
+          "action": {
+            "kind": "build_groups"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le quotient compte les groupes, le reste compte les objets seuls. Le reste doit être plus petit que la taille d’un groupe.",
+            "en": "The quotient counts groups, the remainder loose objects. The remainder must be smaller than a group.",
+            "ar": "الخارج يعدّ المجموعات والباقي يعدّ الأشياء المنفردة. يجب أن يكون الباقي أصغر من حجم المجموعة."
+          },
+          "equation": "0 < 12",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 180 ÷ 15.",
+            "en": "Work out 180 ÷ 15.",
+            "ar": "احسب 180 ÷ 15."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "12"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.2",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n03_divide.grouping",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Diviser, c’est partager en parts égales ou former des groupes de même taille. Le quotient est le nombre de groupes dans un regroupement. Le reste est ce qui ne suffit pas à former un groupe entier.",
+            "en": "Division means sharing equally or making equal-size groups. In grouping, the quotient is the number of full groups. The remainder is what is left, too little for another group.",
+            "ar": "القسمة تعني التوزيع بالتساوي أو تكوين مجموعات متساوية. خارج القسمة هو عدد المجموعات الكاملة عند التجميع. الباقي لا يكفي لتكوين مجموعة جديدة."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tu as 157 objets. Fais des groupes de 12 objets.",
+            "en": "You have 157 objects. Make groups of 12 objects.",
+            "ar": "لديك 157 أشياء. كوّن مجموعات من 12 أشياء."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tu peux former 13 groupes complets. Ils utilisent 156 objets. Il reste 1 objets seuls.",
+            "en": "You can make 13 full groups. They use 156 objects. 1 objects are left.",
+            "ar": "يمكن تكوين 13 مجموعات كاملة تستعمل 156 أشياء. يبقى 1 أشياء منفردة."
+          },
+          "equation": "157 = 12 × 13 + 1",
+          "action": {
+            "kind": "build_groups"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Le quotient compte les groupes, le reste compte les objets seuls. Le reste doit être plus petit que la taille d’un groupe.",
+            "en": "The quotient counts groups, the remainder loose objects. The remainder must be smaller than a group.",
+            "ar": "الخارج يعدّ المجموعات والباقي يعدّ الأشياء المنفردة. يجب أن يكون الباقي أصغر من حجم المجموعة."
+          },
+          "equation": "1 < 12",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Combien de groupes complets de 13 dans 209 ?",
+            "en": "How many full groups of 13 in 209?",
+            "ar": "كم مجموعة كاملة من 13 في 209؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "16"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    }
+  ],
+  "reviewer": null,
+  "selection_rules": {
+    "current_hint": "use_exact_operation_values_and_scene_no_answer_leak",
+    "another": "distinct_example_same_operation_and_level",
+    "explain": "different_method_then_checkpoint",
+    "exhaustion": "state_no_new_valid_method_offer_review",
+    "local": "same_quality_requirements"
+  },
+  "guided_plans": [
+    {
+      "id": "n03_divide:1.1:guided",
+      "level": 1,
+      "concept_id": "1.1",
+      "variant": "divide_exact",
+      "operation": "divide_exact",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n03_divide",
+        "operation": "divide_exact",
+        "params": {
+          "a": 24,
+          "b": 6
+        }
+      },
+      "method_id": "n03_divide.grouping",
+      "intro": {
+        "fr": "Calcule 24 ÷ 6.",
+        "en": "Work out 24 ÷ 6.",
+        "ar": "احسب 24 ÷ 6."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Combien de groupes complets de 6 objets peux-tu faire avec 24 objets ?",
+          "en": "How many full groups of 6 can you make with 24 objects?",
+          "ar": "كم مجموعة كاملة من 6 أشياء يمكنك تكوينها من 24؟"
+        },
+        "answer_type": "integer",
+        "expected": "4",
+        "on_error": {
+          "fr": "Forme encore un groupe si le reste atteint la taille d’un groupe.",
+          "en": "Make another group if the remainder reaches the group size.",
+          "ar": "كوّن مجموعة إضافية إذا بلغ الباقي حجم المجموعة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 35 ÷ 5.",
+          "en": "Work out 35 ÷ 5.",
+          "ar": "احسب 35 ÷ 5."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "7",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Forme encore un groupe si le reste atteint la taille d’un groupe.",
+          "en": "Make another group if the remainder reaches the group size.",
+          "ar": "كوّن مجموعة إضافية إذا بلغ الباقي حجم المجموعة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n03_divide.sharing",
+        "n03_divide.inverse"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n03_divide:1.2:guided",
+      "level": 1,
+      "concept_id": "1.2",
+      "variant": "division_remainder_quotient",
+      "operation": "division_remainder",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n03_divide",
+        "operation": "division_remainder",
+        "params": {
+          "a": 29,
+          "b": 5,
+          "part": "quotient"
+        }
+      },
+      "method_id": "n03_divide.grouping",
+      "intro": {
+        "fr": "Combien de groupes complets de 5 dans 29 ?",
+        "en": "How many full groups of 5 in 29?",
+        "ar": "كم مجموعة كاملة من 5 في 29؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Combien de groupes complets de 5 objets peux-tu faire avec 29 objets ?",
+          "en": "How many full groups of 5 can you make with 29 objects?",
+          "ar": "كم مجموعة كاملة من 5 أشياء يمكنك تكوينها من 29؟"
+        },
+        "answer_type": "integer",
+        "expected": "5",
+        "on_error": {
+          "fr": "Forme encore un groupe si le reste atteint la taille d’un groupe.",
+          "en": "Make another group if the remainder reaches the group size.",
+          "ar": "كوّن مجموعة إضافية إذا بلغ الباقي حجم المجموعة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de groupes complets de 4 dans 23 ?",
+          "en": "How many full groups of 4 in 23?",
+          "ar": "كم مجموعة كاملة من 4 في 23؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "5",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Forme encore un groupe si le reste atteint la taille d’un groupe.",
+          "en": "Make another group if the remainder reaches the group size.",
+          "ar": "كوّن مجموعة إضافية إذا بلغ الباقي حجم المجموعة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n03_divide.sharing",
+        "n03_divide.inverse"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n03_divide:1.3:guided",
+      "level": 1,
+      "concept_id": "1.3",
+      "variant": "division_remainder_remainder",
+      "operation": "division_remainder",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n03_divide",
+        "operation": "division_remainder",
+        "params": {
+          "a": 29,
+          "b": 5,
+          "part": "remainder"
+        }
+      },
+      "method_id": "n03_divide.grouping",
+      "intro": {
+        "fr": "Quel est le reste de 29 ÷ 5 ?",
+        "en": "What is the remainder of 29 ÷ 5?",
+        "ar": "ما باقي قسمة 29 على 5؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Combien de groupes complets de 5 objets peux-tu faire avec 29 objets ?",
+          "en": "How many full groups of 5 can you make with 29 objects?",
+          "ar": "كم مجموعة كاملة من 5 أشياء يمكنك تكوينها من 29؟"
+        },
+        "answer_type": "integer",
+        "expected": "5",
+        "on_error": {
+          "fr": "Forme encore un groupe si le reste atteint la taille d’un groupe.",
+          "en": "Make another group if the remainder reaches the group size.",
+          "ar": "كوّن مجموعة إضافية إذا بلغ الباقي حجم المجموعة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.3",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Quel est le reste de 23 ÷ 4 ?",
+          "en": "What is the remainder of 23 ÷ 4?",
+          "ar": "ما باقي قسمة 23 على 4؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Forme encore un groupe si le reste atteint la taille d’un groupe.",
+          "en": "Make another group if the remainder reaches the group size.",
+          "ar": "كوّن مجموعة إضافية إذا بلغ الباقي حجم المجموعة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n03_divide.sharing",
+        "n03_divide.inverse"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n03_divide:2.1:guided",
+      "level": 2,
+      "concept_id": "2.1",
+      "variant": "divide_exact",
+      "operation": "divide_exact",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n03_divide",
+        "operation": "divide_exact",
+        "params": {
+          "a": 96,
+          "b": 8
+        }
+      },
+      "method_id": "n03_divide.grouping",
+      "intro": {
+        "fr": "Calcule 96 ÷ 8.",
+        "en": "Work out 96 ÷ 8.",
+        "ar": "احسب 96 ÷ 8."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Combien de groupes complets de 8 objets peux-tu faire avec 96 objets ?",
+          "en": "How many full groups of 8 can you make with 96 objects?",
+          "ar": "كم مجموعة كاملة من 8 أشياء يمكنك تكوينها من 96؟"
+        },
+        "answer_type": "integer",
+        "expected": "12",
+        "on_error": {
+          "fr": "Forme encore un groupe si le reste atteint la taille d’un groupe.",
+          "en": "Make another group if the remainder reaches the group size.",
+          "ar": "كوّن مجموعة إضافية إذا بلغ الباقي حجم المجموعة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 84 ÷ 7.",
+          "en": "Work out 84 ÷ 7.",
+          "ar": "احسب 84 ÷ 7."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "12",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Forme encore un groupe si le reste atteint la taille d’un groupe.",
+          "en": "Make another group if the remainder reaches the group size.",
+          "ar": "كوّن مجموعة إضافية إذا بلغ الباقي حجم المجموعة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n03_divide.sharing",
+        "n03_divide.inverse"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n03_divide:2.2:guided",
+      "level": 2,
+      "concept_id": "2.2",
+      "variant": "division_remainder_quotient",
+      "operation": "division_remainder",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n03_divide",
+        "operation": "division_remainder",
+        "params": {
+          "a": 83,
+          "b": 7,
+          "part": "quotient"
+        }
+      },
+      "method_id": "n03_divide.grouping",
+      "intro": {
+        "fr": "Combien de groupes complets de 7 dans 83 ?",
+        "en": "How many full groups of 7 in 83?",
+        "ar": "كم مجموعة كاملة من 7 في 83؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Combien de groupes complets de 7 objets peux-tu faire avec 83 objets ?",
+          "en": "How many full groups of 7 can you make with 83 objects?",
+          "ar": "كم مجموعة كاملة من 7 أشياء يمكنك تكوينها من 83؟"
+        },
+        "answer_type": "integer",
+        "expected": "11",
+        "on_error": {
+          "fr": "Forme encore un groupe si le reste atteint la taille d’un groupe.",
+          "en": "Make another group if the remainder reaches the group size.",
+          "ar": "كوّن مجموعة إضافية إذا بلغ الباقي حجم المجموعة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de groupes complets de 8 dans 99 ?",
+          "en": "How many full groups of 8 in 99?",
+          "ar": "كم مجموعة كاملة من 8 في 99؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "12",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Forme encore un groupe si le reste atteint la taille d’un groupe.",
+          "en": "Make another group if the remainder reaches the group size.",
+          "ar": "كوّن مجموعة إضافية إذا بلغ الباقي حجم المجموعة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n03_divide.sharing",
+        "n03_divide.inverse"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n03_divide:2.3:guided",
+      "level": 2,
+      "concept_id": "2.3",
+      "variant": "division_remainder_remainder",
+      "operation": "division_remainder",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n03_divide",
+        "operation": "division_remainder",
+        "params": {
+          "a": 83,
+          "b": 7,
+          "part": "remainder"
+        }
+      },
+      "method_id": "n03_divide.grouping",
+      "intro": {
+        "fr": "Quel est le reste de 83 ÷ 7 ?",
+        "en": "What is the remainder of 83 ÷ 7?",
+        "ar": "ما باقي قسمة 83 على 7؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Combien de groupes complets de 7 objets peux-tu faire avec 83 objets ?",
+          "en": "How many full groups of 7 can you make with 83 objects?",
+          "ar": "كم مجموعة كاملة من 7 أشياء يمكنك تكوينها من 83؟"
+        },
+        "answer_type": "integer",
+        "expected": "11",
+        "on_error": {
+          "fr": "Forme encore un groupe si le reste atteint la taille d’un groupe.",
+          "en": "Make another group if the remainder reaches the group size.",
+          "ar": "كوّن مجموعة إضافية إذا بلغ الباقي حجم المجموعة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.3",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Quel est le reste de 99 ÷ 8 ?",
+          "en": "What is the remainder of 99 ÷ 8?",
+          "ar": "ما باقي قسمة 99 على 8؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Forme encore un groupe si le reste atteint la taille d’un groupe.",
+          "en": "Make another group if the remainder reaches the group size.",
+          "ar": "كوّن مجموعة إضافية إذا بلغ الباقي حجم المجموعة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n03_divide.sharing",
+        "n03_divide.inverse"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n03_divide:3.1:guided",
+      "level": 3,
+      "concept_id": "3.1",
+      "variant": "divide_exact",
+      "operation": "divide_exact",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n03_divide",
+        "operation": "divide_exact",
+        "params": {
+          "a": 144,
+          "b": 12
+        }
+      },
+      "method_id": "n03_divide.grouping",
+      "intro": {
+        "fr": "Calcule 144 ÷ 12.",
+        "en": "Work out 144 ÷ 12.",
+        "ar": "احسب 144 ÷ 12."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Combien de groupes complets de 12 objets peux-tu faire avec 144 objets ?",
+          "en": "How many full groups of 12 can you make with 144 objects?",
+          "ar": "كم مجموعة كاملة من 12 أشياء يمكنك تكوينها من 144؟"
+        },
+        "answer_type": "integer",
+        "expected": "12",
+        "on_error": {
+          "fr": "Forme encore un groupe si le reste atteint la taille d’un groupe.",
+          "en": "Make another group if the remainder reaches the group size.",
+          "ar": "كوّن مجموعة إضافية إذا بلغ الباقي حجم المجموعة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 180 ÷ 15.",
+          "en": "Work out 180 ÷ 15.",
+          "ar": "احسب 180 ÷ 15."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "12",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Forme encore un groupe si le reste atteint la taille d’un groupe.",
+          "en": "Make another group if the remainder reaches the group size.",
+          "ar": "كوّن مجموعة إضافية إذا بلغ الباقي حجم المجموعة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n03_divide.sharing",
+        "n03_divide.inverse"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n03_divide:3.2:guided",
+      "level": 3,
+      "concept_id": "3.2",
+      "variant": "division_remainder_quotient",
+      "operation": "division_remainder",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n03_divide",
+        "operation": "division_remainder",
+        "params": {
+          "a": 157,
+          "b": 12,
+          "part": "quotient"
+        }
+      },
+      "method_id": "n03_divide.grouping",
+      "intro": {
+        "fr": "Combien de groupes complets de 12 dans 157 ?",
+        "en": "How many full groups of 12 in 157?",
+        "ar": "كم مجموعة كاملة من 12 في 157؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Combien de groupes complets de 12 objets peux-tu faire avec 157 objets ?",
+          "en": "How many full groups of 12 can you make with 157 objects?",
+          "ar": "كم مجموعة كاملة من 12 أشياء يمكنك تكوينها من 157؟"
+        },
+        "answer_type": "integer",
+        "expected": "13",
+        "on_error": {
+          "fr": "Forme encore un groupe si le reste atteint la taille d’un groupe.",
+          "en": "Make another group if the remainder reaches the group size.",
+          "ar": "كوّن مجموعة إضافية إذا بلغ الباقي حجم المجموعة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de groupes complets de 13 dans 209 ?",
+          "en": "How many full groups of 13 in 209?",
+          "ar": "كم مجموعة كاملة من 13 في 209؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "16",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Forme encore un groupe si le reste atteint la taille d’un groupe.",
+          "en": "Make another group if the remainder reaches the group size.",
+          "ar": "كوّن مجموعة إضافية إذا بلغ الباقي حجم المجموعة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n03_divide.sharing",
+        "n03_divide.inverse"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n03_divide:3.3:guided",
+      "level": 3,
+      "concept_id": "3.3",
+      "variant": "division_remainder_remainder",
+      "operation": "division_remainder",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n03_divide",
+        "operation": "division_remainder",
+        "params": {
+          "a": 157,
+          "b": 12,
+          "part": "remainder"
+        }
+      },
+      "method_id": "n03_divide.grouping",
+      "intro": {
+        "fr": "Quel est le reste de 157 ÷ 12 ?",
+        "en": "What is the remainder of 157 ÷ 12?",
+        "ar": "ما باقي قسمة 157 على 12؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Combien de groupes complets de 12 objets peux-tu faire avec 157 objets ?",
+          "en": "How many full groups of 12 can you make with 157 objects?",
+          "ar": "كم مجموعة كاملة من 12 أشياء يمكنك تكوينها من 157؟"
+        },
+        "answer_type": "integer",
+        "expected": "13",
+        "on_error": {
+          "fr": "Forme encore un groupe si le reste atteint la taille d’un groupe.",
+          "en": "Make another group if the remainder reaches the group size.",
+          "ar": "كوّن مجموعة إضافية إذا بلغ الباقي حجم المجموعة."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.3",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Quel est le reste de 209 ÷ 13 ?",
+          "en": "What is the remainder of 209 ÷ 13?",
+          "ar": "ما باقي قسمة 209 على 13؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "1",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Forme encore un groupe si le reste atteint la taille d’un groupe.",
+          "en": "Make another group if the remainder reaches the group size.",
+          "ar": "كوّن مجموعة إضافية إذا بلغ الباقي حجم المجموعة."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n03_divide.sharing",
+        "n03_divide.inverse"
+      ],
+      "review_status": "reference"
+    }
+  ]
+}

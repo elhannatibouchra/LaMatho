@@ -1,0 +1,3183 @@
+{
+  "schema_version": "premium-1",
+  "id": "m03_convert",
+  "review_status": "draft",
+  "course_id": "M03",
+  "skill_id": "m03_convert",
+  "operations": [
+    "unit_convert"
+  ],
+  "levels": [
+    1,
+    2,
+    3
+  ],
+  "prerequisite_ids": [],
+  "definition": {
+    "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+    "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+    "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+  },
+  "vocabulary": [
+    {
+      "term": {
+        "fr": "Mesurer des capacités",
+        "en": "Measure capacities",
+        "ar": "قياس السعات"
+      },
+      "definition": {
+        "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+        "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+        "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "m03_convert.pour",
+      "representation": "unit_groups",
+      "explanation": {
+        "fr": "Imagine verser une carafe dans des gobelets identiques. Si chaque gobelet est plus petit, il en faut plus. Compte le nombre de gobelets sans changer la quantité.",
+        "en": "Imagine pouring a jug into identical cups. Smaller cups mean more cups. Count them without changing the amount.",
+        "ar": "تخيّل سكب إبريق في أكواب متساوية. كلما صغر الكوب احتجنا إلى أكواب أكثر. عدّها دون تغيير كمية السائل."
+      },
+      "conditions": {
+        "operations": [
+          "unit_convert"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Faut-il plus de mL ou de L pour la même bouteille ?",
+        "en": "Do we need more mL or L for the same bottle?",
+        "ar": "هل نحتاج mL أكثر أم L أكثر للزجاجة نفسها؟"
+      }
+    },
+    {
+      "id": "m03_convert.ladder",
+      "representation": "unit_ladder",
+      "explanation": {
+        "fr": "Utilise le tableau L, dL, cL, mL. Un pas vers la droite multiplie par 10 ; un pas vers la gauche divise par 10.",
+        "en": "Use L, dL, cL, mL. One step right multiplies by 10; one left divides by 10.",
+        "ar": "استعمل جدول L, dL, cL, mL. خطوة يمينًا تضرب في 10 ويسارًا تقسم على 10."
+      },
+      "conditions": {
+        "operations": [
+          "unit_convert"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Faut-il plus de mL ou de L pour la même bouteille ?",
+        "en": "Do we need more mL or L for the same bottle?",
+        "ar": "هل نحتاج mL أكثر أم L أكثر للزجاجة نفسها؟"
+      }
+    },
+    {
+      "id": "m03_convert.relation",
+      "representation": "unit_groups",
+      "explanation": {
+        "fr": "Écris l’égalité pour 1 unité, comme 1 L = 100 cL. Répète cette quantité autant de fois que nécessaire ou regroupe les petites unités.",
+        "en": "Write the equality for 1 unit, e.g. 1 L = 100 cL. Repeat the amount as needed or group the small units.",
+        "ar": "اكتب المساواة لوحدة واحدة مثل 1 L = 100 cL. كرّر الكمية حسب الحاجة أو اجمع الوحدات الصغيرة."
+      },
+      "conditions": {
+        "operations": [
+          "unit_convert"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Faut-il plus de mL ou de L pour la même bouteille ?",
+        "en": "Do we need more mL or L for the same bottle?",
+        "ar": "هل نحتاج mL أكثر أم L أكثر للزجاجة نفسها؟"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "level": 1,
+      "concept_id": "1.0",
+      "operation": "unit_convert",
+      "variant": "unit_convert_L_dL",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "L",
+          "to_unit": "dL",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "20",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.1",
+      "operation": "unit_convert",
+      "variant": "unit_convert_L_cL",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "L",
+          "to_unit": "cL",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "200",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.2",
+      "operation": "unit_convert",
+      "variant": "unit_convert_L_mL",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "L",
+          "to_unit": "mL",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "2000",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.3",
+      "operation": "unit_convert",
+      "variant": "unit_convert_dL_cL",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "dL",
+          "to_unit": "cL",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "20",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.4",
+      "operation": "unit_convert",
+      "variant": "unit_convert_dL_mL",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "dL",
+          "to_unit": "mL",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "200",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.5",
+      "operation": "unit_convert",
+      "variant": "unit_convert_cL_mL",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "cL",
+          "to_unit": "mL",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "20",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.0",
+      "operation": "unit_convert",
+      "variant": "unit_convert_L_dL",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "L",
+          "to_unit": "dL",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "20",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.1",
+      "operation": "unit_convert",
+      "variant": "unit_convert_L_cL",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "L",
+          "to_unit": "cL",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "200",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.2",
+      "operation": "unit_convert",
+      "variant": "unit_convert_L_mL",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "L",
+          "to_unit": "mL",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "2000",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.3",
+      "operation": "unit_convert",
+      "variant": "unit_convert_dL_L",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "20",
+          "from_unit": "dL",
+          "to_unit": "L",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "2",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.4",
+      "operation": "unit_convert",
+      "variant": "unit_convert_dL_cL",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "dL",
+          "to_unit": "cL",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "20",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.5",
+      "operation": "unit_convert",
+      "variant": "unit_convert_dL_mL",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "dL",
+          "to_unit": "mL",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "200",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.6",
+      "operation": "unit_convert",
+      "variant": "unit_convert_cL_L",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "200",
+          "from_unit": "cL",
+          "to_unit": "L",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "2",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.7",
+      "operation": "unit_convert",
+      "variant": "unit_convert_cL_dL",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "20",
+          "from_unit": "cL",
+          "to_unit": "dL",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "2",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.8",
+      "operation": "unit_convert",
+      "variant": "unit_convert_cL_mL",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "cL",
+          "to_unit": "mL",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "20",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.9",
+      "operation": "unit_convert",
+      "variant": "unit_convert_mL_L",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2000",
+          "from_unit": "mL",
+          "to_unit": "L",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "2",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.10",
+      "operation": "unit_convert",
+      "variant": "unit_convert_mL_cL",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "20",
+          "from_unit": "mL",
+          "to_unit": "cL",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "2",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.0",
+      "operation": "unit_convert",
+      "variant": "unit_convert_L_dL",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "L",
+          "to_unit": "dL",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "20",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.1",
+      "operation": "unit_convert",
+      "variant": "unit_convert_L_cL",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "L",
+          "to_unit": "cL",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "200",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.2",
+      "operation": "unit_convert",
+      "variant": "unit_convert_L_mL",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "L",
+          "to_unit": "mL",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "2000",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.3",
+      "operation": "unit_convert",
+      "variant": "unit_convert_dL_L",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "20",
+          "from_unit": "dL",
+          "to_unit": "L",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "2",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.4",
+      "operation": "unit_convert",
+      "variant": "unit_convert_dL_cL",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "dL",
+          "to_unit": "cL",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "20",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.5",
+      "operation": "unit_convert",
+      "variant": "unit_convert_dL_mL",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "dL",
+          "to_unit": "mL",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "200",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.6",
+      "operation": "unit_convert",
+      "variant": "unit_convert_cL_L",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "200",
+          "from_unit": "cL",
+          "to_unit": "L",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "2",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.7",
+      "operation": "unit_convert",
+      "variant": "unit_convert_cL_dL",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "20",
+          "from_unit": "cL",
+          "to_unit": "dL",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "2",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.8",
+      "operation": "unit_convert",
+      "variant": "unit_convert_cL_mL",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "cL",
+          "to_unit": "mL",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "20",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.9",
+      "operation": "unit_convert",
+      "variant": "unit_convert_mL_L",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2000",
+          "from_unit": "mL",
+          "to_unit": "L",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "2",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.10",
+      "operation": "unit_convert",
+      "variant": "unit_convert_mL_dL",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "200",
+          "from_unit": "mL",
+          "to_unit": "dL",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "2",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.11",
+      "operation": "unit_convert",
+      "variant": "unit_convert_mL_cL",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "20",
+          "from_unit": "mL",
+          "to_unit": "cL",
+          "dimension": "capacity"
+        }
+      },
+      "expected": "2",
+      "representation": "unit_ladder",
+      "method_id": "m03_convert.pour"
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "m03_convert.common",
+      "description": {
+        "fr": "Confond cL et mL ou inverse le sens.",
+        "en": "Confuses cL and mL or reverses direction.",
+        "ar": "يخلط بين cL وmL أو يعكس الاتجاه."
+      },
+      "not_a_diagnosis": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "m03_convert.check",
+      "question": {
+        "fr": "Faut-il plus de mL ou de L pour la même bouteille ?",
+        "en": "Do we need more mL or L for the same bottle?",
+        "ar": "هل نحتاج mL أكثر أم L أكثر للزجاجة نفسها؟"
+      },
+      "requires_server_check": true
+    }
+  ],
+  "remediation": [
+    {
+      "id": "m03_convert.remedy",
+      "text": {
+        "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+        "en": "Find the number of steps and check the liquid amount stays the same.",
+        "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+      },
+      "practice_selection": "same_operation_and_level_distinct_candidate",
+      "no_score": true
+    }
+  ],
+  "reference_dialogues": [
+    {
+      "level": 1,
+      "concept_id": "1.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "m03_convert.pour",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+            "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+            "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+            "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+            "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une unité L contient 10 unités dL. Pour passer de L à dL, multiplie par 10. La quantité mesurée ne change pas.",
+            "en": "One L unit contains 10 dL units. To go from L to dL, multiply by 10. The measured amount stays the same.",
+            "ar": "وحدة L تحتوي على 10 وحدات dL. للانتقال من L إلى dL اضرب على 10. الكمية المقاسة ثابتة."
+          },
+          "equation": "2 L → 20 dL",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "equation": "2 L = 20 dL",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Convertis 3 L en dL.",
+            "en": "Convert 3 L to dL.",
+            "ar": "حوّل 3 L إلى dL."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "30"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 1,
+      "concept_id": "1.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "m03_convert.pour",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+            "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+            "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+            "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+            "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une unité L contient 10 unités dL. Pour passer de L à dL, multiplie par 10. La quantité mesurée ne change pas.",
+            "en": "One L unit contains 10 dL units. To go from L to dL, multiply by 10. The measured amount stays the same.",
+            "ar": "وحدة L تحتوي على 10 وحدات dL. للانتقال من L إلى dL اضرب على 10. الكمية المقاسة ثابتة."
+          },
+          "equation": "2 L → 20 dL",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une unité dL contient 10 unités cL. Pour passer de dL à cL, multiplie par 10. La quantité mesurée ne change pas.",
+            "en": "One dL unit contains 10 cL units. To go from dL to cL, multiply by 10. The measured amount stays the same.",
+            "ar": "وحدة dL تحتوي على 10 وحدات cL. للانتقال من dL إلى cL اضرب على 10. الكمية المقاسة ثابتة."
+          },
+          "equation": "20 dL → 200 cL",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "equation": "2 L = 200 cL",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Convertis 3 L en cL.",
+            "en": "Convert 3 L to cL.",
+            "ar": "حوّل 3 L إلى cL."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "300"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "m03_convert.pour",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+            "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+            "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+            "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+            "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une unité L contient 10 unités dL. Pour passer de L à dL, multiplie par 10. La quantité mesurée ne change pas.",
+            "en": "One L unit contains 10 dL units. To go from L to dL, multiply by 10. The measured amount stays the same.",
+            "ar": "وحدة L تحتوي على 10 وحدات dL. للانتقال من L إلى dL اضرب على 10. الكمية المقاسة ثابتة."
+          },
+          "equation": "2 L → 20 dL",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "equation": "2 L = 20 dL",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Convertis 3 L en dL.",
+            "en": "Convert 3 L to dL.",
+            "ar": "حوّل 3 L إلى dL."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "30"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "m03_convert.pour",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+            "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+            "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+            "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+            "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une unité L contient 10 unités dL. Pour passer de L à dL, multiplie par 10. La quantité mesurée ne change pas.",
+            "en": "One L unit contains 10 dL units. To go from L to dL, multiply by 10. The measured amount stays the same.",
+            "ar": "وحدة L تحتوي على 10 وحدات dL. للانتقال من L إلى dL اضرب على 10. الكمية المقاسة ثابتة."
+          },
+          "equation": "2 L → 20 dL",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une unité dL contient 10 unités cL. Pour passer de dL à cL, multiplie par 10. La quantité mesurée ne change pas.",
+            "en": "One dL unit contains 10 cL units. To go from dL to cL, multiply by 10. The measured amount stays the same.",
+            "ar": "وحدة dL تحتوي على 10 وحدات cL. للانتقال من dL إلى cL اضرب على 10. الكمية المقاسة ثابتة."
+          },
+          "equation": "20 dL → 200 cL",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "equation": "2 L = 200 cL",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Convertis 3 L en cL.",
+            "en": "Convert 3 L to cL.",
+            "ar": "حوّل 3 L إلى cL."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "300"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "m03_convert.pour",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+            "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+            "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+            "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+            "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une unité L contient 10 unités dL. Pour passer de L à dL, multiplie par 10. La quantité mesurée ne change pas.",
+            "en": "One L unit contains 10 dL units. To go from L to dL, multiply by 10. The measured amount stays the same.",
+            "ar": "وحدة L تحتوي على 10 وحدات dL. للانتقال من L إلى dL اضرب على 10. الكمية المقاسة ثابتة."
+          },
+          "equation": "2 L → 20 dL",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "equation": "2 L = 20 dL",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Convertis 3 L en dL.",
+            "en": "Convert 3 L to dL.",
+            "ar": "حوّل 3 L إلى dL."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "30"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "m03_convert.pour",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+            "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+            "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+            "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+            "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une unité L contient 10 unités dL. Pour passer de L à dL, multiplie par 10. La quantité mesurée ne change pas.",
+            "en": "One L unit contains 10 dL units. To go from L to dL, multiply by 10. The measured amount stays the same.",
+            "ar": "وحدة L تحتوي على 10 وحدات dL. للانتقال من L إلى dL اضرب على 10. الكمية المقاسة ثابتة."
+          },
+          "equation": "2 L → 20 dL",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Une unité dL contient 10 unités cL. Pour passer de dL à cL, multiplie par 10. La quantité mesurée ne change pas.",
+            "en": "One dL unit contains 10 cL units. To go from dL to cL, multiply by 10. The measured amount stays the same.",
+            "ar": "وحدة dL تحتوي على 10 وحدات cL. للانتقال من dL إلى cL اضرب على 10. الكمية المقاسة ثابتة."
+          },
+          "equation": "20 dL → 200 cL",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "equation": "2 L = 200 cL",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Convertis 3 L en cL.",
+            "en": "Convert 3 L to cL.",
+            "ar": "حوّل 3 L إلى cL."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "300"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    }
+  ],
+  "reviewer": null,
+  "selection_rules": {
+    "current_hint": "use_exact_operation_values_and_scene_no_answer_leak",
+    "another": "distinct_example_same_operation_and_level",
+    "explain": "different_method_then_checkpoint",
+    "exhaustion": "state_no_new_valid_method_offer_review",
+    "local": "same_quality_requirements"
+  },
+  "guided_plans": [
+    {
+      "id": "m03_convert:1.0:guided",
+      "level": 1,
+      "concept_id": "1.0",
+      "variant": "unit_convert_L_dL",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "L",
+          "to_unit": "dL",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 2 L en dL.",
+        "en": "Convert 2 L to dL.",
+        "ar": "حوّل 2 L إلى dL."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre L et dL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from L to dL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من L إلى dL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 L en dL.",
+          "en": "Convert 3 L to dL.",
+          "ar": "حوّل 3 L إلى dL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "30",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:1.1:guided",
+      "level": 1,
+      "concept_id": "1.1",
+      "variant": "unit_convert_L_cL",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "L",
+          "to_unit": "cL",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 2 L en cL.",
+        "en": "Convert 2 L to cL.",
+        "ar": "حوّل 2 L إلى cL."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre L et dL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from L to dL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من L إلى dL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 L en cL.",
+          "en": "Convert 3 L to cL.",
+          "ar": "حوّل 3 L إلى cL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "300",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:1.2:guided",
+      "level": 1,
+      "concept_id": "1.2",
+      "variant": "unit_convert_L_mL",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "L",
+          "to_unit": "mL",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 2 L en mL.",
+        "en": "Convert 2 L to mL.",
+        "ar": "حوّل 2 L إلى mL."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre L et dL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from L to dL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من L إلى dL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 L en mL.",
+          "en": "Convert 3 L to mL.",
+          "ar": "حوّل 3 L إلى mL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3000",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:1.3:guided",
+      "level": 1,
+      "concept_id": "1.3",
+      "variant": "unit_convert_dL_cL",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "dL",
+          "to_unit": "cL",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 2 dL en cL.",
+        "en": "Convert 2 dL to cL.",
+        "ar": "حوّل 2 dL إلى cL."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre dL et cL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from dL to cL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من dL إلى cL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.3",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 dL en cL.",
+          "en": "Convert 3 dL to cL.",
+          "ar": "حوّل 3 dL إلى cL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "30",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:1.4:guided",
+      "level": 1,
+      "concept_id": "1.4",
+      "variant": "unit_convert_dL_mL",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "dL",
+          "to_unit": "mL",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 2 dL en mL.",
+        "en": "Convert 2 dL to mL.",
+        "ar": "حوّل 2 dL إلى mL."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre dL et cL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from dL to cL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من dL إلى cL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.4",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 dL en mL.",
+          "en": "Convert 3 dL to mL.",
+          "ar": "حوّل 3 dL إلى mL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "300",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:1.5:guided",
+      "level": 1,
+      "concept_id": "1.5",
+      "variant": "unit_convert_cL_mL",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "cL",
+          "to_unit": "mL",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 2 cL en mL.",
+        "en": "Convert 2 cL to mL.",
+        "ar": "حوّل 2 cL إلى mL."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre cL et mL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from cL to mL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من cL إلى mL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.5",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 cL en mL.",
+          "en": "Convert 3 cL to mL.",
+          "ar": "حوّل 3 cL إلى mL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "30",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:2.0:guided",
+      "level": 2,
+      "concept_id": "2.0",
+      "variant": "unit_convert_L_dL",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "L",
+          "to_unit": "dL",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 2 L en dL.",
+        "en": "Convert 2 L to dL.",
+        "ar": "حوّل 2 L إلى dL."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre L et dL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from L to dL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من L إلى dL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 L en dL.",
+          "en": "Convert 3 L to dL.",
+          "ar": "حوّل 3 L إلى dL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "30",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:2.1:guided",
+      "level": 2,
+      "concept_id": "2.1",
+      "variant": "unit_convert_L_cL",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "L",
+          "to_unit": "cL",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 2 L en cL.",
+        "en": "Convert 2 L to cL.",
+        "ar": "حوّل 2 L إلى cL."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre L et dL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from L to dL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من L إلى dL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 L en cL.",
+          "en": "Convert 3 L to cL.",
+          "ar": "حوّل 3 L إلى cL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "300",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:2.2:guided",
+      "level": 2,
+      "concept_id": "2.2",
+      "variant": "unit_convert_L_mL",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "L",
+          "to_unit": "mL",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 2 L en mL.",
+        "en": "Convert 2 L to mL.",
+        "ar": "حوّل 2 L إلى mL."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre L et dL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from L to dL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من L إلى dL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 L en mL.",
+          "en": "Convert 3 L to mL.",
+          "ar": "حوّل 3 L إلى mL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3000",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:2.3:guided",
+      "level": 2,
+      "concept_id": "2.3",
+      "variant": "unit_convert_dL_L",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "20",
+          "from_unit": "dL",
+          "to_unit": "L",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 20 dL en L.",
+        "en": "Convert 20 dL to L.",
+        "ar": "حوّل 20 dL إلى L."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre dL et L, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from dL to L, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من dL إلى L، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.3",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 30 dL en L.",
+          "en": "Convert 30 dL to L.",
+          "ar": "حوّل 30 dL إلى L."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:2.4:guided",
+      "level": 2,
+      "concept_id": "2.4",
+      "variant": "unit_convert_dL_cL",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "dL",
+          "to_unit": "cL",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 2 dL en cL.",
+        "en": "Convert 2 dL to cL.",
+        "ar": "حوّل 2 dL إلى cL."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre dL et cL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from dL to cL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من dL إلى cL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.4",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 dL en cL.",
+          "en": "Convert 3 dL to cL.",
+          "ar": "حوّل 3 dL إلى cL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "30",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:2.5:guided",
+      "level": 2,
+      "concept_id": "2.5",
+      "variant": "unit_convert_dL_mL",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "dL",
+          "to_unit": "mL",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 2 dL en mL.",
+        "en": "Convert 2 dL to mL.",
+        "ar": "حوّل 2 dL إلى mL."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre dL et cL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from dL to cL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من dL إلى cL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.5",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 dL en mL.",
+          "en": "Convert 3 dL to mL.",
+          "ar": "حوّل 3 dL إلى mL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "300",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:2.6:guided",
+      "level": 2,
+      "concept_id": "2.6",
+      "variant": "unit_convert_cL_L",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "200",
+          "from_unit": "cL",
+          "to_unit": "L",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 200 cL en L.",
+        "en": "Convert 200 cL to L.",
+        "ar": "حوّل 200 cL إلى L."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre cL et dL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from cL to dL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من cL إلى dL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.6",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 300 cL en L.",
+          "en": "Convert 300 cL to L.",
+          "ar": "حوّل 300 cL إلى L."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:2.7:guided",
+      "level": 2,
+      "concept_id": "2.7",
+      "variant": "unit_convert_cL_dL",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "20",
+          "from_unit": "cL",
+          "to_unit": "dL",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 20 cL en dL.",
+        "en": "Convert 20 cL to dL.",
+        "ar": "حوّل 20 cL إلى dL."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre cL et dL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from cL to dL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من cL إلى dL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.7",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 30 cL en dL.",
+          "en": "Convert 30 cL to dL.",
+          "ar": "حوّل 30 cL إلى dL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:2.8:guided",
+      "level": 2,
+      "concept_id": "2.8",
+      "variant": "unit_convert_cL_mL",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "cL",
+          "to_unit": "mL",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 2 cL en mL.",
+        "en": "Convert 2 cL to mL.",
+        "ar": "حوّل 2 cL إلى mL."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre cL et mL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from cL to mL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من cL إلى mL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.8",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 cL en mL.",
+          "en": "Convert 3 cL to mL.",
+          "ar": "حوّل 3 cL إلى mL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "30",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:2.9:guided",
+      "level": 2,
+      "concept_id": "2.9",
+      "variant": "unit_convert_mL_L",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2000",
+          "from_unit": "mL",
+          "to_unit": "L",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 2000 mL en L.",
+        "en": "Convert 2000 mL to L.",
+        "ar": "حوّل 2000 mL إلى L."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre mL et cL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from mL to cL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من mL إلى cL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.9",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3000 mL en L.",
+          "en": "Convert 3000 mL to L.",
+          "ar": "حوّل 3000 mL إلى L."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:2.10:guided",
+      "level": 2,
+      "concept_id": "2.10",
+      "variant": "unit_convert_mL_cL",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "20",
+          "from_unit": "mL",
+          "to_unit": "cL",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 20 mL en cL.",
+        "en": "Convert 20 mL to cL.",
+        "ar": "حوّل 20 mL إلى cL."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre mL et cL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from mL to cL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من mL إلى cL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.10",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 30 mL en cL.",
+          "en": "Convert 30 mL to cL.",
+          "ar": "حوّل 30 mL إلى cL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:3.0:guided",
+      "level": 3,
+      "concept_id": "3.0",
+      "variant": "unit_convert_L_dL",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "L",
+          "to_unit": "dL",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 2 L en dL.",
+        "en": "Convert 2 L to dL.",
+        "ar": "حوّل 2 L إلى dL."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre L et dL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from L to dL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من L إلى dL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 L en dL.",
+          "en": "Convert 3 L to dL.",
+          "ar": "حوّل 3 L إلى dL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "30",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:3.1:guided",
+      "level": 3,
+      "concept_id": "3.1",
+      "variant": "unit_convert_L_cL",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "L",
+          "to_unit": "cL",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 2 L en cL.",
+        "en": "Convert 2 L to cL.",
+        "ar": "حوّل 2 L إلى cL."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre L et dL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from L to dL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من L إلى dL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 L en cL.",
+          "en": "Convert 3 L to cL.",
+          "ar": "حوّل 3 L إلى cL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "300",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:3.2:guided",
+      "level": 3,
+      "concept_id": "3.2",
+      "variant": "unit_convert_L_mL",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "L",
+          "to_unit": "mL",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 2 L en mL.",
+        "en": "Convert 2 L to mL.",
+        "ar": "حوّل 2 L إلى mL."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre L et dL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from L to dL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من L إلى dL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 L en mL.",
+          "en": "Convert 3 L to mL.",
+          "ar": "حوّل 3 L إلى mL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3000",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:3.3:guided",
+      "level": 3,
+      "concept_id": "3.3",
+      "variant": "unit_convert_dL_L",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "20",
+          "from_unit": "dL",
+          "to_unit": "L",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 20 dL en L.",
+        "en": "Convert 20 dL to L.",
+        "ar": "حوّل 20 dL إلى L."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre dL et L, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from dL to L, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من dL إلى L، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.3",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 30 dL en L.",
+          "en": "Convert 30 dL to L.",
+          "ar": "حوّل 30 dL إلى L."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:3.4:guided",
+      "level": 3,
+      "concept_id": "3.4",
+      "variant": "unit_convert_dL_cL",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "dL",
+          "to_unit": "cL",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 2 dL en cL.",
+        "en": "Convert 2 dL to cL.",
+        "ar": "حوّل 2 dL إلى cL."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre dL et cL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from dL to cL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من dL إلى cL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.4",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 dL en cL.",
+          "en": "Convert 3 dL to cL.",
+          "ar": "حوّل 3 dL إلى cL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "30",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:3.5:guided",
+      "level": 3,
+      "concept_id": "3.5",
+      "variant": "unit_convert_dL_mL",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "dL",
+          "to_unit": "mL",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 2 dL en mL.",
+        "en": "Convert 2 dL to mL.",
+        "ar": "حوّل 2 dL إلى mL."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre dL et cL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from dL to cL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من dL إلى cL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.5",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 dL en mL.",
+          "en": "Convert 3 dL to mL.",
+          "ar": "حوّل 3 dL إلى mL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "300",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:3.6:guided",
+      "level": 3,
+      "concept_id": "3.6",
+      "variant": "unit_convert_cL_L",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "200",
+          "from_unit": "cL",
+          "to_unit": "L",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 200 cL en L.",
+        "en": "Convert 200 cL to L.",
+        "ar": "حوّل 200 cL إلى L."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre cL et dL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from cL to dL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من cL إلى dL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.6",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 300 cL en L.",
+          "en": "Convert 300 cL to L.",
+          "ar": "حوّل 300 cL إلى L."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:3.7:guided",
+      "level": 3,
+      "concept_id": "3.7",
+      "variant": "unit_convert_cL_dL",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "20",
+          "from_unit": "cL",
+          "to_unit": "dL",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 20 cL en dL.",
+        "en": "Convert 20 cL to dL.",
+        "ar": "حوّل 20 cL إلى dL."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre cL et dL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from cL to dL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من cL إلى dL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.7",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 30 cL en dL.",
+          "en": "Convert 30 cL to dL.",
+          "ar": "حوّل 30 cL إلى dL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:3.8:guided",
+      "level": 3,
+      "concept_id": "3.8",
+      "variant": "unit_convert_cL_mL",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2",
+          "from_unit": "cL",
+          "to_unit": "mL",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 2 cL en mL.",
+        "en": "Convert 2 cL to mL.",
+        "ar": "حوّل 2 cL إلى mL."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre cL et mL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from cL to mL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من cL إلى mL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.8",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3 cL en mL.",
+          "en": "Convert 3 cL to mL.",
+          "ar": "حوّل 3 cL إلى mL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "30",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:3.9:guided",
+      "level": 3,
+      "concept_id": "3.9",
+      "variant": "unit_convert_mL_L",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "2000",
+          "from_unit": "mL",
+          "to_unit": "L",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 2000 mL en L.",
+        "en": "Convert 2000 mL to L.",
+        "ar": "حوّل 2000 mL إلى L."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre mL et cL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from mL to cL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من mL إلى cL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.9",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 3000 mL en L.",
+          "en": "Convert 3000 mL to L.",
+          "ar": "حوّل 3000 mL إلى L."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:3.10:guided",
+      "level": 3,
+      "concept_id": "3.10",
+      "variant": "unit_convert_mL_dL",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "200",
+          "from_unit": "mL",
+          "to_unit": "dL",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 200 mL en dL.",
+        "en": "Convert 200 mL to dL.",
+        "ar": "حوّل 200 mL إلى dL."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre mL et cL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from mL to cL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من mL إلى cL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.10",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 300 mL en dL.",
+          "en": "Convert 300 mL to dL.",
+          "ar": "حوّل 300 mL إلى dL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "m03_convert:3.11:guided",
+      "level": 3,
+      "concept_id": "3.11",
+      "variant": "unit_convert_mL_cL",
+      "operation": "unit_convert",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "m03_convert",
+        "operation": "unit_convert",
+        "params": {
+          "value": "20",
+          "from_unit": "mL",
+          "to_unit": "cL",
+          "dimension": "capacity"
+        }
+      },
+      "method_id": "m03_convert.pour",
+      "intro": {
+        "fr": "Convertis 20 mL en cL.",
+        "en": "Convert 20 mL to cL.",
+        "ar": "حوّل 20 mL إلى cL."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Pour cette première étape entre mL et cL, par quel nombre faut-il multiplier ou diviser ?",
+          "en": "For this first step from mL to cL, what number do we multiply or divide by?",
+          "ar": "في الخطوة الأولى من mL إلى cL، ما العدد الذي نضرب أو نقسم عليه؟"
+        },
+        "answer_type": "integer",
+        "expected": "10",
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.11",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Convertis 30 mL en cL.",
+          "en": "Convert 30 mL to cL.",
+          "ar": "حوّل 30 mL إلى cL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "3",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+          "en": "Find the number of steps and check the liquid amount stays the same.",
+          "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "m03_convert.ladder",
+        "m03_convert.relation"
+      ],
+      "review_status": "reference"
+    }
+  ]
+}

@@ -1,0 +1,1281 @@
+{
+  "schema_version": "3.0.0",
+  "id": "N01",
+  "world_id": "numeria",
+  "title": {
+    "fr": "Lire, écrire, décomposer, comparer et ordonner les nombres",
+    "en": "Read, write, decompose, compare and order numbers",
+    "ar": "قراءة الأعداد وكتابتها وتفكيكها ومقارنتها وترتيبها"
+  },
+  "status": "reference",
+  "duration_minutes": 8,
+  "objectives": [
+    {
+      "fr": "Associer un nombre lu ou entendu à son écriture en chiffres.",
+      "en": "Match a spoken or written number to its digits.",
+      "ar": "ربط العدد المقروء أو المسموع بكتابته بالأرقام."
+    },
+    {
+      "fr": "Repérer les groupes de milliers et les zéros nécessaires.",
+      "en": "Identify thousands groups and necessary zeros.",
+      "ar": "تمييز مجموعات الآلاف والأصفار اللازمة."
+    },
+    {
+      "fr": "Décomposer et recomposer un nombre selon la valeur de ses chiffres.",
+      "en": "Decompose and compose numbers using place value.",
+      "ar": "تفكيك العدد وتركيبه حسب قيمة أرقامه."
+    },
+    {
+      "fr": "Comparer et ordonner les nombres entiers.",
+      "en": "Compare and order whole numbers.",
+      "ar": "مقارنة الأعداد الصحيحة وترتيبها."
+    }
+  ],
+  "skills": [
+    {
+      "id": "n01_read",
+      "label": {
+        "fr": "Lire un nombre et reconnaître ses chiffres",
+        "en": "Read a number and identify its digits",
+        "ar": "قراءة عدد والتعرف على أرقامه"
+      },
+      "essential": true
+    },
+    {
+      "id": "n01_place",
+      "label": {
+        "fr": "Valeur de position",
+        "en": "Place value",
+        "ar": "القيمة المكانية"
+      },
+      "essential": true
+    },
+    {
+      "id": "n01_compose",
+      "label": {
+        "fr": "Composer un nombre",
+        "en": "Compose a number",
+        "ar": "تركيب عدد"
+      },
+      "essential": true
+    },
+    {
+      "id": "n01_compare",
+      "label": {
+        "fr": "Comparer et ordonner les nombres",
+        "en": "Compare and order numbers",
+        "ar": "مقارنة الأعداد وترتيبها"
+      },
+      "essential": true
+    }
+  ],
+  "intro": {
+    "fr": "Les maisons de Numeria ont perdu leurs numéros. Lis les nombres, retrouve la valeur de leurs chiffres et assemble les unités, dizaines, centaines et milliers. Compare aussi les numéros des maisons pour les ranger dans le bon ordre.",
+    "en": "Numeria’s houses have lost their numbers. Read the numbers, find digit values, and combine ones, tens, hundreds and thousands. Also compare the house numbers to put them in order.",
+    "ar": "فقدت منازل نوميريا أرقامها. اقرأ الأعداد وحدد قيمة الأرقام وركب الوحدات والعشرات والمئات والآلاف. قارن أيضا أرقام المنازل لترتيبها ترتيبا صحيحا."
+  },
+  "examples": [
+    {
+      "question": {
+        "fr": "Comment écrire « deux mille trente » ?",
+        "en": "How do you write “two thousand and thirty”?",
+        "ar": "كيف نكتب «ألفان وثلاثون» بالأرقام؟"
+      },
+      "solution": {
+        "fr": "2 000 + 30 = 2 030. Le zéro des centaines est nécessaire.",
+        "en": "2,000 + 30 = 2,030. The hundreds zero is needed.",
+        "ar": "2000 + 30 = 2030. الصفر في منزلة المئات ضروري."
+      }
+    },
+    {
+      "question": {
+        "fr": "Comment écrire « zéro » ?",
+        "en": "How do you write “zero”?",
+        "ar": "كيف نكتب «صفر» بالأرقام؟"
+      },
+      "solution": {
+        "fr": "Le nombre zéro s’écrit 0.",
+        "en": "Zero is written 0.",
+        "ar": "يكتب العدد صفر هكذا: 0."
+      }
+    },
+    {
+      "question": {
+        "fr": "Décompose 4 205.",
+        "en": "Decompose 4,205.",
+        "ar": "فكك العدد 4205."
+      },
+      "solution": {
+        "fr": "4 000 + 200 + 5 = 4 205.",
+        "en": "4,000 + 200 + 5 = 4,205.",
+        "ar": "4000 + 200 + 5 = 4205."
+      }
+    },
+    {
+      "question": {
+        "fr": "Quel nombre est le plus grand : 402 ou 420 ?",
+        "en": "Which number is greater: 402 or 420?",
+        "ar": "ما العدد الأكبر: 402 أم 420؟"
+      },
+      "solution": {
+        "fr": "420 > 402 : les centaines sont identiques, mais 2 dizaines sont plus grandes que 0 dizaine.",
+        "en": "420 > 402: the hundreds match, but 2 tens are greater than 0 tens.",
+        "ar": "420 > 402: المئات متساوية، لكن 2 عشرات أكبر من 0 عشرات."
+      }
+    }
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "label": {
+        "fr": "Facile",
+        "en": "Easy",
+        "ar": "سهل"
+      },
+      "exercises": [
+        {
+          "id": "n01_e01",
+          "skill_id": "n01_read",
+          "level": 1,
+          "operation": "read_integer",
+          "params": {
+            "number": 24,
+            "number_words": {
+              "fr": "vingt-quatre",
+              "en": "twenty-four",
+              "ar": "أربعة وعشرون"
+            }
+          },
+          "question": {
+            "fr": "Quel nombre correspond à « vingt-quatre » ? Écris-le en chiffres.",
+            "en": "Which number matches “twenty-four”? Write it in digits.",
+            "ar": "ما العدد الذي يوافق «أربعة وعشرون»؟ اكتبه بالأرقام."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "24"
+          },
+          "hint": {
+            "fr": "Écoute ou lis les mots par groupes : milliers, puis unités. Garde les zéros nécessaires.",
+            "en": "Read or listen in groups: thousands, then the remaining units. Keep the necessary zeros.",
+            "ar": "اقرأ أو استمع إلى الكلمات حسب المجموعات: الآلاف ثم الوحدات المتبقية. حافظ على الأصفار اللازمة."
+          },
+          "explanation": {
+            "fr": "« vingt-quatre » s’écrit 24.",
+            "en": "“twenty-four” is written 24.",
+            "ar": "يكتب العدد «أربعة وعشرون» بالأرقام هكذا: 24."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "n01_e02",
+          "skill_id": "n01_read",
+          "level": 1,
+          "operation": "read_integer",
+          "params": {
+            "number": 105,
+            "number_words": {
+              "fr": "cent cinq",
+              "en": "one hundred and five",
+              "ar": "مائة وخمسة"
+            }
+          },
+          "question": {
+            "fr": "Quel nombre correspond à « cent cinq » ? Écris-le en chiffres.",
+            "en": "Which number matches “one hundred and five”? Write it in digits.",
+            "ar": "ما العدد الذي يوافق «مائة وخمسة»؟ اكتبه بالأرقام."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "105"
+          },
+          "hint": {
+            "fr": "Écoute ou lis les mots par groupes : milliers, puis unités. Garde les zéros nécessaires.",
+            "en": "Read or listen in groups: thousands, then the remaining units. Keep the necessary zeros.",
+            "ar": "اقرأ أو استمع إلى الكلمات حسب المجموعات: الآلاف ثم الوحدات المتبقية. حافظ على الأصفار اللازمة."
+          },
+          "explanation": {
+            "fr": "« cent cinq » s’écrit 105.",
+            "en": "“one hundred and five” is written 105.",
+            "ar": "يكتب العدد «مائة وخمسة» بالأرقام هكذا: 105."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "n01_e03",
+          "skill_id": "n01_read",
+          "level": 1,
+          "operation": "read_integer",
+          "params": {
+            "number": 380,
+            "number_words": {
+              "fr": "trois cent quatre-vingts",
+              "en": "three hundred and eighty",
+              "ar": "ثلاثمائة وثمانون"
+            }
+          },
+          "question": {
+            "fr": "Quel nombre correspond à « trois cent quatre-vingts » ? Écris-le en chiffres.",
+            "en": "Which number matches “three hundred and eighty”? Write it in digits.",
+            "ar": "ما العدد الذي يوافق «ثلاثمائة وثمانون»؟ اكتبه بالأرقام."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "380"
+          },
+          "hint": {
+            "fr": "Écoute ou lis les mots par groupes : milliers, puis unités. Garde les zéros nécessaires.",
+            "en": "Read or listen in groups: thousands, then the remaining units. Keep the necessary zeros.",
+            "ar": "اقرأ أو استمع إلى الكلمات حسب المجموعات: الآلاف ثم الوحدات المتبقية. حافظ على الأصفار اللازمة."
+          },
+          "explanation": {
+            "fr": "« trois cent quatre-vingts » s’écrit 380.",
+            "en": "“three hundred and eighty” is written 380.",
+            "ar": "يكتب العدد «ثلاثمائة وثمانون» بالأرقام هكذا: 380."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "n01_e04",
+          "skill_id": "n01_read",
+          "level": 1,
+          "operation": "read_integer",
+          "params": {
+            "number": 702,
+            "number_words": {
+              "fr": "sept cent deux",
+              "en": "seven hundred and two",
+              "ar": "سبعمائة واثنان"
+            }
+          },
+          "question": {
+            "fr": "Quel nombre correspond à « sept cent deux » ? Écris-le en chiffres.",
+            "en": "Which number matches “seven hundred and two”? Write it in digits.",
+            "ar": "ما العدد الذي يوافق «سبعمائة واثنان»؟ اكتبه بالأرقام."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "702"
+          },
+          "hint": {
+            "fr": "Écoute ou lis les mots par groupes : milliers, puis unités. Garde les zéros nécessaires.",
+            "en": "Read or listen in groups: thousands, then the remaining units. Keep the necessary zeros.",
+            "ar": "اقرأ أو استمع إلى الكلمات حسب المجموعات: الآلاف ثم الوحدات المتبقية. حافظ على الأصفار اللازمة."
+          },
+          "explanation": {
+            "fr": "« sept cent deux » s’écrit 702.",
+            "en": "“seven hundred and two” is written 702.",
+            "ar": "يكتب العدد «سبعمائة واثنان» بالأرقام هكذا: 702."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "n01_e05",
+          "skill_id": "n01_read",
+          "level": 1,
+          "operation": "read_integer",
+          "params": {
+            "number": 999,
+            "number_words": {
+              "fr": "neuf cent quatre-vingt-dix-neuf",
+              "en": "nine hundred and ninety-nine",
+              "ar": "تسعمائة وتسعة وتسعون"
+            }
+          },
+          "question": {
+            "fr": "Quel nombre correspond à « neuf cent quatre-vingt-dix-neuf » ? Écris-le en chiffres.",
+            "en": "Which number matches “nine hundred and ninety-nine”? Write it in digits.",
+            "ar": "ما العدد الذي يوافق «تسعمائة وتسعة وتسعون»؟ اكتبه بالأرقام."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "999"
+          },
+          "hint": {
+            "fr": "Écoute ou lis les mots par groupes : milliers, puis unités. Garde les zéros nécessaires.",
+            "en": "Read or listen in groups: thousands, then the remaining units. Keep the necessary zeros.",
+            "ar": "اقرأ أو استمع إلى الكلمات حسب المجموعات: الآلاف ثم الوحدات المتبقية. حافظ على الأصفار اللازمة."
+          },
+          "explanation": {
+            "fr": "« neuf cent quatre-vingt-dix-neuf » s’écrit 999.",
+            "en": "“nine hundred and ninety-nine” is written 999.",
+            "ar": "يكتب العدد «تسعمائة وتسعة وتسعون» بالأرقام هكذا: 999."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "n01_e17",
+          "skill_id": "n01_place",
+          "level": 1,
+          "operation": "place_value",
+          "params": {
+            "number": 352,
+            "place": 10
+          },
+          "question": {
+            "fr": "Dans 352, quelle est la valeur du chiffre à la position de poids 10 ?",
+            "en": "In 352, what is the value of the digit at place 10?",
+            "ar": "في العدد 352، ما قيمة الرقم في المنزلة ذات الوزن 10؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "50"
+          },
+          "hint": {
+            "fr": "Multiplie le chiffre par le poids de sa position.",
+            "en": "Multiply the digit by its place value.",
+            "ar": "اضرب الرقم في وزن منزلته."
+          },
+          "explanation": {
+            "fr": "5 × 10 = 50.",
+            "en": "5 × 10 = 50.",
+            "ar": "5 × 10 = 50."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "n01_e18",
+          "skill_id": "n01_compose",
+          "level": 1,
+          "operation": "compose_integer",
+          "params": {
+            "parts": [
+              200,
+              40,
+              6
+            ]
+          },
+          "question": {
+            "fr": "Compose le nombre : 200 + 40 + 6",
+            "en": "Compose the number: 200 + 40 + 6",
+            "ar": "ركب العدد: 200 + 40 + 6"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "246"
+          },
+          "hint": {
+            "fr": "Additionne les valeurs des différentes positions.",
+            "en": "Add the values of the different places.",
+            "ar": "اجمع قيم المنازل المختلفة."
+          },
+          "explanation": {
+            "fr": "200 + 40 + 6 = 246.",
+            "en": "200 + 40 + 6 = 246.",
+            "ar": "200 + 40 + 6 = 246."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "n01_cmp_1_1",
+          "skill_id": "n01_compare",
+          "level": 1,
+          "operation": "compare_integer",
+          "params": {
+            "numbers": [
+              24,
+              42
+            ],
+            "target": "max"
+          },
+          "question": {
+            "fr": "Quel est le plus grand nombre parmi 24, 42 ?",
+            "en": "Which is the greatest number among 24, 42?",
+            "ar": "ما أكبر عدد بين 24, 42؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "42"
+          },
+          "hint": {
+            "fr": "Compare le nombre de chiffres, puis les chiffres de gauche à droite.",
+            "en": "Compare the number of digits, then digits from left to right.",
+            "ar": "قارن عدد الأرقام ثم قارن الأرقام من اليسار إلى اليمين."
+          },
+          "explanation": {
+            "fr": "Ordre croissant : 24 < 42. Réponse : 42.",
+            "en": "Increasing order: 24 < 42. Answer: 42.",
+            "ar": "الترتيب التصاعدي: 24 < 42. الجواب: 42."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "n01_cmp_1_2",
+          "skill_id": "n01_compare",
+          "level": 1,
+          "operation": "compare_integer",
+          "params": {
+            "numbers": [
+              100,
+              90,
+              110
+            ],
+            "target": "middle"
+          },
+          "question": {
+            "fr": "Range 100, 90, 110 dans l’ordre croissant. Quel nombre est au milieu ?",
+            "en": "Put 100, 90, 110 in increasing order. Which number is in the middle?",
+            "ar": "رتب 100, 90, 110 تصاعديا. ما العدد الذي يقع في الوسط؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "100"
+          },
+          "hint": {
+            "fr": "Compare le nombre de chiffres, puis les chiffres de gauche à droite.",
+            "en": "Compare the number of digits, then digits from left to right.",
+            "ar": "قارن عدد الأرقام ثم قارن الأرقام من اليسار إلى اليمين."
+          },
+          "explanation": {
+            "fr": "Ordre croissant : 90 < 100 < 110. Réponse : 100.",
+            "en": "Increasing order: 90 < 100 < 110. Answer: 100.",
+            "ar": "الترتيب التصاعدي: 90 < 100 < 110. الجواب: 100."
+          },
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "label": {
+        "fr": "Moyen",
+        "en": "Medium",
+        "ar": "متوسط"
+      },
+      "exercises": [
+        {
+          "id": "n01_e06",
+          "skill_id": "n01_read",
+          "level": 2,
+          "operation": "read_integer",
+          "params": {
+            "number": 1402,
+            "number_words": {
+              "fr": "mille quatre cent deux",
+              "en": "one thousand four hundred and two",
+              "ar": "ألف وأربعمائة واثنان"
+            }
+          },
+          "question": {
+            "fr": "Quel nombre correspond à « mille quatre cent deux » ? Écris-le en chiffres.",
+            "en": "Which number matches “one thousand four hundred and two”? Write it in digits.",
+            "ar": "ما العدد الذي يوافق «ألف وأربعمائة واثنان»؟ اكتبه بالأرقام."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "1402"
+          },
+          "hint": {
+            "fr": "Écoute ou lis les mots par groupes : milliers, puis unités. Garde les zéros nécessaires.",
+            "en": "Read or listen in groups: thousands, then the remaining units. Keep the necessary zeros.",
+            "ar": "اقرأ أو استمع إلى الكلمات حسب المجموعات: الآلاف ثم الوحدات المتبقية. حافظ على الأصفار اللازمة."
+          },
+          "explanation": {
+            "fr": "« mille quatre cent deux » s’écrit 1 402.",
+            "en": "“one thousand four hundred and two” is written 1,402.",
+            "ar": "يكتب العدد «ألف وأربعمائة واثنان» بالأرقام هكذا: 1402."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "n01_e07",
+          "skill_id": "n01_read",
+          "level": 2,
+          "operation": "read_integer",
+          "params": {
+            "number": 5020,
+            "number_words": {
+              "fr": "cinq mille vingt",
+              "en": "five thousand and twenty",
+              "ar": "خمسة آلاف وعشرون"
+            }
+          },
+          "question": {
+            "fr": "Quel nombre correspond à « cinq mille vingt » ? Écris-le en chiffres.",
+            "en": "Which number matches “five thousand and twenty”? Write it in digits.",
+            "ar": "ما العدد الذي يوافق «خمسة آلاف وعشرون»؟ اكتبه بالأرقام."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "5020"
+          },
+          "hint": {
+            "fr": "Écoute ou lis les mots par groupes : milliers, puis unités. Garde les zéros nécessaires.",
+            "en": "Read or listen in groups: thousands, then the remaining units. Keep the necessary zeros.",
+            "ar": "اقرأ أو استمع إلى الكلمات حسب المجموعات: الآلاف ثم الوحدات المتبقية. حافظ على الأصفار اللازمة."
+          },
+          "explanation": {
+            "fr": "« cinq mille vingt » s’écrit 5 020.",
+            "en": "“five thousand and twenty” is written 5,020.",
+            "ar": "يكتب العدد «خمسة آلاف وعشرون» بالأرقام هكذا: 5020."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "n01_e08",
+          "skill_id": "n01_read",
+          "level": 2,
+          "operation": "read_integer",
+          "params": {
+            "number": 10300,
+            "number_words": {
+              "fr": "dix mille trois cents",
+              "en": "ten thousand three hundred",
+              "ar": "عشرة آلاف وثلاثمائة"
+            }
+          },
+          "question": {
+            "fr": "Quel nombre correspond à « dix mille trois cents » ? Écris-le en chiffres.",
+            "en": "Which number matches “ten thousand three hundred”? Write it in digits.",
+            "ar": "ما العدد الذي يوافق «عشرة آلاف وثلاثمائة»؟ اكتبه بالأرقام."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "10300"
+          },
+          "hint": {
+            "fr": "Écoute ou lis les mots par groupes : milliers, puis unités. Garde les zéros nécessaires.",
+            "en": "Read or listen in groups: thousands, then the remaining units. Keep the necessary zeros.",
+            "ar": "اقرأ أو استمع إلى الكلمات حسب المجموعات: الآلاف ثم الوحدات المتبقية. حافظ على الأصفار اللازمة."
+          },
+          "explanation": {
+            "fr": "« dix mille trois cents » s’écrit 10 300.",
+            "en": "“ten thousand three hundred” is written 10,300.",
+            "ar": "يكتب العدد «عشرة آلاف وثلاثمائة» بالأرقام هكذا: 10300."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "n01_e09",
+          "skill_id": "n01_read",
+          "level": 2,
+          "operation": "read_integer",
+          "params": {
+            "number": 45006,
+            "number_words": {
+              "fr": "quarante-cinq mille six",
+              "en": "forty-five thousand and six",
+              "ar": "خمسة وأربعون ألفا وستة"
+            }
+          },
+          "question": {
+            "fr": "Quel nombre correspond à « quarante-cinq mille six » ? Écris-le en chiffres.",
+            "en": "Which number matches “forty-five thousand and six”? Write it in digits.",
+            "ar": "ما العدد الذي يوافق «خمسة وأربعون ألفا وستة»؟ اكتبه بالأرقام."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "45006"
+          },
+          "hint": {
+            "fr": "Écoute ou lis les mots par groupes : milliers, puis unités. Garde les zéros nécessaires.",
+            "en": "Read or listen in groups: thousands, then the remaining units. Keep the necessary zeros.",
+            "ar": "اقرأ أو استمع إلى الكلمات حسب المجموعات: الآلاف ثم الوحدات المتبقية. حافظ على الأصفار اللازمة."
+          },
+          "explanation": {
+            "fr": "« quarante-cinq mille six » s’écrit 45 006.",
+            "en": "“forty-five thousand and six” is written 45,006.",
+            "ar": "يكتب العدد «خمسة وأربعون ألفا وستة» بالأرقام هكذا: 45006."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "n01_e10",
+          "skill_id": "n01_read",
+          "level": 2,
+          "operation": "read_integer",
+          "params": {
+            "number": 90009,
+            "number_words": {
+              "fr": "quatre-vingt-dix mille neuf",
+              "en": "ninety thousand and nine",
+              "ar": "تسعون ألفا وتسعة"
+            }
+          },
+          "question": {
+            "fr": "Quel nombre correspond à « quatre-vingt-dix mille neuf » ? Écris-le en chiffres.",
+            "en": "Which number matches “ninety thousand and nine”? Write it in digits.",
+            "ar": "ما العدد الذي يوافق «تسعون ألفا وتسعة»؟ اكتبه بالأرقام."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "90009"
+          },
+          "hint": {
+            "fr": "Écoute ou lis les mots par groupes : milliers, puis unités. Garde les zéros nécessaires.",
+            "en": "Read or listen in groups: thousands, then the remaining units. Keep the necessary zeros.",
+            "ar": "اقرأ أو استمع إلى الكلمات حسب المجموعات: الآلاف ثم الوحدات المتبقية. حافظ على الأصفار اللازمة."
+          },
+          "explanation": {
+            "fr": "« quatre-vingt-dix mille neuf » s’écrit 90 009.",
+            "en": "“ninety thousand and nine” is written 90,009.",
+            "ar": "يكتب العدد «تسعون ألفا وتسعة» بالأرقام هكذا: 90009."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "n01_e19",
+          "skill_id": "n01_place",
+          "level": 2,
+          "operation": "place_value",
+          "params": {
+            "number": 4205,
+            "place": 100
+          },
+          "question": {
+            "fr": "Dans 4205, quelle est la valeur du chiffre à la position de poids 100 ?",
+            "en": "In 4205, what is the value of the digit at place 100?",
+            "ar": "في العدد 4205، ما قيمة الرقم في المنزلة ذات الوزن 100؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "200"
+          },
+          "hint": {
+            "fr": "Multiplie le chiffre par le poids de sa position.",
+            "en": "Multiply the digit by its place value.",
+            "ar": "اضرب الرقم في وزن منزلته."
+          },
+          "explanation": {
+            "fr": "2 × 100 = 200.",
+            "en": "2 × 100 = 200.",
+            "ar": "2 × 100 = 200."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "n01_e20",
+          "skill_id": "n01_compose",
+          "level": 2,
+          "operation": "compose_integer",
+          "params": {
+            "parts": [
+              7000,
+              300,
+              8
+            ]
+          },
+          "question": {
+            "fr": "Compose le nombre : 7000 + 300 + 8",
+            "en": "Compose the number: 7000 + 300 + 8",
+            "ar": "ركب العدد: 7000 + 300 + 8"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "7308"
+          },
+          "hint": {
+            "fr": "Additionne les valeurs des différentes positions.",
+            "en": "Add the values of the different places.",
+            "ar": "اجمع قيم المنازل المختلفة."
+          },
+          "explanation": {
+            "fr": "7000 + 300 + 8 = 7308.",
+            "en": "7000 + 300 + 8 = 7308.",
+            "ar": "7000 + 300 + 8 = 7308."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "n01_cmp_2_1",
+          "skill_id": "n01_compare",
+          "level": 2,
+          "operation": "compare_integer",
+          "params": {
+            "numbers": [
+              4030,
+              4300
+            ],
+            "target": "max"
+          },
+          "question": {
+            "fr": "Quel est le plus grand nombre parmi 4030, 4300 ?",
+            "en": "Which is the greatest number among 4030, 4300?",
+            "ar": "ما أكبر عدد بين 4030, 4300؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "4300"
+          },
+          "hint": {
+            "fr": "Compare le nombre de chiffres, puis les chiffres de gauche à droite.",
+            "en": "Compare the number of digits, then digits from left to right.",
+            "ar": "قارن عدد الأرقام ثم قارن الأرقام من اليسار إلى اليمين."
+          },
+          "explanation": {
+            "fr": "Ordre croissant : 4030 < 4300. Réponse : 4300.",
+            "en": "Increasing order: 4030 < 4300. Answer: 4300.",
+            "ar": "الترتيب التصاعدي: 4030 < 4300. الجواب: 4300."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "n01_cmp_2_2",
+          "skill_id": "n01_compare",
+          "level": 2,
+          "operation": "compare_integer",
+          "params": {
+            "numbers": [
+              999,
+              1001,
+              1000
+            ],
+            "target": "middle"
+          },
+          "question": {
+            "fr": "Range 999, 1001, 1000 dans l’ordre croissant. Quel nombre est au milieu ?",
+            "en": "Put 999, 1001, 1000 in increasing order. Which number is in the middle?",
+            "ar": "رتب 999, 1001, 1000 تصاعديا. ما العدد الذي يقع في الوسط؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "1000"
+          },
+          "hint": {
+            "fr": "Compare le nombre de chiffres, puis les chiffres de gauche à droite.",
+            "en": "Compare the number of digits, then digits from left to right.",
+            "ar": "قارن عدد الأرقام ثم قارن الأرقام من اليسار إلى اليمين."
+          },
+          "explanation": {
+            "fr": "Ordre croissant : 999 < 1000 < 1001. Réponse : 1000.",
+            "en": "Increasing order: 999 < 1000 < 1001. Answer: 1000.",
+            "ar": "الترتيب التصاعدي: 999 < 1000 < 1001. الجواب: 1000."
+          },
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "label": {
+        "fr": "Difficile",
+        "en": "Hard",
+        "ar": "صعب"
+      },
+      "exercises": [
+        {
+          "id": "n01_e11",
+          "skill_id": "n01_read",
+          "level": 3,
+          "operation": "read_integer",
+          "params": {
+            "number": 100001,
+            "number_words": {
+              "fr": "cent mille un",
+              "en": "one hundred thousand and one",
+              "ar": "مائة ألف وواحد"
+            }
+          },
+          "question": {
+            "fr": "Quel nombre correspond à « cent mille un » ? Écris-le en chiffres.",
+            "en": "Which number matches “one hundred thousand and one”? Write it in digits.",
+            "ar": "ما العدد الذي يوافق «مائة ألف وواحد»؟ اكتبه بالأرقام."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "100001"
+          },
+          "hint": {
+            "fr": "Écoute ou lis les mots par groupes : milliers, puis unités. Garde les zéros nécessaires.",
+            "en": "Read or listen in groups: thousands, then the remaining units. Keep the necessary zeros.",
+            "ar": "اقرأ أو استمع إلى الكلمات حسب المجموعات: الآلاف ثم الوحدات المتبقية. حافظ على الأصفار اللازمة."
+          },
+          "explanation": {
+            "fr": "« cent mille un » s’écrit 100 001.",
+            "en": "“one hundred thousand and one” is written 100,001.",
+            "ar": "يكتب العدد «مائة ألف وواحد» بالأرقام هكذا: 100001."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "n01_e12",
+          "skill_id": "n01_read",
+          "level": 3,
+          "operation": "read_integer",
+          "params": {
+            "number": 203040,
+            "number_words": {
+              "fr": "deux cent trois mille quarante",
+              "en": "two hundred and three thousand and forty",
+              "ar": "مائتان وثلاثة آلاف وأربعون"
+            }
+          },
+          "question": {
+            "fr": "Quel nombre correspond à « deux cent trois mille quarante » ? Écris-le en chiffres.",
+            "en": "Which number matches “two hundred and three thousand and forty”? Write it in digits.",
+            "ar": "ما العدد الذي يوافق «مائتان وثلاثة آلاف وأربعون»؟ اكتبه بالأرقام."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "203040"
+          },
+          "hint": {
+            "fr": "Écoute ou lis les mots par groupes : milliers, puis unités. Garde les zéros nécessaires.",
+            "en": "Read or listen in groups: thousands, then the remaining units. Keep the necessary zeros.",
+            "ar": "اقرأ أو استمع إلى الكلمات حسب المجموعات: الآلاف ثم الوحدات المتبقية. حافظ على الأصفار اللازمة."
+          },
+          "explanation": {
+            "fr": "« deux cent trois mille quarante » s’écrit 203 040.",
+            "en": "“two hundred and three thousand and forty” is written 203,040.",
+            "ar": "يكتب العدد «مائتان وثلاثة آلاف وأربعون» بالأرقام هكذا: 203040."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "n01_e13",
+          "skill_id": "n01_read",
+          "level": 3,
+          "operation": "read_integer",
+          "params": {
+            "number": 507008,
+            "number_words": {
+              "fr": "cinq cent sept mille huit",
+              "en": "five hundred and seven thousand and eight",
+              "ar": "خمسمائة وسبعة آلاف وثمانية"
+            }
+          },
+          "question": {
+            "fr": "Quel nombre correspond à « cinq cent sept mille huit » ? Écris-le en chiffres.",
+            "en": "Which number matches “five hundred and seven thousand and eight”? Write it in digits.",
+            "ar": "ما العدد الذي يوافق «خمسمائة وسبعة آلاف وثمانية»؟ اكتبه بالأرقام."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "507008"
+          },
+          "hint": {
+            "fr": "Écoute ou lis les mots par groupes : milliers, puis unités. Garde les zéros nécessaires.",
+            "en": "Read or listen in groups: thousands, then the remaining units. Keep the necessary zeros.",
+            "ar": "اقرأ أو استمع إلى الكلمات حسب المجموعات: الآلاف ثم الوحدات المتبقية. حافظ على الأصفار اللازمة."
+          },
+          "explanation": {
+            "fr": "« cinq cent sept mille huit » s’écrit 507 008.",
+            "en": "“five hundred and seven thousand and eight” is written 507,008.",
+            "ar": "يكتب العدد «خمسمائة وسبعة آلاف وثمانية» بالأرقام هكذا: 507008."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "n01_e14",
+          "skill_id": "n01_read",
+          "level": 3,
+          "operation": "read_integer",
+          "params": {
+            "number": 680090,
+            "number_words": {
+              "fr": "six cent quatre-vingt mille quatre-vingt-dix",
+              "en": "six hundred and eighty thousand and ninety",
+              "ar": "ستمائة وثمانون ألفا وتسعون"
+            }
+          },
+          "question": {
+            "fr": "Quel nombre correspond à « six cent quatre-vingt mille quatre-vingt-dix » ? Écris-le en chiffres.",
+            "en": "Which number matches “six hundred and eighty thousand and ninety”? Write it in digits.",
+            "ar": "ما العدد الذي يوافق «ستمائة وثمانون ألفا وتسعون»؟ اكتبه بالأرقام."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "680090"
+          },
+          "hint": {
+            "fr": "Écoute ou lis les mots par groupes : milliers, puis unités. Garde les zéros nécessaires.",
+            "en": "Read or listen in groups: thousands, then the remaining units. Keep the necessary zeros.",
+            "ar": "اقرأ أو استمع إلى الكلمات حسب المجموعات: الآلاف ثم الوحدات المتبقية. حافظ على الأصفار اللازمة."
+          },
+          "explanation": {
+            "fr": "« six cent quatre-vingt mille quatre-vingt-dix » s’écrit 680 090.",
+            "en": "“six hundred and eighty thousand and ninety” is written 680,090.",
+            "ar": "يكتب العدد «ستمائة وثمانون ألفا وتسعون» بالأرقام هكذا: 680090."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "n01_e15",
+          "skill_id": "n01_read",
+          "level": 3,
+          "operation": "read_integer",
+          "params": {
+            "number": 999999,
+            "number_words": {
+              "fr": "neuf cent quatre-vingt-dix-neuf mille neuf cent quatre-vingt-dix-neuf",
+              "en": "nine hundred and ninety-nine thousand nine hundred and ninety-nine",
+              "ar": "تسعمائة وتسعة وتسعون ألفا وتسعمائة وتسعة وتسعون"
+            }
+          },
+          "question": {
+            "fr": "Quel nombre correspond à « neuf cent quatre-vingt-dix-neuf mille neuf cent quatre-vingt-dix-neuf » ? Écris-le en chiffres.",
+            "en": "Which number matches “nine hundred and ninety-nine thousand nine hundred and ninety-nine”? Write it in digits.",
+            "ar": "ما العدد الذي يوافق «تسعمائة وتسعة وتسعون ألفا وتسعمائة وتسعة وتسعون»؟ اكتبه بالأرقام."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "999999"
+          },
+          "hint": {
+            "fr": "Écoute ou lis les mots par groupes : milliers, puis unités. Garde les zéros nécessaires.",
+            "en": "Read or listen in groups: thousands, then the remaining units. Keep the necessary zeros.",
+            "ar": "اقرأ أو استمع إلى الكلمات حسب المجموعات: الآلاف ثم الوحدات المتبقية. حافظ على الأصفار اللازمة."
+          },
+          "explanation": {
+            "fr": "« neuf cent quatre-vingt-dix-neuf mille neuf cent quatre-vingt-dix-neuf » s’écrit 999 999.",
+            "en": "“nine hundred and ninety-nine thousand nine hundred and ninety-nine” is written 999,999.",
+            "ar": "يكتب العدد «تسعمائة وتسعة وتسعون ألفا وتسعمائة وتسعة وتسعون» بالأرقام هكذا: 999999."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "n01_e21",
+          "skill_id": "n01_place",
+          "level": 3,
+          "operation": "place_value",
+          "params": {
+            "number": 304012,
+            "place": 1000
+          },
+          "question": {
+            "fr": "Dans 304012, quelle est la valeur du chiffre à la position de poids 1000 ?",
+            "en": "In 304012, what is the value of the digit at place 1000?",
+            "ar": "في العدد 304012، ما قيمة الرقم في المنزلة ذات الوزن 1000؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "4000"
+          },
+          "hint": {
+            "fr": "Multiplie le chiffre par le poids de sa position.",
+            "en": "Multiply the digit by its place value.",
+            "ar": "اضرب الرقم في وزن منزلته."
+          },
+          "explanation": {
+            "fr": "4 × 1000 = 4000.",
+            "en": "4 × 1000 = 4000.",
+            "ar": "4 × 1000 = 4000."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "n01_e22",
+          "skill_id": "n01_compose",
+          "level": 3,
+          "operation": "compose_integer",
+          "params": {
+            "parts": [
+              500000,
+              20000,
+              700,
+              9
+            ]
+          },
+          "question": {
+            "fr": "Compose le nombre : 500000 + 20000 + 700 + 9",
+            "en": "Compose the number: 500000 + 20000 + 700 + 9",
+            "ar": "ركب العدد: 500000 + 20000 + 700 + 9"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "520709"
+          },
+          "hint": {
+            "fr": "Additionne les valeurs des différentes positions.",
+            "en": "Add the values of the different places.",
+            "ar": "اجمع قيم المنازل المختلفة."
+          },
+          "explanation": {
+            "fr": "500000 + 20000 + 700 + 9 = 520709.",
+            "en": "500000 + 20000 + 700 + 9 = 520709.",
+            "ar": "500000 + 20000 + 700 + 9 = 520709."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "n01_cmp_3_1",
+          "skill_id": "n01_compare",
+          "level": 3,
+          "operation": "compare_integer",
+          "params": {
+            "numbers": [
+              900099,
+              900909
+            ],
+            "target": "max"
+          },
+          "question": {
+            "fr": "Quel est le plus grand nombre parmi 900099, 900909 ?",
+            "en": "Which is the greatest number among 900099, 900909?",
+            "ar": "ما أكبر عدد بين 900099, 900909؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "900909"
+          },
+          "hint": {
+            "fr": "Compare le nombre de chiffres, puis les chiffres de gauche à droite.",
+            "en": "Compare the number of digits, then digits from left to right.",
+            "ar": "قارن عدد الأرقام ثم قارن الأرقام من اليسار إلى اليمين."
+          },
+          "explanation": {
+            "fr": "Ordre croissant : 900099 < 900909. Réponse : 900909.",
+            "en": "Increasing order: 900099 < 900909. Answer: 900909.",
+            "ar": "الترتيب التصاعدي: 900099 < 900909. الجواب: 900909."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "n01_cmp_3_2",
+          "skill_id": "n01_compare",
+          "level": 3,
+          "operation": "compare_integer",
+          "params": {
+            "numbers": [
+              999999,
+              999990,
+              999909
+            ],
+            "target": "middle"
+          },
+          "question": {
+            "fr": "Range 999999, 999990, 999909 dans l’ordre croissant. Quel nombre est au milieu ?",
+            "en": "Put 999999, 999990, 999909 in increasing order. Which number is in the middle?",
+            "ar": "رتب 999999, 999990, 999909 تصاعديا. ما العدد الذي يقع في الوسط؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "999990"
+          },
+          "hint": {
+            "fr": "Compare le nombre de chiffres, puis les chiffres de gauche à droite.",
+            "en": "Compare the number of digits, then digits from left to right.",
+            "ar": "قارن عدد الأرقام ثم قارن الأرقام من اليسار إلى اليمين."
+          },
+          "explanation": {
+            "fr": "Ordre croissant : 999909 < 999990 < 999999. Réponse : 999990.",
+            "en": "Increasing order: 999909 < 999990 < 999999. Answer: 999990.",
+            "ar": "الترتيب التصاعدي: 999909 < 999990 < 999999. الجواب: 999990."
+          },
+          "source": "reference"
+        }
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "skill_id": "n01_read",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "Dans « deux mille trente », combien de milliers entends-tu ?",
+        "en": "In “two thousand and thirty”, how many thousands do you hear?",
+        "ar": "في «ألفان وثلاثون»، كم ألفا تسمع؟"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "2",
+            "en": "2",
+            "ar": "2"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "30",
+            "en": "30",
+            "ar": "30"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "fr": "20",
+            "en": "20",
+            "ar": "20"
+          }
+        }
+      ],
+      "correct_choice_id": "a",
+      "remediation": {
+        "fr": "Deux mille signifie 2 000. Ajoute 30 : tu obtiens 2 030.",
+        "en": "Two thousand means 2,000. Add 30 to get 2,030.",
+        "ar": "ألفان تعني 2000. أضف 30 فتحصل على 2030."
+      }
+    },
+    {
+      "skill_id": "n01_place",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "Dans 35, quelle est la valeur du 3 ?",
+        "en": "In 35, what is the value of 3?",
+        "ar": "في العدد 35، ما قيمة الرقم 3؟"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "3",
+            "en": "3",
+            "ar": "3"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "30",
+            "en": "30",
+            "ar": "30"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "fr": "300",
+            "en": "300",
+            "ar": "300"
+          }
+        }
+      ],
+      "correct_choice_id": "b",
+      "remediation": {
+        "fr": "Le 3 est à la place des dizaines : 3 × 10 = 30.",
+        "en": "3 is in the tens place: 3 × 10 = 30.",
+        "ar": "الرقم 3 في منزلة العشرات: 3 × 10 = 30."
+      }
+    },
+    {
+      "skill_id": "n01_compose",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "Quel nombre donne 200 + 5 ?",
+        "en": "What number is 200 + 5?",
+        "ar": "ما العدد الناتج عن 200 + 5؟"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "25",
+            "en": "25",
+            "ar": "25"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "250",
+            "en": "250",
+            "ar": "250"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "fr": "205",
+            "en": "205",
+            "ar": "205"
+          }
+        }
+      ],
+      "correct_choice_id": "c",
+      "remediation": {
+        "fr": "Il n’y a pas de dizaine : écris 0 à cette place.",
+        "en": "There are no tens: write 0 in that place.",
+        "ar": "لا توجد عشرات: اكتب 0 في تلك المنزلة."
+      }
+    },
+    {
+      "skill_id": "n01_compare",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "Quel nombre est le plus grand : 35 ou 53 ?",
+        "en": "Which number is greater: 35 or 53?",
+        "ar": "ما العدد الأكبر: 35 أم 53؟"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "35",
+            "en": "35",
+            "ar": "35"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "53",
+            "en": "53",
+            "ar": "53"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "fr": "3",
+            "en": "3",
+            "ar": "3"
+          }
+        }
+      ],
+      "correct_choice_id": "b",
+      "remediation": {
+        "fr": "Compare les dizaines en premier : 5 dizaines sont plus grandes que 3 dizaines.",
+        "en": "Compare the tens first: 5 tens are greater than 3 tens.",
+        "ar": "قارن العشرات أولا: 5 عشرات أكبر من 3 عشرات."
+      }
+    }
+  ],
+  "bonus": {
+    "id": "bonus_n01",
+    "title": {
+      "fr": "La porte secrète",
+      "en": "The secret gate",
+      "ar": "البوابة السرية"
+    },
+    "instructions": {
+      "fr": "Entre le numéro secret lu par le compagnon pour ouvrir la porte.",
+      "en": "Enter the secret number read by the companion to open the gate.",
+      "ar": "أدخل العدد السري الذي يقرؤه الرفيق لفتح البوابة."
+    },
+    "exercises": [
+      {
+        "id": "n01_e16",
+        "skill_id": "n01_read",
+        "level": 3,
+        "operation": "read_integer",
+        "params": {
+          "number": 304012,
+          "number_words": {
+            "fr": "trois cent quatre mille douze",
+            "en": "three hundred and four thousand and twelve",
+            "ar": "ثلاثمائة وأربعة آلاف واثنا عشر"
+          }
+        },
+        "question": {
+          "fr": "Quel nombre correspond à « trois cent quatre mille douze » ? Écris-le en chiffres.",
+          "en": "Which number matches “three hundred and four thousand and twelve”? Write it in digits.",
+          "ar": "ما العدد الذي يوافق «ثلاثمائة وأربعة آلاف واثنا عشر»؟ اكتبه بالأرقام."
+        },
+        "answer": {
+          "type": "integer",
+          "value": "304012"
+        },
+        "hint": {
+          "fr": "Écoute ou lis les mots par groupes : milliers, puis unités. Garde les zéros nécessaires.",
+          "en": "Read or listen in groups: thousands, then the remaining units. Keep the necessary zeros.",
+          "ar": "اقرأ أو استمع إلى الكلمات حسب المجموعات: الآلاف ثم الوحدات المتبقية. حافظ على الأصفار اللازمة."
+        },
+        "explanation": {
+          "fr": "« trois cent quatre mille douze » s’écrit 304 012.",
+          "en": "“three hundred and four thousand and twelve” is written 304,012.",
+          "ar": "يكتب العدد «ثلاثمائة وأربعة آلاف واثنا عشر» بالأرقام هكذا: 304012."
+        },
+        "source": "reference"
+      }
+    ],
+    "reward_id": "reward_n01",
+    "reward_name": {
+      "fr": "Gardien des nombres",
+      "en": "Number guardian",
+      "ar": "حارس الأعداد"
+    }
+  }
+}

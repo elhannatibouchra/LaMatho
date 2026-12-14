@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: lamatho-demo
+    runtime: docker
+    plan: free
+    region: frankfurt
+    branch: main
+    autoDeployTrigger: 'off'
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /healthz
+    envVars:
+      - key: LAMATHO_ENV
+        value: cloud
+      - key: LAMATHO_PACK3_DEMO
+        value: '1'
+      - key: LAMATHO_MODE
+        value: local_demo
+      - key: LAMATHO_ALLOW_GROQ
+        value: '0'
+      - key: GROQ_MODEL
+        value: openai/gpt-oss-20b
+      - key: LAMATHO_GROQ_DAILY_LIMIT
+        value: '200'
+      - key: LAMATHO_GROQ_DAILY_TOKEN_LIMIT
+        value: '180000'
+      - key: DATABASE_URL
+        sync: false
+      - key: LAMATHO_TEAM_ACCESS
+        sync: false

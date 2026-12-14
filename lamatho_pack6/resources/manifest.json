@@ -1,0 +1,154 @@
+{
+  "schema_version": "3.0.0",
+  "pack_id": "lamatho_pack6",
+  "version": "0.3.0",
+  "assets": [
+    {
+      "path": "PROMPT_CODEX.md",
+      "kind": "document",
+      "provenance": "LaMatho — original draft generated for project",
+      "license": "Usage et adaptation pour le projet LaMatho ; validation des droits avant diffusion publique",
+      "status": "draft"
+    },
+    {
+      "path": "README.md",
+      "kind": "document",
+      "provenance": "LaMatho — original draft generated for project",
+      "license": "Usage et adaptation pour le projet LaMatho ; validation des droits avant diffusion publique",
+      "status": "draft"
+    },
+    {
+      "path": "contracts/openapi.json",
+      "kind": "contract",
+      "provenance": "LaMatho — original draft generated for project",
+      "license": "Usage et adaptation pour le projet LaMatho ; validation des droits avant diffusion publique",
+      "status": "draft"
+    },
+    {
+      "path": "docs/API_CONTRACT.md",
+      "kind": "document",
+      "provenance": "LaMatho — original draft generated for project",
+      "license": "Usage et adaptation pour le projet LaMatho ; validation des droits avant diffusion publique",
+      "status": "draft"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "kind": "document",
+      "provenance": "LaMatho — original draft generated for project",
+      "license": "Usage et adaptation pour le projet LaMatho ; validation des droits avant diffusion publique",
+      "status": "draft"
+    },
+    {
+      "path": "docs/DATA_CONTRACT.md",
+      "kind": "document",
+      "provenance": "LaMatho — original draft generated for project",
+      "license": "Usage et adaptation pour le projet LaMatho ; validation des droits avant diffusion publique",
+      "status": "draft"
+    },
+    {
+      "path": "docs/DECISIONS.md",
+      "kind": "document",
+      "provenance": "LaMatho — original draft generated for project",
+      "license": "Usage et adaptation pour le projet LaMatho ; validation des droits avant diffusion publique",
+      "status": "draft"
+    },
+    {
+      "path": "docs/INTEGRATION.md",
+      "kind": "document",
+      "provenance": "LaMatho — original draft generated for project",
+      "license": "Usage et adaptation pour le projet LaMatho ; validation des droits avant diffusion publique",
+      "status": "draft"
+    },
+    {
+      "path": "docs/SECURITY_AI.md",
+      "kind": "document",
+      "provenance": "LaMatho — original draft generated for project",
+      "license": "Usage et adaptation pour le projet LaMatho ; validation des droits avant diffusion publique",
+      "status": "draft"
+    },
+    {
+      "path": "resources/catalog.json",
+      "kind": "catalog",
+      "provenance": "LaMatho — original draft generated for project",
+      "license": "Usage et adaptation pour le projet LaMatho ; validation des droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "resources/courses/N01.json",
+      "kind": "course",
+      "provenance": "LaMatho — original draft generated for project",
+      "license": "Usage et adaptation pour le projet LaMatho ; validation des droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "schemas/catalog.schema.json",
+      "kind": "schema",
+      "provenance": "LaMatho — original draft generated for project",
+      "license": "Usage et adaptation pour le projet LaMatho ; validation des droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "schemas/course.schema.json",
+      "kind": "schema",
+      "provenance": "LaMatho — original draft generated for project",
+      "license": "Usage et adaptation pour le projet LaMatho ; validation des droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "schemas/exercise.schema.json",
+      "kind": "schema",
+      "provenance": "LaMatho — original draft generated for project",
+      "license": "Usage et adaptation pour le projet LaMatho ; validation des droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "schemas/manifest.schema.json",
+      "kind": "schema",
+      "provenance": "LaMatho — original draft generated for project",
+      "license": "Usage et adaptation pour le projet LaMatho ; validation des droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "scripts/validate_resources.py",
+      "kind": "script",
+      "provenance": "LaMatho — original draft generated for project",
+      "license": "Usage et adaptation pour le projet LaMatho ; validation des droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "tests/test_resources.py",
+      "kind": "test",
+      "provenance": "LaMatho — original draft generated for project",
+      "license": "Usage et adaptation pour le projet LaMatho ; validation des droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "docs/VALIDATION_REPORT.md",
+      "kind": "document",
+      "provenance": "LaMatho — résultats des contrôles du pack",
+      "license": "Usage et adaptation pour le projet LaMatho",
+      "status": "reference"
+    },
+    {
+      "path": "MASTER_PROMPT.md",
+      "kind": "document",
+      "provenance": "LaMatho — original draft generated for project",
+      "license": "Usage et adaptation pour le projet LaMatho ; validation des droits avant diffusion publique",
+      "status": "draft"
+    },
+    {
+      "path": "resources/courses/G01.json",
+      "kind": "course",
+      "provenance": "LaMatho — original draft generated for project",
+      "license": "Usage et adaptation pour le projet LaMatho ; validation des droits avant diffusion publique",
+      "status": "reference"
+    },
+    {
+      "path": "resources/courses/M01.json",
+      "kind": "course",
+      "provenance": "LaMatho — original draft generated for project",
+      "license": "Usage et adaptation pour le projet LaMatho ; validation des droits avant diffusion publique",
+      "status": "reference"
+    }
+  ]
+}

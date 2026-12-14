@@ -1,0 +1,1496 @@
+{
+  "schema_version": "premium-1",
+  "id": "n04_calculate",
+  "review_status": "reference",
+  "course_id": "N04",
+  "skill_id": "n04_calculate",
+  "operations": [
+    "fraction_add",
+    "fraction_subtract"
+  ],
+  "levels": [
+    1,
+    2,
+    3
+  ],
+  "prerequisite_ids": [],
+  "definition": {
+    "fr": "On réunit ou retire des morceaux du même tout. Pour compter les morceaux, ils doivent avoir la même taille. On ne change pas la taille des parts en additionnant les quantités.",
+    "en": "We join or remove pieces of the same whole. To count pieces, they must have the same size. Adding amounts does not change piece size.",
+    "ar": "نجمع أو نحذف أجزاء من الكل نفسه. لكي نعدّها يجب أن تكون من الحجم نفسه. جمع الكميات لا يغيّر حجم الأجزاء."
+  },
+  "vocabulary": [
+    {
+      "term": {
+        "fr": "Additionner et soustraire des fractions",
+        "en": "Add and subtract fractions",
+        "ar": "جمع الكسور وطرحها"
+      },
+      "definition": {
+        "fr": "On réunit ou retire des morceaux du même tout. Pour compter les morceaux, ils doivent avoir la même taille. On ne change pas la taille des parts en additionnant les quantités.",
+        "en": "We join or remove pieces of the same whole. To count pieces, they must have the same size. Adding amounts does not change piece size.",
+        "ar": "نجمع أو نحذف أجزاء من الكل نفسه. لكي نعدّها يجب أن تكون من الحجم نفسه. جمع الكميات لا يغيّر حجم الأجزاء."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "n04_calculate.strips",
+      "representation": "fraction_pair",
+      "explanation": {
+        "fr": "Dessine deux bandes identiques. Recoupe si nécessaire pour que les parts soient égales. Réunis les parts pour une addition ou retire-les pour une soustraction.",
+        "en": "Draw identical strips. Subdivide if needed so pieces have equal size. Join pieces for addition or remove them for subtraction.",
+        "ar": "ارسم شريطين متطابقين. أعد تقسيمهما إذا لزم لتوحيد حجم الأجزاء. اجمع الأجزاء للجمع واحذفها للطرح."
+      },
+      "conditions": {
+        "operations": [
+          "fraction_add",
+          "fraction_subtract"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Si tu réunis 1 quart et 2 quarts, les morceaux sont-ils encore des quarts ?",
+        "en": "If you join 1 quarter and 2 quarters, are the pieces still quarters?",
+        "ar": "إذا جمعت ربعًا وربعين، هل تبقى الأجزاء أرباعًا؟"
+      }
+    },
+    {
+      "id": "n04_calculate.common_parts",
+      "representation": "fraction_pair",
+      "explanation": {
+        "fr": "Écris les fractions avec le même dénominateur. Additionne ou soustrais seulement les numérateurs, garde le dénominateur, puis simplifie si possible.",
+        "en": "Write fractions with the same denominator. Add or subtract numerators only, keep the denominator, then simplify if possible.",
+        "ar": "اكتب الكسرين بمقام مشترك. اجمع أو اطرح البسطين فقط، واحتفظ بالمقام ثم اختصر إن أمكن."
+      },
+      "conditions": {
+        "operations": [
+          "fraction_add",
+          "fraction_subtract"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Si tu réunis 1 quart et 2 quarts, les morceaux sont-ils encore des quarts ?",
+        "en": "If you join 1 quarter and 2 quarters, are the pieces still quarters?",
+        "ar": "إذا جمعت ربعًا وربعين، هل تبقى الأجزاء أرباعًا؟"
+      }
+    },
+    {
+      "id": "n04_calculate.line_steps",
+      "representation": "fraction_line",
+      "explanation": {
+        "fr": "Sur une droite, pars de la première fraction. Fais des pas de taille commune vers la droite pour ajouter, vers la gauche pour retirer. Lis le point d’arrivée.",
+        "en": "On a number line, start at the first fraction. Take equal-size steps right to add or left to subtract. Read the endpoint.",
+        "ar": "على مستقيم مدرّج، ابدأ بالكسر الأول. تحرّك بخطوات متساوية يمينًا للجمع ويسارًا للطرح. اقرأ نقطة الوصول."
+      },
+      "conditions": {
+        "operations": [
+          "fraction_add",
+          "fraction_subtract"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Si tu réunis 1 quart et 2 quarts, les morceaux sont-ils encore des quarts ?",
+        "en": "If you join 1 quarter and 2 quarters, are the pieces still quarters?",
+        "ar": "إذا جمعت ربعًا وربعين، هل تبقى الأجزاء أرباعًا؟"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "level": 1,
+      "concept_id": "1.1",
+      "operation": "fraction_add",
+      "variant": "fraction_add",
+      "candidate": {
+        "skill": "n04_calculate",
+        "kind": "fraction_add",
+        "values": [
+          1,
+          5,
+          2,
+          5
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n04_calculate",
+        "operation": "fraction_add",
+        "params": {
+          "a": "1/5",
+          "b": "2/5"
+        }
+      },
+      "expected": "3/5",
+      "representation": "fraction_pair",
+      "method_id": "n04_calculate.strips"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.2",
+      "operation": "fraction_subtract",
+      "variant": "fraction_subtract",
+      "candidate": {
+        "skill": "n04_calculate",
+        "kind": "fraction_subtract",
+        "values": [
+          4,
+          7,
+          1,
+          7
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n04_calculate",
+        "operation": "fraction_subtract",
+        "params": {
+          "a": "4/7",
+          "b": "1/7"
+        }
+      },
+      "expected": "3/7",
+      "representation": "fraction_pair",
+      "method_id": "n04_calculate.strips"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.3",
+      "operation": "fraction_add",
+      "variant": "fraction_add_over_one",
+      "candidate": {
+        "skill": "n04_calculate",
+        "kind": "fraction_add",
+        "values": [
+          3,
+          4,
+          2,
+          4
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n04_calculate",
+        "operation": "fraction_add",
+        "params": {
+          "a": "3/4",
+          "b": "2/4"
+        }
+      },
+      "expected": "5/4",
+      "representation": "fraction_pair",
+      "method_id": "n04_calculate.strips"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.1",
+      "operation": "fraction_add",
+      "variant": "fraction_add",
+      "candidate": {
+        "skill": "n04_calculate",
+        "kind": "fraction_add",
+        "values": [
+          1,
+          2,
+          1,
+          4
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n04_calculate",
+        "operation": "fraction_add",
+        "params": {
+          "a": "1/2",
+          "b": "1/4"
+        }
+      },
+      "expected": "3/4",
+      "representation": "fraction_pair",
+      "method_id": "n04_calculate.strips"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.2",
+      "operation": "fraction_subtract",
+      "variant": "fraction_subtract",
+      "candidate": {
+        "skill": "n04_calculate",
+        "kind": "fraction_subtract",
+        "values": [
+          5,
+          6,
+          1,
+          3
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n04_calculate",
+        "operation": "fraction_subtract",
+        "params": {
+          "a": "5/6",
+          "b": "1/3"
+        }
+      },
+      "expected": "1/2",
+      "representation": "fraction_pair",
+      "method_id": "n04_calculate.strips"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.3",
+      "operation": "fraction_add",
+      "variant": "fraction_add_over_one",
+      "candidate": {
+        "skill": "n04_calculate",
+        "kind": "fraction_add",
+        "values": [
+          3,
+          4,
+          1,
+          2
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n04_calculate",
+        "operation": "fraction_add",
+        "params": {
+          "a": "3/4",
+          "b": "1/2"
+        }
+      },
+      "expected": "5/4",
+      "representation": "fraction_pair",
+      "method_id": "n04_calculate.strips"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.1",
+      "operation": "fraction_add",
+      "variant": "fraction_add",
+      "candidate": {
+        "skill": "n04_calculate",
+        "kind": "fraction_add",
+        "values": [
+          3,
+          4,
+          1,
+          6
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n04_calculate",
+        "operation": "fraction_add",
+        "params": {
+          "a": "3/4",
+          "b": "1/6"
+        }
+      },
+      "expected": "11/12",
+      "representation": "fraction_pair",
+      "method_id": "n04_calculate.strips"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.2",
+      "operation": "fraction_subtract",
+      "variant": "fraction_subtract",
+      "candidate": {
+        "skill": "n04_calculate",
+        "kind": "fraction_subtract",
+        "values": [
+          7,
+          8,
+          1,
+          4
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n04_calculate",
+        "operation": "fraction_subtract",
+        "params": {
+          "a": "7/8",
+          "b": "1/4"
+        }
+      },
+      "expected": "5/8",
+      "representation": "fraction_pair",
+      "method_id": "n04_calculate.strips"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.3",
+      "operation": "fraction_add",
+      "variant": "fraction_add_over_one",
+      "candidate": {
+        "skill": "n04_calculate",
+        "kind": "fraction_add",
+        "values": [
+          4,
+          5,
+          2,
+          3
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n04_calculate",
+        "operation": "fraction_add",
+        "params": {
+          "a": "4/5",
+          "b": "2/3"
+        }
+      },
+      "expected": "22/15",
+      "representation": "fraction_pair",
+      "method_id": "n04_calculate.strips"
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "n04_calculate.common",
+      "description": {
+        "fr": "Additionne les dénominateurs.",
+        "en": "Adds denominators.",
+        "ar": "يجمع المقامات."
+      },
+      "not_a_diagnosis": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "n04_calculate.check",
+      "question": {
+        "fr": "Si tu réunis 1 quart et 2 quarts, les morceaux sont-ils encore des quarts ?",
+        "en": "If you join 1 quarter and 2 quarters, are the pieces still quarters?",
+        "ar": "إذا جمعت ربعًا وربعين، هل تبقى الأجزاء أرباعًا؟"
+      },
+      "requires_server_check": true
+    }
+  ],
+  "remediation": [
+    {
+      "id": "n04_calculate.remedy",
+      "text": {
+        "fr": "Garde le découpage du tout et compte uniquement les parts.",
+        "en": "Keep the same partition and count only pieces.",
+        "ar": "احتفظ بتقسيم الكل وعدّ الأجزاء فقط."
+      },
+      "practice_selection": "same_operation_and_level_distinct_candidate",
+      "no_score": true
+    }
+  ],
+  "reference_dialogues": [
+    {
+      "level": 1,
+      "concept_id": "1.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n04_calculate.strips",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "On réunit ou retire des morceaux du même tout. Pour compter les morceaux, ils doivent avoir la même taille. On ne change pas la taille des parts en additionnant les quantités.",
+            "en": "We join or remove pieces of the same whole. To count pieces, they must have the same size. Adding amounts does not change piece size.",
+            "ar": "نجمع أو نحذف أجزاء من الكل نفسه. لكي نعدّها يجب أن تكون من الحجم نفسه. جمع الكميات لا يغيّر حجم الأجزاء."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "On réunit ou retire des morceaux du même tout. Pour compter les morceaux, ils doivent avoir la même taille. On ne change pas la taille des parts en additionnant les quantités.",
+            "en": "We join or remove pieces of the same whole. To count pieces, they must have the same size. Adding amounts does not change piece size.",
+            "ar": "نجمع أو نحذف أجزاء من الكل نفسه. لكي نعدّها يجب أن تكون من الحجم نفسه. جمع الكميات لا يغيّر حجم الأجزاء."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Les deux touts ont la même taille. Fais des parts de taille identique : 5 parts dans chaque tout. Le nombre de parts coloriées peut changer, mais pas la quantité.",
+            "en": "Both wholes are the same size. Make equal-sized pieces: 5 in each whole. The count of coloured parts may change, but the amount does not.",
+            "ar": "الكلان متساويان. كوّن أجزاء من الحجم نفسه: 5 جزءًا في كل واحد. قد يتغيّر عدد الأجزاء الملونة لكن الكمية ثابتة."
+          },
+          "equation": "1/5 = 1/5 ; 2/5 = 2/5",
+          "action": {
+            "kind": "partition_equal"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Réunis les parts pour ajouter ou enlève-les pour soustraire. Garde la même taille de part. Simplifie le résultat si possible.",
+            "en": "Join pieces to add or remove them to subtract. Keep the same piece size. Simplify the result if possible.",
+            "ar": "اجمع الأجزاء للجمع أو احذفها للطرح. احتفظ بحجم الجزء نفسه واختصر الناتج إن أمكن."
+          },
+          "equation": "1/5 + 2/5 = 3/5 = 3/5",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 2/6 + 3/6.",
+            "en": "Work out 2/6 + 3/6.",
+            "ar": "احسب 2/6 + 3/6."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "5/6"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 1,
+      "concept_id": "1.2",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n04_calculate.strips",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "On réunit ou retire des morceaux du même tout. Pour compter les morceaux, ils doivent avoir la même taille. On ne change pas la taille des parts en additionnant les quantités.",
+            "en": "We join or remove pieces of the same whole. To count pieces, they must have the same size. Adding amounts does not change piece size.",
+            "ar": "نجمع أو نحذف أجزاء من الكل نفسه. لكي نعدّها يجب أن تكون من الحجم نفسه. جمع الكميات لا يغيّر حجم الأجزاء."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "On réunit ou retire des morceaux du même tout. Pour compter les morceaux, ils doivent avoir la même taille. On ne change pas la taille des parts en additionnant les quantités.",
+            "en": "We join or remove pieces of the same whole. To count pieces, they must have the same size. Adding amounts does not change piece size.",
+            "ar": "نجمع أو نحذف أجزاء من الكل نفسه. لكي نعدّها يجب أن تكون من الحجم نفسه. جمع الكميات لا يغيّر حجم الأجزاء."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Les deux touts ont la même taille. Fais des parts de taille identique : 7 parts dans chaque tout. Le nombre de parts coloriées peut changer, mais pas la quantité.",
+            "en": "Both wholes are the same size. Make equal-sized pieces: 7 in each whole. The count of coloured parts may change, but the amount does not.",
+            "ar": "الكلان متساويان. كوّن أجزاء من الحجم نفسه: 7 جزءًا في كل واحد. قد يتغيّر عدد الأجزاء الملونة لكن الكمية ثابتة."
+          },
+          "equation": "4/7 = 4/7 ; 1/7 = 1/7",
+          "action": {
+            "kind": "partition_equal"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Réunis les parts pour ajouter ou enlève-les pour soustraire. Garde la même taille de part. Simplifie le résultat si possible.",
+            "en": "Join pieces to add or remove them to subtract. Keep the same piece size. Simplify the result if possible.",
+            "ar": "اجمع الأجزاء للجمع أو احذفها للطرح. احتفظ بحجم الجزء نفسه واختصر الناتج إن أمكن."
+          },
+          "equation": "4/7 − 1/7 = 3/7 = 3/7",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 5/8 − 2/8.",
+            "en": "Work out 5/8 − 2/8.",
+            "ar": "احسب 5/8 − 2/8."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "3/8"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n04_calculate.strips",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "On réunit ou retire des morceaux du même tout. Pour compter les morceaux, ils doivent avoir la même taille. On ne change pas la taille des parts en additionnant les quantités.",
+            "en": "We join or remove pieces of the same whole. To count pieces, they must have the same size. Adding amounts does not change piece size.",
+            "ar": "نجمع أو نحذف أجزاء من الكل نفسه. لكي نعدّها يجب أن تكون من الحجم نفسه. جمع الكميات لا يغيّر حجم الأجزاء."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "On réunit ou retire des morceaux du même tout. Pour compter les morceaux, ils doivent avoir la même taille. On ne change pas la taille des parts en additionnant les quantités.",
+            "en": "We join or remove pieces of the same whole. To count pieces, they must have the same size. Adding amounts does not change piece size.",
+            "ar": "نجمع أو نحذف أجزاء من الكل نفسه. لكي نعدّها يجب أن تكون من الحجم نفسه. جمع الكميات لا يغيّر حجم الأجزاء."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Les deux touts ont la même taille. Fais des parts de taille identique : 4 parts dans chaque tout. Le nombre de parts coloriées peut changer, mais pas la quantité.",
+            "en": "Both wholes are the same size. Make equal-sized pieces: 4 in each whole. The count of coloured parts may change, but the amount does not.",
+            "ar": "الكلان متساويان. كوّن أجزاء من الحجم نفسه: 4 جزءًا في كل واحد. قد يتغيّر عدد الأجزاء الملونة لكن الكمية ثابتة."
+          },
+          "equation": "1/2 = 2/4 ; 1/4 = 1/4",
+          "action": {
+            "kind": "partition_equal"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Réunis les parts pour ajouter ou enlève-les pour soustraire. Garde la même taille de part. Simplifie le résultat si possible.",
+            "en": "Join pieces to add or remove them to subtract. Keep the same piece size. Simplify the result if possible.",
+            "ar": "اجمع الأجزاء للجمع أو احذفها للطرح. احتفظ بحجم الجزء نفسه واختصر الناتج إن أمكن."
+          },
+          "equation": "2/4 + 1/4 = 3/4 = 3/4",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 2/3 + 1/6.",
+            "en": "Work out 2/3 + 1/6.",
+            "ar": "احسب 2/3 + 1/6."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "5/6"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.2",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n04_calculate.strips",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "On réunit ou retire des morceaux du même tout. Pour compter les morceaux, ils doivent avoir la même taille. On ne change pas la taille des parts en additionnant les quantités.",
+            "en": "We join or remove pieces of the same whole. To count pieces, they must have the same size. Adding amounts does not change piece size.",
+            "ar": "نجمع أو نحذف أجزاء من الكل نفسه. لكي نعدّها يجب أن تكون من الحجم نفسه. جمع الكميات لا يغيّر حجم الأجزاء."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "On réunit ou retire des morceaux du même tout. Pour compter les morceaux, ils doivent avoir la même taille. On ne change pas la taille des parts en additionnant les quantités.",
+            "en": "We join or remove pieces of the same whole. To count pieces, they must have the same size. Adding amounts does not change piece size.",
+            "ar": "نجمع أو نحذف أجزاء من الكل نفسه. لكي نعدّها يجب أن تكون من الحجم نفسه. جمع الكميات لا يغيّر حجم الأجزاء."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Les deux touts ont la même taille. Fais des parts de taille identique : 6 parts dans chaque tout. Le nombre de parts coloriées peut changer, mais pas la quantité.",
+            "en": "Both wholes are the same size. Make equal-sized pieces: 6 in each whole. The count of coloured parts may change, but the amount does not.",
+            "ar": "الكلان متساويان. كوّن أجزاء من الحجم نفسه: 6 جزءًا في كل واحد. قد يتغيّر عدد الأجزاء الملونة لكن الكمية ثابتة."
+          },
+          "equation": "5/6 = 5/6 ; 1/3 = 2/6",
+          "action": {
+            "kind": "partition_equal"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Réunis les parts pour ajouter ou enlève-les pour soustraire. Garde la même taille de part. Simplifie le résultat si possible.",
+            "en": "Join pieces to add or remove them to subtract. Keep the same piece size. Simplify the result if possible.",
+            "ar": "اجمع الأجزاء للجمع أو احذفها للطرح. احتفظ بحجم الجزء نفسه واختصر الناتج إن أمكن."
+          },
+          "equation": "5/6 − 2/6 = 3/6 = 1/2",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 3/4 − 1/2.",
+            "en": "Work out 3/4 − 1/2.",
+            "ar": "احسب 3/4 − 1/2."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "1/4"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n04_calculate.strips",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "On réunit ou retire des morceaux du même tout. Pour compter les morceaux, ils doivent avoir la même taille. On ne change pas la taille des parts en additionnant les quantités.",
+            "en": "We join or remove pieces of the same whole. To count pieces, they must have the same size. Adding amounts does not change piece size.",
+            "ar": "نجمع أو نحذف أجزاء من الكل نفسه. لكي نعدّها يجب أن تكون من الحجم نفسه. جمع الكميات لا يغيّر حجم الأجزاء."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "On réunit ou retire des morceaux du même tout. Pour compter les morceaux, ils doivent avoir la même taille. On ne change pas la taille des parts en additionnant les quantités.",
+            "en": "We join or remove pieces of the same whole. To count pieces, they must have the same size. Adding amounts does not change piece size.",
+            "ar": "نجمع أو نحذف أجزاء من الكل نفسه. لكي نعدّها يجب أن تكون من الحجم نفسه. جمع الكميات لا يغيّر حجم الأجزاء."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Les deux touts ont la même taille. Fais des parts de taille identique : 12 parts dans chaque tout. Le nombre de parts coloriées peut changer, mais pas la quantité.",
+            "en": "Both wholes are the same size. Make equal-sized pieces: 12 in each whole. The count of coloured parts may change, but the amount does not.",
+            "ar": "الكلان متساويان. كوّن أجزاء من الحجم نفسه: 12 جزءًا في كل واحد. قد يتغيّر عدد الأجزاء الملونة لكن الكمية ثابتة."
+          },
+          "equation": "3/4 = 9/12 ; 1/6 = 2/12",
+          "action": {
+            "kind": "partition_equal"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Réunis les parts pour ajouter ou enlève-les pour soustraire. Garde la même taille de part. Simplifie le résultat si possible.",
+            "en": "Join pieces to add or remove them to subtract. Keep the same piece size. Simplify the result if possible.",
+            "ar": "اجمع الأجزاء للجمع أو احذفها للطرح. احتفظ بحجم الجزء نفسه واختصر الناتج إن أمكن."
+          },
+          "equation": "9/12 + 2/12 = 11/12 = 11/12",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 2/5 + 1/10.",
+            "en": "Work out 2/5 + 1/10.",
+            "ar": "احسب 2/5 + 1/10."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "1/2"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.2",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n04_calculate.strips",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "On réunit ou retire des morceaux du même tout. Pour compter les morceaux, ils doivent avoir la même taille. On ne change pas la taille des parts en additionnant les quantités.",
+            "en": "We join or remove pieces of the same whole. To count pieces, they must have the same size. Adding amounts does not change piece size.",
+            "ar": "نجمع أو نحذف أجزاء من الكل نفسه. لكي نعدّها يجب أن تكون من الحجم نفسه. جمع الكميات لا يغيّر حجم الأجزاء."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "On réunit ou retire des morceaux du même tout. Pour compter les morceaux, ils doivent avoir la même taille. On ne change pas la taille des parts en additionnant les quantités.",
+            "en": "We join or remove pieces of the same whole. To count pieces, they must have the same size. Adding amounts does not change piece size.",
+            "ar": "نجمع أو نحذف أجزاء من الكل نفسه. لكي نعدّها يجب أن تكون من الحجم نفسه. جمع الكميات لا يغيّر حجم الأجزاء."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Les deux touts ont la même taille. Fais des parts de taille identique : 8 parts dans chaque tout. Le nombre de parts coloriées peut changer, mais pas la quantité.",
+            "en": "Both wholes are the same size. Make equal-sized pieces: 8 in each whole. The count of coloured parts may change, but the amount does not.",
+            "ar": "الكلان متساويان. كوّن أجزاء من الحجم نفسه: 8 جزءًا في كل واحد. قد يتغيّر عدد الأجزاء الملونة لكن الكمية ثابتة."
+          },
+          "equation": "7/8 = 7/8 ; 1/4 = 2/8",
+          "action": {
+            "kind": "partition_equal"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Réunis les parts pour ajouter ou enlève-les pour soustraire. Garde la même taille de part. Simplifie le résultat si possible.",
+            "en": "Join pieces to add or remove them to subtract. Keep the same piece size. Simplify the result if possible.",
+            "ar": "اجمع الأجزاء للجمع أو احذفها للطرح. احتفظ بحجم الجزء نفسه واختصر الناتج إن أمكن."
+          },
+          "equation": "7/8 − 2/8 = 5/8 = 5/8",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 5/6 − 1/4.",
+            "en": "Work out 5/6 − 1/4.",
+            "ar": "احسب 5/6 − 1/4."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "7/12"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    }
+  ],
+  "reviewer": null,
+  "selection_rules": {
+    "current_hint": "use_exact_operation_values_and_scene_no_answer_leak",
+    "another": "distinct_example_same_operation_and_level",
+    "explain": "different_method_then_checkpoint",
+    "exhaustion": "state_no_new_valid_method_offer_review",
+    "local": "same_quality_requirements"
+  },
+  "guided_plans": [
+    {
+      "id": "n04_calculate:1.1:guided",
+      "level": 1,
+      "concept_id": "1.1",
+      "variant": "fraction_add",
+      "operation": "fraction_add",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n04_calculate",
+        "operation": "fraction_add",
+        "params": {
+          "a": "1/5",
+          "b": "2/5"
+        }
+      },
+      "method_id": "n04_calculate.strips",
+      "intro": {
+        "fr": "Calcule 1/5 + 2/5.",
+        "en": "Work out 1/5 + 2/5.",
+        "ar": "احسب 1/5 + 2/5."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Découpons chaque tout en 5 parts égales. Combien de ces nouvelles parts représentent 1/5 ?",
+          "en": "Cut each whole into 5 equal parts. How many of these new parts represent 1/5?",
+          "ar": "قسّم كل واحد إلى 5 جزءًا متساويًا. كم جزءًا جديدًا يمثل 1/5؟"
+        },
+        "answer_type": "integer",
+        "expected": "1",
+        "on_error": {
+          "fr": "Garde le découpage du tout et compte uniquement les parts.",
+          "en": "Keep the same partition and count only pieces.",
+          "ar": "احتفظ بتقسيم الكل وعدّ الأجزاء فقط."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 2/6 + 3/6.",
+          "en": "Work out 2/6 + 3/6.",
+          "ar": "احسب 2/6 + 3/6."
+        },
+        "answer_type": "fraction",
+        "choices": [],
+        "expected": "5/6",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Garde le découpage du tout et compte uniquement les parts.",
+          "en": "Keep the same partition and count only pieces.",
+          "ar": "احتفظ بتقسيم الكل وعدّ الأجزاء فقط."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n04_calculate.common_parts",
+        "n04_calculate.line_steps"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n04_calculate:1.2:guided",
+      "level": 1,
+      "concept_id": "1.2",
+      "variant": "fraction_subtract",
+      "operation": "fraction_subtract",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n04_calculate",
+        "operation": "fraction_subtract",
+        "params": {
+          "a": "4/7",
+          "b": "1/7"
+        }
+      },
+      "method_id": "n04_calculate.strips",
+      "intro": {
+        "fr": "Calcule 4/7 − 1/7.",
+        "en": "Work out 4/7 − 1/7.",
+        "ar": "احسب 4/7 − 1/7."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Découpons chaque tout en 7 parts égales. Combien de ces nouvelles parts représentent 4/7 ?",
+          "en": "Cut each whole into 7 equal parts. How many of these new parts represent 4/7?",
+          "ar": "قسّم كل واحد إلى 7 جزءًا متساويًا. كم جزءًا جديدًا يمثل 4/7؟"
+        },
+        "answer_type": "integer",
+        "expected": "4",
+        "on_error": {
+          "fr": "Garde le découpage du tout et compte uniquement les parts.",
+          "en": "Keep the same partition and count only pieces.",
+          "ar": "احتفظ بتقسيم الكل وعدّ الأجزاء فقط."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 5/8 − 2/8.",
+          "en": "Work out 5/8 − 2/8.",
+          "ar": "احسب 5/8 − 2/8."
+        },
+        "answer_type": "fraction",
+        "choices": [],
+        "expected": "3/8",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Garde le découpage du tout et compte uniquement les parts.",
+          "en": "Keep the same partition and count only pieces.",
+          "ar": "احتفظ بتقسيم الكل وعدّ الأجزاء فقط."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n04_calculate.common_parts",
+        "n04_calculate.line_steps"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n04_calculate:1.3:guided",
+      "level": 1,
+      "concept_id": "1.3",
+      "variant": "fraction_add_over_one",
+      "operation": "fraction_add",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n04_calculate",
+        "operation": "fraction_add",
+        "params": {
+          "a": "3/4",
+          "b": "2/4"
+        }
+      },
+      "method_id": "n04_calculate.strips",
+      "intro": {
+        "fr": "Calcule 3/4 + 2/4.",
+        "en": "Work out 3/4 + 2/4.",
+        "ar": "احسب 3/4 + 2/4."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Découpons chaque tout en 4 parts égales. Combien de ces nouvelles parts représentent 3/4 ?",
+          "en": "Cut each whole into 4 equal parts. How many of these new parts represent 3/4?",
+          "ar": "قسّم كل واحد إلى 4 جزءًا متساويًا. كم جزءًا جديدًا يمثل 3/4؟"
+        },
+        "answer_type": "integer",
+        "expected": "3",
+        "on_error": {
+          "fr": "Garde le découpage du tout et compte uniquement les parts.",
+          "en": "Keep the same partition and count only pieces.",
+          "ar": "احتفظ بتقسيم الكل وعدّ الأجزاء فقط."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.3",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 4/5 + 3/5.",
+          "en": "Work out 4/5 + 3/5.",
+          "ar": "احسب 4/5 + 3/5."
+        },
+        "answer_type": "fraction",
+        "choices": [],
+        "expected": "7/5",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Garde le découpage du tout et compte uniquement les parts.",
+          "en": "Keep the same partition and count only pieces.",
+          "ar": "احتفظ بتقسيم الكل وعدّ الأجزاء فقط."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n04_calculate.common_parts",
+        "n04_calculate.line_steps"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n04_calculate:2.1:guided",
+      "level": 2,
+      "concept_id": "2.1",
+      "variant": "fraction_add",
+      "operation": "fraction_add",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n04_calculate",
+        "operation": "fraction_add",
+        "params": {
+          "a": "1/2",
+          "b": "1/4"
+        }
+      },
+      "method_id": "n04_calculate.strips",
+      "intro": {
+        "fr": "Calcule 1/2 + 1/4.",
+        "en": "Work out 1/2 + 1/4.",
+        "ar": "احسب 1/2 + 1/4."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Découpons chaque tout en 4 parts égales. Combien de ces nouvelles parts représentent 1/2 ?",
+          "en": "Cut each whole into 4 equal parts. How many of these new parts represent 1/2?",
+          "ar": "قسّم كل واحد إلى 4 جزءًا متساويًا. كم جزءًا جديدًا يمثل 1/2؟"
+        },
+        "answer_type": "integer",
+        "expected": "2",
+        "on_error": {
+          "fr": "Garde le découpage du tout et compte uniquement les parts.",
+          "en": "Keep the same partition and count only pieces.",
+          "ar": "احتفظ بتقسيم الكل وعدّ الأجزاء فقط."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 2/3 + 1/6.",
+          "en": "Work out 2/3 + 1/6.",
+          "ar": "احسب 2/3 + 1/6."
+        },
+        "answer_type": "fraction",
+        "choices": [],
+        "expected": "5/6",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Garde le découpage du tout et compte uniquement les parts.",
+          "en": "Keep the same partition and count only pieces.",
+          "ar": "احتفظ بتقسيم الكل وعدّ الأجزاء فقط."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n04_calculate.common_parts",
+        "n04_calculate.line_steps"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n04_calculate:2.2:guided",
+      "level": 2,
+      "concept_id": "2.2",
+      "variant": "fraction_subtract",
+      "operation": "fraction_subtract",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n04_calculate",
+        "operation": "fraction_subtract",
+        "params": {
+          "a": "5/6",
+          "b": "1/3"
+        }
+      },
+      "method_id": "n04_calculate.strips",
+      "intro": {
+        "fr": "Calcule 5/6 − 1/3.",
+        "en": "Work out 5/6 − 1/3.",
+        "ar": "احسب 5/6 − 1/3."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Découpons chaque tout en 6 parts égales. Combien de ces nouvelles parts représentent 5/6 ?",
+          "en": "Cut each whole into 6 equal parts. How many of these new parts represent 5/6?",
+          "ar": "قسّم كل واحد إلى 6 جزءًا متساويًا. كم جزءًا جديدًا يمثل 5/6؟"
+        },
+        "answer_type": "integer",
+        "expected": "5",
+        "on_error": {
+          "fr": "Garde le découpage du tout et compte uniquement les parts.",
+          "en": "Keep the same partition and count only pieces.",
+          "ar": "احتفظ بتقسيم الكل وعدّ الأجزاء فقط."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 3/4 − 1/2.",
+          "en": "Work out 3/4 − 1/2.",
+          "ar": "احسب 3/4 − 1/2."
+        },
+        "answer_type": "fraction",
+        "choices": [],
+        "expected": "1/4",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Garde le découpage du tout et compte uniquement les parts.",
+          "en": "Keep the same partition and count only pieces.",
+          "ar": "احتفظ بتقسيم الكل وعدّ الأجزاء فقط."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n04_calculate.common_parts",
+        "n04_calculate.line_steps"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n04_calculate:2.3:guided",
+      "level": 2,
+      "concept_id": "2.3",
+      "variant": "fraction_add_over_one",
+      "operation": "fraction_add",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n04_calculate",
+        "operation": "fraction_add",
+        "params": {
+          "a": "3/4",
+          "b": "1/2"
+        }
+      },
+      "method_id": "n04_calculate.strips",
+      "intro": {
+        "fr": "Calcule 3/4 + 1/2.",
+        "en": "Work out 3/4 + 1/2.",
+        "ar": "احسب 3/4 + 1/2."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Découpons chaque tout en 4 parts égales. Combien de ces nouvelles parts représentent 3/4 ?",
+          "en": "Cut each whole into 4 equal parts. How many of these new parts represent 3/4?",
+          "ar": "قسّم كل واحد إلى 4 جزءًا متساويًا. كم جزءًا جديدًا يمثل 3/4؟"
+        },
+        "answer_type": "integer",
+        "expected": "3",
+        "on_error": {
+          "fr": "Garde le découpage du tout et compte uniquement les parts.",
+          "en": "Keep the same partition and count only pieces.",
+          "ar": "احتفظ بتقسيم الكل وعدّ الأجزاء فقط."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.3",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 5/6 + 2/3.",
+          "en": "Work out 5/6 + 2/3.",
+          "ar": "احسب 5/6 + 2/3."
+        },
+        "answer_type": "fraction",
+        "choices": [],
+        "expected": "3/2",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Garde le découpage du tout et compte uniquement les parts.",
+          "en": "Keep the same partition and count only pieces.",
+          "ar": "احتفظ بتقسيم الكل وعدّ الأجزاء فقط."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n04_calculate.common_parts",
+        "n04_calculate.line_steps"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n04_calculate:3.1:guided",
+      "level": 3,
+      "concept_id": "3.1",
+      "variant": "fraction_add",
+      "operation": "fraction_add",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n04_calculate",
+        "operation": "fraction_add",
+        "params": {
+          "a": "3/4",
+          "b": "1/6"
+        }
+      },
+      "method_id": "n04_calculate.strips",
+      "intro": {
+        "fr": "Calcule 3/4 + 1/6.",
+        "en": "Work out 3/4 + 1/6.",
+        "ar": "احسب 3/4 + 1/6."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Découpons chaque tout en 12 parts égales. Combien de ces nouvelles parts représentent 3/4 ?",
+          "en": "Cut each whole into 12 equal parts. How many of these new parts represent 3/4?",
+          "ar": "قسّم كل واحد إلى 12 جزءًا متساويًا. كم جزءًا جديدًا يمثل 3/4؟"
+        },
+        "answer_type": "integer",
+        "expected": "9",
+        "on_error": {
+          "fr": "Garde le découpage du tout et compte uniquement les parts.",
+          "en": "Keep the same partition and count only pieces.",
+          "ar": "احتفظ بتقسيم الكل وعدّ الأجزاء فقط."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 2/5 + 1/10.",
+          "en": "Work out 2/5 + 1/10.",
+          "ar": "احسب 2/5 + 1/10."
+        },
+        "answer_type": "fraction",
+        "choices": [],
+        "expected": "1/2",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Garde le découpage du tout et compte uniquement les parts.",
+          "en": "Keep the same partition and count only pieces.",
+          "ar": "احتفظ بتقسيم الكل وعدّ الأجزاء فقط."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n04_calculate.common_parts",
+        "n04_calculate.line_steps"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n04_calculate:3.2:guided",
+      "level": 3,
+      "concept_id": "3.2",
+      "variant": "fraction_subtract",
+      "operation": "fraction_subtract",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n04_calculate",
+        "operation": "fraction_subtract",
+        "params": {
+          "a": "7/8",
+          "b": "1/4"
+        }
+      },
+      "method_id": "n04_calculate.strips",
+      "intro": {
+        "fr": "Calcule 7/8 − 1/4.",
+        "en": "Work out 7/8 − 1/4.",
+        "ar": "احسب 7/8 − 1/4."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Découpons chaque tout en 8 parts égales. Combien de ces nouvelles parts représentent 7/8 ?",
+          "en": "Cut each whole into 8 equal parts. How many of these new parts represent 7/8?",
+          "ar": "قسّم كل واحد إلى 8 جزءًا متساويًا. كم جزءًا جديدًا يمثل 7/8؟"
+        },
+        "answer_type": "integer",
+        "expected": "7",
+        "on_error": {
+          "fr": "Garde le découpage du tout et compte uniquement les parts.",
+          "en": "Keep the same partition and count only pieces.",
+          "ar": "احتفظ بتقسيم الكل وعدّ الأجزاء فقط."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 5/6 − 1/4.",
+          "en": "Work out 5/6 − 1/4.",
+          "ar": "احسب 5/6 − 1/4."
+        },
+        "answer_type": "fraction",
+        "choices": [],
+        "expected": "7/12",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Garde le découpage du tout et compte uniquement les parts.",
+          "en": "Keep the same partition and count only pieces.",
+          "ar": "احتفظ بتقسيم الكل وعدّ الأجزاء فقط."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n04_calculate.common_parts",
+        "n04_calculate.line_steps"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n04_calculate:3.3:guided",
+      "level": 3,
+      "concept_id": "3.3",
+      "variant": "fraction_add_over_one",
+      "operation": "fraction_add",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n04_calculate",
+        "operation": "fraction_add",
+        "params": {
+          "a": "4/5",
+          "b": "2/3"
+        }
+      },
+      "method_id": "n04_calculate.strips",
+      "intro": {
+        "fr": "Calcule 4/5 + 2/3.",
+        "en": "Work out 4/5 + 2/3.",
+        "ar": "احسب 4/5 + 2/3."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Découpons chaque tout en 15 parts égales. Combien de ces nouvelles parts représentent 4/5 ?",
+          "en": "Cut each whole into 15 equal parts. How many of these new parts represent 4/5?",
+          "ar": "قسّم كل واحد إلى 15 جزءًا متساويًا. كم جزءًا جديدًا يمثل 4/5؟"
+        },
+        "answer_type": "integer",
+        "expected": "12",
+        "on_error": {
+          "fr": "Garde le découpage du tout et compte uniquement les parts.",
+          "en": "Keep the same partition and count only pieces.",
+          "ar": "احتفظ بتقسيم الكل وعدّ الأجزاء فقط."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.3",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 7/8 + 3/4.",
+          "en": "Work out 7/8 + 3/4.",
+          "ar": "احسب 7/8 + 3/4."
+        },
+        "answer_type": "fraction",
+        "choices": [],
+        "expected": "13/8",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Garde le découpage du tout et compte uniquement les parts.",
+          "en": "Keep the same partition and count only pieces.",
+          "ar": "احتفظ بتقسيم الكل وعدّ الأجزاء فقط."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n04_calculate.common_parts",
+        "n04_calculate.line_steps"
+      ],
+      "review_status": "reference"
+    }
+  ]
+}

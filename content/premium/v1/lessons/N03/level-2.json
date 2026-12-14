@@ -1,0 +1,541 @@
+{
+  "schema_version": "premium-1",
+  "course_id": "N03",
+  "level": 2,
+  "concepts": [
+    {
+      "id": "2.0",
+      "title": {
+        "fr": "Multiplier des groupes",
+        "en": "Multiply groups",
+        "ar": "ضرب المجموعات"
+      },
+      "introduction": {
+        "fr": "Lorsque plusieurs groupes ont la même taille, la multiplication donne leur total plus rapidement qu’une longue addition.",
+        "en": "When several groups have equal size, multiplication finds their total faster than a long addition.",
+        "ar": "عندما تكون المجموعات متساوية الحجم، يعطينا الضرب مجموعها بسرعة أكبر من الجمع المتكرر."
+      },
+      "problem": {
+        "fr": "Calcule 12 × 7.",
+        "en": "Work out 12 × 7.",
+        "ar": "احسب 12 × 7."
+      },
+      "skill_id": "n03_multiply",
+      "operation": "multiply",
+      "variant": "multiply",
+      "stages": [
+        {
+          "text": {
+            "fr": "Construis 12 groupes de 7 objets. Chaque groupe contient la même quantité.",
+            "en": "Build 12 groups of 7 objects. Each group has the same amount.",
+            "ar": "كوّن 12 مجموعات في كل منها 7 أشياء. الكمية نفسها في كل مجموعة."
+          },
+          "visual": {
+            "kind": "group_calculation",
+            "spec": {
+              "skill_id": "n03_multiply",
+              "operation": "multiply",
+              "params": {
+                "a": 12,
+                "b": 7
+              }
+            },
+            "values": [
+              12,
+              7
+            ],
+            "operation": "multiply",
+            "rows": 12,
+            "columns": 7
+          }
+        },
+        {
+          "text": {
+            "fr": "Compte par groupes, ou dispose-les en lignes égales. La multiplication remplace cette addition répétée.",
+            "en": "Count in groups or arrange equal rows. Multiplication replaces repeated addition.",
+            "ar": "عدّ بالمجموعات أو رتّبها في صفوف متساوية. الضرب يعوّض الجمع المتكرر."
+          },
+          "visual": {
+            "kind": "array_grid",
+            "spec": {
+              "skill_id": "n03_multiply",
+              "operation": "multiply",
+              "params": {
+                "a": 12,
+                "b": 7
+              }
+            },
+            "values": [
+              12,
+              7
+            ],
+            "operation": "multiply",
+            "rows": 12,
+            "columns": 7
+          },
+          "equation": "12 × 7 = 84",
+          "action": {
+            "kind": "build_groups"
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifie en partageant le total en groupes de la taille donnée.",
+            "en": "Check by splitting the total into groups of the given size.",
+            "ar": "تحقّق بتقسيم المجموع إلى مجموعات بالحجم المعطى."
+          },
+          "visual": {
+            "kind": "group_calculation",
+            "spec": {
+              "skill_id": "n03_multiply",
+              "operation": "multiply",
+              "params": {
+                "a": 12,
+                "b": 7
+              }
+            },
+            "values": [
+              12,
+              7
+            ],
+            "operation": "multiply",
+            "rows": 12,
+            "columns": 7
+          },
+          "equation": "84 ÷ 7 = 12"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Calcule 23 × 4.",
+          "en": "Work out 23 × 4.",
+          "ar": "احسب 23 × 4."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "group_calculation",
+          "values": [
+            23,
+            4
+          ],
+          "operation": "multiply"
+        }
+      },
+      "recap": {
+        "fr": "Construis des groupes égaux et compte-les.",
+        "en": "Build equal groups and count them.",
+        "ar": "كوّن مجموعات متساوية وعدّها."
+      },
+      "learning_outcome": {
+        "fr": "Multiplier des groupes",
+        "en": "Multiply groups",
+        "ar": "ضرب المجموعات"
+      },
+      "review_status": "reference"
+    },
+    {
+      "id": "2.1",
+      "title": {
+        "fr": "Partager sans reste",
+        "en": "Divide exactly",
+        "ar": "القسمة دون باق"
+      },
+      "introduction": {
+        "fr": "Diviser, c’est partager en parts égales ou former des groupes de même taille. Le quotient est le nombre de groupes dans un regroupement. Le reste est ce qui ne suffit pas à former un groupe entier.",
+        "en": "Division means sharing equally or making equal-size groups. In grouping, the quotient is the number of full groups. The remainder is what is left, too little for another group.",
+        "ar": "القسمة تعني التوزيع بالتساوي أو تكوين مجموعات متساوية. خارج القسمة هو عدد المجموعات الكاملة عند التجميع. الباقي لا يكفي لتكوين مجموعة جديدة."
+      },
+      "problem": {
+        "fr": "Calcule 96 ÷ 8.",
+        "en": "Work out 96 ÷ 8.",
+        "ar": "احسب 96 ÷ 8."
+      },
+      "skill_id": "n03_divide",
+      "operation": "divide_exact",
+      "variant": "divide_exact",
+      "stages": [
+        {
+          "text": {
+            "fr": "Tu as 96 objets. Fais des groupes de 8 objets.",
+            "en": "You have 96 objects. Make groups of 8 objects.",
+            "ar": "لديك 96 أشياء. كوّن مجموعات من 8 أشياء."
+          },
+          "visual": {
+            "kind": "group_calculation",
+            "spec": {
+              "skill_id": "n03_divide",
+              "operation": "divide_exact",
+              "params": {
+                "a": 96,
+                "b": 8
+              }
+            },
+            "values": [
+              96,
+              8
+            ],
+            "operation": "divide_exact",
+            "quotient": 12,
+            "remainder": 0
+          }
+        },
+        {
+          "text": {
+            "fr": "Tu peux former 12 groupes complets. Ils utilisent 96 objets. Il reste 0 objets seuls.",
+            "en": "You can make 12 full groups. They use 96 objects. 0 objects are left.",
+            "ar": "يمكن تكوين 12 مجموعات كاملة تستعمل 96 أشياء. يبقى 0 أشياء منفردة."
+          },
+          "visual": {
+            "kind": "group_calculation",
+            "spec": {
+              "skill_id": "n03_divide",
+              "operation": "divide_exact",
+              "params": {
+                "a": 96,
+                "b": 8
+              }
+            },
+            "values": [
+              96,
+              8
+            ],
+            "operation": "divide_exact",
+            "quotient": 12,
+            "remainder": 0
+          },
+          "equation": "96 = 8 × 12 + 0",
+          "action": {
+            "kind": "build_groups"
+          }
+        },
+        {
+          "text": {
+            "fr": "Le quotient compte les groupes, le reste compte les objets seuls. Le reste doit être plus petit que la taille d’un groupe.",
+            "en": "The quotient counts groups, the remainder loose objects. The remainder must be smaller than a group.",
+            "ar": "الخارج يعدّ المجموعات والباقي يعدّ الأشياء المنفردة. يجب أن يكون الباقي أصغر من حجم المجموعة."
+          },
+          "visual": {
+            "kind": "group_calculation",
+            "spec": {
+              "skill_id": "n03_divide",
+              "operation": "divide_exact",
+              "params": {
+                "a": 96,
+                "b": 8
+              }
+            },
+            "values": [
+              96,
+              8
+            ],
+            "operation": "divide_exact",
+            "quotient": 12,
+            "remainder": 0
+          },
+          "equation": "0 < 8"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Calcule 84 ÷ 7.",
+          "en": "Work out 84 ÷ 7.",
+          "ar": "احسب 84 ÷ 7."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "group_calculation",
+          "values": [
+            84,
+            7
+          ],
+          "operation": "divide_exact"
+        }
+      },
+      "recap": {
+        "fr": "Forme encore un groupe si le reste atteint la taille d’un groupe.",
+        "en": "Make another group if the remainder reaches the group size.",
+        "ar": "كوّن مجموعة إضافية إذا بلغ الباقي حجم المجموعة."
+      },
+      "learning_outcome": {
+        "fr": "Partager et trouver le reste",
+        "en": "Share and find the remainder",
+        "ar": "القسمة وإيجاد الباقي"
+      },
+      "review_status": "reference"
+    },
+    {
+      "id": "2.2",
+      "title": {
+        "fr": "Trouver le quotient",
+        "en": "Find the quotient",
+        "ar": "إيجاد الخارج"
+      },
+      "introduction": {
+        "fr": "Diviser, c’est partager en parts égales ou former des groupes de même taille. Le quotient est le nombre de groupes dans un regroupement. Le reste est ce qui ne suffit pas à former un groupe entier.",
+        "en": "Division means sharing equally or making equal-size groups. In grouping, the quotient is the number of full groups. The remainder is what is left, too little for another group.",
+        "ar": "القسمة تعني التوزيع بالتساوي أو تكوين مجموعات متساوية. خارج القسمة هو عدد المجموعات الكاملة عند التجميع. الباقي لا يكفي لتكوين مجموعة جديدة."
+      },
+      "problem": {
+        "fr": "Combien de groupes complets de 7 dans 83 ?",
+        "en": "How many full groups of 7 in 83?",
+        "ar": "كم مجموعة كاملة من 7 في 83؟"
+      },
+      "skill_id": "n03_divide",
+      "operation": "division_remainder",
+      "variant": "division_remainder_quotient",
+      "stages": [
+        {
+          "text": {
+            "fr": "Tu as 83 objets. Fais des groupes de 7 objets.",
+            "en": "You have 83 objects. Make groups of 7 objects.",
+            "ar": "لديك 83 أشياء. كوّن مجموعات من 7 أشياء."
+          },
+          "visual": {
+            "kind": "group_calculation",
+            "spec": {
+              "skill_id": "n03_divide",
+              "operation": "division_remainder",
+              "params": {
+                "a": 83,
+                "b": 7,
+                "part": "quotient"
+              }
+            },
+            "values": [
+              83,
+              7
+            ],
+            "operation": "division_remainder",
+            "quotient": 11,
+            "remainder": 6
+          }
+        },
+        {
+          "text": {
+            "fr": "Tu peux former 11 groupes complets. Ils utilisent 77 objets. Il reste 6 objets seuls.",
+            "en": "You can make 11 full groups. They use 77 objects. 6 objects are left.",
+            "ar": "يمكن تكوين 11 مجموعات كاملة تستعمل 77 أشياء. يبقى 6 أشياء منفردة."
+          },
+          "visual": {
+            "kind": "group_calculation",
+            "spec": {
+              "skill_id": "n03_divide",
+              "operation": "division_remainder",
+              "params": {
+                "a": 83,
+                "b": 7,
+                "part": "quotient"
+              }
+            },
+            "values": [
+              83,
+              7
+            ],
+            "operation": "division_remainder",
+            "quotient": 11,
+            "remainder": 6
+          },
+          "equation": "83 = 7 × 11 + 6",
+          "action": {
+            "kind": "build_groups"
+          }
+        },
+        {
+          "text": {
+            "fr": "Le quotient compte les groupes, le reste compte les objets seuls. Le reste doit être plus petit que la taille d’un groupe.",
+            "en": "The quotient counts groups, the remainder loose objects. The remainder must be smaller than a group.",
+            "ar": "الخارج يعدّ المجموعات والباقي يعدّ الأشياء المنفردة. يجب أن يكون الباقي أصغر من حجم المجموعة."
+          },
+          "visual": {
+            "kind": "group_calculation",
+            "spec": {
+              "skill_id": "n03_divide",
+              "operation": "division_remainder",
+              "params": {
+                "a": 83,
+                "b": 7,
+                "part": "quotient"
+              }
+            },
+            "values": [
+              83,
+              7
+            ],
+            "operation": "division_remainder",
+            "quotient": 11,
+            "remainder": 6
+          },
+          "equation": "6 < 7"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Combien de groupes complets de 8 dans 99 ?",
+          "en": "How many full groups of 8 in 99?",
+          "ar": "كم مجموعة كاملة من 8 في 99؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "group_calculation",
+          "values": [
+            99,
+            8
+          ],
+          "operation": "division_remainder"
+        }
+      },
+      "recap": {
+        "fr": "Forme encore un groupe si le reste atteint la taille d’un groupe.",
+        "en": "Make another group if the remainder reaches the group size.",
+        "ar": "كوّن مجموعة إضافية إذا بلغ الباقي حجم المجموعة."
+      },
+      "learning_outcome": {
+        "fr": "Partager et trouver le reste",
+        "en": "Share and find the remainder",
+        "ar": "القسمة وإيجاد الباقي"
+      },
+      "review_status": "reference",
+      "variant_label": "division_remainder_quotient"
+    },
+    {
+      "id": "2.3",
+      "title": {
+        "fr": "Trouver le reste",
+        "en": "Find the remainder",
+        "ar": "إيجاد الباقي"
+      },
+      "introduction": {
+        "fr": "Diviser, c’est partager en parts égales ou former des groupes de même taille. Le quotient est le nombre de groupes dans un regroupement. Le reste est ce qui ne suffit pas à former un groupe entier.",
+        "en": "Division means sharing equally or making equal-size groups. In grouping, the quotient is the number of full groups. The remainder is what is left, too little for another group.",
+        "ar": "القسمة تعني التوزيع بالتساوي أو تكوين مجموعات متساوية. خارج القسمة هو عدد المجموعات الكاملة عند التجميع. الباقي لا يكفي لتكوين مجموعة جديدة."
+      },
+      "problem": {
+        "fr": "Quel est le reste de 83 ÷ 7 ?",
+        "en": "What is the remainder of 83 ÷ 7?",
+        "ar": "ما باقي قسمة 83 على 7؟"
+      },
+      "skill_id": "n03_divide",
+      "operation": "division_remainder",
+      "variant": "division_remainder_remainder",
+      "stages": [
+        {
+          "text": {
+            "fr": "Tu as 83 objets. Fais des groupes de 7 objets.",
+            "en": "You have 83 objects. Make groups of 7 objects.",
+            "ar": "لديك 83 أشياء. كوّن مجموعات من 7 أشياء."
+          },
+          "visual": {
+            "kind": "group_calculation",
+            "spec": {
+              "skill_id": "n03_divide",
+              "operation": "division_remainder",
+              "params": {
+                "a": 83,
+                "b": 7,
+                "part": "remainder"
+              }
+            },
+            "values": [
+              83,
+              7
+            ],
+            "operation": "division_remainder",
+            "quotient": 11,
+            "remainder": 6
+          }
+        },
+        {
+          "text": {
+            "fr": "Tu peux former 11 groupes complets. Ils utilisent 77 objets. Il reste 6 objets seuls.",
+            "en": "You can make 11 full groups. They use 77 objects. 6 objects are left.",
+            "ar": "يمكن تكوين 11 مجموعات كاملة تستعمل 77 أشياء. يبقى 6 أشياء منفردة."
+          },
+          "visual": {
+            "kind": "group_calculation",
+            "spec": {
+              "skill_id": "n03_divide",
+              "operation": "division_remainder",
+              "params": {
+                "a": 83,
+                "b": 7,
+                "part": "remainder"
+              }
+            },
+            "values": [
+              83,
+              7
+            ],
+            "operation": "division_remainder",
+            "quotient": 11,
+            "remainder": 6
+          },
+          "equation": "83 = 7 × 11 + 6",
+          "action": {
+            "kind": "build_groups"
+          }
+        },
+        {
+          "text": {
+            "fr": "Le quotient compte les groupes, le reste compte les objets seuls. Le reste doit être plus petit que la taille d’un groupe.",
+            "en": "The quotient counts groups, the remainder loose objects. The remainder must be smaller than a group.",
+            "ar": "الخارج يعدّ المجموعات والباقي يعدّ الأشياء المنفردة. يجب أن يكون الباقي أصغر من حجم المجموعة."
+          },
+          "visual": {
+            "kind": "group_calculation",
+            "spec": {
+              "skill_id": "n03_divide",
+              "operation": "division_remainder",
+              "params": {
+                "a": 83,
+                "b": 7,
+                "part": "remainder"
+              }
+            },
+            "values": [
+              83,
+              7
+            ],
+            "operation": "division_remainder",
+            "quotient": 11,
+            "remainder": 6
+          },
+          "equation": "6 < 7"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Quel est le reste de 99 ÷ 8 ?",
+          "en": "What is the remainder of 99 ÷ 8?",
+          "ar": "ما باقي قسمة 99 على 8؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "group_calculation",
+          "values": [
+            99,
+            8
+          ],
+          "operation": "division_remainder"
+        }
+      },
+      "recap": {
+        "fr": "Forme encore un groupe si le reste atteint la taille d’un groupe.",
+        "en": "Make another group if the remainder reaches the group size.",
+        "ar": "كوّن مجموعة إضافية إذا بلغ الباقي حجم المجموعة."
+      },
+      "learning_outcome": {
+        "fr": "Partager et trouver le reste",
+        "en": "Share and find the remainder",
+        "ar": "القسمة وإيجاد الباقي"
+      },
+      "review_status": "reference",
+      "variant_label": "division_remainder_remainder"
+    }
+  ],
+  "units": {},
+  "review_status": "reference"
+}

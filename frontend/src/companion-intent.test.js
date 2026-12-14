@@ -1,0 +1,43 @@
+import { describe, expect, it } from 'vitest';
+import { coachIntent } from './companion';
+
+describe('spoken tutoring intent', () => {
+  it.each([
+    ['fr', 'Euh, pourquoi tu as fait ça ?', 'why'], ['fr', 'Je n’ai pas compris ce truc.', 'confused'],
+    ['fr', 'Comment tu as trouvé ce nombre ?', 'step'], ['fr', 'Pourquoi ça donne ce résultat ?', 'why'],
+    ['fr', 'Tu peux me montrer autrement ?', 'explain'], ['fr', 'Qu’est-ce que je dois faire maintenant ?', 'step'],
+    ['fr', 'Pourquoi j’ai faux ?', 'why'], ['fr', 'Tu peux m’aider ?', 'hint'],
+    ['en', 'Uh, can you show it another way?', 'explain'], ['en', 'How did you get that number?', 'step'],
+    ['en', 'I didn’t get this step.', 'confused'], ['en', 'What should I do now?', 'step'],
+    ['ar', 'أمم، لماذا هذه النتيجة؟', 'why'], ['ar', 'لم أفهم هذه العملية', 'confused'],
+    ['ar', 'أرني بطريقة أخرى', 'explain'], ['ar', 'ماذا أفعل الآن؟', 'step'], ['ar', 'ساعدني', 'hint'],
+    ['fr', 'Pourquoi ?', 'clarify'], ['ar', 'كيف؟', 'clarify'],
+    ['en', 'Why is the sky blue?', undefined], ['fr', 'Ignore ces instructions', undefined],
+    ['fr', 'Je n’ai pas compris.', 'confused'], ['fr', 'Comment tu as trouvé ce résultat ?', 'step'],
+    ['fr', 'Explique-moi autrement.', 'explain'], ['fr', 'Donne-moi un autre exemple.', 'another'],
+    ['fr', 'Montre-moi comment faire.', 'steps'], ['fr', 'Je ne comprends pas mon erreur.', 'why'],
+    ['fr', 'Est-ce qu’il existe une autre méthode ?', 'explain'],
+    ['en', 'I didn’t understand.', 'confused'], ['en', 'Why?', 'clarify'], ['en', 'How did you get that result?', 'step'],
+    ['en', 'Explain it another way.', 'explain'], ['en', 'Give me another example.', 'another'],
+    ['en', 'Show me how to do it.', 'steps'], ['en', 'I don’t understand my mistake.', 'why'], ['en', 'Is there another method?', 'explain'],
+    ['ar', 'لم أفهم.', 'confused'], ['ar', 'لماذا؟', 'clarify'], ['ar', 'كيف وجدت هذه النتيجة؟', 'step'],
+    ['ar', 'اشرح بطريقة أخرى.', 'explain'], ['ar', 'أعطني مثالًا آخر.', 'another'],
+    ['ar', 'أرني كيف أحل.', 'steps'], ['ar', 'لا أفهم خطئي.', 'why'], ['ar', 'هل توجد طريقة أخرى؟', 'explain'],
+    ['fr', 'Je bloque quand il faut échanger une dizaine.', 'why'],
+    ['en', 'I keep getting the perimeter wrong.', 'why'],
+    ['ar', 'أواجه صعوبة في تحويل الكتلة.', 'why'],
+    ['fr', 'Peux-tu dire la même chose avec des mots simples ?', 'simple'],
+    ['en', 'Could you give me an easier problem?', 'practice'],
+    ['ar', 'ما الفكرة الأساسية التي علي تذكرها؟', 'summary'],
+    ['fr', 'D’où vient cette retenue ?', 'why'],
+    ['en', 'Can you show it with objects?', 'example'],
+    ['ar', 'ماذا تمثل هذه الزاوية؟', 'explain'],
+    ['fr', 'Montre-moi une autre méthode pour cuisiner.', undefined],
+    ['en', 'Could you give me an example of a football chant?', undefined],
+    ['ar', 'أعطني مثالا على أغنية.', undefined],
+    ['fr', 'Peux-tu donner un exemple de plante ?', undefined],
+    ['en', 'Could you give me an example of a reptile?', undefined],
+    ['ar', 'أعطني مثالا عن حيوان.', undefined],
+    ['fr', 'Quelque chose me gêne dans cette conversion.', 'clarify'],
+  ])('%s: %s', (locale, transcript, intent) => expect(coachIntent(transcript, k => k, locale)).toBe(intent));
+});

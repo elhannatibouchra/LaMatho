@@ -1,0 +1,2800 @@
+{
+  "schema_version": "premium-1",
+  "id": "g02_properties",
+  "review_status": "draft",
+  "course_id": "G02",
+  "skill_id": "g02_properties",
+  "operations": [
+    "shape_property"
+  ],
+  "levels": [
+    1,
+    2,
+    3
+  ],
+  "prerequisite_ids": [],
+  "definition": {
+    "fr": "Un rectangle est une figure à 4 côtés et 4 angles droits. Ses côtés opposés ont la même longueur et sont parallèles. Un carré est un rectangle particulier.",
+    "en": "A rectangle has 4 sides and 4 right angles. Opposite sides are equal and parallel. A square is a special rectangle.",
+    "ar": "للمستطيل 4 أضلاع و4 زوايا قائمة. أضلاعه المتقابلة متساوية ومتوازية. المربع مستطيل خاص."
+  },
+  "vocabulary": [
+    {
+      "term": {
+        "fr": "Reconnaître un rectangle",
+        "en": "Recognise a rectangle",
+        "ar": "التعرف على المستطيل"
+      },
+      "definition": {
+        "fr": "Un rectangle est une figure à 4 côtés et 4 angles droits. Ses côtés opposés ont la même longueur et sont parallèles. Un carré est un rectangle particulier.",
+        "en": "A rectangle has 4 sides and 4 right angles. Opposite sides are equal and parallel. A square is a special rectangle.",
+        "ar": "للمستطيل 4 أضلاع و4 زوايا قائمة. أضلاعه المتقابلة متساوية ومتوازية. المربع مستطيل خاص."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "g02_properties.corners",
+      "representation": "shape_compare",
+      "explanation": {
+        "fr": "Teste chaque coin avec le coin d’une feuille. Si les 4 coins sont droits, le quadrilatère est un rectangle, même si tous ses côtés sont égaux.",
+        "en": "Test each corner with a paper corner. If all 4 corners are right angles, the quadrilateral is a rectangle, even with equal sides.",
+        "ar": "اختبر كل زاوية بركن ورقة. إذا كانت الزوايا الـ 4 قائمة فالشكل الرباعي مستطيل حتى إن تساوت أضلاعه."
+      },
+      "conditions": {
+        "operations": [
+          "shape_property"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Un carré possède-t-il 4 angles droits ?",
+        "en": "Does a square have 4 right angles?",
+        "ar": "هل للمربع 4 زوايا قائمة؟"
+      }
+    },
+    {
+      "id": "g02_properties.opposite",
+      "representation": "shape_compare",
+      "explanation": {
+        "fr": "Colorie les côtés qui se font face de la même couleur. Mesure-les, puis prolonge-les mentalement : deux côtés opposés restent parallèles.",
+        "en": "Colour facing sides the same colour. Measure them and imagine extending them: opposite sides remain parallel.",
+        "ar": "لوّن الأضلاع المتقابلة باللون نفسه. قسها وتخيّل تمديدها: تبقى متوازية."
+      },
+      "conditions": {
+        "operations": [
+          "shape_property"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Un carré possède-t-il 4 angles droits ?",
+        "en": "Does a square have 4 right angles?",
+        "ar": "هل للمربع 4 زوايا قائمة؟"
+      }
+    },
+    {
+      "id": "g02_properties.inclusion",
+      "representation": "shape_compare",
+      "explanation": {
+        "fr": "Fais glisser un côté d’un rectangle jusqu’à ce que sa longueur égale sa largeur, sans changer les angles. Le résultat est un carré et reste un rectangle.",
+        "en": "Slide a rectangle’s side until length equals width without changing angles. It becomes a square and is still a rectangle.",
+        "ar": "حرّك ضلع المستطيل حتى يتساوى الطول والعرض دون تغيير الزوايا. يصبح مربعًا ويبقى مستطيلًا."
+      },
+      "conditions": {
+        "operations": [
+          "shape_property"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Un carré possède-t-il 4 angles droits ?",
+        "en": "Does a square have 4 right angles?",
+        "ar": "هل للمربع 4 زوايا قائمة؟"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "level": 1,
+      "concept_id": "1.0",
+      "operation": "shape_property",
+      "variant": "shape_property_rect_right",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "fact_id": "rect_right"
+        }
+      },
+      "expected": "a",
+      "representation": "shape_compare",
+      "method_id": "g02_properties.corners"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.1",
+      "operation": "shape_property",
+      "variant": "shape_property_rect_opposite",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "fact_id": "rect_opposite"
+        }
+      },
+      "expected": "a",
+      "representation": "shape_compare",
+      "method_id": "g02_properties.corners"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.2",
+      "operation": "shape_property",
+      "variant": "shape_property_rect_square",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "fact_id": "rect_square"
+        }
+      },
+      "expected": "a",
+      "representation": "shape_compare",
+      "method_id": "g02_properties.corners"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.3",
+      "operation": "shape_property",
+      "variant": "shape_property_rectangle_sides",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "shape": "rectangle",
+          "property": "sides",
+          "count": 1
+        }
+      },
+      "expected": "4",
+      "representation": "shape_compare",
+      "method_id": "g02_properties.corners"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.4",
+      "operation": "shape_property",
+      "variant": "shape_property_rectangle_vertices",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "shape": "rectangle",
+          "property": "vertices",
+          "count": 1
+        }
+      },
+      "expected": "4",
+      "representation": "shape_compare",
+      "method_id": "g02_properties.corners"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.5",
+      "operation": "shape_property",
+      "variant": "shape_property_rectangle_right_angles",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "shape": "rectangle",
+          "property": "right_angles",
+          "count": 1
+        }
+      },
+      "expected": "4",
+      "representation": "shape_compare",
+      "method_id": "g02_properties.corners"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.6",
+      "operation": "shape_property",
+      "variant": "shape_property_rectangle_parallel_pairs",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "shape": "rectangle",
+          "property": "parallel_pairs",
+          "count": 1
+        }
+      },
+      "expected": "2",
+      "representation": "shape_compare",
+      "method_id": "g02_properties.corners"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.0",
+      "operation": "shape_property",
+      "variant": "shape_property_rect_right",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "fact_id": "rect_right"
+        }
+      },
+      "expected": "a",
+      "representation": "shape_compare",
+      "method_id": "g02_properties.corners"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.1",
+      "operation": "shape_property",
+      "variant": "shape_property_rect_opposite",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "fact_id": "rect_opposite"
+        }
+      },
+      "expected": "a",
+      "representation": "shape_compare",
+      "method_id": "g02_properties.corners"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.2",
+      "operation": "shape_property",
+      "variant": "shape_property_rect_square",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "fact_id": "rect_square"
+        }
+      },
+      "expected": "a",
+      "representation": "shape_compare",
+      "method_id": "g02_properties.corners"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.3",
+      "operation": "shape_property",
+      "variant": "shape_property_rectangle_sides",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "shape": "rectangle",
+          "property": "sides",
+          "count": 1
+        }
+      },
+      "expected": "4",
+      "representation": "shape_compare",
+      "method_id": "g02_properties.corners"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.4",
+      "operation": "shape_property",
+      "variant": "shape_property_rectangle_vertices",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "shape": "rectangle",
+          "property": "vertices",
+          "count": 1
+        }
+      },
+      "expected": "4",
+      "representation": "shape_compare",
+      "method_id": "g02_properties.corners"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.5",
+      "operation": "shape_property",
+      "variant": "shape_property_rectangle_right_angles",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "shape": "rectangle",
+          "property": "right_angles",
+          "count": 1
+        }
+      },
+      "expected": "4",
+      "representation": "shape_compare",
+      "method_id": "g02_properties.corners"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.6",
+      "operation": "shape_property",
+      "variant": "shape_property_rectangle_parallel_pairs",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "shape": "rectangle",
+          "property": "parallel_pairs",
+          "count": 1
+        }
+      },
+      "expected": "2",
+      "representation": "shape_compare",
+      "method_id": "g02_properties.corners"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.0",
+      "operation": "shape_property",
+      "variant": "shape_property_rect_right",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "fact_id": "rect_right"
+        }
+      },
+      "expected": "a",
+      "representation": "shape_compare",
+      "method_id": "g02_properties.corners"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.1",
+      "operation": "shape_property",
+      "variant": "shape_property_rect_opposite",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "fact_id": "rect_opposite"
+        }
+      },
+      "expected": "a",
+      "representation": "shape_compare",
+      "method_id": "g02_properties.corners"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.2",
+      "operation": "shape_property",
+      "variant": "shape_property_rect_square",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "fact_id": "rect_square"
+        }
+      },
+      "expected": "a",
+      "representation": "shape_compare",
+      "method_id": "g02_properties.corners"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.3",
+      "operation": "shape_property",
+      "variant": "shape_property_rectangle_sides",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "shape": "rectangle",
+          "property": "sides",
+          "count": 1
+        }
+      },
+      "expected": "4",
+      "representation": "shape_compare",
+      "method_id": "g02_properties.corners"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.4",
+      "operation": "shape_property",
+      "variant": "shape_property_rectangle_vertices",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "shape": "rectangle",
+          "property": "vertices",
+          "count": 1
+        }
+      },
+      "expected": "4",
+      "representation": "shape_compare",
+      "method_id": "g02_properties.corners"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.5",
+      "operation": "shape_property",
+      "variant": "shape_property_rectangle_right_angles",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "shape": "rectangle",
+          "property": "right_angles",
+          "count": 1
+        }
+      },
+      "expected": "4",
+      "representation": "shape_compare",
+      "method_id": "g02_properties.corners"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.6",
+      "operation": "shape_property",
+      "variant": "shape_property_rectangle_parallel_pairs",
+      "candidate": null,
+      "reference_spec": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "shape": "rectangle",
+          "property": "parallel_pairs",
+          "count": 1
+        }
+      },
+      "expected": "2",
+      "representation": "shape_compare",
+      "method_id": "g02_properties.corners"
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "g02_properties.common",
+      "description": {
+        "fr": "Exclut le carré des rectangles.",
+        "en": "Excludes squares from rectangles.",
+        "ar": "يستبعد المربع من المستطيلات."
+      },
+      "not_a_diagnosis": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "g02_properties.check",
+      "question": {
+        "fr": "Un carré possède-t-il 4 angles droits ?",
+        "en": "Does a square have 4 right angles?",
+        "ar": "هل للمربع 4 زوايا قائمة؟"
+      },
+      "requires_server_check": true
+    }
+  ],
+  "remediation": [
+    {
+      "id": "g02_properties.remedy",
+      "text": {
+        "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+        "en": "Check the definition, not the usual drawing.",
+        "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+      },
+      "practice_selection": "same_operation_and_level_distinct_candidate",
+      "no_score": true
+    }
+  ],
+  "reference_dialogues": [
+    {
+      "level": 1,
+      "concept_id": "1.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g02_properties.corners",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Un rectangle est une figure à 4 côtés et 4 angles droits. Ses côtés opposés ont la même longueur et sont parallèles. Un carré est un rectangle particulier.",
+            "en": "A rectangle has 4 sides and 4 right angles. Opposite sides are equal and parallel. A square is a special rectangle.",
+            "ar": "للمستطيل 4 أضلاع و4 زوايا قائمة. أضلاعه المتقابلة متساوية ومتوازية. المربع مستطيل خاص."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Teste chaque coin avec le coin d’une feuille. Si les 4 coins sont droits, le quadrilatère est un rectangle, même si tous ses côtés sont égaux.",
+            "en": "Test each corner with a paper corner. If all 4 corners are right angles, the quadrilateral is a rectangle, even with equal sides.",
+            "ar": "اختبر كل زاوية بركن ورقة. إذا كانت الزوايا الـ 4 قائمة فالشكل الرباعي مستطيل حتى إن تساوت أضلاعه."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Colorie les côtés qui se font face de la même couleur. Mesure-les, puis prolonge-les mentalement : deux côtés opposés restent parallèles.",
+            "en": "Colour facing sides the same colour. Measure them and imagine extending them: opposite sides remain parallel.",
+            "ar": "لوّن الأضلاع المتقابلة باللون نفسه. قسها وتخيّل تمديدها: تبقى متوازية."
+          },
+          "equation": null,
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifions : Quelle propriété suffit pour reconnaître un rectangle parmi les quadrilatères ? La réponse est : 4 angles droits.",
+            "en": "Check: Which property identifies a rectangle among quadrilaterals? The answer is: 4 right angles.",
+            "ar": "لنتحقق: ما الخاصية الكافية لتمييز المستطيل بين الأشكال الرباعية؟ الإجابة: 4 زوايا قائمة."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Quelle propriété suffit pour reconnaître un rectangle parmi les quadrilatères ?",
+            "en": "Which property identifies a rectangle among quadrilaterals?",
+            "ar": "ما الخاصية الكافية لتمييز المستطيل بين الأشكال الرباعية؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "a"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 1,
+      "concept_id": "1.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g02_properties.corners",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Un rectangle est une figure à 4 côtés et 4 angles droits. Ses côtés opposés ont la même longueur et sont parallèles. Un carré est un rectangle particulier.",
+            "en": "A rectangle has 4 sides and 4 right angles. Opposite sides are equal and parallel. A square is a special rectangle.",
+            "ar": "للمستطيل 4 أضلاع و4 زوايا قائمة. أضلاعه المتقابلة متساوية ومتوازية. المربع مستطيل خاص."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Teste chaque coin avec le coin d’une feuille. Si les 4 coins sont droits, le quadrilatère est un rectangle, même si tous ses côtés sont égaux.",
+            "en": "Test each corner with a paper corner. If all 4 corners are right angles, the quadrilateral is a rectangle, even with equal sides.",
+            "ar": "اختبر كل زاوية بركن ورقة. إذا كانت الزوايا الـ 4 قائمة فالشكل الرباعي مستطيل حتى إن تساوت أضلاعه."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Colorie les côtés qui se font face de la même couleur. Mesure-les, puis prolonge-les mentalement : deux côtés opposés restent parallèles.",
+            "en": "Colour facing sides the same colour. Measure them and imagine extending them: opposite sides remain parallel.",
+            "ar": "لوّن الأضلاع المتقابلة باللون نفسه. قسها وتخيّل تمديدها: تبقى متوازية."
+          },
+          "equation": null,
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifions : Dans un rectangle, quels côtés ont toujours la même longueur ? La réponse est : Deux côtés opposés.",
+            "en": "Check: In a rectangle, which sides always have the same length? The answer is: Two opposite sides.",
+            "ar": "لنتحقق: في المستطيل، ما الأضلاع المتساوية دائما في الطول؟ الإجابة: ضلعان متقابلان."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans un rectangle, quels côtés ont toujours la même longueur ?",
+            "en": "In a rectangle, which sides always have the same length?",
+            "ar": "في المستطيل، ما الأضلاع المتساوية دائما في الطول؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "a"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g02_properties.corners",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Un rectangle est une figure à 4 côtés et 4 angles droits. Ses côtés opposés ont la même longueur et sont parallèles. Un carré est un rectangle particulier.",
+            "en": "A rectangle has 4 sides and 4 right angles. Opposite sides are equal and parallel. A square is a special rectangle.",
+            "ar": "للمستطيل 4 أضلاع و4 زوايا قائمة. أضلاعه المتقابلة متساوية ومتوازية. المربع مستطيل خاص."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Teste chaque coin avec le coin d’une feuille. Si les 4 coins sont droits, le quadrilatère est un rectangle, même si tous ses côtés sont égaux.",
+            "en": "Test each corner with a paper corner. If all 4 corners are right angles, the quadrilateral is a rectangle, even with equal sides.",
+            "ar": "اختبر كل زاوية بركن ورقة. إذا كانت الزوايا الـ 4 قائمة فالشكل الرباعي مستطيل حتى إن تساوت أضلاعه."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Colorie les côtés qui se font face de la même couleur. Mesure-les, puis prolonge-les mentalement : deux côtés opposés restent parallèles.",
+            "en": "Colour facing sides the same colour. Measure them and imagine extending them: opposite sides remain parallel.",
+            "ar": "لوّن الأضلاع المتقابلة باللون نفسه. قسها وتخيّل تمديدها: تبقى متوازية."
+          },
+          "equation": null,
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifions : Quelle propriété suffit pour reconnaître un rectangle parmi les quadrilatères ? La réponse est : 4 angles droits.",
+            "en": "Check: Which property identifies a rectangle among quadrilaterals? The answer is: 4 right angles.",
+            "ar": "لنتحقق: ما الخاصية الكافية لتمييز المستطيل بين الأشكال الرباعية؟ الإجابة: 4 زوايا قائمة."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Quelle propriété suffit pour reconnaître un rectangle parmi les quadrilatères ?",
+            "en": "Which property identifies a rectangle among quadrilaterals?",
+            "ar": "ما الخاصية الكافية لتمييز المستطيل بين الأشكال الرباعية؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "a"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g02_properties.corners",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Un rectangle est une figure à 4 côtés et 4 angles droits. Ses côtés opposés ont la même longueur et sont parallèles. Un carré est un rectangle particulier.",
+            "en": "A rectangle has 4 sides and 4 right angles. Opposite sides are equal and parallel. A square is a special rectangle.",
+            "ar": "للمستطيل 4 أضلاع و4 زوايا قائمة. أضلاعه المتقابلة متساوية ومتوازية. المربع مستطيل خاص."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Teste chaque coin avec le coin d’une feuille. Si les 4 coins sont droits, le quadrilatère est un rectangle, même si tous ses côtés sont égaux.",
+            "en": "Test each corner with a paper corner. If all 4 corners are right angles, the quadrilateral is a rectangle, even with equal sides.",
+            "ar": "اختبر كل زاوية بركن ورقة. إذا كانت الزوايا الـ 4 قائمة فالشكل الرباعي مستطيل حتى إن تساوت أضلاعه."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Colorie les côtés qui se font face de la même couleur. Mesure-les, puis prolonge-les mentalement : deux côtés opposés restent parallèles.",
+            "en": "Colour facing sides the same colour. Measure them and imagine extending them: opposite sides remain parallel.",
+            "ar": "لوّن الأضلاع المتقابلة باللون نفسه. قسها وتخيّل تمديدها: تبقى متوازية."
+          },
+          "equation": null,
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifions : Dans un rectangle, quels côtés ont toujours la même longueur ? La réponse est : Deux côtés opposés.",
+            "en": "Check: In a rectangle, which sides always have the same length? The answer is: Two opposite sides.",
+            "ar": "لنتحقق: في المستطيل، ما الأضلاع المتساوية دائما في الطول؟ الإجابة: ضلعان متقابلان."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans un rectangle, quels côtés ont toujours la même longueur ?",
+            "en": "In a rectangle, which sides always have the same length?",
+            "ar": "في المستطيل، ما الأضلاع المتساوية دائما في الطول؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "a"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g02_properties.corners",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Un rectangle est une figure à 4 côtés et 4 angles droits. Ses côtés opposés ont la même longueur et sont parallèles. Un carré est un rectangle particulier.",
+            "en": "A rectangle has 4 sides and 4 right angles. Opposite sides are equal and parallel. A square is a special rectangle.",
+            "ar": "للمستطيل 4 أضلاع و4 زوايا قائمة. أضلاعه المتقابلة متساوية ومتوازية. المربع مستطيل خاص."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Teste chaque coin avec le coin d’une feuille. Si les 4 coins sont droits, le quadrilatère est un rectangle, même si tous ses côtés sont égaux.",
+            "en": "Test each corner with a paper corner. If all 4 corners are right angles, the quadrilateral is a rectangle, even with equal sides.",
+            "ar": "اختبر كل زاوية بركن ورقة. إذا كانت الزوايا الـ 4 قائمة فالشكل الرباعي مستطيل حتى إن تساوت أضلاعه."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Colorie les côtés qui se font face de la même couleur. Mesure-les, puis prolonge-les mentalement : deux côtés opposés restent parallèles.",
+            "en": "Colour facing sides the same colour. Measure them and imagine extending them: opposite sides remain parallel.",
+            "ar": "لوّن الأضلاع المتقابلة باللون نفسه. قسها وتخيّل تمديدها: تبقى متوازية."
+          },
+          "equation": null,
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifions : Quelle propriété suffit pour reconnaître un rectangle parmi les quadrilatères ? La réponse est : 4 angles droits.",
+            "en": "Check: Which property identifies a rectangle among quadrilaterals? The answer is: 4 right angles.",
+            "ar": "لنتحقق: ما الخاصية الكافية لتمييز المستطيل بين الأشكال الرباعية؟ الإجابة: 4 زوايا قائمة."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Quelle propriété suffit pour reconnaître un rectangle parmi les quadrilatères ?",
+            "en": "Which property identifies a rectangle among quadrilaterals?",
+            "ar": "ما الخاصية الكافية لتمييز المستطيل بين الأشكال الرباعية؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "a"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "g02_properties.corners",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Un rectangle est une figure à 4 côtés et 4 angles droits. Ses côtés opposés ont la même longueur et sont parallèles. Un carré est un rectangle particulier.",
+            "en": "A rectangle has 4 sides and 4 right angles. Opposite sides are equal and parallel. A square is a special rectangle.",
+            "ar": "للمستطيل 4 أضلاع و4 زوايا قائمة. أضلاعه المتقابلة متساوية ومتوازية. المربع مستطيل خاص."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Teste chaque coin avec le coin d’une feuille. Si les 4 coins sont droits, le quadrilatère est un rectangle, même si tous ses côtés sont égaux.",
+            "en": "Test each corner with a paper corner. If all 4 corners are right angles, the quadrilateral is a rectangle, even with equal sides.",
+            "ar": "اختبر كل زاوية بركن ورقة. إذا كانت الزوايا الـ 4 قائمة فالشكل الرباعي مستطيل حتى إن تساوت أضلاعه."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Colorie les côtés qui se font face de la même couleur. Mesure-les, puis prolonge-les mentalement : deux côtés opposés restent parallèles.",
+            "en": "Colour facing sides the same colour. Measure them and imagine extending them: opposite sides remain parallel.",
+            "ar": "لوّن الأضلاع المتقابلة باللون نفسه. قسها وتخيّل تمديدها: تبقى متوازية."
+          },
+          "equation": null,
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Vérifions : Dans un rectangle, quels côtés ont toujours la même longueur ? La réponse est : Deux côtés opposés.",
+            "en": "Check: In a rectangle, which sides always have the same length? The answer is: Two opposite sides.",
+            "ar": "لنتحقق: في المستطيل، ما الأضلاع المتساوية دائما في الطول؟ الإجابة: ضلعان متقابلان."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans un rectangle, quels côtés ont toujours la même longueur ?",
+            "en": "In a rectangle, which sides always have the same length?",
+            "ar": "في المستطيل، ما الأضلاع المتساوية دائما في الطول؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "a"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    }
+  ],
+  "reviewer": null,
+  "selection_rules": {
+    "current_hint": "use_exact_operation_values_and_scene_no_answer_leak",
+    "another": "distinct_example_same_operation_and_level",
+    "explain": "different_method_then_checkpoint",
+    "exhaustion": "state_no_new_valid_method_offer_review",
+    "local": "same_quality_requirements"
+  },
+  "guided_plans": [
+    {
+      "id": "g02_properties:1.0:guided",
+      "level": 1,
+      "concept_id": "1.0",
+      "variant": "shape_property_rect_right",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "fact_id": "rect_right"
+        }
+      },
+      "method_id": "g02_properties.corners",
+      "intro": {
+        "fr": "Quelle propriété suffit pour reconnaître un rectangle parmi les quadrilatères ?",
+        "en": "Which property identifies a rectangle among quadrilaterals?",
+        "ar": "ما الخاصية الكافية لتمييز المستطيل بين الأشكال الرباعية؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Quelle propriété suffit pour reconnaître un rectangle parmi les quadrilatères ?",
+          "en": "Which property identifies a rectangle among quadrilaterals?",
+          "ar": "ما الخاصية الكافية لتمييز المستطيل بين الأشكال الرباعية؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "4 angles droits",
+              "en": "4 right angles",
+              "ar": "4 زوايا قائمة"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "4 côtés quelconques",
+              "en": "Any 4 sides",
+              "ar": "4 أضلاع كيفما كانت"
+            }
+          },
+          {
+            "id": "c",
+            "label": {
+              "fr": "2 sommets",
+              "en": "2 vertices",
+              "ar": "2 رأسان"
+            }
+          }
+        ],
+        "expected": "a",
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "wait_for_answer": true,
+        "review_mode": "finite_fact_recall"
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Quelle propriété suffit pour reconnaître un rectangle parmi les quadrilatères ?",
+          "en": "Which property identifies a rectangle among quadrilaterals?",
+          "ar": "ما الخاصية الكافية لتمييز المستطيل بين الأشكال الرباعية؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "4 angles droits",
+              "en": "4 right angles",
+              "ar": "4 زوايا قائمة"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "4 côtés quelconques",
+              "en": "Any 4 sides",
+              "ar": "4 أضلاع كيفما كانت"
+            }
+          },
+          {
+            "id": "c",
+            "label": {
+              "fr": "2 sommets",
+              "en": "2 vertices",
+              "ar": "2 رأسان"
+            }
+          }
+        ],
+        "expected": "a",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g02_properties.opposite",
+        "g02_properties.inclusion"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g02_properties:1.1:guided",
+      "level": 1,
+      "concept_id": "1.1",
+      "variant": "shape_property_rect_opposite",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "fact_id": "rect_opposite"
+        }
+      },
+      "method_id": "g02_properties.corners",
+      "intro": {
+        "fr": "Dans un rectangle, quels côtés ont toujours la même longueur ?",
+        "en": "In a rectangle, which sides always have the same length?",
+        "ar": "في المستطيل، ما الأضلاع المتساوية دائما في الطول؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Dans un rectangle, quels côtés ont toujours la même longueur ?",
+          "en": "In a rectangle, which sides always have the same length?",
+          "ar": "في المستطيل، ما الأضلاع المتساوية دائما في الطول؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Deux côtés opposés",
+              "en": "Two opposite sides",
+              "ar": "ضلعان متقابلان"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Deux côtés voisins",
+              "en": "Two adjacent sides",
+              "ar": "ضلعان متجاوران"
+            }
+          },
+          {
+            "id": "c",
+            "label": {
+              "fr": "Aucun côté",
+              "en": "No sides",
+              "ar": "لا ضلع"
+            }
+          }
+        ],
+        "expected": "a",
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "wait_for_answer": true,
+        "review_mode": "finite_fact_recall"
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Dans un rectangle, quels côtés ont toujours la même longueur ?",
+          "en": "In a rectangle, which sides always have the same length?",
+          "ar": "في المستطيل، ما الأضلاع المتساوية دائما في الطول؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Deux côtés opposés",
+              "en": "Two opposite sides",
+              "ar": "ضلعان متقابلان"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Deux côtés voisins",
+              "en": "Two adjacent sides",
+              "ar": "ضلعان متجاوران"
+            }
+          },
+          {
+            "id": "c",
+            "label": {
+              "fr": "Aucun côté",
+              "en": "No sides",
+              "ar": "لا ضلع"
+            }
+          }
+        ],
+        "expected": "a",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g02_properties.opposite",
+        "g02_properties.inclusion"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g02_properties:1.2:guided",
+      "level": 1,
+      "concept_id": "1.2",
+      "variant": "shape_property_rect_square",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "fact_id": "rect_square"
+        }
+      },
+      "method_id": "g02_properties.corners",
+      "intro": {
+        "fr": "Un carré est-il aussi un rectangle ?",
+        "en": "Is a square also a rectangle?",
+        "ar": "هل المربع مستطيل أيضا؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Un carré est-il aussi un rectangle ?",
+          "en": "Is a square also a rectangle?",
+          "ar": "هل المربع مستطيل أيضا؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Oui, il a 4 angles droits",
+              "en": "Yes, it has 4 right angles",
+              "ar": "نعم، له 4 زوايا قائمة"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Non, il est trop court",
+              "en": "No, it is too short",
+              "ar": "لا، لأنه قصير"
+            }
+          }
+        ],
+        "expected": "a",
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "wait_for_answer": true,
+        "review_mode": "finite_fact_recall"
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Un carré est-il aussi un rectangle ?",
+          "en": "Is a square also a rectangle?",
+          "ar": "هل المربع مستطيل أيضا؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Oui, il a 4 angles droits",
+              "en": "Yes, it has 4 right angles",
+              "ar": "نعم، له 4 زوايا قائمة"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Non, il est trop court",
+              "en": "No, it is too short",
+              "ar": "لا، لأنه قصير"
+            }
+          }
+        ],
+        "expected": "a",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g02_properties.opposite",
+        "g02_properties.inclusion"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g02_properties:1.3:guided",
+      "level": 1,
+      "concept_id": "1.3",
+      "variant": "shape_property_rectangle_sides",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "shape": "rectangle",
+          "property": "sides",
+          "count": 1
+        }
+      },
+      "method_id": "g02_properties.corners",
+      "intro": {
+        "fr": "Combien de côtés sur 1 modèle(s) séparé(s) de type rectangle ?",
+        "en": "How many sides on 1 separate rectangle model(s)?",
+        "ar": "كم عدد أضلاع في 1 نموذج من نوع مستطيل؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de côtés ?",
+          "en": "On one model, how many sides do you count?",
+          "ar": "في نموذج واحد، كم عدد أضلاع؟"
+        },
+        "answer_type": "integer",
+        "expected": "4",
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.3",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de côtés sur 1 modèle(s) séparé(s) de type rectangle ?",
+          "en": "How many sides on 1 separate rectangle model(s)?",
+          "ar": "كم عدد أضلاع في 1 نموذج من نوع مستطيل؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "4",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g02_properties.opposite",
+        "g02_properties.inclusion"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g02_properties:1.4:guided",
+      "level": 1,
+      "concept_id": "1.4",
+      "variant": "shape_property_rectangle_vertices",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "shape": "rectangle",
+          "property": "vertices",
+          "count": 1
+        }
+      },
+      "method_id": "g02_properties.corners",
+      "intro": {
+        "fr": "Combien de sommets sur 1 modèle(s) séparé(s) de type rectangle ?",
+        "en": "How many vertices on 1 separate rectangle model(s)?",
+        "ar": "كم عدد رؤوس في 1 نموذج من نوع مستطيل؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de sommets ?",
+          "en": "On one model, how many vertices do you count?",
+          "ar": "في نموذج واحد، كم عدد رؤوس؟"
+        },
+        "answer_type": "integer",
+        "expected": "4",
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.4",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de sommets sur 1 modèle(s) séparé(s) de type rectangle ?",
+          "en": "How many vertices on 1 separate rectangle model(s)?",
+          "ar": "كم عدد رؤوس في 1 نموذج من نوع مستطيل؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "4",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g02_properties.opposite",
+        "g02_properties.inclusion"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g02_properties:1.5:guided",
+      "level": 1,
+      "concept_id": "1.5",
+      "variant": "shape_property_rectangle_right_angles",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "shape": "rectangle",
+          "property": "right_angles",
+          "count": 1
+        }
+      },
+      "method_id": "g02_properties.corners",
+      "intro": {
+        "fr": "Combien de angles droits sur 1 modèle(s) séparé(s) de type rectangle ?",
+        "en": "How many right angles on 1 separate rectangle model(s)?",
+        "ar": "كم عدد زوايا قائمة في 1 نموذج من نوع مستطيل؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de angles droits ?",
+          "en": "On one model, how many right angles do you count?",
+          "ar": "في نموذج واحد، كم عدد زوايا قائمة؟"
+        },
+        "answer_type": "integer",
+        "expected": "4",
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.5",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de angles droits sur 1 modèle(s) séparé(s) de type rectangle ?",
+          "en": "How many right angles on 1 separate rectangle model(s)?",
+          "ar": "كم عدد زوايا قائمة في 1 نموذج من نوع مستطيل؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "4",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g02_properties.opposite",
+        "g02_properties.inclusion"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g02_properties:1.6:guided",
+      "level": 1,
+      "concept_id": "1.6",
+      "variant": "shape_property_rectangle_parallel_pairs",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "shape": "rectangle",
+          "property": "parallel_pairs",
+          "count": 1
+        }
+      },
+      "method_id": "g02_properties.corners",
+      "intro": {
+        "fr": "Combien de paires de côtés opposés parallèles sur 1 modèle(s) séparé(s) de type rectangle ?",
+        "en": "How many pairs of opposite parallel sides on 1 separate rectangle model(s)?",
+        "ar": "كم عدد أزواج أضلاع متقابلة متوازية في 1 نموذج من نوع مستطيل؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de paires de côtés opposés parallèles ?",
+          "en": "On one model, how many pairs of parallel opposite sides do you count?",
+          "ar": "في نموذج واحد، كم عدد أزواج الأضلاع المتقابلة المتوازية؟"
+        },
+        "answer_type": "integer",
+        "expected": "2",
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.6",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de paires de côtés opposés parallèles sur 1 modèle(s) séparé(s) de type rectangle ?",
+          "en": "How many pairs of opposite parallel sides on 1 separate rectangle model(s)?",
+          "ar": "كم عدد أزواج أضلاع متقابلة متوازية في 1 نموذج من نوع مستطيل؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "2",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g02_properties.opposite",
+        "g02_properties.inclusion"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g02_properties:2.0:guided",
+      "level": 2,
+      "concept_id": "2.0",
+      "variant": "shape_property_rect_right",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "fact_id": "rect_right"
+        }
+      },
+      "method_id": "g02_properties.corners",
+      "intro": {
+        "fr": "Quelle propriété suffit pour reconnaître un rectangle parmi les quadrilatères ?",
+        "en": "Which property identifies a rectangle among quadrilaterals?",
+        "ar": "ما الخاصية الكافية لتمييز المستطيل بين الأشكال الرباعية؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Quelle propriété suffit pour reconnaître un rectangle parmi les quadrilatères ?",
+          "en": "Which property identifies a rectangle among quadrilaterals?",
+          "ar": "ما الخاصية الكافية لتمييز المستطيل بين الأشكال الرباعية؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "4 angles droits",
+              "en": "4 right angles",
+              "ar": "4 زوايا قائمة"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "4 côtés quelconques",
+              "en": "Any 4 sides",
+              "ar": "4 أضلاع كيفما كانت"
+            }
+          },
+          {
+            "id": "c",
+            "label": {
+              "fr": "2 sommets",
+              "en": "2 vertices",
+              "ar": "2 رأسان"
+            }
+          }
+        ],
+        "expected": "a",
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "wait_for_answer": true,
+        "review_mode": "finite_fact_recall"
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Quelle propriété suffit pour reconnaître un rectangle parmi les quadrilatères ?",
+          "en": "Which property identifies a rectangle among quadrilaterals?",
+          "ar": "ما الخاصية الكافية لتمييز المستطيل بين الأشكال الرباعية؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "4 angles droits",
+              "en": "4 right angles",
+              "ar": "4 زوايا قائمة"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "4 côtés quelconques",
+              "en": "Any 4 sides",
+              "ar": "4 أضلاع كيفما كانت"
+            }
+          },
+          {
+            "id": "c",
+            "label": {
+              "fr": "2 sommets",
+              "en": "2 vertices",
+              "ar": "2 رأسان"
+            }
+          }
+        ],
+        "expected": "a",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g02_properties.opposite",
+        "g02_properties.inclusion"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g02_properties:2.1:guided",
+      "level": 2,
+      "concept_id": "2.1",
+      "variant": "shape_property_rect_opposite",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "fact_id": "rect_opposite"
+        }
+      },
+      "method_id": "g02_properties.corners",
+      "intro": {
+        "fr": "Dans un rectangle, quels côtés ont toujours la même longueur ?",
+        "en": "In a rectangle, which sides always have the same length?",
+        "ar": "في المستطيل، ما الأضلاع المتساوية دائما في الطول؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Dans un rectangle, quels côtés ont toujours la même longueur ?",
+          "en": "In a rectangle, which sides always have the same length?",
+          "ar": "في المستطيل، ما الأضلاع المتساوية دائما في الطول؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Deux côtés opposés",
+              "en": "Two opposite sides",
+              "ar": "ضلعان متقابلان"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Deux côtés voisins",
+              "en": "Two adjacent sides",
+              "ar": "ضلعان متجاوران"
+            }
+          },
+          {
+            "id": "c",
+            "label": {
+              "fr": "Aucun côté",
+              "en": "No sides",
+              "ar": "لا ضلع"
+            }
+          }
+        ],
+        "expected": "a",
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "wait_for_answer": true,
+        "review_mode": "finite_fact_recall"
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Dans un rectangle, quels côtés ont toujours la même longueur ?",
+          "en": "In a rectangle, which sides always have the same length?",
+          "ar": "في المستطيل، ما الأضلاع المتساوية دائما في الطول؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Deux côtés opposés",
+              "en": "Two opposite sides",
+              "ar": "ضلعان متقابلان"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Deux côtés voisins",
+              "en": "Two adjacent sides",
+              "ar": "ضلعان متجاوران"
+            }
+          },
+          {
+            "id": "c",
+            "label": {
+              "fr": "Aucun côté",
+              "en": "No sides",
+              "ar": "لا ضلع"
+            }
+          }
+        ],
+        "expected": "a",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g02_properties.opposite",
+        "g02_properties.inclusion"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g02_properties:2.2:guided",
+      "level": 2,
+      "concept_id": "2.2",
+      "variant": "shape_property_rect_square",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "fact_id": "rect_square"
+        }
+      },
+      "method_id": "g02_properties.corners",
+      "intro": {
+        "fr": "Un carré est-il aussi un rectangle ?",
+        "en": "Is a square also a rectangle?",
+        "ar": "هل المربع مستطيل أيضا؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Un carré est-il aussi un rectangle ?",
+          "en": "Is a square also a rectangle?",
+          "ar": "هل المربع مستطيل أيضا؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Oui, il a 4 angles droits",
+              "en": "Yes, it has 4 right angles",
+              "ar": "نعم، له 4 زوايا قائمة"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Non, il est trop court",
+              "en": "No, it is too short",
+              "ar": "لا، لأنه قصير"
+            }
+          }
+        ],
+        "expected": "a",
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "wait_for_answer": true,
+        "review_mode": "finite_fact_recall"
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Un carré est-il aussi un rectangle ?",
+          "en": "Is a square also a rectangle?",
+          "ar": "هل المربع مستطيل أيضا؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Oui, il a 4 angles droits",
+              "en": "Yes, it has 4 right angles",
+              "ar": "نعم، له 4 زوايا قائمة"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Non, il est trop court",
+              "en": "No, it is too short",
+              "ar": "لا، لأنه قصير"
+            }
+          }
+        ],
+        "expected": "a",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g02_properties.opposite",
+        "g02_properties.inclusion"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g02_properties:2.3:guided",
+      "level": 2,
+      "concept_id": "2.3",
+      "variant": "shape_property_rectangle_sides",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "shape": "rectangle",
+          "property": "sides",
+          "count": 1
+        }
+      },
+      "method_id": "g02_properties.corners",
+      "intro": {
+        "fr": "Combien de côtés sur 1 modèle(s) séparé(s) de type rectangle ?",
+        "en": "How many sides on 1 separate rectangle model(s)?",
+        "ar": "كم عدد أضلاع في 1 نموذج من نوع مستطيل؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de côtés ?",
+          "en": "On one model, how many sides do you count?",
+          "ar": "في نموذج واحد، كم عدد أضلاع؟"
+        },
+        "answer_type": "integer",
+        "expected": "4",
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.3",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de côtés sur 1 modèle(s) séparé(s) de type rectangle ?",
+          "en": "How many sides on 1 separate rectangle model(s)?",
+          "ar": "كم عدد أضلاع في 1 نموذج من نوع مستطيل؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "4",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g02_properties.opposite",
+        "g02_properties.inclusion"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g02_properties:2.4:guided",
+      "level": 2,
+      "concept_id": "2.4",
+      "variant": "shape_property_rectangle_vertices",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "shape": "rectangle",
+          "property": "vertices",
+          "count": 1
+        }
+      },
+      "method_id": "g02_properties.corners",
+      "intro": {
+        "fr": "Combien de sommets sur 1 modèle(s) séparé(s) de type rectangle ?",
+        "en": "How many vertices on 1 separate rectangle model(s)?",
+        "ar": "كم عدد رؤوس في 1 نموذج من نوع مستطيل؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de sommets ?",
+          "en": "On one model, how many vertices do you count?",
+          "ar": "في نموذج واحد، كم عدد رؤوس؟"
+        },
+        "answer_type": "integer",
+        "expected": "4",
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.4",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de sommets sur 1 modèle(s) séparé(s) de type rectangle ?",
+          "en": "How many vertices on 1 separate rectangle model(s)?",
+          "ar": "كم عدد رؤوس في 1 نموذج من نوع مستطيل؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "4",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g02_properties.opposite",
+        "g02_properties.inclusion"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g02_properties:2.5:guided",
+      "level": 2,
+      "concept_id": "2.5",
+      "variant": "shape_property_rectangle_right_angles",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "shape": "rectangle",
+          "property": "right_angles",
+          "count": 1
+        }
+      },
+      "method_id": "g02_properties.corners",
+      "intro": {
+        "fr": "Combien de angles droits sur 1 modèle(s) séparé(s) de type rectangle ?",
+        "en": "How many right angles on 1 separate rectangle model(s)?",
+        "ar": "كم عدد زوايا قائمة في 1 نموذج من نوع مستطيل؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de angles droits ?",
+          "en": "On one model, how many right angles do you count?",
+          "ar": "في نموذج واحد، كم عدد زوايا قائمة؟"
+        },
+        "answer_type": "integer",
+        "expected": "4",
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.5",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de angles droits sur 1 modèle(s) séparé(s) de type rectangle ?",
+          "en": "How many right angles on 1 separate rectangle model(s)?",
+          "ar": "كم عدد زوايا قائمة في 1 نموذج من نوع مستطيل؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "4",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g02_properties.opposite",
+        "g02_properties.inclusion"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g02_properties:2.6:guided",
+      "level": 2,
+      "concept_id": "2.6",
+      "variant": "shape_property_rectangle_parallel_pairs",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "shape": "rectangle",
+          "property": "parallel_pairs",
+          "count": 1
+        }
+      },
+      "method_id": "g02_properties.corners",
+      "intro": {
+        "fr": "Combien de paires de côtés opposés parallèles sur 1 modèle(s) séparé(s) de type rectangle ?",
+        "en": "How many pairs of opposite parallel sides on 1 separate rectangle model(s)?",
+        "ar": "كم عدد أزواج أضلاع متقابلة متوازية في 1 نموذج من نوع مستطيل؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de paires de côtés opposés parallèles ?",
+          "en": "On one model, how many pairs of parallel opposite sides do you count?",
+          "ar": "في نموذج واحد، كم عدد أزواج الأضلاع المتقابلة المتوازية؟"
+        },
+        "answer_type": "integer",
+        "expected": "2",
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.6",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de paires de côtés opposés parallèles sur 1 modèle(s) séparé(s) de type rectangle ?",
+          "en": "How many pairs of opposite parallel sides on 1 separate rectangle model(s)?",
+          "ar": "كم عدد أزواج أضلاع متقابلة متوازية في 1 نموذج من نوع مستطيل؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "2",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g02_properties.opposite",
+        "g02_properties.inclusion"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g02_properties:3.0:guided",
+      "level": 3,
+      "concept_id": "3.0",
+      "variant": "shape_property_rect_right",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "fact_id": "rect_right"
+        }
+      },
+      "method_id": "g02_properties.corners",
+      "intro": {
+        "fr": "Quelle propriété suffit pour reconnaître un rectangle parmi les quadrilatères ?",
+        "en": "Which property identifies a rectangle among quadrilaterals?",
+        "ar": "ما الخاصية الكافية لتمييز المستطيل بين الأشكال الرباعية؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Quelle propriété suffit pour reconnaître un rectangle parmi les quadrilatères ?",
+          "en": "Which property identifies a rectangle among quadrilaterals?",
+          "ar": "ما الخاصية الكافية لتمييز المستطيل بين الأشكال الرباعية؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "4 angles droits",
+              "en": "4 right angles",
+              "ar": "4 زوايا قائمة"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "4 côtés quelconques",
+              "en": "Any 4 sides",
+              "ar": "4 أضلاع كيفما كانت"
+            }
+          },
+          {
+            "id": "c",
+            "label": {
+              "fr": "2 sommets",
+              "en": "2 vertices",
+              "ar": "2 رأسان"
+            }
+          }
+        ],
+        "expected": "a",
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "wait_for_answer": true,
+        "review_mode": "finite_fact_recall"
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Quelle propriété suffit pour reconnaître un rectangle parmi les quadrilatères ?",
+          "en": "Which property identifies a rectangle among quadrilaterals?",
+          "ar": "ما الخاصية الكافية لتمييز المستطيل بين الأشكال الرباعية؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "4 angles droits",
+              "en": "4 right angles",
+              "ar": "4 زوايا قائمة"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "4 côtés quelconques",
+              "en": "Any 4 sides",
+              "ar": "4 أضلاع كيفما كانت"
+            }
+          },
+          {
+            "id": "c",
+            "label": {
+              "fr": "2 sommets",
+              "en": "2 vertices",
+              "ar": "2 رأسان"
+            }
+          }
+        ],
+        "expected": "a",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g02_properties.opposite",
+        "g02_properties.inclusion"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g02_properties:3.1:guided",
+      "level": 3,
+      "concept_id": "3.1",
+      "variant": "shape_property_rect_opposite",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "fact_id": "rect_opposite"
+        }
+      },
+      "method_id": "g02_properties.corners",
+      "intro": {
+        "fr": "Dans un rectangle, quels côtés ont toujours la même longueur ?",
+        "en": "In a rectangle, which sides always have the same length?",
+        "ar": "في المستطيل، ما الأضلاع المتساوية دائما في الطول؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Dans un rectangle, quels côtés ont toujours la même longueur ?",
+          "en": "In a rectangle, which sides always have the same length?",
+          "ar": "في المستطيل، ما الأضلاع المتساوية دائما في الطول؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Deux côtés opposés",
+              "en": "Two opposite sides",
+              "ar": "ضلعان متقابلان"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Deux côtés voisins",
+              "en": "Two adjacent sides",
+              "ar": "ضلعان متجاوران"
+            }
+          },
+          {
+            "id": "c",
+            "label": {
+              "fr": "Aucun côté",
+              "en": "No sides",
+              "ar": "لا ضلع"
+            }
+          }
+        ],
+        "expected": "a",
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "wait_for_answer": true,
+        "review_mode": "finite_fact_recall"
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Dans un rectangle, quels côtés ont toujours la même longueur ?",
+          "en": "In a rectangle, which sides always have the same length?",
+          "ar": "في المستطيل، ما الأضلاع المتساوية دائما في الطول؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Deux côtés opposés",
+              "en": "Two opposite sides",
+              "ar": "ضلعان متقابلان"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Deux côtés voisins",
+              "en": "Two adjacent sides",
+              "ar": "ضلعان متجاوران"
+            }
+          },
+          {
+            "id": "c",
+            "label": {
+              "fr": "Aucun côté",
+              "en": "No sides",
+              "ar": "لا ضلع"
+            }
+          }
+        ],
+        "expected": "a",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g02_properties.opposite",
+        "g02_properties.inclusion"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g02_properties:3.2:guided",
+      "level": 3,
+      "concept_id": "3.2",
+      "variant": "shape_property_rect_square",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "fact_id": "rect_square"
+        }
+      },
+      "method_id": "g02_properties.corners",
+      "intro": {
+        "fr": "Un carré est-il aussi un rectangle ?",
+        "en": "Is a square also a rectangle?",
+        "ar": "هل المربع مستطيل أيضا؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Un carré est-il aussi un rectangle ?",
+          "en": "Is a square also a rectangle?",
+          "ar": "هل المربع مستطيل أيضا؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Oui, il a 4 angles droits",
+              "en": "Yes, it has 4 right angles",
+              "ar": "نعم، له 4 زوايا قائمة"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Non, il est trop court",
+              "en": "No, it is too short",
+              "ar": "لا، لأنه قصير"
+            }
+          }
+        ],
+        "expected": "a",
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "wait_for_answer": true,
+        "review_mode": "finite_fact_recall"
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.2",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Un carré est-il aussi un rectangle ?",
+          "en": "Is a square also a rectangle?",
+          "ar": "هل المربع مستطيل أيضا؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Oui, il a 4 angles droits",
+              "en": "Yes, it has 4 right angles",
+              "ar": "نعم، له 4 زوايا قائمة"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Non, il est trop court",
+              "en": "No, it is too short",
+              "ar": "لا، لأنه قصير"
+            }
+          }
+        ],
+        "expected": "a",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g02_properties.opposite",
+        "g02_properties.inclusion"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g02_properties:3.3:guided",
+      "level": 3,
+      "concept_id": "3.3",
+      "variant": "shape_property_rectangle_sides",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "shape": "rectangle",
+          "property": "sides",
+          "count": 1
+        }
+      },
+      "method_id": "g02_properties.corners",
+      "intro": {
+        "fr": "Combien de côtés sur 1 modèle(s) séparé(s) de type rectangle ?",
+        "en": "How many sides on 1 separate rectangle model(s)?",
+        "ar": "كم عدد أضلاع في 1 نموذج من نوع مستطيل؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de côtés ?",
+          "en": "On one model, how many sides do you count?",
+          "ar": "في نموذج واحد، كم عدد أضلاع؟"
+        },
+        "answer_type": "integer",
+        "expected": "4",
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.3",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de côtés sur 1 modèle(s) séparé(s) de type rectangle ?",
+          "en": "How many sides on 1 separate rectangle model(s)?",
+          "ar": "كم عدد أضلاع في 1 نموذج من نوع مستطيل؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "4",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g02_properties.opposite",
+        "g02_properties.inclusion"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g02_properties:3.4:guided",
+      "level": 3,
+      "concept_id": "3.4",
+      "variant": "shape_property_rectangle_vertices",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "shape": "rectangle",
+          "property": "vertices",
+          "count": 1
+        }
+      },
+      "method_id": "g02_properties.corners",
+      "intro": {
+        "fr": "Combien de sommets sur 1 modèle(s) séparé(s) de type rectangle ?",
+        "en": "How many vertices on 1 separate rectangle model(s)?",
+        "ar": "كم عدد رؤوس في 1 نموذج من نوع مستطيل؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de sommets ?",
+          "en": "On one model, how many vertices do you count?",
+          "ar": "في نموذج واحد، كم عدد رؤوس؟"
+        },
+        "answer_type": "integer",
+        "expected": "4",
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.4",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de sommets sur 1 modèle(s) séparé(s) de type rectangle ?",
+          "en": "How many vertices on 1 separate rectangle model(s)?",
+          "ar": "كم عدد رؤوس في 1 نموذج من نوع مستطيل؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "4",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g02_properties.opposite",
+        "g02_properties.inclusion"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g02_properties:3.5:guided",
+      "level": 3,
+      "concept_id": "3.5",
+      "variant": "shape_property_rectangle_right_angles",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "shape": "rectangle",
+          "property": "right_angles",
+          "count": 1
+        }
+      },
+      "method_id": "g02_properties.corners",
+      "intro": {
+        "fr": "Combien de angles droits sur 1 modèle(s) séparé(s) de type rectangle ?",
+        "en": "How many right angles on 1 separate rectangle model(s)?",
+        "ar": "كم عدد زوايا قائمة في 1 نموذج من نوع مستطيل؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de angles droits ?",
+          "en": "On one model, how many right angles do you count?",
+          "ar": "في نموذج واحد، كم عدد زوايا قائمة؟"
+        },
+        "answer_type": "integer",
+        "expected": "4",
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.5",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de angles droits sur 1 modèle(s) séparé(s) de type rectangle ?",
+          "en": "How many right angles on 1 separate rectangle model(s)?",
+          "ar": "كم عدد زوايا قائمة في 1 نموذج من نوع مستطيل؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "4",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g02_properties.opposite",
+        "g02_properties.inclusion"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "g02_properties:3.6:guided",
+      "level": 3,
+      "concept_id": "3.6",
+      "variant": "shape_property_rectangle_parallel_pairs",
+      "operation": "shape_property",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "g02_properties",
+        "operation": "shape_property",
+        "params": {
+          "shape": "rectangle",
+          "property": "parallel_pairs",
+          "count": 1
+        }
+      },
+      "method_id": "g02_properties.corners",
+      "intro": {
+        "fr": "Combien de paires de côtés opposés parallèles sur 1 modèle(s) séparé(s) de type rectangle ?",
+        "en": "How many pairs of opposite parallel sides on 1 separate rectangle model(s)?",
+        "ar": "كم عدد أزواج أضلاع متقابلة متوازية في 1 نموذج من نوع مستطيل؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Sur un seul modèle, combien comptes-tu de paires de côtés opposés parallèles ?",
+          "en": "On one model, how many pairs of parallel opposite sides do you count?",
+          "ar": "في نموذج واحد، كم عدد أزواج الأضلاع المتقابلة المتوازية؟"
+        },
+        "answer_type": "integer",
+        "expected": "2",
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.6",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Combien de paires de côtés opposés parallèles sur 1 modèle(s) séparé(s) de type rectangle ?",
+          "en": "How many pairs of opposite parallel sides on 1 separate rectangle model(s)?",
+          "ar": "كم عدد أزواج أضلاع متقابلة متوازية في 1 نموذج من نوع مستطيل؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "2",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "g02_properties.opposite",
+        "g02_properties.inclusion"
+      ],
+      "review_status": "reference"
+    }
+  ]
+}

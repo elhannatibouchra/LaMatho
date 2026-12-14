@@ -1,0 +1,310 @@
+{
+  "worlds": {
+    "numeria": {
+      "title": {
+        "fr": "Numeria",
+        "en": "Numeria",
+        "ar": "نوميريا"
+      },
+      "thumbnail": "assets/worlds/numeria/thumbnail.webp",
+      "alt": {
+        "fr": "Décor de Numeria",
+        "en": "Numeria scenery",
+        "ar": "منظر نوميريا"
+      },
+      "decorative_layers": [
+        "assets/worlds/numeria/01-sky.webp",
+        "assets/worlds/numeria/02-distant.webp",
+        "assets/worlds/numeria/03-ground.webp",
+        "assets/worlds/numeria/04-foreground.webp",
+        "assets/worlds/numeria/stage-1.svg",
+        "assets/worlds/numeria/stage-2.svg",
+        "assets/worlds/numeria/stage-3.svg"
+      ],
+      "buildings": [
+        {
+          "asset": "assets/worlds/numeria/buildings/N01.webp",
+          "alt": {
+            "fr": "Lire, écrire, décomposer, comparer et ordonner les nombres",
+            "en": "Read, write, decompose, compare and order numbers",
+            "ar": "قراءة الأعداد وكتابتها وتفكيكها ومقارنتها وترتيبها"
+          },
+          "course_id": "N01"
+        },
+        {
+          "asset": "assets/worlds/numeria/buildings/N02.webp",
+          "alt": {
+            "fr": "Addition et soustraction",
+            "en": "Addition and subtraction",
+            "ar": "الجمع والطرح"
+          },
+          "course_id": "N02"
+        },
+        {
+          "asset": "assets/worlds/numeria/buildings/N03.webp",
+          "alt": {
+            "fr": "Multiplication et division",
+            "en": "Multiplication and division",
+            "ar": "الضرب والقسمة"
+          },
+          "course_id": "N03"
+        },
+        {
+          "asset": "assets/worlds/numeria/buildings/N04.webp",
+          "alt": {
+            "fr": "Fractions",
+            "en": "Fractions",
+            "ar": "الكسور"
+          },
+          "course_id": "N04"
+        },
+        {
+          "asset": "assets/worlds/numeria/buildings/N05.webp",
+          "alt": {
+            "fr": "Nombres décimaux",
+            "en": "Decimals",
+            "ar": "الأعداد العشرية"
+          },
+          "course_id": "N05"
+        }
+      ]
+    },
+    "geometria": {
+      "title": {
+        "fr": "Geometria",
+        "en": "Geometria",
+        "ar": "جيومتريا"
+      },
+      "thumbnail": "assets/worlds/geometria/thumbnail.webp",
+      "alt": {
+        "fr": "Décor de Geometria",
+        "en": "Geometria scenery",
+        "ar": "منظر جيومتريا"
+      },
+      "decorative_layers": [
+        "assets/worlds/geometria/01-sky.webp",
+        "assets/worlds/geometria/02-distant.webp",
+        "assets/worlds/geometria/03-ground.webp",
+        "assets/worlds/geometria/04-foreground.webp",
+        "assets/worlds/geometria/stage-1.svg",
+        "assets/worlds/geometria/stage-2.svg",
+        "assets/worlds/geometria/stage-3.svg"
+      ],
+      "buildings": [
+        {
+          "asset": "assets/worlds/geometria/buildings/G01.webp",
+          "alt": {
+            "fr": "Le carré",
+            "en": "The square",
+            "ar": "المربع"
+          },
+          "course_id": "G01"
+        },
+        {
+          "asset": "assets/worlds/geometria/buildings/G02.webp",
+          "alt": {
+            "fr": "Le rectangle",
+            "en": "The rectangle",
+            "ar": "المستطيل"
+          },
+          "course_id": "G02"
+        },
+        {
+          "asset": "assets/worlds/geometria/buildings/G03.webp",
+          "alt": {
+            "fr": "Le losange et le parallélogramme",
+            "en": "The rhombus and parallelogram",
+            "ar": "المعين ومتوازي الأضلاع"
+          },
+          "course_id": "G03"
+        },
+        {
+          "asset": "assets/worlds/geometria/buildings/G04.webp",
+          "alt": {
+            "fr": "Le cercle et le disque",
+            "en": "The circle and disk",
+            "ar": "الدائرة والقرص"
+          },
+          "course_id": "G04"
+        },
+        {
+          "asset": "assets/worlds/geometria/buildings/G05.webp",
+          "alt": {
+            "fr": "Le cube et la pyramide",
+            "en": "The cube and pyramid",
+            "ar": "المكعب والهرم"
+          },
+          "course_id": "G05"
+        }
+      ]
+    },
+    "matheoria": {
+      "title": {
+        "fr": "Mathéoria",
+        "en": "Mathéoria",
+        "ar": "ماثيوريا"
+      },
+      "thumbnail": "assets/worlds/matheoria/thumbnail.webp",
+      "alt": {
+        "fr": "Décor de Mathéoria",
+        "en": "Mathéoria scenery",
+        "ar": "منظر ماثيوريا"
+      },
+      "decorative_layers": [
+        "assets/worlds/matheoria/01-sky.webp",
+        "assets/worlds/matheoria/02-distant.webp",
+        "assets/worlds/matheoria/03-ground.webp",
+        "assets/worlds/matheoria/04-foreground.webp",
+        "assets/worlds/matheoria/stage-1.svg",
+        "assets/worlds/matheoria/stage-2.svg",
+        "assets/worlds/matheoria/stage-3.svg"
+      ],
+      "buildings": [
+        {
+          "asset": "assets/worlds/matheoria/buildings/M01.webp",
+          "alt": {
+            "fr": "Longueurs et conversions",
+            "en": "Lengths and conversions",
+            "ar": "الأطوال والتحويلات"
+          },
+          "course_id": "M01"
+        },
+        {
+          "asset": "assets/worlds/matheoria/buildings/M02.webp",
+          "alt": {
+            "fr": "Masses",
+            "en": "Masses",
+            "ar": "الكتل"
+          },
+          "course_id": "M02"
+        },
+        {
+          "asset": "assets/worlds/matheoria/buildings/M03.webp",
+          "alt": {
+            "fr": "Capacités",
+            "en": "Capacities",
+            "ar": "السعات"
+          },
+          "course_id": "M03"
+        },
+        {
+          "asset": "assets/worlds/matheoria/buildings/M04.webp",
+          "alt": {
+            "fr": "Temps et durées",
+            "en": "Time and durations",
+            "ar": "الوقت والمدد"
+          },
+          "course_id": "M04"
+        },
+        {
+          "asset": "assets/worlds/matheoria/buildings/M05.webp",
+          "alt": {
+            "fr": "Aires du carré et du rectangle",
+            "en": "Areas of squares and rectangles",
+            "ar": "مساحتا المربع والمستطيل"
+          },
+          "course_id": "M05"
+        }
+      ]
+    }
+  },
+  "home": {
+    "asset": "assets/shared/home-panorama.webp",
+    "alt": {
+      "fr": "Paysage fantastique réunissant les 3 mondes",
+      "en": "Fantasy landscape of the 3 worlds",
+      "ar": "منظر خيالي يجمع العوالم 3"
+    }
+  },
+  "decorative_shared": [
+    "assets/shared/emblem.svg",
+    "assets/shared/icons/star.svg",
+    "assets/shared/icons/lock.svg",
+    "assets/shared/icons/check.svg",
+    "assets/shared/icons/book.svg",
+    "assets/shared/icons/mic.svg",
+    "assets/shared/icons/sound.svg",
+    "assets/shared/icons/arrow-left.svg",
+    "assets/shared/icons/arrow-right.svg",
+    "assets/shared/icons/map.svg",
+    "assets/shared/icons/play.svg",
+    "assets/shared/icons/chest.svg"
+  ],
+  "optional_decor": [
+    {
+      "id": "tree-green",
+      "asset": "assets/shared/decor/tree-green.webp",
+      "decorative": true
+    },
+    {
+      "id": "tree-pink",
+      "asset": "assets/shared/decor/tree-pink.webp",
+      "decorative": true
+    },
+    {
+      "id": "pine",
+      "asset": "assets/shared/decor/pine.webp",
+      "decorative": true
+    },
+    {
+      "id": "moss-rock",
+      "asset": "assets/shared/decor/moss-rock.webp",
+      "decorative": true
+    },
+    {
+      "id": "flower-shrub",
+      "asset": "assets/shared/decor/flower-shrub.webp",
+      "decorative": true
+    },
+    {
+      "id": "bench",
+      "asset": "assets/shared/decor/bench.webp",
+      "decorative": true
+    },
+    {
+      "id": "signpost",
+      "asset": "assets/shared/decor/signpost.webp",
+      "decorative": true
+    },
+    {
+      "id": "lantern",
+      "asset": "assets/shared/decor/lantern.webp",
+      "decorative": true
+    },
+    {
+      "id": "stone-arch",
+      "asset": "assets/shared/decor/stone-arch.webp",
+      "decorative": true
+    },
+    {
+      "id": "waterfall",
+      "asset": "assets/shared/decor/waterfall.webp",
+      "decorative": true
+    },
+    {
+      "id": "crystal",
+      "asset": "assets/shared/decor/crystal.webp",
+      "decorative": true
+    },
+    {
+      "id": "fence",
+      "asset": "assets/shared/decor/fence.webp",
+      "decorative": true
+    },
+    {
+      "id": "flower-bed",
+      "asset": "assets/shared/decor/flower-bed.webp",
+      "decorative": true
+    },
+    {
+      "id": "mushrooms",
+      "asset": "assets/shared/decor/mushrooms.webp",
+      "decorative": true
+    },
+    {
+      "id": "boulder",
+      "asset": "assets/shared/decor/boulder.webp",
+      "decorative": true
+    }
+  ]
+}

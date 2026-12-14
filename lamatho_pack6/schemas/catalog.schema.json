@@ -1,0 +1,178 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lamatho.invalid/schemas/catalog.schema.json",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "3.0.0"
+    },
+    "worlds": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "enum": [
+              "numeria",
+              "geometria",
+              "matheoria"
+            ]
+          },
+          "title": {
+            "type": "object",
+            "properties": {
+              "fr": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[^٠-٩۰-۹]*$"
+              },
+              "en": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[^٠-٩۰-۹]*$"
+              },
+              "ar": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[^٠-٩۰-۹]*$"
+              }
+            },
+            "required": [
+              "fr",
+              "en",
+              "ar"
+            ],
+            "additionalProperties": false
+          },
+          "description": {
+            "type": "object",
+            "properties": {
+              "fr": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[^٠-٩۰-۹]*$"
+              },
+              "en": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[^٠-٩۰-۹]*$"
+              },
+              "ar": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[^٠-٩۰-۹]*$"
+              }
+            },
+            "required": [
+              "fr",
+              "en",
+              "ar"
+            ],
+            "additionalProperties": false
+          },
+          "course_count": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "description",
+          "course_count"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "courses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^(N0[1-5]|G0[1-5]|M0[1-5])$"
+          },
+          "world_id": {
+            "enum": [
+              "numeria",
+              "geometria",
+              "matheoria"
+            ]
+          },
+          "order": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "title": {
+            "type": "object",
+            "properties": {
+              "fr": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[^٠-٩۰-۹]*$"
+              },
+              "en": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[^٠-٩۰-۹]*$"
+              },
+              "ar": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[^٠-٩۰-۹]*$"
+              }
+            },
+            "required": [
+              "fr",
+              "en",
+              "ar"
+            ],
+            "additionalProperties": false
+          },
+          "prerequisites": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^(N0[1-5]|G0[1-5]|M0[1-5])$"
+            },
+            "minItems": 0
+          },
+          "status": {
+            "enum": [
+              "draft",
+              "reference",
+              "approved"
+            ]
+          },
+          "file": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "world_id",
+          "order",
+          "title",
+          "prerequisites",
+          "status",
+          "file"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 15,
+      "maxItems": 15
+    }
+  },
+  "required": [
+    "schema_version",
+    "worlds",
+    "courses"
+  ],
+  "additionalProperties": false
+}

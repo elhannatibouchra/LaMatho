@@ -1,0 +1,1191 @@
+{
+  "schema_version": "premium-1",
+  "course_id": "G04",
+  "level": 1,
+  "concepts": [
+    {
+      "id": "1.0",
+      "title": {
+        "fr": "Quel terme désigne uniquement le contour rond ?",
+        "en": "Which term means only the round boundary?",
+        "ar": "ما المصطلح الذي يدل على الحد الدائري فقط؟"
+      },
+      "introduction": {
+        "fr": "Le cercle est le trait rond, dont chaque point est à la même distance du centre. Le disque est le cercle et tout ce qu’il contient. Le rayon va du centre au bord ; le diamètre passe par le centre et relie deux points du bord.",
+        "en": "A circle is the round boundary, every point equally far from the centre. The disk is the circle and everything inside it. A radius goes from centre to edge; a diameter goes across the centre between two boundary points.",
+        "ar": "الدائرة هي الحد المستدير الذي تبعد كل نقطة منه المسافة نفسها عن المركز. القرص هو الدائرة وما داخلها. نصف القطر يصل المركز بالحد، والقطر يصل نقطتين من الحد مرورًا بالمركز."
+      },
+      "problem": {
+        "fr": "Quel terme désigne uniquement le contour rond ?",
+        "en": "Which term means only the round boundary?",
+        "ar": "ما المصطلح الذي يدل على الحد الدائري فقط؟"
+      },
+      "skill_id": "g04_properties",
+      "operation": "shape_property",
+      "variant": "shape_property_circle_boundary",
+      "stages": [
+        {
+          "text": {
+            "fr": "Suis seulement le contour d’une assiette : c’est le cercle. Colorie ensuite tout l’intérieur avec le bord : c’est le disque.",
+            "en": "Trace only the rim of a plate: that is the circle. Shade all the inside including the rim: that is the disk.",
+            "ar": "تتبّع حافة طبق فقط: هذه دائرة. لوّن الداخل مع الحافة: هذا قرص."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "circle_boundary"
+              }
+            },
+            "fact_id": "circle_boundary",
+            "shape": "circle",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          }
+        },
+        {
+          "text": {
+            "fr": "Imagine un compas ouvert. Sa pointe fixe est le centre. Le crayon dessine le cercle ; l’ouverture est le rayon.",
+            "en": "Imagine an open compass. Its fixed point is the centre. The pencil draws the circle; the opening is the radius.",
+            "ar": "تخيّل مدورًا مفتوحًا. نقطته الثابتة هي المركز والقلم يرسم الدائرة. الفتحة هي نصف القطر."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "circle_boundary"
+              }
+            },
+            "fact_id": "circle_boundary",
+            "shape": "circle",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          },
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifions : Quel terme désigne uniquement le contour rond ? La réponse est : Cercle.",
+            "en": "Check: Which term means only the round boundary? The answer is: Circle.",
+            "ar": "لنتحقق: ما المصطلح الذي يدل على الحد الدائري فقط؟ الإجابة: الدائرة."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "circle_boundary"
+              }
+            },
+            "fact_id": "circle_boundary",
+            "shape": "circle",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          }
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Quel terme désigne uniquement le contour rond ?",
+          "en": "Which term means only the round boundary?",
+          "ar": "ما المصطلح الذي يدل على الحد الدائري فقط؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Cercle",
+              "en": "Circle",
+              "ar": "الدائرة"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Disque",
+              "en": "Disk",
+              "ar": "القرص"
+            }
+          }
+        ],
+        "interaction": {
+          "kind": "none"
+        },
+        "review_mode": "finite_fact_recall"
+      },
+      "recap": {
+        "fr": "Marque le centre, trace le bord, puis colorie uniquement pour montrer le disque.",
+        "en": "Mark the centre, trace the edge, then shade to show the disk.",
+        "ar": "علّم المركز وتتبع الحد ثم لوّن لإظهار القرص."
+      },
+      "learning_outcome": {
+        "fr": "Cercle, disque et centre",
+        "en": "Circle, disk and centre",
+        "ar": "الدائرة والقرص والمركز"
+      },
+      "review_status": "draft",
+      "variant_label": "shape_property_circle_boundary"
+    },
+    {
+      "id": "1.1",
+      "title": {
+        "fr": "Quel terme désigne le contour rond et tout son intérieur ?",
+        "en": "Which term means the round boundary and its whole interior?",
+        "ar": "ما المصطلح الذي يدل على الحد الدائري وكل داخله؟"
+      },
+      "introduction": {
+        "fr": "Le cercle est le trait rond, dont chaque point est à la même distance du centre. Le disque est le cercle et tout ce qu’il contient. Le rayon va du centre au bord ; le diamètre passe par le centre et relie deux points du bord.",
+        "en": "A circle is the round boundary, every point equally far from the centre. The disk is the circle and everything inside it. A radius goes from centre to edge; a diameter goes across the centre between two boundary points.",
+        "ar": "الدائرة هي الحد المستدير الذي تبعد كل نقطة منه المسافة نفسها عن المركز. القرص هو الدائرة وما داخلها. نصف القطر يصل المركز بالحد، والقطر يصل نقطتين من الحد مرورًا بالمركز."
+      },
+      "problem": {
+        "fr": "Quel terme désigne le contour rond et tout son intérieur ?",
+        "en": "Which term means the round boundary and its whole interior?",
+        "ar": "ما المصطلح الذي يدل على الحد الدائري وكل داخله؟"
+      },
+      "skill_id": "g04_properties",
+      "operation": "shape_property",
+      "variant": "shape_property_disk_inside",
+      "stages": [
+        {
+          "text": {
+            "fr": "Suis seulement le contour d’une assiette : c’est le cercle. Colorie ensuite tout l’intérieur avec le bord : c’est le disque.",
+            "en": "Trace only the rim of a plate: that is the circle. Shade all the inside including the rim: that is the disk.",
+            "ar": "تتبّع حافة طبق فقط: هذه دائرة. لوّن الداخل مع الحافة: هذا قرص."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "disk_inside"
+              }
+            },
+            "fact_id": "disk_inside",
+            "shape": "circle",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          }
+        },
+        {
+          "text": {
+            "fr": "Imagine un compas ouvert. Sa pointe fixe est le centre. Le crayon dessine le cercle ; l’ouverture est le rayon.",
+            "en": "Imagine an open compass. Its fixed point is the centre. The pencil draws the circle; the opening is the radius.",
+            "ar": "تخيّل مدورًا مفتوحًا. نقطته الثابتة هي المركز والقلم يرسم الدائرة. الفتحة هي نصف القطر."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "disk_inside"
+              }
+            },
+            "fact_id": "disk_inside",
+            "shape": "circle",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          },
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifions : Quel terme désigne le contour rond et tout son intérieur ? La réponse est : Disque.",
+            "en": "Check: Which term means the round boundary and its whole interior? The answer is: Disk.",
+            "ar": "لنتحقق: ما المصطلح الذي يدل على الحد الدائري وكل داخله؟ الإجابة: القرص."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "disk_inside"
+              }
+            },
+            "fact_id": "disk_inside",
+            "shape": "circle",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          }
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Quel terme désigne le contour rond et tout son intérieur ?",
+          "en": "Which term means the round boundary and its whole interior?",
+          "ar": "ما المصطلح الذي يدل على الحد الدائري وكل داخله؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Cercle",
+              "en": "Circle",
+              "ar": "الدائرة"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Disque",
+              "en": "Disk",
+              "ar": "القرص"
+            }
+          }
+        ],
+        "interaction": {
+          "kind": "none"
+        },
+        "review_mode": "finite_fact_recall"
+      },
+      "recap": {
+        "fr": "Marque le centre, trace le bord, puis colorie uniquement pour montrer le disque.",
+        "en": "Mark the centre, trace the edge, then shade to show the disk.",
+        "ar": "علّم المركز وتتبع الحد ثم لوّن لإظهار القرص."
+      },
+      "learning_outcome": {
+        "fr": "Cercle, disque et centre",
+        "en": "Circle, disk and centre",
+        "ar": "الدائرة والقرص والمركز"
+      },
+      "review_status": "draft",
+      "variant_label": "shape_property_disk_inside"
+    },
+    {
+      "id": "1.2",
+      "title": {
+        "fr": "Le centre appartient-il au cercle lui-même, si le rayon est positif ?",
+        "en": "Is the centre on the circle itself, if the radius is positive?",
+        "ar": "هل ينتمي المركز إلى الدائرة نفسها إذا كان نصف القطر موجبا؟"
+      },
+      "introduction": {
+        "fr": "Le cercle est le trait rond, dont chaque point est à la même distance du centre. Le disque est le cercle et tout ce qu’il contient. Le rayon va du centre au bord ; le diamètre passe par le centre et relie deux points du bord.",
+        "en": "A circle is the round boundary, every point equally far from the centre. The disk is the circle and everything inside it. A radius goes from centre to edge; a diameter goes across the centre between two boundary points.",
+        "ar": "الدائرة هي الحد المستدير الذي تبعد كل نقطة منه المسافة نفسها عن المركز. القرص هو الدائرة وما داخلها. نصف القطر يصل المركز بالحد، والقطر يصل نقطتين من الحد مرورًا بالمركز."
+      },
+      "problem": {
+        "fr": "Le centre appartient-il au cercle lui-même, si le rayon est positif ?",
+        "en": "Is the centre on the circle itself, if the radius is positive?",
+        "ar": "هل ينتمي المركز إلى الدائرة نفسها إذا كان نصف القطر موجبا؟"
+      },
+      "skill_id": "g04_properties",
+      "operation": "shape_property",
+      "variant": "shape_property_circle_center",
+      "stages": [
+        {
+          "text": {
+            "fr": "Suis seulement le contour d’une assiette : c’est le cercle. Colorie ensuite tout l’intérieur avec le bord : c’est le disque.",
+            "en": "Trace only the rim of a plate: that is the circle. Shade all the inside including the rim: that is the disk.",
+            "ar": "تتبّع حافة طبق فقط: هذه دائرة. لوّن الداخل مع الحافة: هذا قرص."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "circle_center"
+              }
+            },
+            "fact_id": "circle_center",
+            "shape": "circle",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          }
+        },
+        {
+          "text": {
+            "fr": "Imagine un compas ouvert. Sa pointe fixe est le centre. Le crayon dessine le cercle ; l’ouverture est le rayon.",
+            "en": "Imagine an open compass. Its fixed point is the centre. The pencil draws the circle; the opening is the radius.",
+            "ar": "تخيّل مدورًا مفتوحًا. نقطته الثابتة هي المركز والقلم يرسم الدائرة. الفتحة هي نصف القطر."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "circle_center"
+              }
+            },
+            "fact_id": "circle_center",
+            "shape": "circle",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          },
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifions : Le centre appartient-il au cercle lui-même, si le rayon est positif ? La réponse est : Non.",
+            "en": "Check: Is the centre on the circle itself, if the radius is positive? The answer is: No.",
+            "ar": "لنتحقق: هل ينتمي المركز إلى الدائرة نفسها إذا كان نصف القطر موجبا؟ الإجابة: لا."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "circle_center"
+              }
+            },
+            "fact_id": "circle_center",
+            "shape": "circle",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          }
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Le centre appartient-il au cercle lui-même, si le rayon est positif ?",
+          "en": "Is the centre on the circle itself, if the radius is positive?",
+          "ar": "هل ينتمي المركز إلى الدائرة نفسها إذا كان نصف القطر موجبا؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Oui",
+              "en": "Yes",
+              "ar": "نعم"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Non",
+              "en": "No",
+              "ar": "لا"
+            }
+          }
+        ],
+        "interaction": {
+          "kind": "none"
+        },
+        "review_mode": "finite_fact_recall"
+      },
+      "recap": {
+        "fr": "Marque le centre, trace le bord, puis colorie uniquement pour montrer le disque.",
+        "en": "Mark the centre, trace the edge, then shade to show the disk.",
+        "ar": "علّم المركز وتتبع الحد ثم لوّن لإظهار القرص."
+      },
+      "learning_outcome": {
+        "fr": "Cercle, disque et centre",
+        "en": "Circle, disk and centre",
+        "ar": "الدائرة والقرص والمركز"
+      },
+      "review_status": "draft",
+      "variant_label": "shape_property_circle_center"
+    },
+    {
+      "id": "1.3",
+      "title": {
+        "fr": "Le centre appartient-il au disque ?",
+        "en": "Does the centre belong to the disk?",
+        "ar": "هل ينتمي المركز إلى القرص؟"
+      },
+      "introduction": {
+        "fr": "Le cercle est le trait rond, dont chaque point est à la même distance du centre. Le disque est le cercle et tout ce qu’il contient. Le rayon va du centre au bord ; le diamètre passe par le centre et relie deux points du bord.",
+        "en": "A circle is the round boundary, every point equally far from the centre. The disk is the circle and everything inside it. A radius goes from centre to edge; a diameter goes across the centre between two boundary points.",
+        "ar": "الدائرة هي الحد المستدير الذي تبعد كل نقطة منه المسافة نفسها عن المركز. القرص هو الدائرة وما داخلها. نصف القطر يصل المركز بالحد، والقطر يصل نقطتين من الحد مرورًا بالمركز."
+      },
+      "problem": {
+        "fr": "Le centre appartient-il au disque ?",
+        "en": "Does the centre belong to the disk?",
+        "ar": "هل ينتمي المركز إلى القرص؟"
+      },
+      "skill_id": "g04_properties",
+      "operation": "shape_property",
+      "variant": "shape_property_disk_center",
+      "stages": [
+        {
+          "text": {
+            "fr": "Suis seulement le contour d’une assiette : c’est le cercle. Colorie ensuite tout l’intérieur avec le bord : c’est le disque.",
+            "en": "Trace only the rim of a plate: that is the circle. Shade all the inside including the rim: that is the disk.",
+            "ar": "تتبّع حافة طبق فقط: هذه دائرة. لوّن الداخل مع الحافة: هذا قرص."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "disk_center"
+              }
+            },
+            "fact_id": "disk_center",
+            "shape": "circle",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          }
+        },
+        {
+          "text": {
+            "fr": "Imagine un compas ouvert. Sa pointe fixe est le centre. Le crayon dessine le cercle ; l’ouverture est le rayon.",
+            "en": "Imagine an open compass. Its fixed point is the centre. The pencil draws the circle; the opening is the radius.",
+            "ar": "تخيّل مدورًا مفتوحًا. نقطته الثابتة هي المركز والقلم يرسم الدائرة. الفتحة هي نصف القطر."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "disk_center"
+              }
+            },
+            "fact_id": "disk_center",
+            "shape": "circle",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          },
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifions : Le centre appartient-il au disque ? La réponse est : Oui.",
+            "en": "Check: Does the centre belong to the disk? The answer is: Yes.",
+            "ar": "لنتحقق: هل ينتمي المركز إلى القرص؟ الإجابة: نعم."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "disk_center"
+              }
+            },
+            "fact_id": "disk_center",
+            "shape": "circle",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          }
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Le centre appartient-il au disque ?",
+          "en": "Does the centre belong to the disk?",
+          "ar": "هل ينتمي المركز إلى القرص؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Oui",
+              "en": "Yes",
+              "ar": "نعم"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Non",
+              "en": "No",
+              "ar": "لا"
+            }
+          }
+        ],
+        "interaction": {
+          "kind": "none"
+        },
+        "review_mode": "finite_fact_recall"
+      },
+      "recap": {
+        "fr": "Marque le centre, trace le bord, puis colorie uniquement pour montrer le disque.",
+        "en": "Mark the centre, trace the edge, then shade to show the disk.",
+        "ar": "علّم المركز وتتبع الحد ثم لوّن لإظهار القرص."
+      },
+      "learning_outcome": {
+        "fr": "Cercle, disque et centre",
+        "en": "Circle, disk and centre",
+        "ar": "الدائرة والقرص والمركز"
+      },
+      "review_status": "draft",
+      "variant_label": "shape_property_disk_center"
+    },
+    {
+      "id": "1.4",
+      "title": {
+        "fr": "Quel segment relie le centre à un point du cercle ?",
+        "en": "Which segment joins the centre to a point on the circle?",
+        "ar": "ما القطعة التي تصل المركز بنقطة على الدائرة؟"
+      },
+      "introduction": {
+        "fr": "Le cercle est le trait rond, dont chaque point est à la même distance du centre. Le disque est le cercle et tout ce qu’il contient. Le rayon va du centre au bord ; le diamètre passe par le centre et relie deux points du bord.",
+        "en": "A circle is the round boundary, every point equally far from the centre. The disk is the circle and everything inside it. A radius goes from centre to edge; a diameter goes across the centre between two boundary points.",
+        "ar": "الدائرة هي الحد المستدير الذي تبعد كل نقطة منه المسافة نفسها عن المركز. القرص هو الدائرة وما داخلها. نصف القطر يصل المركز بالحد، والقطر يصل نقطتين من الحد مرورًا بالمركز."
+      },
+      "problem": {
+        "fr": "Quel segment relie le centre à un point du cercle ?",
+        "en": "Which segment joins the centre to a point on the circle?",
+        "ar": "ما القطعة التي تصل المركز بنقطة على الدائرة؟"
+      },
+      "skill_id": "g04_properties",
+      "operation": "shape_property",
+      "variant": "shape_property_radius_def",
+      "stages": [
+        {
+          "text": {
+            "fr": "Suis seulement le contour d’une assiette : c’est le cercle. Colorie ensuite tout l’intérieur avec le bord : c’est le disque.",
+            "en": "Trace only the rim of a plate: that is the circle. Shade all the inside including the rim: that is the disk.",
+            "ar": "تتبّع حافة طبق فقط: هذه دائرة. لوّن الداخل مع الحافة: هذا قرص."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "radius_def"
+              }
+            },
+            "fact_id": "radius_def",
+            "shape": "circle",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          }
+        },
+        {
+          "text": {
+            "fr": "Imagine un compas ouvert. Sa pointe fixe est le centre. Le crayon dessine le cercle ; l’ouverture est le rayon.",
+            "en": "Imagine an open compass. Its fixed point is the centre. The pencil draws the circle; the opening is the radius.",
+            "ar": "تخيّل مدورًا مفتوحًا. نقطته الثابتة هي المركز والقلم يرسم الدائرة. الفتحة هي نصف القطر."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "radius_def"
+              }
+            },
+            "fact_id": "radius_def",
+            "shape": "circle",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          },
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifions : Quel segment relie le centre à un point du cercle ? La réponse est : Rayon.",
+            "en": "Check: Which segment joins the centre to a point on the circle? The answer is: Radius.",
+            "ar": "لنتحقق: ما القطعة التي تصل المركز بنقطة على الدائرة؟ الإجابة: نصف القطر."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "radius_def"
+              }
+            },
+            "fact_id": "radius_def",
+            "shape": "circle",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          }
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Quel segment relie le centre à un point du cercle ?",
+          "en": "Which segment joins the centre to a point on the circle?",
+          "ar": "ما القطعة التي تصل المركز بنقطة على الدائرة؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Rayon",
+              "en": "Radius",
+              "ar": "نصف القطر"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Diamètre",
+              "en": "Diameter",
+              "ar": "القطر"
+            }
+          }
+        ],
+        "interaction": {
+          "kind": "none"
+        },
+        "review_mode": "finite_fact_recall"
+      },
+      "recap": {
+        "fr": "Marque le centre, trace le bord, puis colorie uniquement pour montrer le disque.",
+        "en": "Mark the centre, trace the edge, then shade to show the disk.",
+        "ar": "علّم المركز وتتبع الحد ثم لوّن لإظهار القرص."
+      },
+      "learning_outcome": {
+        "fr": "Cercle, disque et centre",
+        "en": "Circle, disk and centre",
+        "ar": "الدائرة والقرص والمركز"
+      },
+      "review_status": "draft",
+      "variant_label": "shape_property_radius_def"
+    },
+    {
+      "id": "1.5",
+      "title": {
+        "fr": "Quel segment relie deux points du cercle en passant par le centre ?",
+        "en": "Which segment joins two points of the circle through the centre?",
+        "ar": "ما القطعة التي تصل نقطتين على الدائرة وتمر بالمركز؟"
+      },
+      "introduction": {
+        "fr": "Le cercle est le trait rond, dont chaque point est à la même distance du centre. Le disque est le cercle et tout ce qu’il contient. Le rayon va du centre au bord ; le diamètre passe par le centre et relie deux points du bord.",
+        "en": "A circle is the round boundary, every point equally far from the centre. The disk is the circle and everything inside it. A radius goes from centre to edge; a diameter goes across the centre between two boundary points.",
+        "ar": "الدائرة هي الحد المستدير الذي تبعد كل نقطة منه المسافة نفسها عن المركز. القرص هو الدائرة وما داخلها. نصف القطر يصل المركز بالحد، والقطر يصل نقطتين من الحد مرورًا بالمركز."
+      },
+      "problem": {
+        "fr": "Quel segment relie deux points du cercle en passant par le centre ?",
+        "en": "Which segment joins two points of the circle through the centre?",
+        "ar": "ما القطعة التي تصل نقطتين على الدائرة وتمر بالمركز؟"
+      },
+      "skill_id": "g04_properties",
+      "operation": "shape_property",
+      "variant": "shape_property_diameter_def",
+      "stages": [
+        {
+          "text": {
+            "fr": "Suis seulement le contour d’une assiette : c’est le cercle. Colorie ensuite tout l’intérieur avec le bord : c’est le disque.",
+            "en": "Trace only the rim of a plate: that is the circle. Shade all the inside including the rim: that is the disk.",
+            "ar": "تتبّع حافة طبق فقط: هذه دائرة. لوّن الداخل مع الحافة: هذا قرص."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "diameter_def"
+              }
+            },
+            "fact_id": "diameter_def",
+            "shape": "circle",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          }
+        },
+        {
+          "text": {
+            "fr": "Imagine un compas ouvert. Sa pointe fixe est le centre. Le crayon dessine le cercle ; l’ouverture est le rayon.",
+            "en": "Imagine an open compass. Its fixed point is the centre. The pencil draws the circle; the opening is the radius.",
+            "ar": "تخيّل مدورًا مفتوحًا. نقطته الثابتة هي المركز والقلم يرسم الدائرة. الفتحة هي نصف القطر."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "diameter_def"
+              }
+            },
+            "fact_id": "diameter_def",
+            "shape": "circle",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          },
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifions : Quel segment relie deux points du cercle en passant par le centre ? La réponse est : Diamètre.",
+            "en": "Check: Which segment joins two points of the circle through the centre? The answer is: Diameter.",
+            "ar": "لنتحقق: ما القطعة التي تصل نقطتين على الدائرة وتمر بالمركز؟ الإجابة: القطر."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "diameter_def"
+              }
+            },
+            "fact_id": "diameter_def",
+            "shape": "circle",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          }
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Quel segment relie deux points du cercle en passant par le centre ?",
+          "en": "Which segment joins two points of the circle through the centre?",
+          "ar": "ما القطعة التي تصل نقطتين على الدائرة وتمر بالمركز؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Rayon",
+              "en": "Radius",
+              "ar": "نصف القطر"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Diamètre",
+              "en": "Diameter",
+              "ar": "القطر"
+            }
+          }
+        ],
+        "interaction": {
+          "kind": "none"
+        },
+        "review_mode": "finite_fact_recall"
+      },
+      "recap": {
+        "fr": "Marque le centre, trace le bord, puis colorie uniquement pour montrer le disque.",
+        "en": "Mark the centre, trace the edge, then shade to show the disk.",
+        "ar": "علّم المركز وتتبع الحد ثم لوّن لإظهار القرص."
+      },
+      "learning_outcome": {
+        "fr": "Cercle, disque et centre",
+        "en": "Circle, disk and centre",
+        "ar": "الدائرة والقرص والمركز"
+      },
+      "review_status": "draft",
+      "variant_label": "shape_property_diameter_def"
+    },
+    {
+      "id": "1.6",
+      "title": {
+        "fr": "Le contour appartient-il aussi au disque fermé étudié ?",
+        "en": "Does the boundary also belong to the closed disk studied here?",
+        "ar": "هل ينتمي الحد أيضا إلى القرص المغلق المدروس؟"
+      },
+      "introduction": {
+        "fr": "Le cercle est le trait rond, dont chaque point est à la même distance du centre. Le disque est le cercle et tout ce qu’il contient. Le rayon va du centre au bord ; le diamètre passe par le centre et relie deux points du bord.",
+        "en": "A circle is the round boundary, every point equally far from the centre. The disk is the circle and everything inside it. A radius goes from centre to edge; a diameter goes across the centre between two boundary points.",
+        "ar": "الدائرة هي الحد المستدير الذي تبعد كل نقطة منه المسافة نفسها عن المركز. القرص هو الدائرة وما داخلها. نصف القطر يصل المركز بالحد، والقطر يصل نقطتين من الحد مرورًا بالمركز."
+      },
+      "problem": {
+        "fr": "Le contour appartient-il aussi au disque fermé étudié ?",
+        "en": "Does the boundary also belong to the closed disk studied here?",
+        "ar": "هل ينتمي الحد أيضا إلى القرص المغلق المدروس؟"
+      },
+      "skill_id": "g04_properties",
+      "operation": "shape_property",
+      "variant": "shape_property_circle_boundary_disk",
+      "stages": [
+        {
+          "text": {
+            "fr": "Suis seulement le contour d’une assiette : c’est le cercle. Colorie ensuite tout l’intérieur avec le bord : c’est le disque.",
+            "en": "Trace only the rim of a plate: that is the circle. Shade all the inside including the rim: that is the disk.",
+            "ar": "تتبّع حافة طبق فقط: هذه دائرة. لوّن الداخل مع الحافة: هذا قرص."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "circle_boundary_disk"
+              }
+            },
+            "fact_id": "circle_boundary_disk",
+            "shape": "circle",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          }
+        },
+        {
+          "text": {
+            "fr": "Imagine un compas ouvert. Sa pointe fixe est le centre. Le crayon dessine le cercle ; l’ouverture est le rayon.",
+            "en": "Imagine an open compass. Its fixed point is the centre. The pencil draws the circle; the opening is the radius.",
+            "ar": "تخيّل مدورًا مفتوحًا. نقطته الثابتة هي المركز والقلم يرسم الدائرة. الفتحة هي نصف القطر."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "circle_boundary_disk"
+              }
+            },
+            "fact_id": "circle_boundary_disk",
+            "shape": "circle",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          },
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifions : Le contour appartient-il aussi au disque fermé étudié ? La réponse est : Oui.",
+            "en": "Check: Does the boundary also belong to the closed disk studied here? The answer is: Yes.",
+            "ar": "لنتحقق: هل ينتمي الحد أيضا إلى القرص المغلق المدروس؟ الإجابة: نعم."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "circle_boundary_disk"
+              }
+            },
+            "fact_id": "circle_boundary_disk",
+            "shape": "circle",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          }
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Le contour appartient-il aussi au disque fermé étudié ?",
+          "en": "Does the boundary also belong to the closed disk studied here?",
+          "ar": "هل ينتمي الحد أيضا إلى القرص المغلق المدروس؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Oui",
+              "en": "Yes",
+              "ar": "نعم"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Non",
+              "en": "No",
+              "ar": "لا"
+            }
+          }
+        ],
+        "interaction": {
+          "kind": "none"
+        },
+        "review_mode": "finite_fact_recall"
+      },
+      "recap": {
+        "fr": "Marque le centre, trace le bord, puis colorie uniquement pour montrer le disque.",
+        "en": "Mark the centre, trace the edge, then shade to show the disk.",
+        "ar": "علّم المركز وتتبع الحد ثم لوّن لإظهار القرص."
+      },
+      "learning_outcome": {
+        "fr": "Cercle, disque et centre",
+        "en": "Circle, disk and centre",
+        "ar": "الدائرة والقرص والمركز"
+      },
+      "review_status": "draft",
+      "variant_label": "shape_property_circle_boundary_disk"
+    },
+    {
+      "id": "1.7",
+      "title": {
+        "fr": "Du rayon au diamètre",
+        "en": "Radius to diameter",
+        "ar": "من نصف القطر إلى القطر"
+      },
+      "introduction": {
+        "fr": "Un diamètre traverse le centre du cercle. Il contient 2 rayons mis bout à bout. Tous les rayons du même cercle ont la même longueur.",
+        "en": "A diameter crosses the centre of a circle. It is 2 radii end to end. All radii of one circle have equal length.",
+        "ar": "يمر القطر بمركز الدائرة. يتكوّن من نصفي قطر متتاليين. كل أنصاف أقطار الدائرة نفسها متساوية."
+      },
+      "problem": {
+        "fr": "Le rayon mesure 3 cm. Quel est le diamètre ?",
+        "en": "The radius is 3 cm. What is the diameter?",
+        "ar": "نصف القطر 3 cm. ما القطر؟"
+      },
+      "skill_id": "g04_measure",
+      "operation": "multiply",
+      "variant": "multiply",
+      "stages": [
+        {
+          "text": {
+            "fr": "Un diamètre traverse le centre du cercle. Il contient 2 rayons mis bout à bout. Tous les rayons du même cercle ont la même longueur.",
+            "en": "A diameter crosses the centre of a circle. It is 2 radii end to end. All radii of one circle have equal length.",
+            "ar": "يمر القطر بمركز الدائرة. يتكوّن من نصفي قطر متتاليين. كل أنصاف أقطار الدائرة نفسها متساوية."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_measure",
+              "operation": "multiply",
+              "params": {
+                "a": 2,
+                "b": 3,
+                "context": "circle_diameter",
+                "unit": "cm"
+              }
+            },
+            "radius": 3,
+            "diameter": 6,
+            "unit": "cm"
+          }
+        },
+        {
+          "text": {
+            "fr": "Marque le centre. Colorie les 2 rayons qui forment ensemble le diamètre.",
+            "en": "Mark the centre. Colour the 2 radii that together form the diameter.",
+            "ar": "علّم المركز. لوّن نصفي القطر اللذين يشكّلان القطر."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_measure",
+              "operation": "multiply",
+              "params": {
+                "a": 2,
+                "b": 3,
+                "context": "circle_diameter",
+                "unit": "cm"
+              }
+            },
+            "radius": 3,
+            "diameter": 6,
+            "unit": "cm"
+          },
+          "equation": "3 + 3 = 6 cm",
+          "action": {
+            "kind": "mark_radius"
+          }
+        },
+        {
+          "text": {
+            "fr": "Pour le diamètre, double le rayon. Pour le rayon, partage le diamètre en 2.",
+            "en": "For diameter, double the radius. For radius, split diameter in 2.",
+            "ar": "لإيجاد القطر ضاعف نصف القطر. لإيجاد نصف القطر اقسم القطر على 2."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_measure",
+              "operation": "multiply",
+              "params": {
+                "a": 2,
+                "b": 3,
+                "context": "circle_diameter",
+                "unit": "cm"
+              }
+            },
+            "radius": 3,
+            "diameter": 6,
+            "unit": "cm"
+          },
+          "equation": "3 × 2 = 6 cm"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Le rayon mesure 5 cm. Quel est le diamètre ?",
+          "en": "The radius is 5 cm. What is the diameter?",
+          "ar": "نصف القطر 5 cm. ما القطر؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "circle_disk",
+          "given": "radius",
+          "amount": 5
+        }
+      },
+      "recap": {
+        "fr": "Dessine le diamètre en 2 couleurs pour séparer les rayons.",
+        "en": "Draw the diameter in 2 colours to separate radii.",
+        "ar": "ارسم القطر بلونين لتمييز نصفي القطر."
+      },
+      "learning_outcome": {
+        "fr": "Rayon et diamètre",
+        "en": "Radius and diameter",
+        "ar": "نصف القطر والقطر"
+      },
+      "review_status": "draft"
+    },
+    {
+      "id": "1.8",
+      "title": {
+        "fr": "Du diamètre au rayon",
+        "en": "Diameter to radius",
+        "ar": "من القطر إلى نصف القطر"
+      },
+      "introduction": {
+        "fr": "Un diamètre traverse le centre du cercle. Il contient 2 rayons mis bout à bout. Tous les rayons du même cercle ont la même longueur.",
+        "en": "A diameter crosses the centre of a circle. It is 2 radii end to end. All radii of one circle have equal length.",
+        "ar": "يمر القطر بمركز الدائرة. يتكوّن من نصفي قطر متتاليين. كل أنصاف أقطار الدائرة نفسها متساوية."
+      },
+      "problem": {
+        "fr": "Le diamètre mesure 6 cm. Quel est le rayon ?",
+        "en": "The diameter is 6 cm. What is the radius?",
+        "ar": "القطر 6 cm. ما نصف القطر؟"
+      },
+      "skill_id": "g04_measure",
+      "operation": "divide_exact",
+      "variant": "divide_exact",
+      "stages": [
+        {
+          "text": {
+            "fr": "Un diamètre traverse le centre du cercle. Il contient 2 rayons mis bout à bout. Tous les rayons du même cercle ont la même longueur.",
+            "en": "A diameter crosses the centre of a circle. It is 2 radii end to end. All radii of one circle have equal length.",
+            "ar": "يمر القطر بمركز الدائرة. يتكوّن من نصفي قطر متتاليين. كل أنصاف أقطار الدائرة نفسها متساوية."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_measure",
+              "operation": "divide_exact",
+              "params": {
+                "a": 6,
+                "b": 2,
+                "context": "circle_radius",
+                "unit": "cm"
+              }
+            },
+            "radius": 3,
+            "diameter": 6,
+            "unit": "cm"
+          }
+        },
+        {
+          "text": {
+            "fr": "Marque le centre. Colorie les 2 rayons qui forment ensemble le diamètre.",
+            "en": "Mark the centre. Colour the 2 radii that together form the diameter.",
+            "ar": "علّم المركز. لوّن نصفي القطر اللذين يشكّلان القطر."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_measure",
+              "operation": "divide_exact",
+              "params": {
+                "a": 6,
+                "b": 2,
+                "context": "circle_radius",
+                "unit": "cm"
+              }
+            },
+            "radius": 3,
+            "diameter": 6,
+            "unit": "cm"
+          },
+          "equation": "3 + 3 = 6 cm",
+          "action": {
+            "kind": "mark_radius"
+          }
+        },
+        {
+          "text": {
+            "fr": "Pour le diamètre, double le rayon. Pour le rayon, partage le diamètre en 2.",
+            "en": "For diameter, double the radius. For radius, split diameter in 2.",
+            "ar": "لإيجاد القطر ضاعف نصف القطر. لإيجاد نصف القطر اقسم القطر على 2."
+          },
+          "visual": {
+            "kind": "circle_disk",
+            "spec": {
+              "skill_id": "g04_measure",
+              "operation": "divide_exact",
+              "params": {
+                "a": 6,
+                "b": 2,
+                "context": "circle_radius",
+                "unit": "cm"
+              }
+            },
+            "radius": 3,
+            "diameter": 6,
+            "unit": "cm"
+          },
+          "equation": "6 ÷ 2 = 3 cm"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Le diamètre mesure 10 cm. Quel est le rayon ?",
+          "en": "The diameter is 10 cm. What is the radius?",
+          "ar": "القطر 10 cm. ما نصف القطر؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "circle_disk",
+          "given": "diameter",
+          "amount": 10
+        }
+      },
+      "recap": {
+        "fr": "Dessine le diamètre en 2 couleurs pour séparer les rayons.",
+        "en": "Draw the diameter in 2 colours to separate radii.",
+        "ar": "ارسم القطر بلونين لتمييز نصفي القطر."
+      },
+      "learning_outcome": {
+        "fr": "Rayon et diamètre",
+        "en": "Radius and diameter",
+        "ar": "نصف القطر والقطر"
+      },
+      "review_status": "draft"
+    }
+  ],
+  "units": {},
+  "review_status": "draft"
+}

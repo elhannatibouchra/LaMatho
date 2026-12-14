@@ -1,0 +1,784 @@
+{
+  "facts": {
+    "g02_properties": {
+      "rect_right": {
+        "question": {
+          "fr": "Quelle propriété suffit pour reconnaître un rectangle parmi les quadrilatères ?",
+          "en": "Which property identifies a rectangle among quadrilaterals?",
+          "ar": "ما الخاصية الكافية لتمييز المستطيل بين الأشكال الرباعية؟"
+        },
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "4 angles droits",
+              "en": "4 right angles",
+              "ar": "4 زوايا قائمة"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "4 côtés quelconques",
+              "en": "Any 4 sides",
+              "ar": "4 أضلاع كيفما كانت"
+            }
+          },
+          {
+            "id": "c",
+            "label": {
+              "fr": "2 sommets",
+              "en": "2 vertices",
+              "ar": "2 رأسان"
+            }
+          }
+        ],
+        "answer": "a",
+        "hint": {
+          "fr": "Un rectangle est une figure à 4 côtés et 4 angles droits. Ses côtés opposés ont la même longueur et sont parallèles. Un carré est un rectangle particulier.",
+          "en": "A rectangle has 4 sides and 4 right angles. Opposite sides are equal and parallel. A square is a special rectangle.",
+          "ar": "للمستطيل 4 أضلاع و4 زوايا قائمة. أضلاعه المتقابلة متساوية ومتوازية. المربع مستطيل خاص."
+        },
+        "explanation": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        }
+      },
+      "rect_opposite": {
+        "question": {
+          "fr": "Dans un rectangle, quels côtés ont toujours la même longueur ?",
+          "en": "In a rectangle, which sides always have the same length?",
+          "ar": "في المستطيل، ما الأضلاع المتساوية دائما في الطول؟"
+        },
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Deux côtés opposés",
+              "en": "Two opposite sides",
+              "ar": "ضلعان متقابلان"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Deux côtés voisins",
+              "en": "Two adjacent sides",
+              "ar": "ضلعان متجاوران"
+            }
+          },
+          {
+            "id": "c",
+            "label": {
+              "fr": "Aucun côté",
+              "en": "No sides",
+              "ar": "لا ضلع"
+            }
+          }
+        ],
+        "answer": "a",
+        "hint": {
+          "fr": "Un rectangle est une figure à 4 côtés et 4 angles droits. Ses côtés opposés ont la même longueur et sont parallèles. Un carré est un rectangle particulier.",
+          "en": "A rectangle has 4 sides and 4 right angles. Opposite sides are equal and parallel. A square is a special rectangle.",
+          "ar": "للمستطيل 4 أضلاع و4 زوايا قائمة. أضلاعه المتقابلة متساوية ومتوازية. المربع مستطيل خاص."
+        },
+        "explanation": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        }
+      },
+      "rect_square": {
+        "question": {
+          "fr": "Un carré est-il aussi un rectangle ?",
+          "en": "Is a square also a rectangle?",
+          "ar": "هل المربع مستطيل أيضا؟"
+        },
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Oui, il a 4 angles droits",
+              "en": "Yes, it has 4 right angles",
+              "ar": "نعم، له 4 زوايا قائمة"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Non, il est trop court",
+              "en": "No, it is too short",
+              "ar": "لا، لأنه قصير"
+            }
+          }
+        ],
+        "answer": "a",
+        "hint": {
+          "fr": "Un rectangle est une figure à 4 côtés et 4 angles droits. Ses côtés opposés ont la même longueur et sont parallèles. Un carré est un rectangle particulier.",
+          "en": "A rectangle has 4 sides and 4 right angles. Opposite sides are equal and parallel. A square is a special rectangle.",
+          "ar": "للمستطيل 4 أضلاع و4 زوايا قائمة. أضلاعه المتقابلة متساوية ومتوازية. المربع مستطيل خاص."
+        },
+        "explanation": {
+          "fr": "Vérifie la définition, pas la forme habituelle du dessin.",
+          "en": "Check the definition, not the usual drawing.",
+          "ar": "تحقّق من التعريف لا من الشكل المعتاد."
+        }
+      }
+    },
+    "g03_properties": {
+      "rhombus_equal": {
+        "question": {
+          "fr": "Quelle propriété distingue un losange d’un parallélogramme quelconque ?",
+          "en": "Which property makes a parallelogram a rhombus?",
+          "ar": "ما الخاصية التي تجعل متوازي الأضلاع معينا؟"
+        },
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "4 côtés égaux",
+              "en": "4 equal sides",
+              "ar": "4 أضلاع متساوية"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Seulement 2 sommets",
+              "en": "Only 2 vertices",
+              "ar": "رأسان فقط"
+            }
+          },
+          {
+            "id": "c",
+            "label": {
+              "fr": "Aucun côté parallèle",
+              "en": "No parallel sides",
+              "ar": "لا أضلاع متوازية"
+            }
+          }
+        ],
+        "answer": "a",
+        "hint": {
+          "fr": "Deux droites parallèles gardent le même écart et ne se croisent pas. Un parallélogramme a 2 paires de côtés opposés parallèles. Un losange a 4 côtés égaux. Un carré est aussi un losange et un parallélogramme.",
+          "en": "Parallel lines stay equally far apart and never meet. A parallelogram has 2 pairs of opposite parallel sides. A rhombus has 4 equal sides. A square is also a rhombus and parallelogram.",
+          "ar": "المستقيمان المتوازيان لهما المسافة نفسها ولا يتقاطعان. لمتوازي الأضلاع زوجان من الأضلاع المتقابلة المتوازية. للمعين 4 أضلاع متساوية. المربع معين ومتوازي أضلاع أيضًا."
+        },
+        "explanation": {
+          "fr": "Compare les côtés puis les angles en gardant les inclusions correctes.",
+          "en": "Compare sides then angles while keeping shape inclusions correct.",
+          "ar": "قارن الأضلاع ثم الزوايا مع مراعاة العلاقات بين الأشكال."
+        }
+      },
+      "para_parallel": {
+        "question": {
+          "fr": "Dans un parallélogramme, comment sont les côtés opposés ?",
+          "en": "In a parallelogram, what are the opposite sides like?",
+          "ar": "كيف تكون الأضلاع المتقابلة في متوازي الأضلاع؟"
+        },
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Parallèles",
+              "en": "Parallel",
+              "ar": "متوازية"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Toujours perpendiculaires",
+              "en": "Always perpendicular",
+              "ar": "متعامدة دائما"
+            }
+          },
+          {
+            "id": "c",
+            "label": {
+              "fr": "Toujours courbes",
+              "en": "Always curved",
+              "ar": "منحنية دائما"
+            }
+          }
+        ],
+        "answer": "a",
+        "hint": {
+          "fr": "Deux droites parallèles gardent le même écart et ne se croisent pas. Un parallélogramme a 2 paires de côtés opposés parallèles. Un losange a 4 côtés égaux. Un carré est aussi un losange et un parallélogramme.",
+          "en": "Parallel lines stay equally far apart and never meet. A parallelogram has 2 pairs of opposite parallel sides. A rhombus has 4 equal sides. A square is also a rhombus and parallelogram.",
+          "ar": "المستقيمان المتوازيان لهما المسافة نفسها ولا يتقاطعان. لمتوازي الأضلاع زوجان من الأضلاع المتقابلة المتوازية. للمعين 4 أضلاع متساوية. المربع معين ومتوازي أضلاع أيضًا."
+        },
+        "explanation": {
+          "fr": "Compare les côtés puis les angles en gardant les inclusions correctes.",
+          "en": "Compare sides then angles while keeping shape inclusions correct.",
+          "ar": "قارن الأضلاع ثم الزوايا مع مراعاة العلاقات بين الأشكال."
+        }
+      },
+      "rhombus_square": {
+        "question": {
+          "fr": "Un carré est-il aussi un losange ?",
+          "en": "Is a square also a rhombus?",
+          "ar": "هل المربع معين أيضا؟"
+        },
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Oui, ses 4 côtés sont égaux",
+              "en": "Yes, all 4 sides are equal",
+              "ar": "نعم، أضلاعه الـ 4 متساوية"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Non, un losange doit être incliné",
+              "en": "No, a rhombus must be slanted",
+              "ar": "لا، يجب أن يكون المعين مائلا"
+            }
+          }
+        ],
+        "answer": "a",
+        "hint": {
+          "fr": "Deux droites parallèles gardent le même écart et ne se croisent pas. Un parallélogramme a 2 paires de côtés opposés parallèles. Un losange a 4 côtés égaux. Un carré est aussi un losange et un parallélogramme.",
+          "en": "Parallel lines stay equally far apart and never meet. A parallelogram has 2 pairs of opposite parallel sides. A rhombus has 4 equal sides. A square is also a rhombus and parallelogram.",
+          "ar": "المستقيمان المتوازيان لهما المسافة نفسها ولا يتقاطعان. لمتوازي الأضلاع زوجان من الأضلاع المتقابلة المتوازية. للمعين 4 أضلاع متساوية. المربع معين ومتوازي أضلاع أيضًا."
+        },
+        "explanation": {
+          "fr": "Compare les côtés puis les angles en gardant les inclusions correctes.",
+          "en": "Compare sides then angles while keeping shape inclusions correct.",
+          "ar": "قارن الأضلاع ثم الزوايا مع مراعاة العلاقات بين الأشكال."
+        }
+      },
+      "para_inclusion": {
+        "question": {
+          "fr": "Un rectangle est-il aussi un parallélogramme ?",
+          "en": "Is a rectangle also a parallelogram?",
+          "ar": "هل المستطيل متوازي أضلاع أيضا؟"
+        },
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Oui, ses côtés opposés sont parallèles",
+              "en": "Yes, its opposite sides are parallel",
+              "ar": "نعم، أضلاعه المتقابلة متوازية"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Non, les angles droits l’interdisent",
+              "en": "No, right angles prevent it",
+              "ar": "لا، الزوايا القائمة تمنع ذلك"
+            }
+          }
+        ],
+        "answer": "a",
+        "hint": {
+          "fr": "Deux droites parallèles gardent le même écart et ne se croisent pas. Un parallélogramme a 2 paires de côtés opposés parallèles. Un losange a 4 côtés égaux. Un carré est aussi un losange et un parallélogramme.",
+          "en": "Parallel lines stay equally far apart and never meet. A parallelogram has 2 pairs of opposite parallel sides. A rhombus has 4 equal sides. A square is also a rhombus and parallelogram.",
+          "ar": "المستقيمان المتوازيان لهما المسافة نفسها ولا يتقاطعان. لمتوازي الأضلاع زوجان من الأضلاع المتقابلة المتوازية. للمعين 4 أضلاع متساوية. المربع معين ومتوازي أضلاع أيضًا."
+        },
+        "explanation": {
+          "fr": "Compare les côtés puis les angles en gardant les inclusions correctes.",
+          "en": "Compare sides then angles while keeping shape inclusions correct.",
+          "ar": "قارن الأضلاع ثم الزوايا مع مراعاة العلاقات بين الأشكال."
+        }
+      }
+    },
+    "g04_properties": {
+      "circle_boundary": {
+        "question": {
+          "fr": "Quel terme désigne uniquement le contour rond ?",
+          "en": "Which term means only the round boundary?",
+          "ar": "ما المصطلح الذي يدل على الحد الدائري فقط؟"
+        },
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Cercle",
+              "en": "Circle",
+              "ar": "الدائرة"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Disque",
+              "en": "Disk",
+              "ar": "القرص"
+            }
+          }
+        ],
+        "answer": "a",
+        "hint": {
+          "fr": "Le cercle est le trait rond, dont chaque point est à la même distance du centre. Le disque est le cercle et tout ce qu’il contient. Le rayon va du centre au bord ; le diamètre passe par le centre et relie deux points du bord.",
+          "en": "A circle is the round boundary, every point equally far from the centre. The disk is the circle and everything inside it. A radius goes from centre to edge; a diameter goes across the centre between two boundary points.",
+          "ar": "الدائرة هي الحد المستدير الذي تبعد كل نقطة منه المسافة نفسها عن المركز. القرص هو الدائرة وما داخلها. نصف القطر يصل المركز بالحد، والقطر يصل نقطتين من الحد مرورًا بالمركز."
+        },
+        "explanation": {
+          "fr": "Marque le centre, trace le bord, puis colorie uniquement pour montrer le disque.",
+          "en": "Mark the centre, trace the edge, then shade to show the disk.",
+          "ar": "علّم المركز وتتبع الحد ثم لوّن لإظهار القرص."
+        }
+      },
+      "disk_inside": {
+        "question": {
+          "fr": "Quel terme désigne le contour rond et tout son intérieur ?",
+          "en": "Which term means the round boundary and its whole interior?",
+          "ar": "ما المصطلح الذي يدل على الحد الدائري وكل داخله؟"
+        },
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Cercle",
+              "en": "Circle",
+              "ar": "الدائرة"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Disque",
+              "en": "Disk",
+              "ar": "القرص"
+            }
+          }
+        ],
+        "answer": "b",
+        "hint": {
+          "fr": "Le cercle est le trait rond, dont chaque point est à la même distance du centre. Le disque est le cercle et tout ce qu’il contient. Le rayon va du centre au bord ; le diamètre passe par le centre et relie deux points du bord.",
+          "en": "A circle is the round boundary, every point equally far from the centre. The disk is the circle and everything inside it. A radius goes from centre to edge; a diameter goes across the centre between two boundary points.",
+          "ar": "الدائرة هي الحد المستدير الذي تبعد كل نقطة منه المسافة نفسها عن المركز. القرص هو الدائرة وما داخلها. نصف القطر يصل المركز بالحد، والقطر يصل نقطتين من الحد مرورًا بالمركز."
+        },
+        "explanation": {
+          "fr": "Marque le centre, trace le bord, puis colorie uniquement pour montrer le disque.",
+          "en": "Mark the centre, trace the edge, then shade to show the disk.",
+          "ar": "علّم المركز وتتبع الحد ثم لوّن لإظهار القرص."
+        }
+      },
+      "circle_center": {
+        "question": {
+          "fr": "Le centre appartient-il au cercle lui-même, si le rayon est positif ?",
+          "en": "Is the centre on the circle itself, if the radius is positive?",
+          "ar": "هل ينتمي المركز إلى الدائرة نفسها إذا كان نصف القطر موجبا؟"
+        },
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Oui",
+              "en": "Yes",
+              "ar": "نعم"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Non",
+              "en": "No",
+              "ar": "لا"
+            }
+          }
+        ],
+        "answer": "b",
+        "hint": {
+          "fr": "Le cercle est le trait rond, dont chaque point est à la même distance du centre. Le disque est le cercle et tout ce qu’il contient. Le rayon va du centre au bord ; le diamètre passe par le centre et relie deux points du bord.",
+          "en": "A circle is the round boundary, every point equally far from the centre. The disk is the circle and everything inside it. A radius goes from centre to edge; a diameter goes across the centre between two boundary points.",
+          "ar": "الدائرة هي الحد المستدير الذي تبعد كل نقطة منه المسافة نفسها عن المركز. القرص هو الدائرة وما داخلها. نصف القطر يصل المركز بالحد، والقطر يصل نقطتين من الحد مرورًا بالمركز."
+        },
+        "explanation": {
+          "fr": "Marque le centre, trace le bord, puis colorie uniquement pour montrer le disque.",
+          "en": "Mark the centre, trace the edge, then shade to show the disk.",
+          "ar": "علّم المركز وتتبع الحد ثم لوّن لإظهار القرص."
+        }
+      },
+      "disk_center": {
+        "question": {
+          "fr": "Le centre appartient-il au disque ?",
+          "en": "Does the centre belong to the disk?",
+          "ar": "هل ينتمي المركز إلى القرص؟"
+        },
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Oui",
+              "en": "Yes",
+              "ar": "نعم"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Non",
+              "en": "No",
+              "ar": "لا"
+            }
+          }
+        ],
+        "answer": "a",
+        "hint": {
+          "fr": "Le cercle est le trait rond, dont chaque point est à la même distance du centre. Le disque est le cercle et tout ce qu’il contient. Le rayon va du centre au bord ; le diamètre passe par le centre et relie deux points du bord.",
+          "en": "A circle is the round boundary, every point equally far from the centre. The disk is the circle and everything inside it. A radius goes from centre to edge; a diameter goes across the centre between two boundary points.",
+          "ar": "الدائرة هي الحد المستدير الذي تبعد كل نقطة منه المسافة نفسها عن المركز. القرص هو الدائرة وما داخلها. نصف القطر يصل المركز بالحد، والقطر يصل نقطتين من الحد مرورًا بالمركز."
+        },
+        "explanation": {
+          "fr": "Marque le centre, trace le bord, puis colorie uniquement pour montrer le disque.",
+          "en": "Mark the centre, trace the edge, then shade to show the disk.",
+          "ar": "علّم المركز وتتبع الحد ثم لوّن لإظهار القرص."
+        }
+      },
+      "radius_def": {
+        "question": {
+          "fr": "Quel segment relie le centre à un point du cercle ?",
+          "en": "Which segment joins the centre to a point on the circle?",
+          "ar": "ما القطعة التي تصل المركز بنقطة على الدائرة؟"
+        },
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Rayon",
+              "en": "Radius",
+              "ar": "نصف القطر"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Diamètre",
+              "en": "Diameter",
+              "ar": "القطر"
+            }
+          }
+        ],
+        "answer": "a",
+        "hint": {
+          "fr": "Le cercle est le trait rond, dont chaque point est à la même distance du centre. Le disque est le cercle et tout ce qu’il contient. Le rayon va du centre au bord ; le diamètre passe par le centre et relie deux points du bord.",
+          "en": "A circle is the round boundary, every point equally far from the centre. The disk is the circle and everything inside it. A radius goes from centre to edge; a diameter goes across the centre between two boundary points.",
+          "ar": "الدائرة هي الحد المستدير الذي تبعد كل نقطة منه المسافة نفسها عن المركز. القرص هو الدائرة وما داخلها. نصف القطر يصل المركز بالحد، والقطر يصل نقطتين من الحد مرورًا بالمركز."
+        },
+        "explanation": {
+          "fr": "Marque le centre, trace le bord, puis colorie uniquement pour montrer le disque.",
+          "en": "Mark the centre, trace the edge, then shade to show the disk.",
+          "ar": "علّم المركز وتتبع الحد ثم لوّن لإظهار القرص."
+        }
+      },
+      "diameter_def": {
+        "question": {
+          "fr": "Quel segment relie deux points du cercle en passant par le centre ?",
+          "en": "Which segment joins two points of the circle through the centre?",
+          "ar": "ما القطعة التي تصل نقطتين على الدائرة وتمر بالمركز؟"
+        },
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Rayon",
+              "en": "Radius",
+              "ar": "نصف القطر"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Diamètre",
+              "en": "Diameter",
+              "ar": "القطر"
+            }
+          }
+        ],
+        "answer": "b",
+        "hint": {
+          "fr": "Le cercle est le trait rond, dont chaque point est à la même distance du centre. Le disque est le cercle et tout ce qu’il contient. Le rayon va du centre au bord ; le diamètre passe par le centre et relie deux points du bord.",
+          "en": "A circle is the round boundary, every point equally far from the centre. The disk is the circle and everything inside it. A radius goes from centre to edge; a diameter goes across the centre between two boundary points.",
+          "ar": "الدائرة هي الحد المستدير الذي تبعد كل نقطة منه المسافة نفسها عن المركز. القرص هو الدائرة وما داخلها. نصف القطر يصل المركز بالحد، والقطر يصل نقطتين من الحد مرورًا بالمركز."
+        },
+        "explanation": {
+          "fr": "Marque le centre, trace le bord, puis colorie uniquement pour montrer le disque.",
+          "en": "Mark the centre, trace the edge, then shade to show the disk.",
+          "ar": "علّم المركز وتتبع الحد ثم لوّن لإظهار القرص."
+        }
+      },
+      "circle_boundary_disk": {
+        "question": {
+          "fr": "Le contour appartient-il aussi au disque fermé étudié ?",
+          "en": "Does the boundary also belong to the closed disk studied here?",
+          "ar": "هل ينتمي الحد أيضا إلى القرص المغلق المدروس؟"
+        },
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Oui",
+              "en": "Yes",
+              "ar": "نعم"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Non",
+              "en": "No",
+              "ar": "لا"
+            }
+          }
+        ],
+        "answer": "a",
+        "hint": {
+          "fr": "Le cercle est le trait rond, dont chaque point est à la même distance du centre. Le disque est le cercle et tout ce qu’il contient. Le rayon va du centre au bord ; le diamètre passe par le centre et relie deux points du bord.",
+          "en": "A circle is the round boundary, every point equally far from the centre. The disk is the circle and everything inside it. A radius goes from centre to edge; a diameter goes across the centre between two boundary points.",
+          "ar": "الدائرة هي الحد المستدير الذي تبعد كل نقطة منه المسافة نفسها عن المركز. القرص هو الدائرة وما داخلها. نصف القطر يصل المركز بالحد، والقطر يصل نقطتين من الحد مرورًا بالمركز."
+        },
+        "explanation": {
+          "fr": "Marque le centre, trace le bord, puis colorie uniquement pour montrer le disque.",
+          "en": "Mark the centre, trace the edge, then shade to show the disk.",
+          "ar": "علّم المركز وتتبع الحد ثم لوّن لإظهار القرص."
+        }
+      }
+    }
+  },
+  "pairs": {
+    "m02_convert": {
+      "1": [
+        [
+          "kg",
+          "g"
+        ],
+        [
+          "g",
+          "mg"
+        ]
+      ],
+      "2": [
+        [
+          "kg",
+          "g"
+        ],
+        [
+          "g",
+          "mg"
+        ],
+        [
+          "g",
+          "kg"
+        ],
+        [
+          "mg",
+          "g"
+        ]
+      ],
+      "3": [
+        [
+          "kg",
+          "g"
+        ],
+        [
+          "g",
+          "mg"
+        ],
+        [
+          "g",
+          "kg"
+        ],
+        [
+          "mg",
+          "g"
+        ],
+        [
+          "kg",
+          "mg"
+        ],
+        [
+          "mg",
+          "kg"
+        ]
+      ]
+    },
+    "m03_convert": {
+      "1": [
+        [
+          "L",
+          "dL"
+        ],
+        [
+          "L",
+          "cL"
+        ],
+        [
+          "L",
+          "mL"
+        ],
+        [
+          "dL",
+          "cL"
+        ],
+        [
+          "dL",
+          "mL"
+        ],
+        [
+          "cL",
+          "mL"
+        ]
+      ],
+      "2": [
+        [
+          "L",
+          "dL"
+        ],
+        [
+          "L",
+          "cL"
+        ],
+        [
+          "L",
+          "mL"
+        ],
+        [
+          "dL",
+          "L"
+        ],
+        [
+          "dL",
+          "cL"
+        ],
+        [
+          "dL",
+          "mL"
+        ],
+        [
+          "cL",
+          "L"
+        ],
+        [
+          "cL",
+          "dL"
+        ],
+        [
+          "cL",
+          "mL"
+        ],
+        [
+          "mL",
+          "L"
+        ],
+        [
+          "mL",
+          "cL"
+        ]
+      ],
+      "3": [
+        [
+          "L",
+          "dL"
+        ],
+        [
+          "L",
+          "cL"
+        ],
+        [
+          "L",
+          "mL"
+        ],
+        [
+          "dL",
+          "L"
+        ],
+        [
+          "dL",
+          "cL"
+        ],
+        [
+          "dL",
+          "mL"
+        ],
+        [
+          "cL",
+          "L"
+        ],
+        [
+          "cL",
+          "dL"
+        ],
+        [
+          "cL",
+          "mL"
+        ],
+        [
+          "mL",
+          "L"
+        ],
+        [
+          "mL",
+          "dL"
+        ],
+        [
+          "mL",
+          "cL"
+        ]
+      ]
+    },
+    "m04_convert": {
+      "1": [
+        [
+          "h",
+          "min"
+        ],
+        [
+          "min",
+          "s"
+        ]
+      ],
+      "2": [
+        [
+          "h",
+          "min"
+        ],
+        [
+          "min",
+          "s"
+        ],
+        [
+          "min",
+          "h"
+        ],
+        [
+          "s",
+          "min"
+        ]
+      ],
+      "3": [
+        [
+          "h",
+          "min"
+        ],
+        [
+          "min",
+          "s"
+        ],
+        [
+          "min",
+          "h"
+        ],
+        [
+          "s",
+          "min"
+        ],
+        [
+          "h",
+          "s"
+        ],
+        [
+          "s",
+          "h"
+        ]
+      ]
+    }
+  }
+}

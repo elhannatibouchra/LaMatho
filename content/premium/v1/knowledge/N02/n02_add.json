@@ -1,0 +1,1369 @@
+{
+  "schema_version": "premium-1",
+  "id": "n02_add",
+  "review_status": "reference",
+  "course_id": "N02",
+  "skill_id": "n02_add",
+  "operations": [
+    "add"
+  ],
+  "levels": [
+    1,
+    2,
+    3
+  ],
+  "prerequisite_ids": [],
+  "definition": {
+    "fr": "Tu réunis deux collections. L’addition donne combien il y en a en tout. Quand tu obtiens 10 unités, tu peux les échanger contre 1 dizaine. Le petit chiffre ajouté à gauche s’appelle la retenue.",
+    "en": "You join two collections. Addition tells how many there are altogether. Exchange 10 ones for 1 ten. The small digit added to the left is called a carry.",
+    "ar": "تجمع مجموعتين. يخبرك الجمع بالعدد الكلي. بدّل 10 آحاد بعشرة واحدة. الرقم الصغير المضاف يسارًا هو الاحتفاظ."
+  },
+  "vocabulary": [
+    {
+      "term": {
+        "fr": "Additionner",
+        "en": "Add",
+        "ar": "الجمع"
+      },
+      "definition": {
+        "fr": "Tu réunis deux collections. L’addition donne combien il y en a en tout. Quand tu obtiens 10 unités, tu peux les échanger contre 1 dizaine. Le petit chiffre ajouté à gauche s’appelle la retenue.",
+        "en": "You join two collections. Addition tells how many there are altogether. Exchange 10 ones for 1 ten. The small digit added to the left is called a carry.",
+        "ar": "تجمع مجموعتين. يخبرك الجمع بالعدد الكلي. بدّل 10 آحاد بعشرة واحدة. الرقم الصغير المضاف يسارًا هو الاحتفاظ."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "n02_add.columns",
+      "representation": "integer_columns",
+      "explanation": {
+        "fr": "Aligne unités sous unités, dizaines sous dizaines. Additionne à droite. Si le total atteint 10, écris le chiffre des unités et reporte le petit 1 au-dessus de la colonne de gauche. Ajoute-le au calcul suivant.",
+        "en": "Line up ones under ones, tens under tens. Add from the right. If the total reaches 10, write its ones digit and carry a small 1 above the next column. Include it in the next sum.",
+        "ar": "حاذ الآحاد والعشرات. اجمع من اليمين. إذا بلغ المجموع 10 فاكتب رقم الآحاد وضع 1 صغيرًا فوق المنزلة اليسرى وأضفه في الحساب التالي."
+      },
+      "conditions": {
+        "operations": [
+          "add"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "7 + 5 donne 12. Que fait-on des 10 unités ?",
+        "en": "7 + 5 gives 12. What do we do with the 10 ones?",
+        "ar": "7 + 5 يساوي 12. ماذا نفعل بالآحاد الـ 10؟"
+      }
+    },
+    {
+      "id": "n02_add.bundles",
+      "representation": "base10_groups",
+      "explanation": {
+        "fr": "Réunis les objets seuls, puis les paquets. Transforme chaque groupe de 10 objets en un paquet. Recommence avec 10 paquets pour faire un paquet plus grand.",
+        "en": "Join loose objects and then bundles. Turn each 10 loose objects into one bundle. Repeat with 10 bundles to make a larger bundle.",
+        "ar": "اجمع الأشياء المنفردة ثم الحزم. حوّل كل 10 أشياء إلى حزمة. كرّر ذلك مع 10 حزم لتكوين حزمة أكبر."
+      },
+      "conditions": {
+        "operations": [
+          "add"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "7 + 5 donne 12. Que fait-on des 10 unités ?",
+        "en": "7 + 5 gives 12. What do we do with the 10 ones?",
+        "ar": "7 + 5 يساوي 12. ماذا نفعل بالآحاد الـ 10؟"
+      }
+    },
+    {
+      "id": "n02_add.jumps",
+      "representation": "number_line",
+      "explanation": {
+        "fr": "Pars du premier nombre. Avance d’abord de la valeur des dizaines, puis des unités du second nombre. Pour les grands nombres, ajoute aussi les centaines et milliers.",
+        "en": "Start at the first number. Jump by the tens and then the ones of the second number. For larger numbers include hundreds and thousands.",
+        "ar": "ابدأ بالعدد الأول. تقدّم بقيمة عشرات العدد الثاني ثم آحاده. أضف المئات والآلاف أيضًا للأعداد الكبيرة."
+      },
+      "conditions": {
+        "operations": [
+          "add"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "7 + 5 donne 12. Que fait-on des 10 unités ?",
+        "en": "7 + 5 gives 12. What do we do with the 10 ones?",
+        "ar": "7 + 5 يساوي 12. ماذا نفعل بالآحاد الـ 10؟"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "level": 1,
+      "concept_id": "1.0",
+      "operation": "add",
+      "variant": "add_plain",
+      "candidate": {
+        "skill": "n02_add",
+        "kind": "add",
+        "values": [
+          24,
+          13
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n02_add",
+        "operation": "add",
+        "params": {
+          "a": 24,
+          "b": 13
+        }
+      },
+      "expected": "37",
+      "representation": "integer_columns",
+      "method_id": "n02_add.columns"
+    },
+    {
+      "level": 1,
+      "concept_id": "1.1",
+      "operation": "add",
+      "variant": "add_carry",
+      "candidate": {
+        "skill": "n02_add",
+        "kind": "add",
+        "values": [
+          27,
+          15
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n02_add",
+        "operation": "add",
+        "params": {
+          "a": 27,
+          "b": 15
+        }
+      },
+      "expected": "42",
+      "representation": "integer_columns",
+      "method_id": "n02_add.columns"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.0",
+      "operation": "add",
+      "variant": "add_plain",
+      "candidate": {
+        "skill": "n02_add",
+        "kind": "add",
+        "values": [
+          243,
+          125
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n02_add",
+        "operation": "add",
+        "params": {
+          "a": 243,
+          "b": 125
+        }
+      },
+      "expected": "368",
+      "representation": "integer_columns",
+      "method_id": "n02_add.columns"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.1",
+      "operation": "add",
+      "variant": "add_carry",
+      "candidate": {
+        "skill": "n02_add",
+        "kind": "add",
+        "values": [
+          268,
+          157
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n02_add",
+        "operation": "add",
+        "params": {
+          "a": 268,
+          "b": 157
+        }
+      },
+      "expected": "425",
+      "representation": "integer_columns",
+      "method_id": "n02_add.columns"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.0",
+      "operation": "add",
+      "variant": "add_plain",
+      "candidate": {
+        "skill": "n02_add",
+        "kind": "add",
+        "values": [
+          2431,
+          1256
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n02_add",
+        "operation": "add",
+        "params": {
+          "a": 2431,
+          "b": 1256
+        }
+      },
+      "expected": "3687",
+      "representation": "integer_columns",
+      "method_id": "n02_add.columns"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.1",
+      "operation": "add",
+      "variant": "add_carry",
+      "candidate": {
+        "skill": "n02_add",
+        "kind": "add",
+        "values": [
+          2845,
+          1768
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n02_add",
+        "operation": "add",
+        "params": {
+          "a": 2845,
+          "b": 1768
+        }
+      },
+      "expected": "4613",
+      "representation": "integer_columns",
+      "method_id": "n02_add.columns"
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "n02_add.common",
+      "description": {
+        "fr": "Oublie la retenue ou écrit deux chiffres dans une colonne.",
+        "en": "Forgets the carry or writes two digits in one column.",
+        "ar": "ينسى الاحتفاظ أو يكتب رقمين في منزلة واحدة."
+      },
+      "not_a_diagnosis": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "n02_add.check",
+      "question": {
+        "fr": "7 + 5 donne 12. Que fait-on des 10 unités ?",
+        "en": "7 + 5 gives 12. What do we do with the 10 ones?",
+        "ar": "7 + 5 يساوي 12. ماذا نفعل بالآحاد الـ 10؟"
+      },
+      "requires_server_check": true
+    }
+  ],
+  "remediation": [
+    {
+      "id": "n02_add.remedy",
+      "text": {
+        "fr": "Regroupe 10 objets, écris 2, puis reporte 1 dizaine visible.",
+        "en": "Bundle 10 objects, write 2, then show the carried ten.",
+        "ar": "اجمع 10 أشياء واكتب 2 ثم أظهر العشرة المحتفظ بها."
+      },
+      "practice_selection": "same_operation_and_level_distinct_candidate",
+      "no_score": true
+    }
+  ],
+  "reference_dialogues": [
+    {
+      "level": 1,
+      "concept_id": "1.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n02_add.columns",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tu réunis deux collections. L’addition donne combien il y en a en tout. Quand tu obtiens 10 unités, tu peux les échanger contre 1 dizaine. Le petit chiffre ajouté à gauche s’appelle la retenue.",
+            "en": "You join two collections. Addition tells how many there are altogether. Exchange 10 ones for 1 ten. The small digit added to the left is called a carry.",
+            "ar": "تجمع مجموعتين. يخبرك الجمع بالعدد الكلي. بدّل 10 آحاد بعشرة واحدة. الرقم الصغير المضاف يسارًا هو الاحتفاظ."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Pose les nombres l’un sous l’autre. Les unités sont à droite. Aligne aussi les dizaines et les autres colonnes.",
+            "en": "Write numbers one under the other. Ones go on the right. Align tens and all other columns too.",
+            "ar": "اكتب العددين أحدهما تحت الآخر. الآحاد يمينًا. حاذ العشرات وباقي المنازل."
+          },
+          "equation": "24 + 13",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les unités, additionne 4 et 3. Le résultat est 7. Écris-le dans cette colonne ; aucune nouvelle retenue.",
+            "en": "In the ones column, add 4 and 3. The result is 7. Write it in this column; no new carry.",
+            "ar": "في منزلة الآحاد اجمع 4 و3. الناتج 7. اكتبه في هذه المنزلة دون احتفاظ جديد."
+          },
+          "equation": "4 + 3 = 7",
+          "action": {
+            "kind": "reveal_column",
+            "column": 0
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les dizaines, additionne 2 et 1. Le résultat est 3. Écris-le dans cette colonne ; aucune nouvelle retenue.",
+            "en": "In the tens column, add 2 and 1. The result is 3. Write it in this column; no new carry.",
+            "ar": "في منزلة العشرات اجمع 2 و1. الناتج 3. اكتبه في هذه المنزلة دون احتفاظ جديد."
+          },
+          "equation": "2 + 1 = 3",
+          "action": {
+            "kind": "reveal_column",
+            "column": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Lis le résultat. Vérifie avec l’opération inverse : tu dois retrouver le nombre de départ.",
+            "en": "Read the result. Check using the inverse operation: you should get the starting number back.",
+            "ar": "اقرأ الناتج. تحقّق بالعملية العكسية: يجب استعادة العدد الأول."
+          },
+          "equation": "24 + 13 = 37",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 32 + 25.",
+            "en": "Work out 32 + 25.",
+            "ar": "احسب 32 + 25."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "57"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 1,
+      "concept_id": "1.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n02_add.columns",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tu réunis deux collections. L’addition donne combien il y en a en tout. Quand tu obtiens 10 unités, tu peux les échanger contre 1 dizaine. Le petit chiffre ajouté à gauche s’appelle la retenue.",
+            "en": "You join two collections. Addition tells how many there are altogether. Exchange 10 ones for 1 ten. The small digit added to the left is called a carry.",
+            "ar": "تجمع مجموعتين. يخبرك الجمع بالعدد الكلي. بدّل 10 آحاد بعشرة واحدة. الرقم الصغير المضاف يسارًا هو الاحتفاظ."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Pose les nombres l’un sous l’autre. Les unités sont à droite. Aligne aussi les dizaines et les autres colonnes.",
+            "en": "Write numbers one under the other. Ones go on the right. Align tens and all other columns too.",
+            "ar": "اكتب العددين أحدهما تحت الآخر. الآحاد يمينًا. حاذ العشرات وباقي المنازل."
+          },
+          "equation": "27 + 15",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les unités, additionne 7 et 5. Le total 12 contient un groupe de 10. Écris 2 dans le résultat et place le petit 1 au-dessus de la colonne de gauche.",
+            "en": "In the ones column, add 7 and 5. The total 12 contains a group of 10. Write 2 in the answer and put the small 1 above the next column to the left.",
+            "ar": "في منزلة الآحاد اجمع 7 و5. المجموع 12 فيه مجموعة من 10. اكتب 2 في الناتج وضع 1 صغيرًا فوق المنزلة اليسرى."
+          },
+          "equation": "7 + 5 = 12",
+          "action": {
+            "kind": "reveal_column",
+            "column": 0
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les dizaines, additionne 2 et 1 et la retenue 1. Le résultat est 4. Écris-le dans cette colonne ; aucune nouvelle retenue.",
+            "en": "In the tens column, add 2 and 1 and the carry 1. The result is 4. Write it in this column; no new carry.",
+            "ar": "في منزلة العشرات اجمع 2 و1 والاحتفاظ 1. الناتج 4. اكتبه في هذه المنزلة دون احتفاظ جديد."
+          },
+          "equation": "2 + 1 + 1 = 4",
+          "action": {
+            "kind": "reveal_column",
+            "column": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Lis le résultat. Vérifie avec l’opération inverse : tu dois retrouver le nombre de départ.",
+            "en": "Read the result. Check using the inverse operation: you should get the starting number back.",
+            "ar": "اقرأ الناتج. تحقّق بالعملية العكسية: يجب استعادة العدد الأول."
+          },
+          "equation": "27 + 15 = 42",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 38 + 16.",
+            "en": "Work out 38 + 16.",
+            "ar": "احسب 38 + 16."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "54"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n02_add.columns",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tu réunis deux collections. L’addition donne combien il y en a en tout. Quand tu obtiens 10 unités, tu peux les échanger contre 1 dizaine. Le petit chiffre ajouté à gauche s’appelle la retenue.",
+            "en": "You join two collections. Addition tells how many there are altogether. Exchange 10 ones for 1 ten. The small digit added to the left is called a carry.",
+            "ar": "تجمع مجموعتين. يخبرك الجمع بالعدد الكلي. بدّل 10 آحاد بعشرة واحدة. الرقم الصغير المضاف يسارًا هو الاحتفاظ."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Pose les nombres l’un sous l’autre. Les unités sont à droite. Aligne aussi les dizaines et les autres colonnes.",
+            "en": "Write numbers one under the other. Ones go on the right. Align tens and all other columns too.",
+            "ar": "اكتب العددين أحدهما تحت الآخر. الآحاد يمينًا. حاذ العشرات وباقي المنازل."
+          },
+          "equation": "243 + 125",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les unités, additionne 3 et 5. Le résultat est 8. Écris-le dans cette colonne ; aucune nouvelle retenue.",
+            "en": "In the ones column, add 3 and 5. The result is 8. Write it in this column; no new carry.",
+            "ar": "في منزلة الآحاد اجمع 3 و5. الناتج 8. اكتبه في هذه المنزلة دون احتفاظ جديد."
+          },
+          "equation": "3 + 5 = 8",
+          "action": {
+            "kind": "reveal_column",
+            "column": 0
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les dizaines, additionne 4 et 2. Le résultat est 6. Écris-le dans cette colonne ; aucune nouvelle retenue.",
+            "en": "In the tens column, add 4 and 2. The result is 6. Write it in this column; no new carry.",
+            "ar": "في منزلة العشرات اجمع 4 و2. الناتج 6. اكتبه في هذه المنزلة دون احتفاظ جديد."
+          },
+          "equation": "4 + 2 = 6",
+          "action": {
+            "kind": "reveal_column",
+            "column": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les centaines, additionne 2 et 1. Le résultat est 3. Écris-le dans cette colonne ; aucune nouvelle retenue.",
+            "en": "In the hundreds column, add 2 and 1. The result is 3. Write it in this column; no new carry.",
+            "ar": "في منزلة المئات اجمع 2 و1. الناتج 3. اكتبه في هذه المنزلة دون احتفاظ جديد."
+          },
+          "equation": "2 + 1 = 3",
+          "action": {
+            "kind": "reveal_column",
+            "column": 2
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Lis le résultat. Vérifie avec l’opération inverse : tu dois retrouver le nombre de départ.",
+            "en": "Read the result. Check using the inverse operation: you should get the starting number back.",
+            "ar": "اقرأ الناتج. تحقّق بالعملية العكسية: يجب استعادة العدد الأول."
+          },
+          "equation": "243 + 125 = 368",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 312 + 243.",
+            "en": "Work out 312 + 243.",
+            "ar": "احسب 312 + 243."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "555"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n02_add.columns",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tu réunis deux collections. L’addition donne combien il y en a en tout. Quand tu obtiens 10 unités, tu peux les échanger contre 1 dizaine. Le petit chiffre ajouté à gauche s’appelle la retenue.",
+            "en": "You join two collections. Addition tells how many there are altogether. Exchange 10 ones for 1 ten. The small digit added to the left is called a carry.",
+            "ar": "تجمع مجموعتين. يخبرك الجمع بالعدد الكلي. بدّل 10 آحاد بعشرة واحدة. الرقم الصغير المضاف يسارًا هو الاحتفاظ."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Pose les nombres l’un sous l’autre. Les unités sont à droite. Aligne aussi les dizaines et les autres colonnes.",
+            "en": "Write numbers one under the other. Ones go on the right. Align tens and all other columns too.",
+            "ar": "اكتب العددين أحدهما تحت الآخر. الآحاد يمينًا. حاذ العشرات وباقي المنازل."
+          },
+          "equation": "268 + 157",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les unités, additionne 8 et 7. Le total 15 contient un groupe de 10. Écris 5 dans le résultat et place le petit 1 au-dessus de la colonne de gauche.",
+            "en": "In the ones column, add 8 and 7. The total 15 contains a group of 10. Write 5 in the answer and put the small 1 above the next column to the left.",
+            "ar": "في منزلة الآحاد اجمع 8 و7. المجموع 15 فيه مجموعة من 10. اكتب 5 في الناتج وضع 1 صغيرًا فوق المنزلة اليسرى."
+          },
+          "equation": "8 + 7 = 15",
+          "action": {
+            "kind": "reveal_column",
+            "column": 0
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les dizaines, additionne 6 et 5 et la retenue 1. Le total 12 contient un groupe de 10. Écris 2 dans le résultat et place le petit 1 au-dessus de la colonne de gauche.",
+            "en": "In the tens column, add 6 and 5 and the carry 1. The total 12 contains a group of 10. Write 2 in the answer and put the small 1 above the next column to the left.",
+            "ar": "في منزلة العشرات اجمع 6 و5 والاحتفاظ 1. المجموع 12 فيه مجموعة من 10. اكتب 2 في الناتج وضع 1 صغيرًا فوق المنزلة اليسرى."
+          },
+          "equation": "6 + 5 + 1 = 12",
+          "action": {
+            "kind": "reveal_column",
+            "column": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les centaines, additionne 2 et 1 et la retenue 1. Le résultat est 4. Écris-le dans cette colonne ; aucune nouvelle retenue.",
+            "en": "In the hundreds column, add 2 and 1 and the carry 1. The result is 4. Write it in this column; no new carry.",
+            "ar": "في منزلة المئات اجمع 2 و1 والاحتفاظ 1. الناتج 4. اكتبه في هذه المنزلة دون احتفاظ جديد."
+          },
+          "equation": "2 + 1 + 1 = 4",
+          "action": {
+            "kind": "reveal_column",
+            "column": 2
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Lis le résultat. Vérifie avec l’opération inverse : tu dois retrouver le nombre de départ.",
+            "en": "Read the result. Check using the inverse operation: you should get the starting number back.",
+            "ar": "اقرأ الناتج. تحقّق بالعملية العكسية: يجب استعادة العدد الأول."
+          },
+          "equation": "268 + 157 = 425",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 376 + 248.",
+            "en": "Work out 376 + 248.",
+            "ar": "احسب 376 + 248."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "624"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.0",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n02_add.columns",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tu réunis deux collections. L’addition donne combien il y en a en tout. Quand tu obtiens 10 unités, tu peux les échanger contre 1 dizaine. Le petit chiffre ajouté à gauche s’appelle la retenue.",
+            "en": "You join two collections. Addition tells how many there are altogether. Exchange 10 ones for 1 ten. The small digit added to the left is called a carry.",
+            "ar": "تجمع مجموعتين. يخبرك الجمع بالعدد الكلي. بدّل 10 آحاد بعشرة واحدة. الرقم الصغير المضاف يسارًا هو الاحتفاظ."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Pose les nombres l’un sous l’autre. Les unités sont à droite. Aligne aussi les dizaines et les autres colonnes.",
+            "en": "Write numbers one under the other. Ones go on the right. Align tens and all other columns too.",
+            "ar": "اكتب العددين أحدهما تحت الآخر. الآحاد يمينًا. حاذ العشرات وباقي المنازل."
+          },
+          "equation": "2431 + 1256",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les unités, additionne 1 et 6. Le résultat est 7. Écris-le dans cette colonne ; aucune nouvelle retenue.",
+            "en": "In the ones column, add 1 and 6. The result is 7. Write it in this column; no new carry.",
+            "ar": "في منزلة الآحاد اجمع 1 و6. الناتج 7. اكتبه في هذه المنزلة دون احتفاظ جديد."
+          },
+          "equation": "1 + 6 = 7",
+          "action": {
+            "kind": "reveal_column",
+            "column": 0
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les dizaines, additionne 3 et 5. Le résultat est 8. Écris-le dans cette colonne ; aucune nouvelle retenue.",
+            "en": "In the tens column, add 3 and 5. The result is 8. Write it in this column; no new carry.",
+            "ar": "في منزلة العشرات اجمع 3 و5. الناتج 8. اكتبه في هذه المنزلة دون احتفاظ جديد."
+          },
+          "equation": "3 + 5 = 8",
+          "action": {
+            "kind": "reveal_column",
+            "column": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les centaines, additionne 4 et 2. Le résultat est 6. Écris-le dans cette colonne ; aucune nouvelle retenue.",
+            "en": "In the hundreds column, add 4 and 2. The result is 6. Write it in this column; no new carry.",
+            "ar": "في منزلة المئات اجمع 4 و2. الناتج 6. اكتبه في هذه المنزلة دون احتفاظ جديد."
+          },
+          "equation": "4 + 2 = 6",
+          "action": {
+            "kind": "reveal_column",
+            "column": 2
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les milliers, additionne 2 et 1. Le résultat est 3. Écris-le dans cette colonne ; aucune nouvelle retenue.",
+            "en": "In the thousands column, add 2 and 1. The result is 3. Write it in this column; no new carry.",
+            "ar": "في منزلة الآلاف اجمع 2 و1. الناتج 3. اكتبه في هذه المنزلة دون احتفاظ جديد."
+          },
+          "equation": "2 + 1 = 3",
+          "action": {
+            "kind": "reveal_column",
+            "column": 3
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Lis le résultat. Vérifie avec l’opération inverse : tu dois retrouver le nombre de départ.",
+            "en": "Read the result. Check using the inverse operation: you should get the starting number back.",
+            "ar": "اقرأ الناتج. تحقّق بالعملية العكسية: يجب استعادة العدد الأول."
+          },
+          "equation": "2431 + 1256 = 3687",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 3123 + 2434.",
+            "en": "Work out 3123 + 2434.",
+            "ar": "احسب 3123 + 2434."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "5557"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.1",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n02_add.columns",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Tu réunis deux collections. L’addition donne combien il y en a en tout. Quand tu obtiens 10 unités, tu peux les échanger contre 1 dizaine. Le petit chiffre ajouté à gauche s’appelle la retenue.",
+            "en": "You join two collections. Addition tells how many there are altogether. Exchange 10 ones for 1 ten. The small digit added to the left is called a carry.",
+            "ar": "تجمع مجموعتين. يخبرك الجمع بالعدد الكلي. بدّل 10 آحاد بعشرة واحدة. الرقم الصغير المضاف يسارًا هو الاحتفاظ."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Pose les nombres l’un sous l’autre. Les unités sont à droite. Aligne aussi les dizaines et les autres colonnes.",
+            "en": "Write numbers one under the other. Ones go on the right. Align tens and all other columns too.",
+            "ar": "اكتب العددين أحدهما تحت الآخر. الآحاد يمينًا. حاذ العشرات وباقي المنازل."
+          },
+          "equation": "2845 + 1768",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les unités, additionne 5 et 8. Le total 13 contient un groupe de 10. Écris 3 dans le résultat et place le petit 1 au-dessus de la colonne de gauche.",
+            "en": "In the ones column, add 5 and 8. The total 13 contains a group of 10. Write 3 in the answer and put the small 1 above the next column to the left.",
+            "ar": "في منزلة الآحاد اجمع 5 و8. المجموع 13 فيه مجموعة من 10. اكتب 3 في الناتج وضع 1 صغيرًا فوق المنزلة اليسرى."
+          },
+          "equation": "5 + 8 = 13",
+          "action": {
+            "kind": "reveal_column",
+            "column": 0
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les dizaines, additionne 4 et 6 et la retenue 1. Le total 11 contient un groupe de 10. Écris 1 dans le résultat et place le petit 1 au-dessus de la colonne de gauche.",
+            "en": "In the tens column, add 4 and 6 and the carry 1. The total 11 contains a group of 10. Write 1 in the answer and put the small 1 above the next column to the left.",
+            "ar": "في منزلة العشرات اجمع 4 و6 والاحتفاظ 1. المجموع 11 فيه مجموعة من 10. اكتب 1 في الناتج وضع 1 صغيرًا فوق المنزلة اليسرى."
+          },
+          "equation": "4 + 6 + 1 = 11",
+          "action": {
+            "kind": "reveal_column",
+            "column": 1
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les centaines, additionne 8 et 7 et la retenue 1. Le total 16 contient un groupe de 10. Écris 6 dans le résultat et place le petit 1 au-dessus de la colonne de gauche.",
+            "en": "In the hundreds column, add 8 and 7 and the carry 1. The total 16 contains a group of 10. Write 6 in the answer and put the small 1 above the next column to the left.",
+            "ar": "في منزلة المئات اجمع 8 و7 والاحتفاظ 1. المجموع 16 فيه مجموعة من 10. اكتب 6 في الناتج وضع 1 صغيرًا فوق المنزلة اليسرى."
+          },
+          "equation": "8 + 7 + 1 = 16",
+          "action": {
+            "kind": "reveal_column",
+            "column": 2
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Dans les milliers, additionne 2 et 1 et la retenue 1. Le résultat est 4. Écris-le dans cette colonne ; aucune nouvelle retenue.",
+            "en": "In the thousands column, add 2 and 1 and the carry 1. The result is 4. Write it in this column; no new carry.",
+            "ar": "في منزلة الآلاف اجمع 2 و1 والاحتفاظ 1. الناتج 4. اكتبه في هذه المنزلة دون احتفاظ جديد."
+          },
+          "equation": "2 + 1 + 1 = 4",
+          "action": {
+            "kind": "reveal_column",
+            "column": 3
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Lis le résultat. Vérifie avec l’opération inverse : tu dois retrouver le nombre de départ.",
+            "en": "Read the result. Check using the inverse operation: you should get the starting number back.",
+            "ar": "اقرأ الناتج. تحقّق بالعملية العكسية: يجب استعادة العدد الأول."
+          },
+          "equation": "2845 + 1768 = 4613",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Calcule 4398 + 2807.",
+            "en": "Work out 4398 + 2807.",
+            "ar": "احسب 4398 + 2807."
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "7205"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    }
+  ],
+  "reviewer": null,
+  "selection_rules": {
+    "current_hint": "use_exact_operation_values_and_scene_no_answer_leak",
+    "another": "distinct_example_same_operation_and_level",
+    "explain": "different_method_then_checkpoint",
+    "exhaustion": "state_no_new_valid_method_offer_review",
+    "local": "same_quality_requirements"
+  },
+  "guided_plans": [
+    {
+      "id": "n02_add:1.0:guided",
+      "level": 1,
+      "concept_id": "1.0",
+      "variant": "add_plain",
+      "operation": "add",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n02_add",
+        "operation": "add",
+        "params": {
+          "a": 24,
+          "b": 13
+        }
+      },
+      "method_id": "n02_add.columns",
+      "intro": {
+        "fr": "Calcule 24 + 13.",
+        "en": "Work out 24 + 13.",
+        "ar": "احسب 24 + 13."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Commençons par une colonne. Combien font 4 + 3 ?",
+          "en": "Let us start with one column. What is 4 + 3?",
+          "ar": "لنبدأ بمنزلة واحدة. كم يساوي 4 + 3؟"
+        },
+        "answer_type": "integer",
+        "expected": "7",
+        "on_error": {
+          "fr": "Pars de 4 et avance de 3.",
+          "en": "Start at 4 and count up 3.",
+          "ar": "ابدأ من 4 وزد 3."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 32 + 25.",
+          "en": "Work out 32 + 25.",
+          "ar": "احسب 32 + 25."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "57",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Regroupe 10 objets, écris 2, puis reporte 1 dizaine visible.",
+          "en": "Bundle 10 objects, write 2, then show the carried ten.",
+          "ar": "اجمع 10 أشياء واكتب 2 ثم أظهر العشرة المحتفظ بها."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n02_add.bundles",
+        "n02_add.jumps"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n02_add:1.1:guided",
+      "level": 1,
+      "concept_id": "1.1",
+      "variant": "add_carry",
+      "operation": "add",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n02_add",
+        "operation": "add",
+        "params": {
+          "a": 27,
+          "b": 15
+        }
+      },
+      "method_id": "n02_add.columns",
+      "intro": {
+        "fr": "Calcule 27 + 15.",
+        "en": "Work out 27 + 15.",
+        "ar": "احسب 27 + 15."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Commençons par une colonne. Combien font 7 + 5 ?",
+          "en": "Let us start with one column. What is 7 + 5?",
+          "ar": "لنبدأ بمنزلة واحدة. كم يساوي 7 + 5؟"
+        },
+        "answer_type": "integer",
+        "expected": "12",
+        "on_error": {
+          "fr": "Pars de 7 et avance de 5.",
+          "en": "Start at 7 and count up 5.",
+          "ar": "ابدأ من 7 وزد 5."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 38 + 16.",
+          "en": "Work out 38 + 16.",
+          "ar": "احسب 38 + 16."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "54",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Regroupe 10 objets, écris 2, puis reporte 1 dizaine visible.",
+          "en": "Bundle 10 objects, write 2, then show the carried ten.",
+          "ar": "اجمع 10 أشياء واكتب 2 ثم أظهر العشرة المحتفظ بها."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n02_add.bundles",
+        "n02_add.jumps"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n02_add:2.0:guided",
+      "level": 2,
+      "concept_id": "2.0",
+      "variant": "add_plain",
+      "operation": "add",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n02_add",
+        "operation": "add",
+        "params": {
+          "a": 243,
+          "b": 125
+        }
+      },
+      "method_id": "n02_add.columns",
+      "intro": {
+        "fr": "Calcule 243 + 125.",
+        "en": "Work out 243 + 125.",
+        "ar": "احسب 243 + 125."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Commençons par une colonne. Combien font 3 + 5 ?",
+          "en": "Let us start with one column. What is 3 + 5?",
+          "ar": "لنبدأ بمنزلة واحدة. كم يساوي 3 + 5؟"
+        },
+        "answer_type": "integer",
+        "expected": "8",
+        "on_error": {
+          "fr": "Pars de 3 et avance de 5.",
+          "en": "Start at 3 and count up 5.",
+          "ar": "ابدأ من 3 وزد 5."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 312 + 243.",
+          "en": "Work out 312 + 243.",
+          "ar": "احسب 312 + 243."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "555",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Regroupe 10 objets, écris 2, puis reporte 1 dizaine visible.",
+          "en": "Bundle 10 objects, write 2, then show the carried ten.",
+          "ar": "اجمع 10 أشياء واكتب 2 ثم أظهر العشرة المحتفظ بها."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n02_add.bundles",
+        "n02_add.jumps"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n02_add:2.1:guided",
+      "level": 2,
+      "concept_id": "2.1",
+      "variant": "add_carry",
+      "operation": "add",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n02_add",
+        "operation": "add",
+        "params": {
+          "a": 268,
+          "b": 157
+        }
+      },
+      "method_id": "n02_add.columns",
+      "intro": {
+        "fr": "Calcule 268 + 157.",
+        "en": "Work out 268 + 157.",
+        "ar": "احسب 268 + 157."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Commençons par une colonne. Combien font 8 + 7 ?",
+          "en": "Let us start with one column. What is 8 + 7?",
+          "ar": "لنبدأ بمنزلة واحدة. كم يساوي 8 + 7؟"
+        },
+        "answer_type": "integer",
+        "expected": "15",
+        "on_error": {
+          "fr": "Pars de 8 et avance de 7.",
+          "en": "Start at 8 and count up 7.",
+          "ar": "ابدأ من 8 وزد 7."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 376 + 248.",
+          "en": "Work out 376 + 248.",
+          "ar": "احسب 376 + 248."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "624",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Regroupe 10 objets, écris 2, puis reporte 1 dizaine visible.",
+          "en": "Bundle 10 objects, write 2, then show the carried ten.",
+          "ar": "اجمع 10 أشياء واكتب 2 ثم أظهر العشرة المحتفظ بها."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n02_add.bundles",
+        "n02_add.jumps"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n02_add:3.0:guided",
+      "level": 3,
+      "concept_id": "3.0",
+      "variant": "add_plain",
+      "operation": "add",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n02_add",
+        "operation": "add",
+        "params": {
+          "a": 2431,
+          "b": 1256
+        }
+      },
+      "method_id": "n02_add.columns",
+      "intro": {
+        "fr": "Calcule 2431 + 1256.",
+        "en": "Work out 2431 + 1256.",
+        "ar": "احسب 2431 + 1256."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Commençons par une colonne. Combien font 1 + 6 ?",
+          "en": "Let us start with one column. What is 1 + 6?",
+          "ar": "لنبدأ بمنزلة واحدة. كم يساوي 1 + 6؟"
+        },
+        "answer_type": "integer",
+        "expected": "7",
+        "on_error": {
+          "fr": "Pars de 1 et avance de 6.",
+          "en": "Start at 1 and count up 6.",
+          "ar": "ابدأ من 1 وزد 6."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.0",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 3123 + 2434.",
+          "en": "Work out 3123 + 2434.",
+          "ar": "احسب 3123 + 2434."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "5557",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Regroupe 10 objets, écris 2, puis reporte 1 dizaine visible.",
+          "en": "Bundle 10 objects, write 2, then show the carried ten.",
+          "ar": "اجمع 10 أشياء واكتب 2 ثم أظهر العشرة المحتفظ بها."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n02_add.bundles",
+        "n02_add.jumps"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n02_add:3.1:guided",
+      "level": 3,
+      "concept_id": "3.1",
+      "variant": "add_carry",
+      "operation": "add",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n02_add",
+        "operation": "add",
+        "params": {
+          "a": 2845,
+          "b": 1768
+        }
+      },
+      "method_id": "n02_add.columns",
+      "intro": {
+        "fr": "Calcule 2845 + 1768.",
+        "en": "Work out 2845 + 1768.",
+        "ar": "احسب 2845 + 1768."
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Commençons par une colonne. Combien font 5 + 8 ?",
+          "en": "Let us start with one column. What is 5 + 8?",
+          "ar": "لنبدأ بمنزلة واحدة. كم يساوي 5 + 8؟"
+        },
+        "answer_type": "integer",
+        "expected": "13",
+        "on_error": {
+          "fr": "Pars de 5 et avance de 8.",
+          "en": "Start at 5 and count up 8.",
+          "ar": "ابدأ من 5 وزد 8."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.1",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Calcule 4398 + 2807.",
+          "en": "Work out 4398 + 2807.",
+          "ar": "احسب 4398 + 2807."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "7205",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Regroupe 10 objets, écris 2, puis reporte 1 dizaine visible.",
+          "en": "Bundle 10 objects, write 2, then show the carried ten.",
+          "ar": "اجمع 10 أشياء واكتب 2 ثم أظهر العشرة المحتفظ بها."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n02_add.bundles",
+        "n02_add.jumps"
+      ],
+      "review_status": "reference"
+    }
+  ]
+}

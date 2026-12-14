@@ -1,0 +1,1343 @@
+{
+  "schema_version": "premium-1",
+  "course_id": "M01",
+  "level": 2,
+  "concepts": [
+    {
+      "id": "2.0",
+      "title": {
+        "fr": "Mesurer des longueurs",
+        "en": "Measure lengths",
+        "ar": "قياس الأطوال"
+      },
+      "introduction": {
+        "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+        "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+        "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+      },
+      "problem": {
+        "fr": "Convertis 200 cm en m.",
+        "en": "Convert 200 cm to m.",
+        "ar": "حوّل 200 cm إلى m."
+      },
+      "skill_id": "m01_convert",
+      "operation": "unit_convert",
+      "variant": "unit_convert_cm_m",
+      "stages": [
+        {
+          "text": {
+            "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+            "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+            "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "200",
+                "from_unit": "cm",
+                "to_unit": "m",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "cm",
+            "to": "m"
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité dm contient 10 unités cm. Pour passer de cm à dm, divise par 10. La quantité mesurée ne change pas.",
+            "en": "One dm unit contains 10 cm units. To go from cm to dm, divide by 10. The measured amount stays the same.",
+            "ar": "وحدة dm تحتوي على 10 وحدات cm. للانتقال من cm إلى dm اقسم على 10. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "200",
+                "from_unit": "cm",
+                "to_unit": "m",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "cm",
+            "to": "dm",
+            "factor": 10,
+            "value_before": 200,
+            "value_after": 20
+          },
+          "equation": "200 cm → 20 dm",
+          "action": {
+            "kind": "move_unit",
+            "direction": -1
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité m contient 10 unités dm. Pour passer de dm à m, divise par 10. La quantité mesurée ne change pas.",
+            "en": "One m unit contains 10 dm units. To go from dm to m, divide by 10. The measured amount stays the same.",
+            "ar": "وحدة m تحتوي على 10 وحدات dm. للانتقال من dm إلى m اقسم على 10. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "200",
+                "from_unit": "cm",
+                "to_unit": "m",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "dm",
+            "to": "m",
+            "factor": 10,
+            "value_before": 20,
+            "value_after": 2
+          },
+          "equation": "20 dm → 2 m",
+          "action": {
+            "kind": "move_unit",
+            "direction": -1
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "200",
+                "from_unit": "cm",
+                "to_unit": "m",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "cm",
+            "to": "m"
+          },
+          "equation": "200 cm = 2 m"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Convertis 300 cm en m.",
+          "en": "Convert 300 cm to m.",
+          "ar": "حوّل 300 cm إلى m."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "unit_path",
+          "from": "cm",
+          "to": "m",
+          "amount": "300"
+        }
+      },
+      "recap": {
+        "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+        "en": "Compare unit sizes, then take one step at a time.",
+        "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+      },
+      "learning_outcome": {
+        "fr": "Mesurer des longueurs",
+        "en": "Measure lengths",
+        "ar": "قياس الأطوال"
+      },
+      "review_status": "reference",
+      "label": "cm → m"
+    },
+    {
+      "id": "2.1",
+      "title": {
+        "fr": "Mesurer des longueurs",
+        "en": "Measure lengths",
+        "ar": "قياس الأطوال"
+      },
+      "introduction": {
+        "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+        "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+        "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+      },
+      "problem": {
+        "fr": "Convertis 20 mm en cm.",
+        "en": "Convert 20 mm to cm.",
+        "ar": "حوّل 20 mm إلى cm."
+      },
+      "skill_id": "m01_convert",
+      "operation": "unit_convert",
+      "variant": "unit_convert_mm_cm",
+      "stages": [
+        {
+          "text": {
+            "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+            "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+            "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "20",
+                "from_unit": "mm",
+                "to_unit": "cm",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "mm",
+            "to": "cm"
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité cm contient 10 unités mm. Pour passer de mm à cm, divise par 10. La quantité mesurée ne change pas.",
+            "en": "One cm unit contains 10 mm units. To go from mm to cm, divide by 10. The measured amount stays the same.",
+            "ar": "وحدة cm تحتوي على 10 وحدات mm. للانتقال من mm إلى cm اقسم على 10. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "20",
+                "from_unit": "mm",
+                "to_unit": "cm",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "mm",
+            "to": "cm",
+            "factor": 10,
+            "value_before": 20,
+            "value_after": 2
+          },
+          "equation": "20 mm → 2 cm",
+          "action": {
+            "kind": "move_unit",
+            "direction": -1
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "20",
+                "from_unit": "mm",
+                "to_unit": "cm",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "mm",
+            "to": "cm"
+          },
+          "equation": "20 mm = 2 cm"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Convertis 30 mm en cm.",
+          "en": "Convert 30 mm to cm.",
+          "ar": "حوّل 30 mm إلى cm."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "unit_path",
+          "from": "mm",
+          "to": "cm",
+          "amount": "30"
+        }
+      },
+      "recap": {
+        "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+        "en": "Compare unit sizes, then take one step at a time.",
+        "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+      },
+      "learning_outcome": {
+        "fr": "Mesurer des longueurs",
+        "en": "Measure lengths",
+        "ar": "قياس الأطوال"
+      },
+      "review_status": "reference",
+      "label": "mm → cm"
+    },
+    {
+      "id": "2.2",
+      "title": {
+        "fr": "Mesurer des longueurs",
+        "en": "Measure lengths",
+        "ar": "قياس الأطوال"
+      },
+      "introduction": {
+        "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+        "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+        "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+      },
+      "problem": {
+        "fr": "Convertis 20 dm en m.",
+        "en": "Convert 20 dm to m.",
+        "ar": "حوّل 20 dm إلى m."
+      },
+      "skill_id": "m01_convert",
+      "operation": "unit_convert",
+      "variant": "unit_convert_dm_m",
+      "stages": [
+        {
+          "text": {
+            "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+            "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+            "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "20",
+                "from_unit": "dm",
+                "to_unit": "m",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "dm",
+            "to": "m"
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité m contient 10 unités dm. Pour passer de dm à m, divise par 10. La quantité mesurée ne change pas.",
+            "en": "One m unit contains 10 dm units. To go from dm to m, divide by 10. The measured amount stays the same.",
+            "ar": "وحدة m تحتوي على 10 وحدات dm. للانتقال من dm إلى m اقسم على 10. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "20",
+                "from_unit": "dm",
+                "to_unit": "m",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "dm",
+            "to": "m",
+            "factor": 10,
+            "value_before": 20,
+            "value_after": 2
+          },
+          "equation": "20 dm → 2 m",
+          "action": {
+            "kind": "move_unit",
+            "direction": -1
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "20",
+                "from_unit": "dm",
+                "to_unit": "m",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "dm",
+            "to": "m"
+          },
+          "equation": "20 dm = 2 m"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Convertis 30 dm en m.",
+          "en": "Convert 30 dm to m.",
+          "ar": "حوّل 30 dm إلى m."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "unit_path",
+          "from": "dm",
+          "to": "m",
+          "amount": "30"
+        }
+      },
+      "recap": {
+        "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+        "en": "Compare unit sizes, then take one step at a time.",
+        "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+      },
+      "learning_outcome": {
+        "fr": "Mesurer des longueurs",
+        "en": "Measure lengths",
+        "ar": "قياس الأطوال"
+      },
+      "review_status": "reference",
+      "label": "dm → m"
+    },
+    {
+      "id": "2.3",
+      "title": {
+        "fr": "Mesurer des longueurs",
+        "en": "Measure lengths",
+        "ar": "قياس الأطوال"
+      },
+      "introduction": {
+        "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+        "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+        "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+      },
+      "problem": {
+        "fr": "Convertis 2000 m en km.",
+        "en": "Convert 2000 m to km.",
+        "ar": "حوّل 2000 m إلى km."
+      },
+      "skill_id": "m01_convert",
+      "operation": "unit_convert",
+      "variant": "unit_convert_m_km",
+      "stages": [
+        {
+          "text": {
+            "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+            "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+            "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2000",
+                "from_unit": "m",
+                "to_unit": "km",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "m",
+            "to": "km"
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité dam contient 10 unités m. Pour passer de m à dam, divise par 10. La quantité mesurée ne change pas.",
+            "en": "One dam unit contains 10 m units. To go from m to dam, divide by 10. The measured amount stays the same.",
+            "ar": "وحدة dam تحتوي على 10 وحدات m. للانتقال من m إلى dam اقسم على 10. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2000",
+                "from_unit": "m",
+                "to_unit": "km",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "m",
+            "to": "dam",
+            "factor": 10,
+            "value_before": 2000,
+            "value_after": 200
+          },
+          "equation": "2000 m → 200 dam",
+          "action": {
+            "kind": "move_unit",
+            "direction": -1
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité hm contient 10 unités dam. Pour passer de dam à hm, divise par 10. La quantité mesurée ne change pas.",
+            "en": "One hm unit contains 10 dam units. To go from dam to hm, divide by 10. The measured amount stays the same.",
+            "ar": "وحدة hm تحتوي على 10 وحدات dam. للانتقال من dam إلى hm اقسم على 10. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2000",
+                "from_unit": "m",
+                "to_unit": "km",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "dam",
+            "to": "hm",
+            "factor": 10,
+            "value_before": 200,
+            "value_after": 20
+          },
+          "equation": "200 dam → 20 hm",
+          "action": {
+            "kind": "move_unit",
+            "direction": -1
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité km contient 10 unités hm. Pour passer de hm à km, divise par 10. La quantité mesurée ne change pas.",
+            "en": "One km unit contains 10 hm units. To go from hm to km, divide by 10. The measured amount stays the same.",
+            "ar": "وحدة km تحتوي على 10 وحدات hm. للانتقال من hm إلى km اقسم على 10. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2000",
+                "from_unit": "m",
+                "to_unit": "km",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "hm",
+            "to": "km",
+            "factor": 10,
+            "value_before": 20,
+            "value_after": 2
+          },
+          "equation": "20 hm → 2 km",
+          "action": {
+            "kind": "move_unit",
+            "direction": -1
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2000",
+                "from_unit": "m",
+                "to_unit": "km",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "m",
+            "to": "km"
+          },
+          "equation": "2000 m = 2 km"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Convertis 3000 m en km.",
+          "en": "Convert 3000 m to km.",
+          "ar": "حوّل 3000 m إلى km."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "unit_path",
+          "from": "m",
+          "to": "km",
+          "amount": "3000"
+        }
+      },
+      "recap": {
+        "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+        "en": "Compare unit sizes, then take one step at a time.",
+        "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+      },
+      "learning_outcome": {
+        "fr": "Mesurer des longueurs",
+        "en": "Measure lengths",
+        "ar": "قياس الأطوال"
+      },
+      "review_status": "reference",
+      "label": "m → km"
+    },
+    {
+      "id": "2.4",
+      "title": {
+        "fr": "Mesurer des longueurs",
+        "en": "Measure lengths",
+        "ar": "قياس الأطوال"
+      },
+      "introduction": {
+        "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+        "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+        "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+      },
+      "problem": {
+        "fr": "Convertis 2 m en mm.",
+        "en": "Convert 2 m to mm.",
+        "ar": "حوّل 2 m إلى mm."
+      },
+      "skill_id": "m01_convert",
+      "operation": "unit_convert",
+      "variant": "unit_convert_m_mm",
+      "stages": [
+        {
+          "text": {
+            "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+            "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+            "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "m",
+                "to_unit": "mm",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "m",
+            "to": "mm"
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité m contient 10 unités dm. Pour passer de m à dm, multiplie par 10. La quantité mesurée ne change pas.",
+            "en": "One m unit contains 10 dm units. To go from m to dm, multiply by 10. The measured amount stays the same.",
+            "ar": "وحدة m تحتوي على 10 وحدات dm. للانتقال من m إلى dm اضرب على 10. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "m",
+                "to_unit": "mm",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "m",
+            "to": "dm",
+            "factor": 10,
+            "value_before": 2,
+            "value_after": 20
+          },
+          "equation": "2 m → 20 dm",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité dm contient 10 unités cm. Pour passer de dm à cm, multiplie par 10. La quantité mesurée ne change pas.",
+            "en": "One dm unit contains 10 cm units. To go from dm to cm, multiply by 10. The measured amount stays the same.",
+            "ar": "وحدة dm تحتوي على 10 وحدات cm. للانتقال من dm إلى cm اضرب على 10. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "m",
+                "to_unit": "mm",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "dm",
+            "to": "cm",
+            "factor": 10,
+            "value_before": 20,
+            "value_after": 200
+          },
+          "equation": "20 dm → 200 cm",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité cm contient 10 unités mm. Pour passer de cm à mm, multiplie par 10. La quantité mesurée ne change pas.",
+            "en": "One cm unit contains 10 mm units. To go from cm to mm, multiply by 10. The measured amount stays the same.",
+            "ar": "وحدة cm تحتوي على 10 وحدات mm. للانتقال من cm إلى mm اضرب على 10. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "m",
+                "to_unit": "mm",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "cm",
+            "to": "mm",
+            "factor": 10,
+            "value_before": 200,
+            "value_after": 2000
+          },
+          "equation": "200 cm → 2000 mm",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "m",
+                "to_unit": "mm",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "m",
+            "to": "mm"
+          },
+          "equation": "2 m = 2000 mm"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Convertis 3 m en mm.",
+          "en": "Convert 3 m to mm.",
+          "ar": "حوّل 3 m إلى mm."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "unit_path",
+          "from": "m",
+          "to": "mm",
+          "amount": "3"
+        }
+      },
+      "recap": {
+        "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+        "en": "Compare unit sizes, then take one step at a time.",
+        "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+      },
+      "learning_outcome": {
+        "fr": "Mesurer des longueurs",
+        "en": "Measure lengths",
+        "ar": "قياس الأطوال"
+      },
+      "review_status": "reference",
+      "label": "m → mm"
+    },
+    {
+      "id": "2.5",
+      "title": {
+        "fr": "Mesurer des longueurs",
+        "en": "Measure lengths",
+        "ar": "قياس الأطوال"
+      },
+      "introduction": {
+        "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+        "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+        "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+      },
+      "problem": {
+        "fr": "Convertis 2 dam en m.",
+        "en": "Convert 2 dam to m.",
+        "ar": "حوّل 2 dam إلى m."
+      },
+      "skill_id": "m01_convert",
+      "operation": "unit_convert",
+      "variant": "unit_convert_dam_m",
+      "stages": [
+        {
+          "text": {
+            "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+            "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+            "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "dam",
+                "to_unit": "m",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "dam",
+            "to": "m"
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité dam contient 10 unités m. Pour passer de dam à m, multiplie par 10. La quantité mesurée ne change pas.",
+            "en": "One dam unit contains 10 m units. To go from dam to m, multiply by 10. The measured amount stays the same.",
+            "ar": "وحدة dam تحتوي على 10 وحدات m. للانتقال من dam إلى m اضرب على 10. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "dam",
+                "to_unit": "m",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "dam",
+            "to": "m",
+            "factor": 10,
+            "value_before": 2,
+            "value_after": 20
+          },
+          "equation": "2 dam → 20 m",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "dam",
+                "to_unit": "m",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "dam",
+            "to": "m"
+          },
+          "equation": "2 dam = 20 m"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Convertis 3 dam en m.",
+          "en": "Convert 3 dam to m.",
+          "ar": "حوّل 3 dam إلى m."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "unit_path",
+          "from": "dam",
+          "to": "m",
+          "amount": "3"
+        }
+      },
+      "recap": {
+        "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+        "en": "Compare unit sizes, then take one step at a time.",
+        "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+      },
+      "learning_outcome": {
+        "fr": "Mesurer des longueurs",
+        "en": "Measure lengths",
+        "ar": "قياس الأطوال"
+      },
+      "review_status": "reference",
+      "label": "dam → m"
+    },
+    {
+      "id": "2.6",
+      "title": {
+        "fr": "Mesurer des longueurs",
+        "en": "Measure lengths",
+        "ar": "قياس الأطوال"
+      },
+      "introduction": {
+        "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+        "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+        "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+      },
+      "problem": {
+        "fr": "Convertis 200 m en hm.",
+        "en": "Convert 200 m to hm.",
+        "ar": "حوّل 200 m إلى hm."
+      },
+      "skill_id": "m01_convert",
+      "operation": "unit_convert",
+      "variant": "unit_convert_m_hm",
+      "stages": [
+        {
+          "text": {
+            "fr": "Une longueur mesure une distance. Le millimètre sert pour de tout petits traits, le centimètre pour de petits objets, le mètre pour des objets plus grands et le kilomètre pour de longs trajets. Changer d’unité ne change pas la distance.",
+            "en": "Length measures distance. Millimetres suit tiny marks, centimetres small objects, metres larger things and kilometres long trips. Changing the unit does not change the distance.",
+            "ar": "الطول يقيس المسافة. المليمتر للتدريجات الصغيرة والسنتيمتر للأشياء الصغيرة والمتر للأكبر والكيلومتر للمسافات الطويلة. تغيير الوحدة لا يغيّر المسافة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "200",
+                "from_unit": "m",
+                "to_unit": "hm",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "m",
+            "to": "hm"
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité dam contient 10 unités m. Pour passer de m à dam, divise par 10. La quantité mesurée ne change pas.",
+            "en": "One dam unit contains 10 m units. To go from m to dam, divide by 10. The measured amount stays the same.",
+            "ar": "وحدة dam تحتوي على 10 وحدات m. للانتقال من m إلى dam اقسم على 10. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "200",
+                "from_unit": "m",
+                "to_unit": "hm",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "m",
+            "to": "dam",
+            "factor": 10,
+            "value_before": 200,
+            "value_after": 20
+          },
+          "equation": "200 m → 20 dam",
+          "action": {
+            "kind": "move_unit",
+            "direction": -1
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité hm contient 10 unités dam. Pour passer de dam à hm, divise par 10. La quantité mesurée ne change pas.",
+            "en": "One hm unit contains 10 dam units. To go from dam to hm, divide by 10. The measured amount stays the same.",
+            "ar": "وحدة hm تحتوي على 10 وحدات dam. للانتقال من dam إلى hm اقسم على 10. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "200",
+                "from_unit": "m",
+                "to_unit": "hm",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "dam",
+            "to": "hm",
+            "factor": 10,
+            "value_before": 20,
+            "value_after": 2
+          },
+          "equation": "20 dam → 2 hm",
+          "action": {
+            "kind": "move_unit",
+            "direction": -1
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m01_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "200",
+                "from_unit": "m",
+                "to_unit": "hm",
+                "dimension": "length"
+              }
+            },
+            "units": [
+              "km",
+              "hm",
+              "dam",
+              "m",
+              "dm",
+              "cm",
+              "mm"
+            ],
+            "from": "m",
+            "to": "hm"
+          },
+          "equation": "200 m = 2 hm"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Convertis 300 m en hm.",
+          "en": "Convert 300 m to hm.",
+          "ar": "حوّل 300 m إلى hm."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "unit_path",
+          "from": "m",
+          "to": "hm",
+          "amount": "300"
+        }
+      },
+      "recap": {
+        "fr": "Compare la taille des unités puis effectue un seul pas à la fois.",
+        "en": "Compare unit sizes, then take one step at a time.",
+        "ar": "قارن حجم الوحدات ثم نفّذ خطوة واحدة كل مرة."
+      },
+      "learning_outcome": {
+        "fr": "Mesurer des longueurs",
+        "en": "Measure lengths",
+        "ar": "قياس الأطوال"
+      },
+      "review_status": "reference",
+      "label": "m → hm"
+    }
+  ],
+  "units": {
+    "km": {
+      "fr": "Kilomètre : un long trajet, 1000 m.",
+      "en": "Kilometre: a long journey, 1000 m.",
+      "ar": "كيلومتر: مسافة طويلة، 1000 m."
+    },
+    "hm": {
+      "fr": "Hectomètre : 100 m, comme une ligne de piste.",
+      "en": "Hectometre: 100 m, like a track straight.",
+      "ar": "هكتومتر: 100 m مثل مستقيم في مضمار."
+    },
+    "dam": {
+      "fr": "Décamètre : 10 m, une distance dans la cour.",
+      "en": "Decametre: 10 m, a playground distance.",
+      "ar": "ديكامتر: 10 m مثل مسافة في الساحة."
+    },
+    "m": {
+      "fr": "Mètre : longueur proche d’un grand pas.",
+      "en": "Metre: about one long step.",
+      "ar": "متر: نحو طول خطوة كبيرة."
+    },
+    "dm": {
+      "fr": "Décimètre : 10 cm sur une règle.",
+      "en": "Decimetre: 10 cm on a ruler.",
+      "ar": "ديسيمتر: 10 cm على مسطرة."
+    },
+    "cm": {
+      "fr": "Centimètre : une petite longueur sur une règle.",
+      "en": "Centimetre: a short length on a ruler.",
+      "ar": "سنتيمتر: طول صغير على مسطرة."
+    },
+    "mm": {
+      "fr": "Millimètre : une petite graduation.",
+      "en": "Millimetre: a tiny tick on a ruler.",
+      "ar": "مليمتر: تدريجة صغيرة."
+    }
+  },
+  "review_status": "reference"
+}

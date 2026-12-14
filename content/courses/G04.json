@@ -1,0 +1,841 @@
+{
+  "schema_version": "3.0.0",
+  "id": "G04",
+  "world_id": "geometria",
+  "title": {
+    "fr": "Le cercle et le disque",
+    "en": "The circle and disk",
+    "ar": "الدائرة والقرص"
+  },
+  "status": "reference",
+  "duration_minutes": 8,
+  "objectives": [
+    {
+      "fr": "Distinguer cercle et disque",
+      "en": "Distinguish circle and disk",
+      "ar": "تمييز الدائرة والقرص"
+    },
+    {
+      "fr": "Relier rayon et diamètre",
+      "en": "Relate radius and diameter",
+      "ar": "ربط نصف القطر بالقطر"
+    }
+  ],
+  "skills": [
+    {
+      "id": "g04_properties",
+      "label": {
+        "fr": "Distinguer cercle et disque",
+        "en": "Distinguish circle and disk",
+        "ar": "تمييز الدائرة والقرص"
+      },
+      "essential": true
+    },
+    {
+      "id": "g04_measure",
+      "label": {
+        "fr": "Relier rayon et diamètre",
+        "en": "Relate radius and diameter",
+        "ar": "ربط نصف القطر بالقطر"
+      },
+      "essential": true
+    }
+  ],
+  "intro": {
+    "fr": "La fontaine a un contour rond et un bassin rempli.",
+    "en": "The fountain has a round rim and a filled basin.",
+    "ar": "للنافورة حد دائري وحوض مملوء."
+  },
+  "examples": [
+    {
+      "question": {
+        "fr": "Observe cet exemple guidé.",
+        "en": "Follow this worked example.",
+        "ar": "تابع هذا المثال الموجه."
+      },
+      "solution": {
+        "fr": "Le rayon de la fontaine vaut 4 cm.\n4 + 4 = 8 cm\nLe diamètre mesure 8 cm et traverse le centre.",
+        "en": "The fountain radius is 4 cm.\n4 + 4 = 8 cm\nThe diameter is 8 cm and crosses the centre.",
+        "ar": "نصف قطر النافورة 4 cm.\n4 + 4 = 8 cm\nالقطر طوله 8 cm ويمر بالمركز."
+      }
+    }
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "label": {
+        "fr": "Facile",
+        "en": "Easy",
+        "ar": "سهل"
+      },
+      "exercises": [
+        {
+          "skill_id": "g04_properties",
+          "operation": "shape_property",
+          "params": {
+            "fact_id": "circle_boundary"
+          },
+          "question": {
+            "fr": "Quel terme désigne uniquement le contour rond ?",
+            "en": "Which term means only the round boundary?",
+            "ar": "ما المصطلح الذي يدل على الحد الدائري فقط؟"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "a"
+          },
+          "hint": {
+            "fr": "Observe la définition et les propriétés, pas l’orientation du dessin.",
+            "en": "Look at the definition and properties, not the drawing’s orientation.",
+            "ar": "لاحظ التعريف والخصائص لا اتجاه الرسم."
+          },
+          "explanation": {
+            "fr": "Cercle",
+            "en": "Circle",
+            "ar": "الدائرة"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "Cercle",
+                "en": "Circle",
+                "ar": "الدائرة"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "Disque",
+                "en": "Disk",
+                "ar": "القرص"
+              }
+            }
+          ],
+          "id": "g04_e01",
+          "level": 1
+        },
+        {
+          "skill_id": "g04_measure",
+          "operation": "multiply",
+          "params": {
+            "a": 2,
+            "b": 3,
+            "context": "circle_diameter",
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Le rayon mesure 3 cm. Quel est le diamètre en cm ?",
+            "en": "The radius is 3 cm. What is the diameter in cm?",
+            "ar": "نصف القطر 3 cm. ما طول القطر بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "6"
+          },
+          "hint": {
+            "fr": "Un diamètre est égal à 2 rayons.",
+            "en": "A diameter equals 2 radii.",
+            "ar": "القطر يساوي ضعفي نصف القطر."
+          },
+          "explanation": {
+            "fr": "2 × 3 = 6 cm",
+            "en": "2 × 3 = 6 cm",
+            "ar": "2 × 3 = 6 cm"
+          },
+          "source": "reference",
+          "id": "g04_e02",
+          "level": 1
+        },
+        {
+          "skill_id": "g04_properties",
+          "operation": "shape_property",
+          "params": {
+            "fact_id": "disk_inside"
+          },
+          "question": {
+            "fr": "Quel terme désigne le contour rond et tout son intérieur ?",
+            "en": "Which term means the round boundary and its whole interior?",
+            "ar": "ما المصطلح الذي يدل على الحد الدائري وكل داخله؟"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "b"
+          },
+          "hint": {
+            "fr": "Observe la définition et les propriétés, pas l’orientation du dessin.",
+            "en": "Look at the definition and properties, not the drawing’s orientation.",
+            "ar": "لاحظ التعريف والخصائص لا اتجاه الرسم."
+          },
+          "explanation": {
+            "fr": "Disque",
+            "en": "Disk",
+            "ar": "القرص"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "Cercle",
+                "en": "Circle",
+                "ar": "الدائرة"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "Disque",
+                "en": "Disk",
+                "ar": "القرص"
+              }
+            }
+          ],
+          "id": "g04_e03",
+          "level": 1
+        },
+        {
+          "skill_id": "g04_measure",
+          "operation": "divide_exact",
+          "params": {
+            "a": 8,
+            "b": 2,
+            "context": "circle_radius",
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Le diamètre mesure 8 cm. Quel est le rayon en cm ?",
+            "en": "The diameter is 8 cm. What is the radius in cm?",
+            "ar": "القطر 8 cm. ما طول نصف القطر بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "4"
+          },
+          "hint": {
+            "fr": "Un diamètre est égal à 2 rayons.",
+            "en": "A diameter equals 2 radii.",
+            "ar": "القطر يساوي ضعفي نصف القطر."
+          },
+          "explanation": {
+            "fr": "8 ÷ 2 = 4 cm",
+            "en": "8 ÷ 2 = 4 cm",
+            "ar": "8 ÷ 2 = 4 cm"
+          },
+          "source": "reference",
+          "id": "g04_e04",
+          "level": 1
+        },
+        {
+          "skill_id": "g04_measure",
+          "operation": "multiply",
+          "params": {
+            "a": 2,
+            "b": 5,
+            "context": "circle_diameter",
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Le rayon mesure 5 cm. Quel est le diamètre en cm ?",
+            "en": "The radius is 5 cm. What is the diameter in cm?",
+            "ar": "نصف القطر 5 cm. ما طول القطر بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "10"
+          },
+          "hint": {
+            "fr": "Un diamètre est égal à 2 rayons.",
+            "en": "A diameter equals 2 radii.",
+            "ar": "القطر يساوي ضعفي نصف القطر."
+          },
+          "explanation": {
+            "fr": "2 × 5 = 10 cm",
+            "en": "2 × 5 = 10 cm",
+            "ar": "2 × 5 = 10 cm"
+          },
+          "source": "reference",
+          "id": "g04_e05",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "label": {
+        "fr": "Intermédiaire",
+        "en": "Intermediate",
+        "ar": "متوسط"
+      },
+      "exercises": [
+        {
+          "skill_id": "g04_properties",
+          "operation": "shape_property",
+          "params": {
+            "fact_id": "circle_center"
+          },
+          "question": {
+            "fr": "Le centre appartient-il au cercle lui-même, si le rayon est positif ?",
+            "en": "Is the centre on the circle itself, if the radius is positive?",
+            "ar": "هل ينتمي المركز إلى الدائرة نفسها إذا كان نصف القطر موجبا؟"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "b"
+          },
+          "hint": {
+            "fr": "Observe la définition et les propriétés, pas l’orientation du dessin.",
+            "en": "Look at the definition and properties, not the drawing’s orientation.",
+            "ar": "لاحظ التعريف والخصائص لا اتجاه الرسم."
+          },
+          "explanation": {
+            "fr": "Non",
+            "en": "No",
+            "ar": "لا"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "Oui",
+                "en": "Yes",
+                "ar": "نعم"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "Non",
+                "en": "No",
+                "ar": "لا"
+              }
+            }
+          ],
+          "id": "g04_e06",
+          "level": 2
+        },
+        {
+          "skill_id": "g04_measure",
+          "operation": "multiply",
+          "params": {
+            "a": 2,
+            "b": 11,
+            "context": "circle_diameter",
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Le rayon mesure 11 cm. Quel est le diamètre en cm ?",
+            "en": "The radius is 11 cm. What is the diameter in cm?",
+            "ar": "نصف القطر 11 cm. ما طول القطر بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "22"
+          },
+          "hint": {
+            "fr": "Un diamètre est égal à 2 rayons.",
+            "en": "A diameter equals 2 radii.",
+            "ar": "القطر يساوي ضعفي نصف القطر."
+          },
+          "explanation": {
+            "fr": "2 × 11 = 22 cm",
+            "en": "2 × 11 = 22 cm",
+            "ar": "2 × 11 = 22 cm"
+          },
+          "source": "reference",
+          "id": "g04_e07",
+          "level": 2
+        },
+        {
+          "skill_id": "g04_properties",
+          "operation": "shape_property",
+          "params": {
+            "fact_id": "disk_center"
+          },
+          "question": {
+            "fr": "Le centre appartient-il au disque ?",
+            "en": "Does the centre belong to the disk?",
+            "ar": "هل ينتمي المركز إلى القرص؟"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "a"
+          },
+          "hint": {
+            "fr": "Observe la définition et les propriétés, pas l’orientation du dessin.",
+            "en": "Look at the definition and properties, not the drawing’s orientation.",
+            "ar": "لاحظ التعريف والخصائص لا اتجاه الرسم."
+          },
+          "explanation": {
+            "fr": "Oui",
+            "en": "Yes",
+            "ar": "نعم"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "Oui",
+                "en": "Yes",
+                "ar": "نعم"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "Non",
+                "en": "No",
+                "ar": "لا"
+              }
+            }
+          ],
+          "id": "g04_e08",
+          "level": 2
+        },
+        {
+          "skill_id": "g04_measure",
+          "operation": "divide_exact",
+          "params": {
+            "a": 24,
+            "b": 2,
+            "context": "circle_radius",
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Le diamètre mesure 24 cm. Quel est le rayon en cm ?",
+            "en": "The diameter is 24 cm. What is the radius in cm?",
+            "ar": "القطر 24 cm. ما طول نصف القطر بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "12"
+          },
+          "hint": {
+            "fr": "Un diamètre est égal à 2 rayons.",
+            "en": "A diameter equals 2 radii.",
+            "ar": "القطر يساوي ضعفي نصف القطر."
+          },
+          "explanation": {
+            "fr": "24 ÷ 2 = 12 cm",
+            "en": "24 ÷ 2 = 12 cm",
+            "ar": "24 ÷ 2 = 12 cm"
+          },
+          "source": "reference",
+          "id": "g04_e09",
+          "level": 2
+        },
+        {
+          "skill_id": "g04_measure",
+          "operation": "multiply",
+          "params": {
+            "a": 2,
+            "b": 15,
+            "context": "circle_diameter",
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Le rayon mesure 15 cm. Quel est le diamètre en cm ?",
+            "en": "The radius is 15 cm. What is the diameter in cm?",
+            "ar": "نصف القطر 15 cm. ما طول القطر بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "30"
+          },
+          "hint": {
+            "fr": "Un diamètre est égal à 2 rayons.",
+            "en": "A diameter equals 2 radii.",
+            "ar": "القطر يساوي ضعفي نصف القطر."
+          },
+          "explanation": {
+            "fr": "2 × 15 = 30 cm",
+            "en": "2 × 15 = 30 cm",
+            "ar": "2 × 15 = 30 cm"
+          },
+          "source": "reference",
+          "id": "g04_e10",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "label": {
+        "fr": "Avancé",
+        "en": "Advanced",
+        "ar": "متقدم"
+      },
+      "exercises": [
+        {
+          "skill_id": "g04_properties",
+          "operation": "shape_property",
+          "params": {
+            "fact_id": "circle_boundary_disk"
+          },
+          "question": {
+            "fr": "Le contour appartient-il aussi au disque fermé étudié ?",
+            "en": "Does the boundary also belong to the closed disk studied here?",
+            "ar": "هل ينتمي الحد أيضا إلى القرص المغلق المدروس؟"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "a"
+          },
+          "hint": {
+            "fr": "Observe la définition et les propriétés, pas l’orientation du dessin.",
+            "en": "Look at the definition and properties, not the drawing’s orientation.",
+            "ar": "لاحظ التعريف والخصائص لا اتجاه الرسم."
+          },
+          "explanation": {
+            "fr": "Oui",
+            "en": "Yes",
+            "ar": "نعم"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "Oui",
+                "en": "Yes",
+                "ar": "نعم"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "Non",
+                "en": "No",
+                "ar": "لا"
+              }
+            }
+          ],
+          "id": "g04_e11",
+          "level": 3
+        },
+        {
+          "skill_id": "g04_measure",
+          "operation": "multiply",
+          "params": {
+            "a": 2,
+            "b": 24,
+            "context": "circle_diameter",
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Le rayon mesure 24 cm. Quel est le diamètre en cm ?",
+            "en": "The radius is 24 cm. What is the diameter in cm?",
+            "ar": "نصف القطر 24 cm. ما طول القطر بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "48"
+          },
+          "hint": {
+            "fr": "Un diamètre est égal à 2 rayons.",
+            "en": "A diameter equals 2 radii.",
+            "ar": "القطر يساوي ضعفي نصف القطر."
+          },
+          "explanation": {
+            "fr": "2 × 24 = 48 cm",
+            "en": "2 × 24 = 48 cm",
+            "ar": "2 × 24 = 48 cm"
+          },
+          "source": "reference",
+          "id": "g04_e12",
+          "level": 3
+        },
+        {
+          "skill_id": "g04_properties",
+          "operation": "shape_property",
+          "params": {
+            "fact_id": "radius_def"
+          },
+          "question": {
+            "fr": "Quel segment relie le centre à un point du cercle ?",
+            "en": "Which segment joins the centre to a point on the circle?",
+            "ar": "ما القطعة التي تصل المركز بنقطة على الدائرة؟"
+          },
+          "answer": {
+            "type": "choice",
+            "value": "a"
+          },
+          "hint": {
+            "fr": "Observe la définition et les propriétés, pas l’orientation du dessin.",
+            "en": "Look at the definition and properties, not the drawing’s orientation.",
+            "ar": "لاحظ التعريف والخصائص لا اتجاه الرسم."
+          },
+          "explanation": {
+            "fr": "Rayon",
+            "en": "Radius",
+            "ar": "نصف القطر"
+          },
+          "source": "reference",
+          "choices": [
+            {
+              "id": "a",
+              "label": {
+                "fr": "Rayon",
+                "en": "Radius",
+                "ar": "نصف القطر"
+              }
+            },
+            {
+              "id": "b",
+              "label": {
+                "fr": "Diamètre",
+                "en": "Diameter",
+                "ar": "القطر"
+              }
+            }
+          ],
+          "id": "g04_e13",
+          "level": 3
+        },
+        {
+          "skill_id": "g04_measure",
+          "operation": "divide_exact",
+          "params": {
+            "a": 70,
+            "b": 2,
+            "context": "circle_radius",
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Le diamètre mesure 70 cm. Quel est le rayon en cm ?",
+            "en": "The diameter is 70 cm. What is the radius in cm?",
+            "ar": "القطر 70 cm. ما طول نصف القطر بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "35"
+          },
+          "hint": {
+            "fr": "Un diamètre est égal à 2 rayons.",
+            "en": "A diameter equals 2 radii.",
+            "ar": "القطر يساوي ضعفي نصف القطر."
+          },
+          "explanation": {
+            "fr": "70 ÷ 2 = 35 cm",
+            "en": "70 ÷ 2 = 35 cm",
+            "ar": "70 ÷ 2 = 35 cm"
+          },
+          "source": "reference",
+          "id": "g04_e14",
+          "level": 3
+        },
+        {
+          "skill_id": "g04_measure",
+          "operation": "multiply",
+          "params": {
+            "a": 2,
+            "b": 40,
+            "context": "circle_diameter",
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Le rayon mesure 40 cm. Quel est le diamètre en cm ?",
+            "en": "The radius is 40 cm. What is the diameter in cm?",
+            "ar": "نصف القطر 40 cm. ما طول القطر بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "80"
+          },
+          "hint": {
+            "fr": "Un diamètre est égal à 2 rayons.",
+            "en": "A diameter equals 2 radii.",
+            "ar": "القطر يساوي ضعفي نصف القطر."
+          },
+          "explanation": {
+            "fr": "2 × 40 = 80 cm",
+            "en": "2 × 40 = 80 cm",
+            "ar": "2 × 40 = 80 cm"
+          },
+          "source": "reference",
+          "id": "g04_e15",
+          "level": 3
+        }
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "skill_id": "g04_properties",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "Qu’est-ce qui contient l’intérieur du cercle ?",
+        "en": "Which contains the interior of the circle?",
+        "ar": "ما الذي يشمل داخل الدائرة؟"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "Le disque",
+            "en": "The disk",
+            "ar": "القرص"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "Le cercle seul",
+            "en": "The circle alone",
+            "ar": "الدائرة وحدها"
+          }
+        }
+      ],
+      "correct_choice_id": "a",
+      "remediation": {
+        "fr": "Le cercle est le contour ; le disque contient le contour et tout l’intérieur. Le rayon relie le centre au cercle. Le diamètre passe par le centre et vaut 2 rayons.",
+        "en": "A circle is the boundary; the disk includes the boundary and interior. The radius joins the centre to the circle. A diameter passes through the centre and equals 2 radii.",
+        "ar": "الدائرة هي المحيط، والقرص يشمل المحيط والداخل. نصف القطر يصل المركز بالدائرة. القطر يمر بالمركز ويساوي ضعفي نصف القطر."
+      }
+    },
+    {
+      "skill_id": "g04_measure",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "Le rayon mesure 2 cm. Quel est le diamètre en cm ?",
+        "en": "The radius is 2 cm. What is the diameter in cm?",
+        "ar": "نصف القطر 2 cm. ما طول القطر بوحدة cm؟"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "1",
+            "en": "1",
+            "ar": "1"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "2",
+            "en": "2",
+            "ar": "2"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "fr": "4",
+            "en": "4",
+            "ar": "4"
+          }
+        }
+      ],
+      "correct_choice_id": "c",
+      "remediation": {
+        "fr": "2 × 2 = 4 cm",
+        "en": "2 × 2 = 4 cm",
+        "ar": "2 × 2 = 4 cm"
+      }
+    }
+  ],
+  "bonus": {
+    "id": "bonus_g04",
+    "title": {
+      "fr": "La fontaine ronde",
+      "en": "Round fountain",
+      "ar": "النافورة المستديرة"
+    },
+    "instructions": {
+      "fr": "Résous les deux énigmes pour aider le monde et débloquer ta récompense.",
+      "en": "Solve both puzzles to help the world and unlock your reward.",
+      "ar": "حل اللغزين لمساعدة العالم وفتح مكافأتك."
+    },
+    "exercises": [
+      {
+        "skill_id": "g04_properties",
+        "operation": "shape_property",
+        "params": {
+          "fact_id": "diameter_def"
+        },
+        "question": {
+          "fr": "Quel segment relie deux points du cercle en passant par le centre ?",
+          "en": "Which segment joins two points of the circle through the centre?",
+          "ar": "ما القطعة التي تصل نقطتين على الدائرة وتمر بالمركز؟"
+        },
+        "answer": {
+          "type": "choice",
+          "value": "b"
+        },
+        "hint": {
+          "fr": "Observe la définition et les propriétés, pas l’orientation du dessin.",
+          "en": "Look at the definition and properties, not the drawing’s orientation.",
+          "ar": "لاحظ التعريف والخصائص لا اتجاه الرسم."
+        },
+        "explanation": {
+          "fr": "Diamètre",
+          "en": "Diameter",
+          "ar": "القطر"
+        },
+        "source": "reference",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Rayon",
+              "en": "Radius",
+              "ar": "نصف القطر"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Diamètre",
+              "en": "Diameter",
+              "ar": "القطر"
+            }
+          }
+        ],
+        "id": "g04_e16",
+        "level": 3
+      },
+      {
+        "skill_id": "g04_measure",
+        "operation": "divide_exact",
+        "params": {
+          "a": 94,
+          "b": 2,
+          "context": "circle_radius",
+          "unit": "cm"
+        },
+        "question": {
+          "fr": "Le diamètre mesure 94 cm. Quel est le rayon en cm ?",
+          "en": "The diameter is 94 cm. What is the radius in cm?",
+          "ar": "القطر 94 cm. ما طول نصف القطر بوحدة cm؟"
+        },
+        "answer": {
+          "type": "integer",
+          "value": "47"
+        },
+        "hint": {
+          "fr": "Un diamètre est égal à 2 rayons.",
+          "en": "A diameter equals 2 radii.",
+          "ar": "القطر يساوي ضعفي نصف القطر."
+        },
+        "explanation": {
+          "fr": "94 ÷ 2 = 47 cm",
+          "en": "94 ÷ 2 = 47 cm",
+          "ar": "94 ÷ 2 = 47 cm"
+        },
+        "source": "reference",
+        "id": "g04_e17",
+        "level": 3
+      }
+    ],
+    "reward_id": "reward_g04",
+    "reward_name": {
+      "fr": "Gardien du cercle",
+      "en": "Circle guardian",
+      "ar": "حارس الدائرة"
+    }
+  }
+}

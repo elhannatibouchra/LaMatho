@@ -1,0 +1,420 @@
+[
+  {
+    "id": "g01_perimeter",
+    "course_id": "G01",
+    "skill_id": "g01_perimeter",
+    "operations": [
+      "perimeter"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/G01/g01_perimeter.json"
+  },
+  {
+    "id": "g01_properties",
+    "course_id": "G01",
+    "skill_id": "g01_properties",
+    "operations": [
+      "angles",
+      "equal",
+      "identify",
+      "sides",
+      "vertices"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/G01/g01_properties.json"
+  },
+  {
+    "id": "m01_convert",
+    "course_id": "M01",
+    "skill_id": "m01_convert",
+    "operations": [
+      "convert"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/M01/m01_convert.json"
+  },
+  {
+    "id": "n01_compare",
+    "course_id": "N01",
+    "skill_id": "n01_compare",
+    "operations": [
+      "max",
+      "middle",
+      "min"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/N01/n01_compare.json"
+  },
+  {
+    "id": "n01_compose",
+    "course_id": "N01",
+    "skill_id": "n01_compose",
+    "operations": [
+      "compose"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/N01/n01_compose.json"
+  },
+  {
+    "id": "n01_place",
+    "course_id": "N01",
+    "skill_id": "n01_place",
+    "operations": [
+      "decompose",
+      "place"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/N01/n01_place.json"
+  },
+  {
+    "id": "n01_read",
+    "course_id": "N01",
+    "skill_id": "n01_read",
+    "operations": [
+      "read"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/N01/n01_read.json"
+  },
+  {
+    "id": "n02_add",
+    "course_id": "N02",
+    "skill_id": "n02_add",
+    "operations": [
+      "add"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/N02/n02_add.json"
+  },
+  {
+    "id": "n02_sub",
+    "course_id": "N02",
+    "skill_id": "n02_sub",
+    "operations": [
+      "subtract"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/N02/n02_sub.json"
+  },
+  {
+    "id": "n03_divide",
+    "course_id": "N03",
+    "skill_id": "n03_divide",
+    "operations": [
+      "divide_exact",
+      "division_remainder"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/N03/n03_divide.json"
+  },
+  {
+    "id": "n03_multiply",
+    "course_id": "N03",
+    "skill_id": "n03_multiply",
+    "operations": [
+      "multiply"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/N03/n03_multiply.json"
+  },
+  {
+    "id": "n04_calculate",
+    "course_id": "N04",
+    "skill_id": "n04_calculate",
+    "operations": [
+      "fraction_add",
+      "fraction_subtract"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/N04/n04_calculate.json"
+  },
+  {
+    "id": "n04_compare",
+    "course_id": "N04",
+    "skill_id": "n04_compare",
+    "operations": [
+      "compare_fraction"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/N04/n04_compare.json"
+  },
+  {
+    "id": "n05_calculate",
+    "course_id": "N05",
+    "skill_id": "n05_calculate",
+    "operations": [
+      "decimal_add",
+      "decimal_subtract"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/N05/n05_calculate.json"
+  },
+  {
+    "id": "n05_compare",
+    "course_id": "N05",
+    "skill_id": "n05_compare",
+    "operations": [
+      "compare_decimal"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/N05/n05_compare.json"
+  },
+  {
+    "id": "g02_perimeter",
+    "course_id": "G02",
+    "skill_id": "g02_perimeter",
+    "operations": [
+      "add"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/G02/g02_perimeter.json"
+  },
+  {
+    "id": "g02_properties",
+    "course_id": "G02",
+    "skill_id": "g02_properties",
+    "operations": [
+      "shape_property"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/G02/g02_properties.json"
+  },
+  {
+    "id": "g03_perimeter",
+    "course_id": "G03",
+    "skill_id": "g03_perimeter",
+    "operations": [
+      "add",
+      "multiply"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/G03/g03_perimeter.json"
+  },
+  {
+    "id": "g03_properties",
+    "course_id": "G03",
+    "skill_id": "g03_properties",
+    "operations": [
+      "shape_property"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/G03/g03_properties.json"
+  },
+  {
+    "id": "g04_measure",
+    "course_id": "G04",
+    "skill_id": "g04_measure",
+    "operations": [
+      "divide_exact",
+      "multiply"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/G04/g04_measure.json"
+  },
+  {
+    "id": "g04_properties",
+    "course_id": "G04",
+    "skill_id": "g04_properties",
+    "operations": [
+      "shape_property"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/G04/g04_properties.json"
+  },
+  {
+    "id": "g05_cube",
+    "course_id": "G05",
+    "skill_id": "g05_cube",
+    "operations": [
+      "shape_property"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/G05/g05_cube.json"
+  },
+  {
+    "id": "g05_pyramid",
+    "course_id": "G05",
+    "skill_id": "g05_pyramid",
+    "operations": [
+      "shape_property"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/G05/g05_pyramid.json"
+  },
+  {
+    "id": "m02_convert",
+    "course_id": "M02",
+    "skill_id": "m02_convert",
+    "operations": [
+      "unit_convert"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/M02/m02_convert.json"
+  },
+  {
+    "id": "m03_convert",
+    "course_id": "M03",
+    "skill_id": "m03_convert",
+    "operations": [
+      "unit_convert"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/M03/m03_convert.json"
+  },
+  {
+    "id": "m04_convert",
+    "course_id": "M04",
+    "skill_id": "m04_convert",
+    "operations": [
+      "unit_convert"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/M04/m04_convert.json"
+  },
+  {
+    "id": "m04_duration",
+    "course_id": "M04",
+    "skill_id": "m04_duration",
+    "operations": [
+      "subtract"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/M04/m04_duration.json"
+  },
+  {
+    "id": "m05_rectangle",
+    "course_id": "M05",
+    "skill_id": "m05_rectangle",
+    "operations": [
+      "area_rectangle"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/M05/m05_rectangle.json"
+  },
+  {
+    "id": "m05_square",
+    "course_id": "M05",
+    "skill_id": "m05_square",
+    "operations": [
+      "area_square"
+    ],
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "file": "knowledge/M05/m05_square.json"
+  }
+]

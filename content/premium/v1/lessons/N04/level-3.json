@@ -1,0 +1,605 @@
+{
+  "schema_version": "premium-1",
+  "course_id": "N04",
+  "level": 3,
+  "concepts": [
+    {
+      "id": "3.0",
+      "title": {
+        "fr": "Comparer des fractions",
+        "en": "Compare fractions",
+        "ar": "مقارنة الكسور"
+      },
+      "introduction": {
+        "fr": "Une fraction décrit des parts égales d’un même tout. Le nombre en bas indique en combien de parts on le coupe (dénominateur). Celui du haut dit combien de parts on prend (numérateur).",
+        "en": "A fraction describes equal parts of the same whole. The bottom number says how many equal parts (denominator). The top number says how many we take (numerator).",
+        "ar": "يصف الكسر أجزاء متساوية من كل واحد. العدد أسفل الخط هو المقام ويبيّن عدد الأجزاء. العدد أعلاه هو البسط ويبيّن كم جزءًا نأخذ."
+      },
+      "problem": {
+        "fr": "Compare 2/3 et 3/5. Choisis le signe.",
+        "en": "Compare 2/3 and 3/5. Choose the sign.",
+        "ar": "قارن 2/3 و3/5. اختر الرمز."
+      },
+      "skill_id": "n04_compare",
+      "operation": "compare_fraction",
+      "variant": "compare_fraction",
+      "stages": [
+        {
+          "text": {
+            "fr": "Une fraction décrit des parts égales d’un même tout. Le nombre en bas indique en combien de parts on le coupe (dénominateur). Celui du haut dit combien de parts on prend (numérateur).",
+            "en": "A fraction describes equal parts of the same whole. The bottom number says how many equal parts (denominator). The top number says how many we take (numerator).",
+            "ar": "يصف الكسر أجزاء متساوية من كل واحد. العدد أسفل الخط هو المقام ويبيّن عدد الأجزاء. العدد أعلاه هو البسط ويبيّن كم جزءًا نأخذ."
+          },
+          "visual": {
+            "kind": "fraction_pair",
+            "spec": {
+              "skill_id": "n04_compare",
+              "operation": "compare_fraction",
+              "params": {
+                "a": "2/3",
+                "b": "3/5"
+              }
+            },
+            "values": [
+              "2/3",
+              "3/5"
+            ],
+            "common_denominator": 15,
+            "common_numerators": [
+              10,
+              9
+            ],
+            "operation": "compare_fraction"
+          }
+        },
+        {
+          "text": {
+            "fr": "Les deux touts ont la même taille. Fais des parts de taille identique : 15 parts dans chaque tout. Le nombre de parts coloriées peut changer, mais pas la quantité.",
+            "en": "Both wholes are the same size. Make equal-sized pieces: 15 in each whole. The count of coloured parts may change, but the amount does not.",
+            "ar": "الكلان متساويان. كوّن أجزاء من الحجم نفسه: 15 جزءًا في كل واحد. قد يتغيّر عدد الأجزاء الملونة لكن الكمية ثابتة."
+          },
+          "visual": {
+            "kind": "fraction_pair",
+            "spec": {
+              "skill_id": "n04_compare",
+              "operation": "compare_fraction",
+              "params": {
+                "a": "2/3",
+                "b": "3/5"
+              }
+            },
+            "values": [
+              "2/3",
+              "3/5"
+            ],
+            "common_denominator": 15,
+            "common_numerators": [
+              10,
+              9
+            ],
+            "operation": "compare_fraction",
+            "common": true
+          },
+          "equation": "2/3 = 10/15 ; 3/5 = 9/15",
+          "action": {
+            "kind": "partition_equal"
+          }
+        },
+        {
+          "text": {
+            "fr": "Compare les quantités coloriées. Comme les parts sont de même taille, compare les nombres du haut.",
+            "en": "Compare shaded amounts. Since pieces have equal size, compare the top numbers.",
+            "ar": "قارن الكميات الملونة. بما أن الأجزاء متساوية الحجم فقارن البسطين."
+          },
+          "visual": {
+            "kind": "fraction_pair",
+            "spec": {
+              "skill_id": "n04_compare",
+              "operation": "compare_fraction",
+              "params": {
+                "a": "2/3",
+                "b": "3/5"
+              }
+            },
+            "values": [
+              "2/3",
+              "3/5"
+            ],
+            "common_denominator": 15,
+            "common_numerators": [
+              10,
+              9
+            ],
+            "operation": "compare_fraction",
+            "common": true
+          },
+          "equation": "10/15 > 9/15"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Compare 5/6 et 7/9. Choisis le signe.",
+          "en": "Compare 5/6 and 7/9. Choose the sign.",
+          "ar": "قارن 5/6 و7/9. اختر الرمز."
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "<",
+            "label": {
+              "fr": "<",
+              "en": "<",
+              "ar": "<"
+            }
+          },
+          {
+            "id": "=",
+            "label": {
+              "fr": "=",
+              "en": "=",
+              "ar": "="
+            }
+          },
+          {
+            "id": ">",
+            "label": {
+              "fr": ">",
+              "en": ">",
+              "ar": ">"
+            }
+          }
+        ],
+        "interaction": {
+          "kind": "fraction_pair",
+          "values": [
+            "5/6",
+            "7/9"
+          ]
+        }
+      },
+      "recap": {
+        "fr": "Superpose deux bandes de même taille puis compare les longueurs coloriées.",
+        "en": "Overlay equal-length strips and compare coloured lengths.",
+        "ar": "قارن شريطين متساويين حسب طول الجزء الملوّن."
+      },
+      "learning_outcome": {
+        "fr": "Comparer des fractions",
+        "en": "Compare fractions",
+        "ar": "مقارنة الكسور"
+      },
+      "review_status": "reference"
+    },
+    {
+      "id": "3.1",
+      "title": {
+        "fr": "Ajouter des fractions",
+        "en": "Add fractions",
+        "ar": "جمع الكسور"
+      },
+      "introduction": {
+        "fr": "On réunit ou retire des morceaux du même tout. Pour compter les morceaux, ils doivent avoir la même taille. On ne change pas la taille des parts en additionnant les quantités.",
+        "en": "We join or remove pieces of the same whole. To count pieces, they must have the same size. Adding amounts does not change piece size.",
+        "ar": "نجمع أو نحذف أجزاء من الكل نفسه. لكي نعدّها يجب أن تكون من الحجم نفسه. جمع الكميات لا يغيّر حجم الأجزاء."
+      },
+      "problem": {
+        "fr": "Calcule 3/4 + 1/6.",
+        "en": "Work out 3/4 + 1/6.",
+        "ar": "احسب 3/4 + 1/6."
+      },
+      "skill_id": "n04_calculate",
+      "operation": "fraction_add",
+      "variant": "fraction_add",
+      "stages": [
+        {
+          "text": {
+            "fr": "On réunit ou retire des morceaux du même tout. Pour compter les morceaux, ils doivent avoir la même taille. On ne change pas la taille des parts en additionnant les quantités.",
+            "en": "We join or remove pieces of the same whole. To count pieces, they must have the same size. Adding amounts does not change piece size.",
+            "ar": "نجمع أو نحذف أجزاء من الكل نفسه. لكي نعدّها يجب أن تكون من الحجم نفسه. جمع الكميات لا يغيّر حجم الأجزاء."
+          },
+          "visual": {
+            "kind": "fraction_pair",
+            "spec": {
+              "skill_id": "n04_calculate",
+              "operation": "fraction_add",
+              "params": {
+                "a": "3/4",
+                "b": "1/6"
+              }
+            },
+            "values": [
+              "3/4",
+              "1/6"
+            ],
+            "common_denominator": 12,
+            "common_numerators": [
+              9,
+              2
+            ],
+            "operation": "fraction_add"
+          }
+        },
+        {
+          "text": {
+            "fr": "Les deux touts ont la même taille. Fais des parts de taille identique : 12 parts dans chaque tout. Le nombre de parts coloriées peut changer, mais pas la quantité.",
+            "en": "Both wholes are the same size. Make equal-sized pieces: 12 in each whole. The count of coloured parts may change, but the amount does not.",
+            "ar": "الكلان متساويان. كوّن أجزاء من الحجم نفسه: 12 جزءًا في كل واحد. قد يتغيّر عدد الأجزاء الملونة لكن الكمية ثابتة."
+          },
+          "visual": {
+            "kind": "fraction_pair",
+            "spec": {
+              "skill_id": "n04_calculate",
+              "operation": "fraction_add",
+              "params": {
+                "a": "3/4",
+                "b": "1/6"
+              }
+            },
+            "values": [
+              "3/4",
+              "1/6"
+            ],
+            "common_denominator": 12,
+            "common_numerators": [
+              9,
+              2
+            ],
+            "operation": "fraction_add",
+            "common": true
+          },
+          "equation": "3/4 = 9/12 ; 1/6 = 2/12",
+          "action": {
+            "kind": "partition_equal"
+          }
+        },
+        {
+          "text": {
+            "fr": "Réunis les parts pour ajouter ou enlève-les pour soustraire. Garde la même taille de part. Simplifie le résultat si possible.",
+            "en": "Join pieces to add or remove them to subtract. Keep the same piece size. Simplify the result if possible.",
+            "ar": "اجمع الأجزاء للجمع أو احذفها للطرح. احتفظ بحجم الجزء نفسه واختصر الناتج إن أمكن."
+          },
+          "visual": {
+            "kind": "fraction_pair",
+            "spec": {
+              "skill_id": "n04_calculate",
+              "operation": "fraction_add",
+              "params": {
+                "a": "3/4",
+                "b": "1/6"
+              }
+            },
+            "values": [
+              "3/4",
+              "1/6"
+            ],
+            "common_denominator": 12,
+            "common_numerators": [
+              9,
+              2
+            ],
+            "operation": "fraction_add",
+            "common": true,
+            "result_parts": 11
+          },
+          "equation": "9/12 + 2/12 = 11/12 = 11/12"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Calcule 2/5 + 1/10.",
+          "en": "Work out 2/5 + 1/10.",
+          "ar": "احسب 2/5 + 1/10."
+        },
+        "answer_type": "fraction",
+        "choices": [],
+        "interaction": {
+          "kind": "fraction_pair",
+          "values": [
+            "2/5",
+            "1/10"
+          ],
+          "operation": "fraction_add"
+        }
+      },
+      "recap": {
+        "fr": "Garde le découpage du tout et compte uniquement les parts.",
+        "en": "Keep the same partition and count only pieces.",
+        "ar": "احتفظ بتقسيم الكل وعدّ الأجزاء فقط."
+      },
+      "learning_outcome": {
+        "fr": "Additionner et soustraire des fractions",
+        "en": "Add and subtract fractions",
+        "ar": "جمع الكسور وطرحها"
+      },
+      "review_status": "reference"
+    },
+    {
+      "id": "3.2",
+      "title": {
+        "fr": "Retirer des fractions",
+        "en": "Subtract fractions",
+        "ar": "طرح الكسور"
+      },
+      "introduction": {
+        "fr": "On réunit ou retire des morceaux du même tout. Pour compter les morceaux, ils doivent avoir la même taille. On ne change pas la taille des parts en additionnant les quantités.",
+        "en": "We join or remove pieces of the same whole. To count pieces, they must have the same size. Adding amounts does not change piece size.",
+        "ar": "نجمع أو نحذف أجزاء من الكل نفسه. لكي نعدّها يجب أن تكون من الحجم نفسه. جمع الكميات لا يغيّر حجم الأجزاء."
+      },
+      "problem": {
+        "fr": "Calcule 7/8 − 1/4.",
+        "en": "Work out 7/8 − 1/4.",
+        "ar": "احسب 7/8 − 1/4."
+      },
+      "skill_id": "n04_calculate",
+      "operation": "fraction_subtract",
+      "variant": "fraction_subtract",
+      "stages": [
+        {
+          "text": {
+            "fr": "On réunit ou retire des morceaux du même tout. Pour compter les morceaux, ils doivent avoir la même taille. On ne change pas la taille des parts en additionnant les quantités.",
+            "en": "We join or remove pieces of the same whole. To count pieces, they must have the same size. Adding amounts does not change piece size.",
+            "ar": "نجمع أو نحذف أجزاء من الكل نفسه. لكي نعدّها يجب أن تكون من الحجم نفسه. جمع الكميات لا يغيّر حجم الأجزاء."
+          },
+          "visual": {
+            "kind": "fraction_pair",
+            "spec": {
+              "skill_id": "n04_calculate",
+              "operation": "fraction_subtract",
+              "params": {
+                "a": "7/8",
+                "b": "1/4"
+              }
+            },
+            "values": [
+              "7/8",
+              "1/4"
+            ],
+            "common_denominator": 8,
+            "common_numerators": [
+              7,
+              2
+            ],
+            "operation": "fraction_subtract"
+          }
+        },
+        {
+          "text": {
+            "fr": "Les deux touts ont la même taille. Fais des parts de taille identique : 8 parts dans chaque tout. Le nombre de parts coloriées peut changer, mais pas la quantité.",
+            "en": "Both wholes are the same size. Make equal-sized pieces: 8 in each whole. The count of coloured parts may change, but the amount does not.",
+            "ar": "الكلان متساويان. كوّن أجزاء من الحجم نفسه: 8 جزءًا في كل واحد. قد يتغيّر عدد الأجزاء الملونة لكن الكمية ثابتة."
+          },
+          "visual": {
+            "kind": "fraction_pair",
+            "spec": {
+              "skill_id": "n04_calculate",
+              "operation": "fraction_subtract",
+              "params": {
+                "a": "7/8",
+                "b": "1/4"
+              }
+            },
+            "values": [
+              "7/8",
+              "1/4"
+            ],
+            "common_denominator": 8,
+            "common_numerators": [
+              7,
+              2
+            ],
+            "operation": "fraction_subtract",
+            "common": true
+          },
+          "equation": "7/8 = 7/8 ; 1/4 = 2/8",
+          "action": {
+            "kind": "partition_equal"
+          }
+        },
+        {
+          "text": {
+            "fr": "Réunis les parts pour ajouter ou enlève-les pour soustraire. Garde la même taille de part. Simplifie le résultat si possible.",
+            "en": "Join pieces to add or remove them to subtract. Keep the same piece size. Simplify the result if possible.",
+            "ar": "اجمع الأجزاء للجمع أو احذفها للطرح. احتفظ بحجم الجزء نفسه واختصر الناتج إن أمكن."
+          },
+          "visual": {
+            "kind": "fraction_pair",
+            "spec": {
+              "skill_id": "n04_calculate",
+              "operation": "fraction_subtract",
+              "params": {
+                "a": "7/8",
+                "b": "1/4"
+              }
+            },
+            "values": [
+              "7/8",
+              "1/4"
+            ],
+            "common_denominator": 8,
+            "common_numerators": [
+              7,
+              2
+            ],
+            "operation": "fraction_subtract",
+            "common": true,
+            "result_parts": 5
+          },
+          "equation": "7/8 − 2/8 = 5/8 = 5/8"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Calcule 5/6 − 1/4.",
+          "en": "Work out 5/6 − 1/4.",
+          "ar": "احسب 5/6 − 1/4."
+        },
+        "answer_type": "fraction",
+        "choices": [],
+        "interaction": {
+          "kind": "fraction_pair",
+          "values": [
+            "5/6",
+            "1/4"
+          ],
+          "operation": "fraction_subtract"
+        }
+      },
+      "recap": {
+        "fr": "Garde le découpage du tout et compte uniquement les parts.",
+        "en": "Keep the same partition and count only pieces.",
+        "ar": "احتفظ بتقسيم الكل وعدّ الأجزاء فقط."
+      },
+      "learning_outcome": {
+        "fr": "Additionner et soustraire des fractions",
+        "en": "Add and subtract fractions",
+        "ar": "جمع الكسور وطرحها"
+      },
+      "review_status": "reference"
+    },
+    {
+      "id": "3.3",
+      "title": {
+        "fr": "Ajouter au-delà de 1",
+        "en": "Add beyond 1",
+        "ar": "جمع يتجاوز 1"
+      },
+      "introduction": {
+        "fr": "On réunit ou retire des morceaux du même tout. Pour compter les morceaux, ils doivent avoir la même taille. On ne change pas la taille des parts en additionnant les quantités.",
+        "en": "We join or remove pieces of the same whole. To count pieces, they must have the same size. Adding amounts does not change piece size.",
+        "ar": "نجمع أو نحذف أجزاء من الكل نفسه. لكي نعدّها يجب أن تكون من الحجم نفسه. جمع الكميات لا يغيّر حجم الأجزاء."
+      },
+      "problem": {
+        "fr": "Calcule 4/5 + 2/3.",
+        "en": "Work out 4/5 + 2/3.",
+        "ar": "احسب 4/5 + 2/3."
+      },
+      "skill_id": "n04_calculate",
+      "operation": "fraction_add",
+      "variant": "fraction_add_over_one",
+      "stages": [
+        {
+          "text": {
+            "fr": "On réunit ou retire des morceaux du même tout. Pour compter les morceaux, ils doivent avoir la même taille. On ne change pas la taille des parts en additionnant les quantités.",
+            "en": "We join or remove pieces of the same whole. To count pieces, they must have the same size. Adding amounts does not change piece size.",
+            "ar": "نجمع أو نحذف أجزاء من الكل نفسه. لكي نعدّها يجب أن تكون من الحجم نفسه. جمع الكميات لا يغيّر حجم الأجزاء."
+          },
+          "visual": {
+            "kind": "fraction_pair",
+            "spec": {
+              "skill_id": "n04_calculate",
+              "operation": "fraction_add",
+              "params": {
+                "a": "4/5",
+                "b": "2/3"
+              }
+            },
+            "values": [
+              "4/5",
+              "2/3"
+            ],
+            "common_denominator": 15,
+            "common_numerators": [
+              12,
+              10
+            ],
+            "operation": "fraction_add"
+          }
+        },
+        {
+          "text": {
+            "fr": "Les deux touts ont la même taille. Fais des parts de taille identique : 15 parts dans chaque tout. Le nombre de parts coloriées peut changer, mais pas la quantité.",
+            "en": "Both wholes are the same size. Make equal-sized pieces: 15 in each whole. The count of coloured parts may change, but the amount does not.",
+            "ar": "الكلان متساويان. كوّن أجزاء من الحجم نفسه: 15 جزءًا في كل واحد. قد يتغيّر عدد الأجزاء الملونة لكن الكمية ثابتة."
+          },
+          "visual": {
+            "kind": "fraction_pair",
+            "spec": {
+              "skill_id": "n04_calculate",
+              "operation": "fraction_add",
+              "params": {
+                "a": "4/5",
+                "b": "2/3"
+              }
+            },
+            "values": [
+              "4/5",
+              "2/3"
+            ],
+            "common_denominator": 15,
+            "common_numerators": [
+              12,
+              10
+            ],
+            "operation": "fraction_add",
+            "common": true
+          },
+          "equation": "4/5 = 12/15 ; 2/3 = 10/15",
+          "action": {
+            "kind": "partition_equal"
+          }
+        },
+        {
+          "text": {
+            "fr": "Réunis les parts pour ajouter ou enlève-les pour soustraire. Garde la même taille de part. Simplifie le résultat si possible.",
+            "en": "Join pieces to add or remove them to subtract. Keep the same piece size. Simplify the result if possible.",
+            "ar": "اجمع الأجزاء للجمع أو احذفها للطرح. احتفظ بحجم الجزء نفسه واختصر الناتج إن أمكن."
+          },
+          "visual": {
+            "kind": "fraction_pair",
+            "spec": {
+              "skill_id": "n04_calculate",
+              "operation": "fraction_add",
+              "params": {
+                "a": "4/5",
+                "b": "2/3"
+              }
+            },
+            "values": [
+              "4/5",
+              "2/3"
+            ],
+            "common_denominator": 15,
+            "common_numerators": [
+              12,
+              10
+            ],
+            "operation": "fraction_add",
+            "common": true,
+            "result_parts": 22
+          },
+          "equation": "12/15 + 10/15 = 22/15 = 22/15"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Calcule 7/8 + 3/4.",
+          "en": "Work out 7/8 + 3/4.",
+          "ar": "احسب 7/8 + 3/4."
+        },
+        "answer_type": "fraction",
+        "choices": [],
+        "interaction": {
+          "kind": "fraction_pair",
+          "values": [
+            "7/8",
+            "3/4"
+          ],
+          "operation": "fraction_add"
+        }
+      },
+      "recap": {
+        "fr": "Garde le découpage du tout et compte uniquement les parts.",
+        "en": "Keep the same partition and count only pieces.",
+        "ar": "احتفظ بتقسيم الكل وعدّ الأجزاء فقط."
+      },
+      "learning_outcome": {
+        "fr": "Additionner et soustraire des fractions",
+        "en": "Add and subtract fractions",
+        "ar": "جمع الكسور وطرحها"
+      },
+      "review_status": "reference",
+      "variant_label": "fraction_add_over_one"
+    }
+  ],
+  "units": {},
+  "review_status": "reference"
+}

@@ -1,0 +1,696 @@
+{
+  "schema_version": "premium-1",
+  "id": "n01_compose",
+  "review_status": "reference",
+  "course_id": "N01",
+  "skill_id": "n01_compose",
+  "operations": [
+    "compose"
+  ],
+  "levels": [
+    1,
+    2,
+    3
+  ],
+  "prerequisite_ids": [],
+  "definition": {
+    "fr": "On peut réunir des centaines, des dizaines et des unités pour former un seul nombre. Une place sans objet est notée 0.",
+    "en": "We can join hundreds, tens and ones to build one number. A place with no objects is written 0.",
+    "ar": "نجمع المئات والعشرات والآحاد لنكوّن عددًا واحدًا. نكتب 0 في المنزلة الخالية."
+  },
+  "vocabulary": [
+    {
+      "term": {
+        "fr": "Construire un nombre",
+        "en": "Build a number",
+        "ar": "تركيب عدد"
+      },
+      "definition": {
+        "fr": "On peut réunir des centaines, des dizaines et des unités pour former un seul nombre. Une place sans objet est notée 0.",
+        "en": "We can join hundreds, tens and ones to build one number. A place with no objects is written 0.",
+        "ar": "نجمع المئات والعشرات والآحاد لنكوّن عددًا واحدًا. نكتب 0 في المنزلة الخالية."
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "n01_compose.columns",
+      "representation": "place_digits",
+      "explanation": {
+        "fr": "Range chaque quantité dans sa colonne. Écris le nombre de groupes dans chaque case, puis lis les chiffres de gauche à droite.",
+        "en": "Put each amount in its column. Write the number of groups in each box, then read digits left to right.",
+        "ar": "ضع كل كمية في منزلتها. اكتب عدد المجموعات في كل خانة ثم اقرأ الأرقام من اليسار إلى اليمين."
+      },
+      "conditions": {
+        "operations": [
+          "compose"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Comment écrire une colonne sans dizaine ?",
+        "en": "How do we write a column with no tens?",
+        "ar": "كيف نكتب منزلة لا تحتوي على عشرات؟"
+      }
+    },
+    {
+      "id": "n01_compose.sum",
+      "representation": "base10_groups",
+      "explanation": {
+        "fr": "Additionne les valeurs, en commençant par la plus grande. Garde les zéros qui indiquent les places vides.",
+        "en": "Add the values, starting with the largest. Keep zeros that show empty places.",
+        "ar": "اجمع القيم بدءًا من الأكبر. احتفظ بالأصفار التي تدل على المنازل الفارغة."
+      },
+      "conditions": {
+        "operations": [
+          "compose"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Comment écrire une colonne sans dizaine ?",
+        "en": "How do we write a column with no tens?",
+        "ar": "كيف نكتب منزلة لا تحتوي على عشرات؟"
+      }
+    },
+    {
+      "id": "n01_compose.reverse",
+      "representation": "place_digits",
+      "explanation": {
+        "fr": "Écris ton nombre, puis sépare-le à nouveau en valeurs. Tu dois retrouver les quantités données au début.",
+        "en": "Write your number, then split it back into place values. You should get the original amounts.",
+        "ar": "اكتب عددك ثم فكّكه من جديد إلى قيم المنازل. يجب أن تستعيد الكميات الأولى."
+      },
+      "conditions": {
+        "operations": [
+          "compose"
+        ],
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "requires_exact_context": true,
+        "representation_must_match_operation": true
+      },
+      "verification": {
+        "fr": "Comment écrire une colonne sans dizaine ?",
+        "en": "How do we write a column with no tens?",
+        "ar": "كيف نكتب منزلة لا تحتوي على عشرات؟"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "level": 1,
+      "concept_id": "1.4",
+      "operation": "compose",
+      "variant": "compose_integer",
+      "candidate": {
+        "skill": "n01_compose",
+        "kind": "compose",
+        "values": [
+          246
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n01_compose",
+        "operation": "compose_integer",
+        "params": {
+          "parts": [
+            200,
+            40,
+            6
+          ]
+        }
+      },
+      "expected": "246",
+      "representation": "place_digits",
+      "method_id": "n01_compose.columns"
+    },
+    {
+      "level": 2,
+      "concept_id": "2.4",
+      "operation": "compose",
+      "variant": "compose_integer",
+      "candidate": {
+        "skill": "n01_compose",
+        "kind": "compose",
+        "values": [
+          7308
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n01_compose",
+        "operation": "compose_integer",
+        "params": {
+          "parts": [
+            7000,
+            300,
+            8
+          ]
+        }
+      },
+      "expected": "7308",
+      "representation": "place_digits",
+      "method_id": "n01_compose.columns"
+    },
+    {
+      "level": 3,
+      "concept_id": "3.4",
+      "operation": "compose",
+      "variant": "compose_integer",
+      "candidate": {
+        "skill": "n01_compose",
+        "kind": "compose",
+        "values": [
+          520709
+        ],
+        "context": 0
+      },
+      "reference_spec": {
+        "skill_id": "n01_compose",
+        "operation": "compose_integer",
+        "params": {
+          "parts": [
+            500000,
+            20000,
+            700,
+            9
+          ]
+        }
+      },
+      "expected": "520709",
+      "representation": "place_digits",
+      "method_id": "n01_compose.columns"
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "n01_compose.common",
+      "description": {
+        "fr": "Colle les termes ou oublie les places vides.",
+        "en": "Joins terms as text or drops empty places.",
+        "ar": "يلصق الحدود أو يحذف المنازل الفارغة."
+      },
+      "not_a_diagnosis": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "n01_compose.check",
+      "question": {
+        "fr": "Comment écrire une colonne sans dizaine ?",
+        "en": "How do we write a column with no tens?",
+        "ar": "كيف نكتب منزلة لا تحتوي على عشرات؟"
+      },
+      "requires_server_check": true
+    }
+  ],
+  "remediation": [
+    {
+      "id": "n01_compose.remedy",
+      "text": {
+        "fr": "Utilise le tableau, puis vérifie par décomposition.",
+        "en": "Use the place table, then check by expanding.",
+        "ar": "استعمل جدول المنازل ثم تحقّق بالتفكيك."
+      },
+      "practice_selection": "same_operation_and_level_distinct_candidate",
+      "no_score": true
+    }
+  ],
+  "reference_dialogues": [
+    {
+      "level": 1,
+      "concept_id": "1.4",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n01_compose.columns",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "On peut réunir des centaines, des dizaines et des unités pour former un seul nombre. Une place sans objet est notée 0.",
+            "en": "We can join hundreds, tens and ones to build one number. A place with no objects is written 0.",
+            "ar": "نجمع المئات والعشرات والآحاد لنكوّن عددًا واحدًا. نكتب 0 في المنزلة الخالية."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Range chaque quantité dans sa colonne. Écris le nombre de groupes dans chaque case, puis lis les chiffres de gauche à droite.",
+            "en": "Put each amount in its column. Write the number of groups in each box, then read digits left to right.",
+            "ar": "ضع كل كمية في منزلتها. اكتب عدد المجموعات في كل خانة ثم اقرأ الأرقام من اليسار إلى اليمين."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Chaque chiffre compte pour la valeur de sa colonne. Regarde comment les groupes forment le nombre.",
+            "en": "Each digit counts for its place value. See how the groups build the number.",
+            "ar": "كل رقم يمثل قيمة منزلته. لاحظ كيف تكوّن المجموعات العدد."
+          },
+          "equation": "200 + 40 + 6 = 246",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Lis toutes les colonnes, en gardant les zéros. Décompose à nouveau pour vérifier.",
+            "en": "Read all columns, keeping zeros. Expand again to check.",
+            "ar": "اقرأ كل المنازل مع الأصفار. فكّك العدد من جديد للتحقق."
+          },
+          "equation": "246",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Quel nombre correspond à 400 + 8 ?",
+            "en": "Which number is 400 + 8?",
+            "ar": "ما العدد الموافق لـ 400 + 8؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "408"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 2,
+      "concept_id": "2.4",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n01_compose.columns",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "On peut réunir des centaines, des dizaines et des unités pour former un seul nombre. Une place sans objet est notée 0.",
+            "en": "We can join hundreds, tens and ones to build one number. A place with no objects is written 0.",
+            "ar": "نجمع المئات والعشرات والآحاد لنكوّن عددًا واحدًا. نكتب 0 في المنزلة الخالية."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Range chaque quantité dans sa colonne. Écris le nombre de groupes dans chaque case, puis lis les chiffres de gauche à droite.",
+            "en": "Put each amount in its column. Write the number of groups in each box, then read digits left to right.",
+            "ar": "ضع كل كمية في منزلتها. اكتب عدد المجموعات في كل خانة ثم اقرأ الأرقام من اليسار إلى اليمين."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Chaque chiffre compte pour la valeur de sa colonne. Regarde comment les groupes forment le nombre.",
+            "en": "Each digit counts for its place value. See how the groups build the number.",
+            "ar": "كل رقم يمثل قيمة منزلته. لاحظ كيف تكوّن المجموعات العدد."
+          },
+          "equation": "7000 + 300 + 8 = 7308",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Lis toutes les colonnes, en gardant les zéros. Décompose à nouveau pour vérifier.",
+            "en": "Read all columns, keeping zeros. Expand again to check.",
+            "ar": "اقرأ كل المنازل مع الأصفار. فكّك العدد من جديد للتحقق."
+          },
+          "equation": "7308",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Quel nombre correspond à 9000 + 20 ?",
+            "en": "Which number is 9000 + 20?",
+            "ar": "ما العدد الموافق لـ 9000 + 20؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "9020"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    },
+    {
+      "level": 3,
+      "concept_id": "3.4",
+      "intent": "steps",
+      "scenario": "fictional_editorial",
+      "method_id": "n01_compose.columns",
+      "turns": [
+        {
+          "speaker": "learner",
+          "text": {
+            "fr": "Je ne comprends pas.",
+            "en": "I do not understand.",
+            "ar": "لم أفهم."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "On peut réunir des centaines, des dizaines et des unités pour former un seul nombre. Une place sans objet est notée 0.",
+            "en": "We can join hundreds, tens and ones to build one number. A place with no objects is written 0.",
+            "ar": "نجمع المئات والعشرات والآحاد لنكوّن عددًا واحدًا. نكتب 0 في المنزلة الخالية."
+          }
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Range chaque quantité dans sa colonne. Écris le nombre de groupes dans chaque case, puis lis les chiffres de gauche à droite.",
+            "en": "Put each amount in its column. Write the number of groups in each box, then read digits left to right.",
+            "ar": "ضع كل كمية في منزلتها. اكتب عدد المجموعات في كل خانة ثم اقرأ الأرقام من اليسار إلى اليمين."
+          },
+          "equation": null,
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Chaque chiffre compte pour la valeur de sa colonne. Regarde comment les groupes forment le nombre.",
+            "en": "Each digit counts for its place value. See how the groups build the number.",
+            "ar": "كل رقم يمثل قيمة منزلته. لاحظ كيف تكوّن المجموعات العدد."
+          },
+          "equation": "500000 + 20000 + 700 + 9 = 520709",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Lis toutes les colonnes, en gardant les zéros. Décompose à nouveau pour vérifier.",
+            "en": "Read all columns, keeping zeros. Expand again to check.",
+            "ar": "اقرأ كل المنازل مع الأصفار. فكّك العدد من جديد للتحقق."
+          },
+          "equation": "520709",
+          "action": null
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Quel nombre correspond à 600000 + 4000 + 2 ?",
+            "en": "Which number is 600000 + 4000 + 2?",
+            "ar": "ما العدد الموافق لـ 600000 + 4000 + 2؟"
+          },
+          "wait_for_answer": true
+        },
+        {
+          "speaker": "learner",
+          "response": "604002"
+        },
+        {
+          "speaker": "companion",
+          "text": {
+            "fr": "Bravo ! Tu peux expliquer comment tu as trouvé ?",
+            "en": "Well done! Can you explain how you found it?",
+            "ar": "أحسنت! هل يمكنك شرح كيف وجدت الناتج؟"
+          }
+        }
+      ],
+      "expected_checks": [
+        "same_skill",
+        "correct_math",
+        "wait_for_answer",
+        "child_language",
+        "no_scored_credit"
+      ]
+    }
+  ],
+  "reviewer": null,
+  "selection_rules": {
+    "current_hint": "use_exact_operation_values_and_scene_no_answer_leak",
+    "another": "distinct_example_same_operation_and_level",
+    "explain": "different_method_then_checkpoint",
+    "exhaustion": "state_no_new_valid_method_offer_review",
+    "local": "same_quality_requirements"
+  },
+  "guided_plans": [
+    {
+      "id": "n01_compose:1.4:guided",
+      "level": 1,
+      "concept_id": "1.4",
+      "variant": "compose_integer",
+      "operation": "compose",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n01_compose",
+        "operation": "compose_integer",
+        "params": {
+          "parts": [
+            200,
+            40,
+            6
+          ]
+        }
+      },
+      "method_id": "n01_compose.columns",
+      "intro": {
+        "fr": "Quel nombre correspond à 200 + 40 + 6 ?",
+        "en": "Which number is 200 + 40 + 6?",
+        "ar": "ما العدد الموافق لـ 200 + 40 + 6؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Dans cette somme, quelle est la plus grande valeur de position parmi les termes ?",
+          "en": "In this sum, which place-value term is greatest?",
+          "ar": "في هذا المجموع، ما أكبر حد من قيم المنازل؟"
+        },
+        "answer_type": "integer",
+        "expected": "200",
+        "on_error": {
+          "fr": "Utilise le tableau, puis vérifie par décomposition.",
+          "en": "Use the place table, then check by expanding.",
+          "ar": "استعمل جدول المنازل ثم تحقّق بالتفكيك."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "1.4",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Quel nombre correspond à 400 + 8 ?",
+          "en": "Which number is 400 + 8?",
+          "ar": "ما العدد الموافق لـ 400 + 8؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "408",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Utilise le tableau, puis vérifie par décomposition.",
+          "en": "Use the place table, then check by expanding.",
+          "ar": "استعمل جدول المنازل ثم تحقّق بالتفكيك."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n01_compose.sum",
+        "n01_compose.reverse"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n01_compose:2.4:guided",
+      "level": 2,
+      "concept_id": "2.4",
+      "variant": "compose_integer",
+      "operation": "compose",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n01_compose",
+        "operation": "compose_integer",
+        "params": {
+          "parts": [
+            7000,
+            300,
+            8
+          ]
+        }
+      },
+      "method_id": "n01_compose.columns",
+      "intro": {
+        "fr": "Quel nombre correspond à 7000 + 300 + 8 ?",
+        "en": "Which number is 7000 + 300 + 8?",
+        "ar": "ما العدد الموافق لـ 7000 + 300 + 8؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Dans cette somme, quelle est la plus grande valeur de position parmi les termes ?",
+          "en": "In this sum, which place-value term is greatest?",
+          "ar": "في هذا المجموع، ما أكبر حد من قيم المنازل؟"
+        },
+        "answer_type": "integer",
+        "expected": "7000",
+        "on_error": {
+          "fr": "Utilise le tableau, puis vérifie par décomposition.",
+          "en": "Use the place table, then check by expanding.",
+          "ar": "استعمل جدول المنازل ثم تحقّق بالتفكيك."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "2.4",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Quel nombre correspond à 9000 + 20 ?",
+          "en": "Which number is 9000 + 20?",
+          "ar": "ما العدد الموافق لـ 9000 + 20؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "9020",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Utilise le tableau, puis vérifie par décomposition.",
+          "en": "Use the place table, then check by expanding.",
+          "ar": "استعمل جدول المنازل ثم تحقّق بالتفكيك."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n01_compose.sum",
+        "n01_compose.reverse"
+      ],
+      "review_status": "reference"
+    },
+    {
+      "id": "n01_compose:3.4:guided",
+      "level": 3,
+      "concept_id": "3.4",
+      "variant": "compose_integer",
+      "operation": "compose",
+      "scope": "worked_example_only",
+      "example": {
+        "skill_id": "n01_compose",
+        "operation": "compose_integer",
+        "params": {
+          "parts": [
+            500000,
+            20000,
+            700,
+            9
+          ]
+        }
+      },
+      "method_id": "n01_compose.columns",
+      "intro": {
+        "fr": "Quel nombre correspond à 500000 + 20000 + 700 + 9 ?",
+        "en": "Which number is 500000 + 20000 + 700 + 9?",
+        "ar": "ما العدد الموافق لـ 500000 + 20000 + 700 + 9؟"
+      },
+      "checkpoint": {
+        "question": {
+          "fr": "Dans cette somme, quelle est la plus grande valeur de position parmi les termes ?",
+          "en": "In this sum, which place-value term is greatest?",
+          "ar": "في هذا المجموع، ما أكبر حد من قيم المنازل؟"
+        },
+        "answer_type": "integer",
+        "expected": "500000",
+        "on_error": {
+          "fr": "Utilise le tableau, puis vérifie par décomposition.",
+          "en": "Use the place table, then check by expanding.",
+          "ar": "استعمل جدول المنازل ثم تحقّق بالتفكيك."
+        },
+        "wait_for_answer": true
+      },
+      "on_success": {
+        "show_stages_from_pack3": "3.4",
+        "then": "practice_checkpoint"
+      },
+      "practice_checkpoint": {
+        "question": {
+          "fr": "Quel nombre correspond à 600000 + 4000 + 2 ?",
+          "en": "Which number is 600000 + 4000 + 2?",
+          "ar": "ما العدد الموافق لـ 600000 + 4000 + 2؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "expected": "604002",
+        "wait_for_answer": true,
+        "on_error": {
+          "fr": "Utilise le tableau, puis vérifie par décomposition.",
+          "en": "Use the place table, then check by expanding.",
+          "ar": "استعمل جدول المنازل ثم تحقّق بالتفكيك."
+        },
+        "no_score": true
+      },
+      "next_method_on_repeat": [
+        "n01_compose.sum",
+        "n01_compose.reverse"
+      ],
+      "review_status": "reference"
+    }
+  ]
+}

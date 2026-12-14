@@ -1,0 +1,10 @@
+{
+  "name": "LaMatho",
+  "short_name": "LaMatho",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#edf5ff",
+  "theme_color": "#244b96",
+  "icons": [{"src":"/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

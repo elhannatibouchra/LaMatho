@@ -1,0 +1,9 @@
+# Décisions et migration — Pack 6 v3
+Le périmètre final est 15 cours (5/5/5), remplaçant les 18 cours v2 et les 35 cours v1. V0.1 conserve N01, G01 et M01 avec trois niveaux et un bonus chacun ; 12 autres cours restent draft. Chiffres ASCII 0–9 partout, RTL arabe ; génération Groq renouvelée obligatoire dans les modes autorisés, secours local distinct. Aucun autre changement fonctionnel demandé.
+
+Le schéma passe à 3.0.0 ; l’API conserve /api/v1. Avant migration, sauvegarder les données et identifier la version source. Ne jamais réattribuer une progression selon le seul ID :
+- v2 → v3 : N01+N02 → N01 ; N03+N04 → N02 ; N05+N06 → N03 ; N07 → N04 ; N08 → N05. G01–G05 et M01–M05 inchangés.
+- v1 (35) → v3 : N01–N03 → N01 ; N04–N05 → N02 ; N06–N08 → N03 ; N12–N16 → N04 ; N17–N20 → N05. N09–N11 reportés. G01→G01, G02→G02, G03+G04→G03, G05→G04, G06+G07→G05. M01+M02→M01, M03→M02, M04→M03, M05+M06→M04, M07+M08→M05.
+- Une fusion ne vaut pas maîtrise automatique ; conserver historique et vérifier les compétences avant de valider le nouveau cours. Adapter identifiants de récompenses, prérequis, sessions, caches, générateurs et tests ; préserver les versions stables antérieures. Ne pas effacer de données utilisateur sans autorisation.
+
+Choix techniques : N01 conserve lecture, composition et valeur de position et ajoute comparaison et ordre ; G01 propriétés et périmètre ; M01 conversions entières de référence. Les références sont des exemples originaux non approuvés par enseignant, sans illustration finale. Les cours regroupés peuvent être découpés en activités courtes ; progression 4/5 avec couverture des compétences essentielles, compte pseudonyme, version stable indépendante, aucun service payant. Non vérifiés : programme marocain, revue pédagogique/linguistique, Groq réel, confidentialité, voix, hébergement, application et sécurité en exécution.

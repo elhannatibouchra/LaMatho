@@ -1,0 +1,657 @@
+{
+  "schema_version": "3.0.0",
+  "id": "M01",
+  "world_id": "matheoria",
+  "title": {
+    "fr": "Longueurs et conversions",
+    "en": "Lengths and conversions",
+    "ar": "الأطوال والتحويلات"
+  },
+  "status": "reference",
+  "duration_minutes": 8,
+  "objectives": [
+    {
+      "fr": "Convertir les unités de longueur usuelles.",
+      "en": "Convert common length units.",
+      "ar": "تحويل وحدات الطول الشائعة."
+    }
+  ],
+  "skills": [
+    {
+      "id": "m01_convert",
+      "label": {
+        "fr": "Convertir des longueurs",
+        "en": "Convert lengths",
+        "ar": "تحويل الأطوال"
+      },
+      "essential": true
+    }
+  ],
+  "intro": {
+    "fr": "Le pont du château de Mathéoria doit être mesuré. Les plans utilisent différentes unités : convertis-les pour aider les bâtisseurs.",
+    "en": "Mathéoria’s castle bridge needs measuring. The plans use different units: convert them to help the builders.",
+    "ar": "يجب قياس جسر قلعة ماثيوريا. تستعمل المخططات وحدات مختلفة: حولها لمساعدة البنائين."
+  },
+  "examples": [
+    {
+      "question": {
+        "fr": "3 m font combien de cm ?",
+        "en": "How many cm are 3 m?",
+        "ar": "كم سنتيمترا في 3 m؟"
+      },
+      "solution": {
+        "fr": "3 × 100 = 300 cm.",
+        "en": "3 × 100 = 300 cm.",
+        "ar": "3 × 100 = 300 cm."
+      }
+    }
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "label": {
+        "fr": "Facile",
+        "en": "Easy",
+        "ar": "سهل"
+      },
+      "exercises": [
+        {
+          "id": "m01_e01",
+          "skill_id": "m01_convert",
+          "level": 1,
+          "operation": "unit_convert",
+          "params": {
+            "value": "2",
+            "from_unit": "m",
+            "to_unit": "cm",
+            "dimension": "length"
+          },
+          "question": {
+            "fr": "Convertis 2 m en cm.",
+            "en": "Convert 2 m to cm.",
+            "ar": "حول 2 m إلى cm."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "200"
+          },
+          "hint": {
+            "fr": "1 cm = 10 mm ; 1 dm = 10 cm ; 1 m = 100 cm ; 1 km = 1000 m.",
+            "en": "1 cm = 10 mm; 1 dm = 10 cm; 1 m = 100 cm; 1 km = 1000 m.",
+            "ar": "1 cm = 10 mm ؛ 1 dm = 10 cm ؛ 1 m = 100 cm ؛ 1 km = 1000 m."
+          },
+          "explanation": {
+            "fr": "2 m = 200 cm.",
+            "en": "2 m = 200 cm.",
+            "ar": "2 m = 200 cm."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "m01_e02",
+          "skill_id": "m01_convert",
+          "level": 1,
+          "operation": "unit_convert",
+          "params": {
+            "value": "4",
+            "from_unit": "cm",
+            "to_unit": "mm",
+            "dimension": "length"
+          },
+          "question": {
+            "fr": "Convertis 4 cm en mm.",
+            "en": "Convert 4 cm to mm.",
+            "ar": "حول 4 cm إلى mm."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "40"
+          },
+          "hint": {
+            "fr": "1 cm = 10 mm ; 1 dm = 10 cm ; 1 m = 100 cm ; 1 km = 1000 m.",
+            "en": "1 cm = 10 mm; 1 dm = 10 cm; 1 m = 100 cm; 1 km = 1000 m.",
+            "ar": "1 cm = 10 mm ؛ 1 dm = 10 cm ؛ 1 m = 100 cm ؛ 1 km = 1000 m."
+          },
+          "explanation": {
+            "fr": "4 cm = 40 mm.",
+            "en": "4 cm = 40 mm.",
+            "ar": "4 cm = 40 mm."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "m01_e03",
+          "skill_id": "m01_convert",
+          "level": 1,
+          "operation": "unit_convert",
+          "params": {
+            "value": "3",
+            "from_unit": "dm",
+            "to_unit": "cm",
+            "dimension": "length"
+          },
+          "question": {
+            "fr": "Convertis 3 dm en cm.",
+            "en": "Convert 3 dm to cm.",
+            "ar": "حول 3 dm إلى cm."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "30"
+          },
+          "hint": {
+            "fr": "1 cm = 10 mm ; 1 dm = 10 cm ; 1 m = 100 cm ; 1 km = 1000 m.",
+            "en": "1 cm = 10 mm; 1 dm = 10 cm; 1 m = 100 cm; 1 km = 1000 m.",
+            "ar": "1 cm = 10 mm ؛ 1 dm = 10 cm ؛ 1 m = 100 cm ؛ 1 km = 1000 m."
+          },
+          "explanation": {
+            "fr": "3 dm = 30 cm.",
+            "en": "3 dm = 30 cm.",
+            "ar": "3 dm = 30 cm."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "m01_e04",
+          "skill_id": "m01_convert",
+          "level": 1,
+          "operation": "unit_convert",
+          "params": {
+            "value": "6",
+            "from_unit": "m",
+            "to_unit": "dm",
+            "dimension": "length"
+          },
+          "question": {
+            "fr": "Convertis 6 m en dm.",
+            "en": "Convert 6 m to dm.",
+            "ar": "حول 6 m إلى dm."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "60"
+          },
+          "hint": {
+            "fr": "1 cm = 10 mm ; 1 dm = 10 cm ; 1 m = 100 cm ; 1 km = 1000 m.",
+            "en": "1 cm = 10 mm; 1 dm = 10 cm; 1 m = 100 cm; 1 km = 1000 m.",
+            "ar": "1 cm = 10 mm ؛ 1 dm = 10 cm ؛ 1 m = 100 cm ؛ 1 km = 1000 m."
+          },
+          "explanation": {
+            "fr": "6 m = 60 dm.",
+            "en": "6 m = 60 dm.",
+            "ar": "6 m = 60 dm."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "m01_e05",
+          "skill_id": "m01_convert",
+          "level": 1,
+          "operation": "unit_convert",
+          "params": {
+            "value": "2",
+            "from_unit": "km",
+            "to_unit": "m",
+            "dimension": "length"
+          },
+          "question": {
+            "fr": "Convertis 2 km en m.",
+            "en": "Convert 2 km to m.",
+            "ar": "حول 2 km إلى m."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "2000"
+          },
+          "hint": {
+            "fr": "1 cm = 10 mm ; 1 dm = 10 cm ; 1 m = 100 cm ; 1 km = 1000 m.",
+            "en": "1 cm = 10 mm; 1 dm = 10 cm; 1 m = 100 cm; 1 km = 1000 m.",
+            "ar": "1 cm = 10 mm ؛ 1 dm = 10 cm ؛ 1 m = 100 cm ؛ 1 km = 1000 m."
+          },
+          "explanation": {
+            "fr": "2 km = 2000 m.",
+            "en": "2 km = 2000 m.",
+            "ar": "2 km = 2000 m."
+          },
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "label": {
+        "fr": "Intermédiaire",
+        "en": "Intermediate",
+        "ar": "متوسط"
+      },
+      "exercises": [
+        {
+          "id": "m01_e06",
+          "skill_id": "m01_convert",
+          "level": 2,
+          "operation": "unit_convert",
+          "params": {
+            "value": "300",
+            "from_unit": "cm",
+            "to_unit": "m",
+            "dimension": "length"
+          },
+          "question": {
+            "fr": "Convertis 300 cm en m.",
+            "en": "Convert 300 cm to m.",
+            "ar": "حول 300 cm إلى m."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "3"
+          },
+          "hint": {
+            "fr": "1 cm = 10 mm ; 1 dm = 10 cm ; 1 m = 100 cm ; 1 km = 1000 m.",
+            "en": "1 cm = 10 mm; 1 dm = 10 cm; 1 m = 100 cm; 1 km = 1000 m.",
+            "ar": "1 cm = 10 mm ؛ 1 dm = 10 cm ؛ 1 m = 100 cm ؛ 1 km = 1000 m."
+          },
+          "explanation": {
+            "fr": "300 cm = 3 m.",
+            "en": "300 cm = 3 m.",
+            "ar": "300 cm = 3 m."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "m01_e07",
+          "skill_id": "m01_convert",
+          "level": 2,
+          "operation": "unit_convert",
+          "params": {
+            "value": "70",
+            "from_unit": "mm",
+            "to_unit": "cm",
+            "dimension": "length"
+          },
+          "question": {
+            "fr": "Convertis 70 mm en cm.",
+            "en": "Convert 70 mm to cm.",
+            "ar": "حول 70 mm إلى cm."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "7"
+          },
+          "hint": {
+            "fr": "1 cm = 10 mm ; 1 dm = 10 cm ; 1 m = 100 cm ; 1 km = 1000 m.",
+            "en": "1 cm = 10 mm; 1 dm = 10 cm; 1 m = 100 cm; 1 km = 1000 m.",
+            "ar": "1 cm = 10 mm ؛ 1 dm = 10 cm ؛ 1 m = 100 cm ؛ 1 km = 1000 m."
+          },
+          "explanation": {
+            "fr": "70 mm = 7 cm.",
+            "en": "70 mm = 7 cm.",
+            "ar": "70 mm = 7 cm."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "m01_e08",
+          "skill_id": "m01_convert",
+          "level": 2,
+          "operation": "unit_convert",
+          "params": {
+            "value": "120",
+            "from_unit": "dm",
+            "to_unit": "m",
+            "dimension": "length"
+          },
+          "question": {
+            "fr": "Convertis 120 dm en m.",
+            "en": "Convert 120 dm to m.",
+            "ar": "حول 120 dm إلى m."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "12"
+          },
+          "hint": {
+            "fr": "1 cm = 10 mm ; 1 dm = 10 cm ; 1 m = 100 cm ; 1 km = 1000 m.",
+            "en": "1 cm = 10 mm; 1 dm = 10 cm; 1 m = 100 cm; 1 km = 1000 m.",
+            "ar": "1 cm = 10 mm ؛ 1 dm = 10 cm ؛ 1 m = 100 cm ؛ 1 km = 1000 m."
+          },
+          "explanation": {
+            "fr": "120 dm = 12 m.",
+            "en": "120 dm = 12 m.",
+            "ar": "120 dm = 12 m."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "m01_e09",
+          "skill_id": "m01_convert",
+          "level": 2,
+          "operation": "unit_convert",
+          "params": {
+            "value": "5000",
+            "from_unit": "m",
+            "to_unit": "km",
+            "dimension": "length"
+          },
+          "question": {
+            "fr": "Convertis 5000 m en km.",
+            "en": "Convert 5000 m to km.",
+            "ar": "حول 5000 m إلى km."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "5"
+          },
+          "hint": {
+            "fr": "1 cm = 10 mm ; 1 dm = 10 cm ; 1 m = 100 cm ; 1 km = 1000 m.",
+            "en": "1 cm = 10 mm; 1 dm = 10 cm; 1 m = 100 cm; 1 km = 1000 m.",
+            "ar": "1 cm = 10 mm ؛ 1 dm = 10 cm ؛ 1 m = 100 cm ؛ 1 km = 1000 m."
+          },
+          "explanation": {
+            "fr": "5000 m = 5 km.",
+            "en": "5000 m = 5 km.",
+            "ar": "5000 m = 5 km."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "m01_e10",
+          "skill_id": "m01_convert",
+          "level": 2,
+          "operation": "unit_convert",
+          "params": {
+            "value": "9",
+            "from_unit": "m",
+            "to_unit": "mm",
+            "dimension": "length"
+          },
+          "question": {
+            "fr": "Convertis 9 m en mm.",
+            "en": "Convert 9 m to mm.",
+            "ar": "حول 9 m إلى mm."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "9000"
+          },
+          "hint": {
+            "fr": "1 cm = 10 mm ; 1 dm = 10 cm ; 1 m = 100 cm ; 1 km = 1000 m.",
+            "en": "1 cm = 10 mm; 1 dm = 10 cm; 1 m = 100 cm; 1 km = 1000 m.",
+            "ar": "1 cm = 10 mm ؛ 1 dm = 10 cm ؛ 1 m = 100 cm ؛ 1 km = 1000 m."
+          },
+          "explanation": {
+            "fr": "9 m = 9000 mm.",
+            "en": "9 m = 9000 mm.",
+            "ar": "9 m = 9000 mm."
+          },
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "label": {
+        "fr": "Avancé",
+        "en": "Advanced",
+        "ar": "متقدم"
+      },
+      "exercises": [
+        {
+          "id": "m01_e11",
+          "skill_id": "m01_convert",
+          "level": 3,
+          "operation": "unit_convert",
+          "params": {
+            "value": "2500",
+            "from_unit": "cm",
+            "to_unit": "m",
+            "dimension": "length"
+          },
+          "question": {
+            "fr": "Convertis 2500 cm en m.",
+            "en": "Convert 2500 cm to m.",
+            "ar": "حول 2500 cm إلى m."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "25"
+          },
+          "hint": {
+            "fr": "1 cm = 10 mm ; 1 dm = 10 cm ; 1 m = 100 cm ; 1 km = 1000 m.",
+            "en": "1 cm = 10 mm; 1 dm = 10 cm; 1 m = 100 cm; 1 km = 1000 m.",
+            "ar": "1 cm = 10 mm ؛ 1 dm = 10 cm ؛ 1 m = 100 cm ؛ 1 km = 1000 m."
+          },
+          "explanation": {
+            "fr": "2500 cm = 25 m.",
+            "en": "2500 cm = 25 m.",
+            "ar": "2500 cm = 25 m."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "m01_e12",
+          "skill_id": "m01_convert",
+          "level": 3,
+          "operation": "unit_convert",
+          "params": {
+            "value": "4500",
+            "from_unit": "mm",
+            "to_unit": "dm",
+            "dimension": "length"
+          },
+          "question": {
+            "fr": "Convertis 4500 mm en dm.",
+            "en": "Convert 4500 mm to dm.",
+            "ar": "حول 4500 mm إلى dm."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "45"
+          },
+          "hint": {
+            "fr": "1 cm = 10 mm ; 1 dm = 10 cm ; 1 m = 100 cm ; 1 km = 1000 m.",
+            "en": "1 cm = 10 mm; 1 dm = 10 cm; 1 m = 100 cm; 1 km = 1000 m.",
+            "ar": "1 cm = 10 mm ؛ 1 dm = 10 cm ؛ 1 m = 100 cm ؛ 1 km = 1000 m."
+          },
+          "explanation": {
+            "fr": "4500 mm = 45 dm.",
+            "en": "4500 mm = 45 dm.",
+            "ar": "4500 mm = 45 dm."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "m01_e13",
+          "skill_id": "m01_convert",
+          "level": 3,
+          "operation": "unit_convert",
+          "params": {
+            "value": "7",
+            "from_unit": "km",
+            "to_unit": "cm",
+            "dimension": "length"
+          },
+          "question": {
+            "fr": "Convertis 7 km en cm.",
+            "en": "Convert 7 km to cm.",
+            "ar": "حول 7 km إلى cm."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "700000"
+          },
+          "hint": {
+            "fr": "1 cm = 10 mm ; 1 dm = 10 cm ; 1 m = 100 cm ; 1 km = 1000 m.",
+            "en": "1 cm = 10 mm; 1 dm = 10 cm; 1 m = 100 cm; 1 km = 1000 m.",
+            "ar": "1 cm = 10 mm ؛ 1 dm = 10 cm ؛ 1 m = 100 cm ؛ 1 km = 1000 m."
+          },
+          "explanation": {
+            "fr": "7 km = 700000 cm.",
+            "en": "7 km = 700000 cm.",
+            "ar": "7 km = 700000 cm."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "m01_e14",
+          "skill_id": "m01_convert",
+          "level": 3,
+          "operation": "unit_convert",
+          "params": {
+            "value": "32000",
+            "from_unit": "mm",
+            "to_unit": "m",
+            "dimension": "length"
+          },
+          "question": {
+            "fr": "Convertis 32000 mm en m.",
+            "en": "Convert 32000 mm to m.",
+            "ar": "حول 32000 mm إلى m."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "32"
+          },
+          "hint": {
+            "fr": "1 cm = 10 mm ; 1 dm = 10 cm ; 1 m = 100 cm ; 1 km = 1000 m.",
+            "en": "1 cm = 10 mm; 1 dm = 10 cm; 1 m = 100 cm; 1 km = 1000 m.",
+            "ar": "1 cm = 10 mm ؛ 1 dm = 10 cm ؛ 1 m = 100 cm ؛ 1 km = 1000 m."
+          },
+          "explanation": {
+            "fr": "32000 mm = 32 m.",
+            "en": "32000 mm = 32 m.",
+            "ar": "32000 mm = 32 m."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "m01_e15",
+          "skill_id": "m01_convert",
+          "level": 3,
+          "operation": "unit_convert",
+          "params": {
+            "value": "850",
+            "from_unit": "dm",
+            "to_unit": "cm",
+            "dimension": "length"
+          },
+          "question": {
+            "fr": "Convertis 850 dm en cm.",
+            "en": "Convert 850 dm to cm.",
+            "ar": "حول 850 dm إلى cm."
+          },
+          "answer": {
+            "type": "integer",
+            "value": "8500"
+          },
+          "hint": {
+            "fr": "1 cm = 10 mm ; 1 dm = 10 cm ; 1 m = 100 cm ; 1 km = 1000 m.",
+            "en": "1 cm = 10 mm; 1 dm = 10 cm; 1 m = 100 cm; 1 km = 1000 m.",
+            "ar": "1 cm = 10 mm ؛ 1 dm = 10 cm ؛ 1 m = 100 cm ؛ 1 km = 1000 m."
+          },
+          "explanation": {
+            "fr": "850 dm = 8500 cm.",
+            "en": "850 dm = 8500 cm.",
+            "ar": "850 dm = 8500 cm."
+          },
+          "source": "reference"
+        }
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "skill_id": "m01_convert",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "1 m correspond à combien de cm ?",
+        "en": "How many cm are in 1 m?",
+        "ar": "كم سنتيمترا في 1 m؟"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "10",
+            "en": "10",
+            "ar": "10"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "100",
+            "en": "100",
+            "ar": "100"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "fr": "1000",
+            "en": "1000",
+            "ar": "1000"
+          }
+        }
+      ],
+      "correct_choice_id": "b",
+      "remediation": {
+        "fr": "1 cm = 10 mm ; 1 dm = 10 cm ; 1 m = 100 cm ; 1 km = 1000 m.",
+        "en": "1 cm = 10 mm; 1 dm = 10 cm; 1 m = 100 cm; 1 km = 1000 m.",
+        "ar": "1 cm = 10 mm ؛ 1 dm = 10 cm ؛ 1 m = 100 cm ؛ 1 km = 1000 m."
+      }
+    }
+  ],
+  "bonus": {
+    "id": "bonus_m01",
+    "title": {
+      "fr": "Le pont enchanté",
+      "en": "The enchanted bridge",
+      "ar": "الجسر المسحور"
+    },
+    "instructions": {
+      "fr": "Convertis la mesure du pont pour ouvrir le passage.",
+      "en": "Convert the bridge measurement to open the passage.",
+      "ar": "حول قياس الجسر لفتح الممر."
+    },
+    "exercises": [
+      {
+        "id": "m01_e16",
+        "skill_id": "m01_convert",
+        "level": 3,
+        "operation": "unit_convert",
+        "params": {
+          "value": "5400",
+          "from_unit": "cm",
+          "to_unit": "m",
+          "dimension": "length"
+        },
+        "question": {
+          "fr": "Convertis 5400 cm en m.",
+          "en": "Convert 5400 cm to m.",
+          "ar": "حول 5400 cm إلى m."
+        },
+        "answer": {
+          "type": "integer",
+          "value": "54"
+        },
+        "hint": {
+          "fr": "1 cm = 10 mm ; 1 dm = 10 cm ; 1 m = 100 cm ; 1 km = 1000 m.",
+          "en": "1 cm = 10 mm; 1 dm = 10 cm; 1 m = 100 cm; 1 km = 1000 m.",
+          "ar": "1 cm = 10 mm ؛ 1 dm = 10 cm ؛ 1 m = 100 cm ؛ 1 km = 1000 m."
+        },
+        "explanation": {
+          "fr": "5400 cm = 54 m.",
+          "en": "5400 cm = 54 m.",
+          "ar": "5400 cm = 54 m."
+        },
+        "source": "reference"
+      }
+    ],
+    "reward_id": "reward_m01",
+    "reward_name": {
+      "fr": "Maître des mesures",
+      "en": "Master of measures",
+      "ar": "خبير القياسات"
+    }
+  }
+}

@@ -1,0 +1,1011 @@
+{
+  "schema_version": "premium-1",
+  "course_id": "M03",
+  "level": 1,
+  "concepts": [
+    {
+      "id": "1.0",
+      "title": {
+        "fr": "Mesurer des capacités",
+        "en": "Measure capacities",
+        "ar": "قياس السعات"
+      },
+      "introduction": {
+        "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+        "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+        "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+      },
+      "problem": {
+        "fr": "Convertis 2 L en dL.",
+        "en": "Convert 2 L to dL.",
+        "ar": "حوّل 2 L إلى dL."
+      },
+      "skill_id": "m03_convert",
+      "operation": "unit_convert",
+      "variant": "unit_convert_L_dL",
+      "stages": [
+        {
+          "text": {
+            "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+            "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+            "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m03_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "L",
+                "to_unit": "dL",
+                "dimension": "capacity"
+              }
+            },
+            "units": [
+              "L",
+              "dL",
+              "cL",
+              "mL"
+            ],
+            "from": "L",
+            "to": "dL"
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité L contient 10 unités dL. Pour passer de L à dL, multiplie par 10. La quantité mesurée ne change pas.",
+            "en": "One L unit contains 10 dL units. To go from L to dL, multiply by 10. The measured amount stays the same.",
+            "ar": "وحدة L تحتوي على 10 وحدات dL. للانتقال من L إلى dL اضرب على 10. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m03_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "L",
+                "to_unit": "dL",
+                "dimension": "capacity"
+              }
+            },
+            "units": [
+              "L",
+              "dL",
+              "cL",
+              "mL"
+            ],
+            "from": "L",
+            "to": "dL",
+            "factor": 10,
+            "value_before": 2,
+            "value_after": 20
+          },
+          "equation": "2 L → 20 dL",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m03_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "L",
+                "to_unit": "dL",
+                "dimension": "capacity"
+              }
+            },
+            "units": [
+              "L",
+              "dL",
+              "cL",
+              "mL"
+            ],
+            "from": "L",
+            "to": "dL"
+          },
+          "equation": "2 L = 20 dL"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Convertis 3 L en dL.",
+          "en": "Convert 3 L to dL.",
+          "ar": "حوّل 3 L إلى dL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "unit_path",
+          "from": "L",
+          "to": "dL",
+          "amount": "3"
+        }
+      },
+      "recap": {
+        "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+        "en": "Find the number of steps and check the liquid amount stays the same.",
+        "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+      },
+      "learning_outcome": {
+        "fr": "Mesurer des capacités",
+        "en": "Measure capacities",
+        "ar": "قياس السعات"
+      },
+      "review_status": "draft",
+      "label": "L → dL"
+    },
+    {
+      "id": "1.1",
+      "title": {
+        "fr": "Mesurer des capacités",
+        "en": "Measure capacities",
+        "ar": "قياس السعات"
+      },
+      "introduction": {
+        "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+        "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+        "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+      },
+      "problem": {
+        "fr": "Convertis 2 L en cL.",
+        "en": "Convert 2 L to cL.",
+        "ar": "حوّل 2 L إلى cL."
+      },
+      "skill_id": "m03_convert",
+      "operation": "unit_convert",
+      "variant": "unit_convert_L_cL",
+      "stages": [
+        {
+          "text": {
+            "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+            "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+            "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m03_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "L",
+                "to_unit": "cL",
+                "dimension": "capacity"
+              }
+            },
+            "units": [
+              "L",
+              "dL",
+              "cL",
+              "mL"
+            ],
+            "from": "L",
+            "to": "cL"
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité L contient 10 unités dL. Pour passer de L à dL, multiplie par 10. La quantité mesurée ne change pas.",
+            "en": "One L unit contains 10 dL units. To go from L to dL, multiply by 10. The measured amount stays the same.",
+            "ar": "وحدة L تحتوي على 10 وحدات dL. للانتقال من L إلى dL اضرب على 10. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m03_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "L",
+                "to_unit": "cL",
+                "dimension": "capacity"
+              }
+            },
+            "units": [
+              "L",
+              "dL",
+              "cL",
+              "mL"
+            ],
+            "from": "L",
+            "to": "dL",
+            "factor": 10,
+            "value_before": 2,
+            "value_after": 20
+          },
+          "equation": "2 L → 20 dL",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité dL contient 10 unités cL. Pour passer de dL à cL, multiplie par 10. La quantité mesurée ne change pas.",
+            "en": "One dL unit contains 10 cL units. To go from dL to cL, multiply by 10. The measured amount stays the same.",
+            "ar": "وحدة dL تحتوي على 10 وحدات cL. للانتقال من dL إلى cL اضرب على 10. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m03_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "L",
+                "to_unit": "cL",
+                "dimension": "capacity"
+              }
+            },
+            "units": [
+              "L",
+              "dL",
+              "cL",
+              "mL"
+            ],
+            "from": "dL",
+            "to": "cL",
+            "factor": 10,
+            "value_before": 20,
+            "value_after": 200
+          },
+          "equation": "20 dL → 200 cL",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m03_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "L",
+                "to_unit": "cL",
+                "dimension": "capacity"
+              }
+            },
+            "units": [
+              "L",
+              "dL",
+              "cL",
+              "mL"
+            ],
+            "from": "L",
+            "to": "cL"
+          },
+          "equation": "2 L = 200 cL"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Convertis 3 L en cL.",
+          "en": "Convert 3 L to cL.",
+          "ar": "حوّل 3 L إلى cL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "unit_path",
+          "from": "L",
+          "to": "cL",
+          "amount": "3"
+        }
+      },
+      "recap": {
+        "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+        "en": "Find the number of steps and check the liquid amount stays the same.",
+        "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+      },
+      "learning_outcome": {
+        "fr": "Mesurer des capacités",
+        "en": "Measure capacities",
+        "ar": "قياس السعات"
+      },
+      "review_status": "draft",
+      "label": "L → cL"
+    },
+    {
+      "id": "1.2",
+      "title": {
+        "fr": "Mesurer des capacités",
+        "en": "Measure capacities",
+        "ar": "قياس السعات"
+      },
+      "introduction": {
+        "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+        "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+        "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+      },
+      "problem": {
+        "fr": "Convertis 2 L en mL.",
+        "en": "Convert 2 L to mL.",
+        "ar": "حوّل 2 L إلى mL."
+      },
+      "skill_id": "m03_convert",
+      "operation": "unit_convert",
+      "variant": "unit_convert_L_mL",
+      "stages": [
+        {
+          "text": {
+            "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+            "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+            "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m03_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "L",
+                "to_unit": "mL",
+                "dimension": "capacity"
+              }
+            },
+            "units": [
+              "L",
+              "dL",
+              "cL",
+              "mL"
+            ],
+            "from": "L",
+            "to": "mL"
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité L contient 10 unités dL. Pour passer de L à dL, multiplie par 10. La quantité mesurée ne change pas.",
+            "en": "One L unit contains 10 dL units. To go from L to dL, multiply by 10. The measured amount stays the same.",
+            "ar": "وحدة L تحتوي على 10 وحدات dL. للانتقال من L إلى dL اضرب على 10. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m03_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "L",
+                "to_unit": "mL",
+                "dimension": "capacity"
+              }
+            },
+            "units": [
+              "L",
+              "dL",
+              "cL",
+              "mL"
+            ],
+            "from": "L",
+            "to": "dL",
+            "factor": 10,
+            "value_before": 2,
+            "value_after": 20
+          },
+          "equation": "2 L → 20 dL",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité dL contient 10 unités cL. Pour passer de dL à cL, multiplie par 10. La quantité mesurée ne change pas.",
+            "en": "One dL unit contains 10 cL units. To go from dL to cL, multiply by 10. The measured amount stays the same.",
+            "ar": "وحدة dL تحتوي على 10 وحدات cL. للانتقال من dL إلى cL اضرب على 10. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m03_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "L",
+                "to_unit": "mL",
+                "dimension": "capacity"
+              }
+            },
+            "units": [
+              "L",
+              "dL",
+              "cL",
+              "mL"
+            ],
+            "from": "dL",
+            "to": "cL",
+            "factor": 10,
+            "value_before": 20,
+            "value_after": 200
+          },
+          "equation": "20 dL → 200 cL",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité cL contient 10 unités mL. Pour passer de cL à mL, multiplie par 10. La quantité mesurée ne change pas.",
+            "en": "One cL unit contains 10 mL units. To go from cL to mL, multiply by 10. The measured amount stays the same.",
+            "ar": "وحدة cL تحتوي على 10 وحدات mL. للانتقال من cL إلى mL اضرب على 10. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m03_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "L",
+                "to_unit": "mL",
+                "dimension": "capacity"
+              }
+            },
+            "units": [
+              "L",
+              "dL",
+              "cL",
+              "mL"
+            ],
+            "from": "cL",
+            "to": "mL",
+            "factor": 10,
+            "value_before": 200,
+            "value_after": 2000
+          },
+          "equation": "200 cL → 2000 mL",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m03_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "L",
+                "to_unit": "mL",
+                "dimension": "capacity"
+              }
+            },
+            "units": [
+              "L",
+              "dL",
+              "cL",
+              "mL"
+            ],
+            "from": "L",
+            "to": "mL"
+          },
+          "equation": "2 L = 2000 mL"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Convertis 3 L en mL.",
+          "en": "Convert 3 L to mL.",
+          "ar": "حوّل 3 L إلى mL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "unit_path",
+          "from": "L",
+          "to": "mL",
+          "amount": "3"
+        }
+      },
+      "recap": {
+        "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+        "en": "Find the number of steps and check the liquid amount stays the same.",
+        "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+      },
+      "learning_outcome": {
+        "fr": "Mesurer des capacités",
+        "en": "Measure capacities",
+        "ar": "قياس السعات"
+      },
+      "review_status": "draft",
+      "label": "L → mL"
+    },
+    {
+      "id": "1.3",
+      "title": {
+        "fr": "Mesurer des capacités",
+        "en": "Measure capacities",
+        "ar": "قياس السعات"
+      },
+      "introduction": {
+        "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+        "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+        "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+      },
+      "problem": {
+        "fr": "Convertis 2 dL en cL.",
+        "en": "Convert 2 dL to cL.",
+        "ar": "حوّل 2 dL إلى cL."
+      },
+      "skill_id": "m03_convert",
+      "operation": "unit_convert",
+      "variant": "unit_convert_dL_cL",
+      "stages": [
+        {
+          "text": {
+            "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+            "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+            "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m03_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "dL",
+                "to_unit": "cL",
+                "dimension": "capacity"
+              }
+            },
+            "units": [
+              "L",
+              "dL",
+              "cL",
+              "mL"
+            ],
+            "from": "dL",
+            "to": "cL"
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité dL contient 10 unités cL. Pour passer de dL à cL, multiplie par 10. La quantité mesurée ne change pas.",
+            "en": "One dL unit contains 10 cL units. To go from dL to cL, multiply by 10. The measured amount stays the same.",
+            "ar": "وحدة dL تحتوي على 10 وحدات cL. للانتقال من dL إلى cL اضرب على 10. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m03_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "dL",
+                "to_unit": "cL",
+                "dimension": "capacity"
+              }
+            },
+            "units": [
+              "L",
+              "dL",
+              "cL",
+              "mL"
+            ],
+            "from": "dL",
+            "to": "cL",
+            "factor": 10,
+            "value_before": 2,
+            "value_after": 20
+          },
+          "equation": "2 dL → 20 cL",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m03_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "dL",
+                "to_unit": "cL",
+                "dimension": "capacity"
+              }
+            },
+            "units": [
+              "L",
+              "dL",
+              "cL",
+              "mL"
+            ],
+            "from": "dL",
+            "to": "cL"
+          },
+          "equation": "2 dL = 20 cL"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Convertis 3 dL en cL.",
+          "en": "Convert 3 dL to cL.",
+          "ar": "حوّل 3 dL إلى cL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "unit_path",
+          "from": "dL",
+          "to": "cL",
+          "amount": "3"
+        }
+      },
+      "recap": {
+        "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+        "en": "Find the number of steps and check the liquid amount stays the same.",
+        "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+      },
+      "learning_outcome": {
+        "fr": "Mesurer des capacités",
+        "en": "Measure capacities",
+        "ar": "قياس السعات"
+      },
+      "review_status": "draft",
+      "label": "dL → cL"
+    },
+    {
+      "id": "1.4",
+      "title": {
+        "fr": "Mesurer des capacités",
+        "en": "Measure capacities",
+        "ar": "قياس السعات"
+      },
+      "introduction": {
+        "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+        "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+        "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+      },
+      "problem": {
+        "fr": "Convertis 2 dL en mL.",
+        "en": "Convert 2 dL to mL.",
+        "ar": "حوّل 2 dL إلى mL."
+      },
+      "skill_id": "m03_convert",
+      "operation": "unit_convert",
+      "variant": "unit_convert_dL_mL",
+      "stages": [
+        {
+          "text": {
+            "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+            "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+            "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m03_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "dL",
+                "to_unit": "mL",
+                "dimension": "capacity"
+              }
+            },
+            "units": [
+              "L",
+              "dL",
+              "cL",
+              "mL"
+            ],
+            "from": "dL",
+            "to": "mL"
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité dL contient 10 unités cL. Pour passer de dL à cL, multiplie par 10. La quantité mesurée ne change pas.",
+            "en": "One dL unit contains 10 cL units. To go from dL to cL, multiply by 10. The measured amount stays the same.",
+            "ar": "وحدة dL تحتوي على 10 وحدات cL. للانتقال من dL إلى cL اضرب على 10. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m03_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "dL",
+                "to_unit": "mL",
+                "dimension": "capacity"
+              }
+            },
+            "units": [
+              "L",
+              "dL",
+              "cL",
+              "mL"
+            ],
+            "from": "dL",
+            "to": "cL",
+            "factor": 10,
+            "value_before": 2,
+            "value_after": 20
+          },
+          "equation": "2 dL → 20 cL",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité cL contient 10 unités mL. Pour passer de cL à mL, multiplie par 10. La quantité mesurée ne change pas.",
+            "en": "One cL unit contains 10 mL units. To go from cL to mL, multiply by 10. The measured amount stays the same.",
+            "ar": "وحدة cL تحتوي على 10 وحدات mL. للانتقال من cL إلى mL اضرب على 10. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m03_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "dL",
+                "to_unit": "mL",
+                "dimension": "capacity"
+              }
+            },
+            "units": [
+              "L",
+              "dL",
+              "cL",
+              "mL"
+            ],
+            "from": "cL",
+            "to": "mL",
+            "factor": 10,
+            "value_before": 20,
+            "value_after": 200
+          },
+          "equation": "20 cL → 200 mL",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m03_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "dL",
+                "to_unit": "mL",
+                "dimension": "capacity"
+              }
+            },
+            "units": [
+              "L",
+              "dL",
+              "cL",
+              "mL"
+            ],
+            "from": "dL",
+            "to": "mL"
+          },
+          "equation": "2 dL = 200 mL"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Convertis 3 dL en mL.",
+          "en": "Convert 3 dL to mL.",
+          "ar": "حوّل 3 dL إلى mL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "unit_path",
+          "from": "dL",
+          "to": "mL",
+          "amount": "3"
+        }
+      },
+      "recap": {
+        "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+        "en": "Find the number of steps and check the liquid amount stays the same.",
+        "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+      },
+      "learning_outcome": {
+        "fr": "Mesurer des capacités",
+        "en": "Measure capacities",
+        "ar": "قياس السعات"
+      },
+      "review_status": "draft",
+      "label": "dL → mL"
+    },
+    {
+      "id": "1.5",
+      "title": {
+        "fr": "Mesurer des capacités",
+        "en": "Measure capacities",
+        "ar": "قياس السعات"
+      },
+      "introduction": {
+        "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+        "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+        "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+      },
+      "problem": {
+        "fr": "Convertis 2 cL en mL.",
+        "en": "Convert 2 cL to mL.",
+        "ar": "حوّل 2 cL إلى mL."
+      },
+      "skill_id": "m03_convert",
+      "operation": "unit_convert",
+      "variant": "unit_convert_cL_mL",
+      "stages": [
+        {
+          "text": {
+            "fr": "La capacité indique combien de liquide un récipient peut contenir. 1 L = 10 dL = 100 cL = 1000 mL. Un litre convient à une bouteille, un millilitre à de toutes petites quantités.",
+            "en": "Capacity tells how much liquid a container can hold. 1 L = 10 dL = 100 cL = 1000 mL. A litre suits a bottle; a millilitre suits tiny amounts.",
+            "ar": "السعة تبيّن كمية السائل التي يسعها إناء. 1 L = 10 dL = 100 cL = 1000 mL. اللتر يناسب زجاجة والمليلتر كميات صغيرة جدًا."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m03_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "cL",
+                "to_unit": "mL",
+                "dimension": "capacity"
+              }
+            },
+            "units": [
+              "L",
+              "dL",
+              "cL",
+              "mL"
+            ],
+            "from": "cL",
+            "to": "mL"
+          }
+        },
+        {
+          "text": {
+            "fr": "Une unité cL contient 10 unités mL. Pour passer de cL à mL, multiplie par 10. La quantité mesurée ne change pas.",
+            "en": "One cL unit contains 10 mL units. To go from cL to mL, multiply by 10. The measured amount stays the same.",
+            "ar": "وحدة cL تحتوي على 10 وحدات mL. للانتقال من cL إلى mL اضرب على 10. الكمية المقاسة ثابتة."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m03_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "cL",
+                "to_unit": "mL",
+                "dimension": "capacity"
+              }
+            },
+            "units": [
+              "L",
+              "dL",
+              "cL",
+              "mL"
+            ],
+            "from": "cL",
+            "to": "mL",
+            "factor": 10,
+            "value_before": 2,
+            "value_after": 20
+          },
+          "equation": "2 cL → 20 mL",
+          "action": {
+            "kind": "move_unit",
+            "direction": 1
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifie le sens inverse. Tu dois retrouver la mesure de départ.",
+            "en": "Check the reverse direction. You should get the original measurement.",
+            "ar": "تحقّق بالاتجاه العكسي. يجب استعادة القياس الأول."
+          },
+          "visual": {
+            "kind": "unit_ladder",
+            "spec": {
+              "skill_id": "m03_convert",
+              "operation": "unit_convert",
+              "params": {
+                "value": "2",
+                "from_unit": "cL",
+                "to_unit": "mL",
+                "dimension": "capacity"
+              }
+            },
+            "units": [
+              "L",
+              "dL",
+              "cL",
+              "mL"
+            ],
+            "from": "cL",
+            "to": "mL"
+          },
+          "equation": "2 cL = 20 mL"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Convertis 3 cL en mL.",
+          "en": "Convert 3 cL to mL.",
+          "ar": "حوّل 3 cL إلى mL."
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "unit_path",
+          "from": "cL",
+          "to": "mL",
+          "amount": "3"
+        }
+      },
+      "recap": {
+        "fr": "Repère le nombre de pas et vérifie que le liquide n’a pas changé.",
+        "en": "Find the number of steps and check the liquid amount stays the same.",
+        "ar": "حدّد عدد الخطوات وتحقّق أن كمية السائل لم تتغيّر."
+      },
+      "learning_outcome": {
+        "fr": "Mesurer des capacités",
+        "en": "Measure capacities",
+        "ar": "قياس السعات"
+      },
+      "review_status": "draft",
+      "label": "cL → mL"
+    }
+  ],
+  "units": {},
+  "review_status": "draft"
+}

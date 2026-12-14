@@ -1,0 +1,692 @@
+{
+  "schema_version": "3.0.0",
+  "id": "G01",
+  "world_id": "geometria",
+  "title": {
+    "fr": "Le carré",
+    "en": "The square",
+    "ar": "المربع"
+  },
+  "status": "reference",
+  "duration_minutes": 8,
+  "objectives": [
+    {
+      "fr": "Un carré a 4 côtés égaux et 4 angles droits.",
+      "en": "A square has 4 equal sides and 4 right angles.",
+      "ar": "للمربع 4 أضلاع متساوية و4 زوايا قائمة."
+    },
+    {
+      "fr": "Calculer le périmètre du carré.",
+      "en": "Calculate the perimeter of a square.",
+      "ar": "حساب محيط المربع."
+    }
+  ],
+  "skills": [
+    {
+      "id": "g01_properties",
+      "label": {
+        "fr": "Reconnaître les propriétés du carré",
+        "en": "Recognize square properties",
+        "ar": "التعرف على خصائص المربع"
+      },
+      "essential": true
+    },
+    {
+      "id": "g01_perimeter",
+      "label": {
+        "fr": "Calculer le périmètre",
+        "en": "Calculate perimeter",
+        "ar": "حساب المحيط"
+      },
+      "essential": true
+    }
+  ],
+  "intro": {
+    "fr": "Les architectes de Geometria construisent une place carrée. Identifie ses côtés et angles droits, puis mesure la longueur de sa bordure.",
+    "en": "Geometria’s architects are building a square plaza. Identify its sides and right angles, then measure its border.",
+    "ar": "يبني مهندسو جيومتريا ساحة مربعة. حدد أضلاعها وزواياها القائمة ثم احسب طول حدودها."
+  },
+  "examples": [
+    {
+      "question": {
+        "fr": "Un carré de côté 5 cm : quel périmètre ?",
+        "en": "A square with side 5 cm: what perimeter?",
+        "ar": "مربع طول ضلعه 5 cm: ما محيطه؟"
+      },
+      "solution": {
+        "fr": "4 × 5 = 20 cm.",
+        "en": "4 × 5 = 20 cm.",
+        "ar": "4 × 5 = 20 cm."
+      }
+    }
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "label": {
+        "fr": "Facile",
+        "en": "Easy",
+        "ar": "سهل"
+      },
+      "exercises": [
+        {
+          "id": "g01_e01",
+          "skill_id": "g01_properties",
+          "level": 1,
+          "operation": "shape_property",
+          "params": {
+            "shape": "square",
+            "property": "sides"
+          },
+          "question": {
+            "fr": "Combien de côtés a un carré ?",
+            "en": "How many sides does a square have?",
+            "ar": "كم ضلعا للمربع؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "4"
+          },
+          "hint": {
+            "fr": "Un carré a 4 côtés égaux et 4 angles droits.",
+            "en": "A square has 4 equal sides and 4 right angles.",
+            "ar": "للمربع 4 أضلاع متساوية و4 زوايا قائمة."
+          },
+          "explanation": {
+            "fr": "Un carré a 4 côtés égaux et 4 angles droits.",
+            "en": "A square has 4 equal sides and 4 right angles.",
+            "ar": "للمربع 4 أضلاع متساوية و4 زوايا قائمة."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "g01_e02",
+          "skill_id": "g01_properties",
+          "level": 1,
+          "operation": "shape_property",
+          "params": {
+            "shape": "square",
+            "property": "right_angles"
+          },
+          "question": {
+            "fr": "Combien d’angles droits a un carré ?",
+            "en": "How many right angles does a square have?",
+            "ar": "كم زاوية قائمة للمربع؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "4"
+          },
+          "hint": {
+            "fr": "Un carré a 4 côtés égaux et 4 angles droits.",
+            "en": "A square has 4 equal sides and 4 right angles.",
+            "ar": "للمربع 4 أضلاع متساوية و4 زوايا قائمة."
+          },
+          "explanation": {
+            "fr": "Un carré a 4 côtés égaux et 4 angles droits.",
+            "en": "A square has 4 equal sides and 4 right angles.",
+            "ar": "للمربع 4 أضلاع متساوية و4 زوايا قائمة."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "g01_e03",
+          "skill_id": "g01_perimeter",
+          "level": 1,
+          "operation": "multiply",
+          "params": {
+            "a": 4,
+            "b": 2,
+            "context": "square_perimeter",
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un carré a un côté de 2 cm. Quel est son périmètre en cm ?",
+            "en": "A square has side length 2 cm. What is its perimeter in cm?",
+            "ar": "طول ضلع مربع 2 cm. ما محيطه بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "8"
+          },
+          "hint": {
+            "fr": "Additionne les 4 côtés égaux : périmètre = 4 × côté.",
+            "en": "Add the 4 equal sides: perimeter = 4 × side.",
+            "ar": "اجمع الأضلاع 4 المتساوية: المحيط = 4 × طول الضلع."
+          },
+          "explanation": {
+            "fr": "4 × 2 = 8 cm.",
+            "en": "4 × 2 = 8 cm.",
+            "ar": "4 × 2 = 8 cm."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "g01_e04",
+          "skill_id": "g01_perimeter",
+          "level": 1,
+          "operation": "multiply",
+          "params": {
+            "a": 4,
+            "b": 3,
+            "context": "square_perimeter",
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un carré a un côté de 3 cm. Quel est son périmètre en cm ?",
+            "en": "A square has side length 3 cm. What is its perimeter in cm?",
+            "ar": "طول ضلع مربع 3 cm. ما محيطه بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "12"
+          },
+          "hint": {
+            "fr": "Additionne les 4 côtés égaux : périmètre = 4 × côté.",
+            "en": "Add the 4 equal sides: perimeter = 4 × side.",
+            "ar": "اجمع الأضلاع 4 المتساوية: المحيط = 4 × طول الضلع."
+          },
+          "explanation": {
+            "fr": "4 × 3 = 12 cm.",
+            "en": "4 × 3 = 12 cm.",
+            "ar": "4 × 3 = 12 cm."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "g01_e05",
+          "skill_id": "g01_perimeter",
+          "level": 1,
+          "operation": "multiply",
+          "params": {
+            "a": 4,
+            "b": 4,
+            "context": "square_perimeter",
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un carré a un côté de 4 cm. Quel est son périmètre en cm ?",
+            "en": "A square has side length 4 cm. What is its perimeter in cm?",
+            "ar": "طول ضلع مربع 4 cm. ما محيطه بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "16"
+          },
+          "hint": {
+            "fr": "Additionne les 4 côtés égaux : périmètre = 4 × côté.",
+            "en": "Add the 4 equal sides: perimeter = 4 × side.",
+            "ar": "اجمع الأضلاع 4 المتساوية: المحيط = 4 × طول الضلع."
+          },
+          "explanation": {
+            "fr": "4 × 4 = 16 cm.",
+            "en": "4 × 4 = 16 cm.",
+            "ar": "4 × 4 = 16 cm."
+          },
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "label": {
+        "fr": "Intermédiaire",
+        "en": "Intermediate",
+        "ar": "متوسط"
+      },
+      "exercises": [
+        {
+          "id": "g01_e06",
+          "skill_id": "g01_properties",
+          "level": 2,
+          "operation": "shape_property",
+          "params": {
+            "shape": "square",
+            "property": "vertices"
+          },
+          "question": {
+            "fr": "Combien de sommets a un carré ?",
+            "en": "How many vertices does a square have?",
+            "ar": "كم رأسا للمربع؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "4"
+          },
+          "hint": {
+            "fr": "Un carré a 4 côtés égaux et 4 angles droits.",
+            "en": "A square has 4 equal sides and 4 right angles.",
+            "ar": "للمربع 4 أضلاع متساوية و4 زوايا قائمة."
+          },
+          "explanation": {
+            "fr": "Un carré a 4 côtés égaux et 4 angles droits.",
+            "en": "A square has 4 equal sides and 4 right angles.",
+            "ar": "للمربع 4 أضلاع متساوية و4 زوايا قائمة."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "g01_e07",
+          "skill_id": "g01_properties",
+          "level": 2,
+          "operation": "shape_property",
+          "params": {
+            "shape": "square",
+            "property": "right_angles"
+          },
+          "question": {
+            "fr": "Combien d’angles droits a un carré ?",
+            "en": "How many right angles does a square have?",
+            "ar": "كم زاوية قائمة للمربع؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "4"
+          },
+          "hint": {
+            "fr": "Un carré a 4 côtés égaux et 4 angles droits.",
+            "en": "A square has 4 equal sides and 4 right angles.",
+            "ar": "للمربع 4 أضلاع متساوية و4 زوايا قائمة."
+          },
+          "explanation": {
+            "fr": "Un carré a 4 côtés égaux et 4 angles droits.",
+            "en": "A square has 4 equal sides and 4 right angles.",
+            "ar": "للمربع 4 أضلاع متساوية و4 زوايا قائمة."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "g01_e08",
+          "skill_id": "g01_perimeter",
+          "level": 2,
+          "operation": "multiply",
+          "params": {
+            "a": 4,
+            "b": 7,
+            "context": "square_perimeter",
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un carré a un côté de 7 cm. Quel est son périmètre en cm ?",
+            "en": "A square has side length 7 cm. What is its perimeter in cm?",
+            "ar": "طول ضلع مربع 7 cm. ما محيطه بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "28"
+          },
+          "hint": {
+            "fr": "Additionne les 4 côtés égaux : périmètre = 4 × côté.",
+            "en": "Add the 4 equal sides: perimeter = 4 × side.",
+            "ar": "اجمع الأضلاع 4 المتساوية: المحيط = 4 × طول الضلع."
+          },
+          "explanation": {
+            "fr": "4 × 7 = 28 cm.",
+            "en": "4 × 7 = 28 cm.",
+            "ar": "4 × 7 = 28 cm."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "g01_e09",
+          "skill_id": "g01_perimeter",
+          "level": 2,
+          "operation": "multiply",
+          "params": {
+            "a": 4,
+            "b": 9,
+            "context": "square_perimeter",
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un carré a un côté de 9 cm. Quel est son périmètre en cm ?",
+            "en": "A square has side length 9 cm. What is its perimeter in cm?",
+            "ar": "طول ضلع مربع 9 cm. ما محيطه بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "36"
+          },
+          "hint": {
+            "fr": "Additionne les 4 côtés égaux : périmètre = 4 × côté.",
+            "en": "Add the 4 equal sides: perimeter = 4 × side.",
+            "ar": "اجمع الأضلاع 4 المتساوية: المحيط = 4 × طول الضلع."
+          },
+          "explanation": {
+            "fr": "4 × 9 = 36 cm.",
+            "en": "4 × 9 = 36 cm.",
+            "ar": "4 × 9 = 36 cm."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "g01_e10",
+          "skill_id": "g01_perimeter",
+          "level": 2,
+          "operation": "multiply",
+          "params": {
+            "a": 4,
+            "b": 12,
+            "context": "square_perimeter",
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un carré a un côté de 12 cm. Quel est son périmètre en cm ?",
+            "en": "A square has side length 12 cm. What is its perimeter in cm?",
+            "ar": "طول ضلع مربع 12 cm. ما محيطه بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "48"
+          },
+          "hint": {
+            "fr": "Additionne les 4 côtés égaux : périmètre = 4 × côté.",
+            "en": "Add the 4 equal sides: perimeter = 4 × side.",
+            "ar": "اجمع الأضلاع 4 المتساوية: المحيط = 4 × طول الضلع."
+          },
+          "explanation": {
+            "fr": "4 × 12 = 48 cm.",
+            "en": "4 × 12 = 48 cm.",
+            "ar": "4 × 12 = 48 cm."
+          },
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "label": {
+        "fr": "Avancé",
+        "en": "Advanced",
+        "ar": "متقدم"
+      },
+      "exercises": [
+        {
+          "id": "g01_e11",
+          "skill_id": "g01_properties",
+          "level": 3,
+          "operation": "shape_property",
+          "params": {
+            "shape": "square",
+            "property": "equal_sides"
+          },
+          "question": {
+            "fr": "Combien de côtés de même longueur a un carré ?",
+            "en": "How many equal-length sides does a square have?",
+            "ar": "كم ضلعا متساوي الطول للمربع؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "4"
+          },
+          "hint": {
+            "fr": "Un carré a 4 côtés égaux et 4 angles droits.",
+            "en": "A square has 4 equal sides and 4 right angles.",
+            "ar": "للمربع 4 أضلاع متساوية و4 زوايا قائمة."
+          },
+          "explanation": {
+            "fr": "Un carré a 4 côtés égaux et 4 angles droits.",
+            "en": "A square has 4 equal sides and 4 right angles.",
+            "ar": "للمربع 4 أضلاع متساوية و4 زوايا قائمة."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "g01_e12",
+          "skill_id": "g01_properties",
+          "level": 3,
+          "operation": "shape_property",
+          "params": {
+            "shape": "square",
+            "property": "right_angles"
+          },
+          "question": {
+            "fr": "Combien d’angles droits a un carré ?",
+            "en": "How many right angles does a square have?",
+            "ar": "كم زاوية قائمة للمربع؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "4"
+          },
+          "hint": {
+            "fr": "Un carré a 4 côtés égaux et 4 angles droits.",
+            "en": "A square has 4 equal sides and 4 right angles.",
+            "ar": "للمربع 4 أضلاع متساوية و4 زوايا قائمة."
+          },
+          "explanation": {
+            "fr": "Un carré a 4 côtés égaux et 4 angles droits.",
+            "en": "A square has 4 equal sides and 4 right angles.",
+            "ar": "للمربع 4 أضلاع متساوية و4 زوايا قائمة."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "g01_e13",
+          "skill_id": "g01_perimeter",
+          "level": 3,
+          "operation": "multiply",
+          "params": {
+            "a": 4,
+            "b": 15,
+            "context": "square_perimeter",
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un carré a un côté de 15 cm. Quel est son périmètre en cm ?",
+            "en": "A square has side length 15 cm. What is its perimeter in cm?",
+            "ar": "طول ضلع مربع 15 cm. ما محيطه بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "60"
+          },
+          "hint": {
+            "fr": "Additionne les 4 côtés égaux : périmètre = 4 × côté.",
+            "en": "Add the 4 equal sides: perimeter = 4 × side.",
+            "ar": "اجمع الأضلاع 4 المتساوية: المحيط = 4 × طول الضلع."
+          },
+          "explanation": {
+            "fr": "4 × 15 = 60 cm.",
+            "en": "4 × 15 = 60 cm.",
+            "ar": "4 × 15 = 60 cm."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "g01_e14",
+          "skill_id": "g01_perimeter",
+          "level": 3,
+          "operation": "multiply",
+          "params": {
+            "a": 4,
+            "b": 24,
+            "context": "square_perimeter",
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un carré a un côté de 24 cm. Quel est son périmètre en cm ?",
+            "en": "A square has side length 24 cm. What is its perimeter in cm?",
+            "ar": "طول ضلع مربع 24 cm. ما محيطه بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "96"
+          },
+          "hint": {
+            "fr": "Additionne les 4 côtés égaux : périmètre = 4 × côté.",
+            "en": "Add the 4 equal sides: perimeter = 4 × side.",
+            "ar": "اجمع الأضلاع 4 المتساوية: المحيط = 4 × طول الضلع."
+          },
+          "explanation": {
+            "fr": "4 × 24 = 96 cm.",
+            "en": "4 × 24 = 96 cm.",
+            "ar": "4 × 24 = 96 cm."
+          },
+          "source": "reference"
+        },
+        {
+          "id": "g01_e15",
+          "skill_id": "g01_perimeter",
+          "level": 3,
+          "operation": "multiply",
+          "params": {
+            "a": 4,
+            "b": 35,
+            "context": "square_perimeter",
+            "unit": "cm"
+          },
+          "question": {
+            "fr": "Un carré a un côté de 35 cm. Quel est son périmètre en cm ?",
+            "en": "A square has side length 35 cm. What is its perimeter in cm?",
+            "ar": "طول ضلع مربع 35 cm. ما محيطه بوحدة cm؟"
+          },
+          "answer": {
+            "type": "integer",
+            "value": "140"
+          },
+          "hint": {
+            "fr": "Additionne les 4 côtés égaux : périmètre = 4 × côté.",
+            "en": "Add the 4 equal sides: perimeter = 4 × side.",
+            "ar": "اجمع الأضلاع 4 المتساوية: المحيط = 4 × طول الضلع."
+          },
+          "explanation": {
+            "fr": "4 × 35 = 140 cm.",
+            "en": "4 × 35 = 140 cm.",
+            "ar": "4 × 35 = 140 cm."
+          },
+          "source": "reference"
+        }
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "skill_id": "g01_properties",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "Combien de côtés égaux possède le carré ?",
+        "en": "How many equal sides does a square have?",
+        "ar": "كم ضلعا متساويا للمربع؟"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "2",
+            "en": "2",
+            "ar": "2"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "4",
+            "en": "4",
+            "ar": "4"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "fr": "6",
+            "en": "6",
+            "ar": "6"
+          }
+        }
+      ],
+      "correct_choice_id": "b",
+      "remediation": {
+        "fr": "Un carré a 4 côtés égaux et 4 angles droits.",
+        "en": "A square has 4 equal sides and 4 right angles.",
+        "ar": "للمربع 4 أضلاع متساوية و4 زوايا قائمة."
+      }
+    },
+    {
+      "skill_id": "g01_perimeter",
+      "trigger_errors": 2,
+      "question": {
+        "fr": "Pour le périmètre, faut-il additionner tous les côtés ?",
+        "en": "For perimeter, should you add all sides?",
+        "ar": "لحساب المحيط، هل نجمع كل الأضلاع؟"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "label": {
+            "fr": "Oui",
+            "en": "Yes",
+            "ar": "نعم"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "fr": "Non",
+            "en": "No",
+            "ar": "لا"
+          }
+        }
+      ],
+      "correct_choice_id": "a",
+      "remediation": {
+        "fr": "Additionne les 4 côtés égaux : périmètre = 4 × côté.",
+        "en": "Add the 4 equal sides: perimeter = 4 × side.",
+        "ar": "اجمع الأضلاع 4 المتساوية: المحيط = 4 × طول الضلع."
+      }
+    }
+  ],
+  "bonus": {
+    "id": "bonus_g01",
+    "title": {
+      "fr": "La place royale",
+      "en": "The royal plaza",
+      "ar": "الساحة الملكية"
+    },
+    "instructions": {
+      "fr": "Calcule la bordure de la place carrée.",
+      "en": "Calculate the border of the square plaza.",
+      "ar": "احسب طول حدود الساحة المربعة."
+    },
+    "exercises": [
+      {
+        "id": "g01_e16",
+        "skill_id": "g01_perimeter",
+        "level": 3,
+        "operation": "multiply",
+        "params": {
+          "a": 4,
+          "b": 42,
+          "context": "square_perimeter",
+          "unit": "cm"
+        },
+        "question": {
+          "fr": "Un carré a un côté de 42 cm. Quel est son périmètre en cm ?",
+          "en": "A square has side length 42 cm. What is its perimeter in cm?",
+          "ar": "طول ضلع مربع 42 cm. ما محيطه بوحدة cm؟"
+        },
+        "answer": {
+          "type": "integer",
+          "value": "168"
+        },
+        "hint": {
+          "fr": "Additionne les 4 côtés égaux : périmètre = 4 × côté.",
+          "en": "Add the 4 equal sides: perimeter = 4 × side.",
+          "ar": "اجمع الأضلاع 4 المتساوية: المحيط = 4 × طول الضلع."
+        },
+        "explanation": {
+          "fr": "4 × 42 = 168 cm.",
+          "en": "4 × 42 = 168 cm.",
+          "ar": "4 × 42 = 168 cm."
+        },
+        "source": "reference"
+      }
+    ],
+    "reward_id": "reward_g01",
+    "reward_name": {
+      "fr": "Architecte du carré",
+      "en": "Square architect",
+      "ar": "مهندس المربع"
+    }
+  }
+}

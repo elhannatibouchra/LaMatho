@@ -1,0 +1,1607 @@
+{
+  "schema_version": "premium-1",
+  "course_id": "G03",
+  "level": 3,
+  "concepts": [
+    {
+      "id": "3.0",
+      "title": {
+        "fr": "Quelle propriété distingue un losange d’un parallélogramme quelconque ?",
+        "en": "Which property makes a parallelogram a rhombus?",
+        "ar": "ما الخاصية التي تجعل متوازي الأضلاع معينا؟"
+      },
+      "introduction": {
+        "fr": "Deux droites parallèles gardent le même écart et ne se croisent pas. Un parallélogramme a 2 paires de côtés opposés parallèles. Un losange a 4 côtés égaux. Un carré est aussi un losange et un parallélogramme.",
+        "en": "Parallel lines stay equally far apart and never meet. A parallelogram has 2 pairs of opposite parallel sides. A rhombus has 4 equal sides. A square is also a rhombus and parallelogram.",
+        "ar": "المستقيمان المتوازيان لهما المسافة نفسها ولا يتقاطعان. لمتوازي الأضلاع زوجان من الأضلاع المتقابلة المتوازية. للمعين 4 أضلاع متساوية. المربع معين ومتوازي أضلاع أيضًا."
+      },
+      "problem": {
+        "fr": "Quelle propriété distingue un losange d’un parallélogramme quelconque ?",
+        "en": "Which property makes a parallelogram a rhombus?",
+        "ar": "ما الخاصية التي تجعل متوازي الأضلاع معينا؟"
+      },
+      "skill_id": "g03_properties",
+      "operation": "shape_property",
+      "variant": "shape_property_rhombus_equal",
+      "stages": [
+        {
+          "text": {
+            "fr": "Imagine deux rails droits qui ne se croisent jamais. Repère deux paires de tels côtés pour trouver un parallélogramme.",
+            "en": "Imagine straight rails that never meet. Find two such pairs of sides to recognise a parallelogram.",
+            "ar": "تخيّل سكتين مستقيمتين لا تتقاطعان. ابحث عن زوجين من هذه الأضلاع للتعرف على متوازي الأضلاع."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "rhombus_equal"
+              }
+            },
+            "fact_id": "rhombus_equal",
+            "shape": "rhombus",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          }
+        },
+        {
+          "text": {
+            "fr": "Compare les longueurs des 4 côtés. S’ils sont tous égaux, tu as un losange, qu’il soit penché ou non.",
+            "en": "Compare all 4 side lengths. If all are equal, it is a rhombus whether tilted or not.",
+            "ar": "قارن أطوال الأضلاع الـ 4. إذا تساوت كلها فهو معين سواء كان مائلًا أم لا."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "rhombus_equal"
+              }
+            },
+            "fact_id": "rhombus_equal",
+            "shape": "rhombus",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          },
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifions : Quelle propriété distingue un losange d’un parallélogramme quelconque ? La réponse est : 4 côtés égaux.",
+            "en": "Check: Which property makes a parallelogram a rhombus? The answer is: 4 equal sides.",
+            "ar": "لنتحقق: ما الخاصية التي تجعل متوازي الأضلاع معينا؟ الإجابة: 4 أضلاع متساوية."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "rhombus_equal"
+              }
+            },
+            "fact_id": "rhombus_equal",
+            "shape": "rhombus",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          }
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Quelle propriété distingue un losange d’un parallélogramme quelconque ?",
+          "en": "Which property makes a parallelogram a rhombus?",
+          "ar": "ما الخاصية التي تجعل متوازي الأضلاع معينا؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "4 côtés égaux",
+              "en": "4 equal sides",
+              "ar": "4 أضلاع متساوية"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Seulement 2 sommets",
+              "en": "Only 2 vertices",
+              "ar": "رأسان فقط"
+            }
+          },
+          {
+            "id": "c",
+            "label": {
+              "fr": "Aucun côté parallèle",
+              "en": "No parallel sides",
+              "ar": "لا أضلاع متوازية"
+            }
+          }
+        ],
+        "interaction": {
+          "kind": "none"
+        },
+        "review_mode": "finite_fact_recall"
+      },
+      "recap": {
+        "fr": "Compare les côtés puis les angles en gardant les inclusions correctes.",
+        "en": "Compare sides then angles while keeping shape inclusions correct.",
+        "ar": "قارن الأضلاع ثم الزوايا مع مراعاة العلاقات بين الأشكال."
+      },
+      "learning_outcome": {
+        "fr": "Losange et parallélogramme",
+        "en": "Rhombus and parallelogram",
+        "ar": "المعين ومتوازي الأضلاع"
+      },
+      "review_status": "draft",
+      "variant_label": "shape_property_rhombus_equal"
+    },
+    {
+      "id": "3.1",
+      "title": {
+        "fr": "Dans un parallélogramme, comment sont les côtés opposés ?",
+        "en": "In a parallelogram, what are the opposite sides like?",
+        "ar": "كيف تكون الأضلاع المتقابلة في متوازي الأضلاع؟"
+      },
+      "introduction": {
+        "fr": "Deux droites parallèles gardent le même écart et ne se croisent pas. Un parallélogramme a 2 paires de côtés opposés parallèles. Un losange a 4 côtés égaux. Un carré est aussi un losange et un parallélogramme.",
+        "en": "Parallel lines stay equally far apart and never meet. A parallelogram has 2 pairs of opposite parallel sides. A rhombus has 4 equal sides. A square is also a rhombus and parallelogram.",
+        "ar": "المستقيمان المتوازيان لهما المسافة نفسها ولا يتقاطعان. لمتوازي الأضلاع زوجان من الأضلاع المتقابلة المتوازية. للمعين 4 أضلاع متساوية. المربع معين ومتوازي أضلاع أيضًا."
+      },
+      "problem": {
+        "fr": "Dans un parallélogramme, comment sont les côtés opposés ?",
+        "en": "In a parallelogram, what are the opposite sides like?",
+        "ar": "كيف تكون الأضلاع المتقابلة في متوازي الأضلاع؟"
+      },
+      "skill_id": "g03_properties",
+      "operation": "shape_property",
+      "variant": "shape_property_para_parallel",
+      "stages": [
+        {
+          "text": {
+            "fr": "Imagine deux rails droits qui ne se croisent jamais. Repère deux paires de tels côtés pour trouver un parallélogramme.",
+            "en": "Imagine straight rails that never meet. Find two such pairs of sides to recognise a parallelogram.",
+            "ar": "تخيّل سكتين مستقيمتين لا تتقاطعان. ابحث عن زوجين من هذه الأضلاع للتعرف على متوازي الأضلاع."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "para_parallel"
+              }
+            },
+            "fact_id": "para_parallel",
+            "shape": "parallelogram",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          }
+        },
+        {
+          "text": {
+            "fr": "Compare les longueurs des 4 côtés. S’ils sont tous égaux, tu as un losange, qu’il soit penché ou non.",
+            "en": "Compare all 4 side lengths. If all are equal, it is a rhombus whether tilted or not.",
+            "ar": "قارن أطوال الأضلاع الـ 4. إذا تساوت كلها فهو معين سواء كان مائلًا أم لا."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "para_parallel"
+              }
+            },
+            "fact_id": "para_parallel",
+            "shape": "parallelogram",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          },
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifions : Dans un parallélogramme, comment sont les côtés opposés ? La réponse est : Parallèles.",
+            "en": "Check: In a parallelogram, what are the opposite sides like? The answer is: Parallel.",
+            "ar": "لنتحقق: كيف تكون الأضلاع المتقابلة في متوازي الأضلاع؟ الإجابة: متوازية."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "para_parallel"
+              }
+            },
+            "fact_id": "para_parallel",
+            "shape": "parallelogram",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          }
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Dans un parallélogramme, comment sont les côtés opposés ?",
+          "en": "In a parallelogram, what are the opposite sides like?",
+          "ar": "كيف تكون الأضلاع المتقابلة في متوازي الأضلاع؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Parallèles",
+              "en": "Parallel",
+              "ar": "متوازية"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Toujours perpendiculaires",
+              "en": "Always perpendicular",
+              "ar": "متعامدة دائما"
+            }
+          },
+          {
+            "id": "c",
+            "label": {
+              "fr": "Toujours courbes",
+              "en": "Always curved",
+              "ar": "منحنية دائما"
+            }
+          }
+        ],
+        "interaction": {
+          "kind": "none"
+        },
+        "review_mode": "finite_fact_recall"
+      },
+      "recap": {
+        "fr": "Compare les côtés puis les angles en gardant les inclusions correctes.",
+        "en": "Compare sides then angles while keeping shape inclusions correct.",
+        "ar": "قارن الأضلاع ثم الزوايا مع مراعاة العلاقات بين الأشكال."
+      },
+      "learning_outcome": {
+        "fr": "Losange et parallélogramme",
+        "en": "Rhombus and parallelogram",
+        "ar": "المعين ومتوازي الأضلاع"
+      },
+      "review_status": "draft",
+      "variant_label": "shape_property_para_parallel"
+    },
+    {
+      "id": "3.2",
+      "title": {
+        "fr": "Un carré est-il aussi un losange ?",
+        "en": "Is a square also a rhombus?",
+        "ar": "هل المربع معين أيضا؟"
+      },
+      "introduction": {
+        "fr": "Deux droites parallèles gardent le même écart et ne se croisent pas. Un parallélogramme a 2 paires de côtés opposés parallèles. Un losange a 4 côtés égaux. Un carré est aussi un losange et un parallélogramme.",
+        "en": "Parallel lines stay equally far apart and never meet. A parallelogram has 2 pairs of opposite parallel sides. A rhombus has 4 equal sides. A square is also a rhombus and parallelogram.",
+        "ar": "المستقيمان المتوازيان لهما المسافة نفسها ولا يتقاطعان. لمتوازي الأضلاع زوجان من الأضلاع المتقابلة المتوازية. للمعين 4 أضلاع متساوية. المربع معين ومتوازي أضلاع أيضًا."
+      },
+      "problem": {
+        "fr": "Un carré est-il aussi un losange ?",
+        "en": "Is a square also a rhombus?",
+        "ar": "هل المربع معين أيضا؟"
+      },
+      "skill_id": "g03_properties",
+      "operation": "shape_property",
+      "variant": "shape_property_rhombus_square",
+      "stages": [
+        {
+          "text": {
+            "fr": "Imagine deux rails droits qui ne se croisent jamais. Repère deux paires de tels côtés pour trouver un parallélogramme.",
+            "en": "Imagine straight rails that never meet. Find two such pairs of sides to recognise a parallelogram.",
+            "ar": "تخيّل سكتين مستقيمتين لا تتقاطعان. ابحث عن زوجين من هذه الأضلاع للتعرف على متوازي الأضلاع."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "rhombus_square"
+              }
+            },
+            "fact_id": "rhombus_square",
+            "shape": "square",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          }
+        },
+        {
+          "text": {
+            "fr": "Compare les longueurs des 4 côtés. S’ils sont tous égaux, tu as un losange, qu’il soit penché ou non.",
+            "en": "Compare all 4 side lengths. If all are equal, it is a rhombus whether tilted or not.",
+            "ar": "قارن أطوال الأضلاع الـ 4. إذا تساوت كلها فهو معين سواء كان مائلًا أم لا."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "rhombus_square"
+              }
+            },
+            "fact_id": "rhombus_square",
+            "shape": "square",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          },
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifions : Un carré est-il aussi un losange ? La réponse est : Oui, ses 4 côtés sont égaux.",
+            "en": "Check: Is a square also a rhombus? The answer is: Yes, all 4 sides are equal.",
+            "ar": "لنتحقق: هل المربع معين أيضا؟ الإجابة: نعم، أضلاعه الـ 4 متساوية."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "rhombus_square"
+              }
+            },
+            "fact_id": "rhombus_square",
+            "shape": "square",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          }
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Un carré est-il aussi un losange ?",
+          "en": "Is a square also a rhombus?",
+          "ar": "هل المربع معين أيضا؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Oui, ses 4 côtés sont égaux",
+              "en": "Yes, all 4 sides are equal",
+              "ar": "نعم، أضلاعه الـ 4 متساوية"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Non, un losange doit être incliné",
+              "en": "No, a rhombus must be slanted",
+              "ar": "لا، يجب أن يكون المعين مائلا"
+            }
+          }
+        ],
+        "interaction": {
+          "kind": "none"
+        },
+        "review_mode": "finite_fact_recall"
+      },
+      "recap": {
+        "fr": "Compare les côtés puis les angles en gardant les inclusions correctes.",
+        "en": "Compare sides then angles while keeping shape inclusions correct.",
+        "ar": "قارن الأضلاع ثم الزوايا مع مراعاة العلاقات بين الأشكال."
+      },
+      "learning_outcome": {
+        "fr": "Losange et parallélogramme",
+        "en": "Rhombus and parallelogram",
+        "ar": "المعين ومتوازي الأضلاع"
+      },
+      "review_status": "draft",
+      "variant_label": "shape_property_rhombus_square"
+    },
+    {
+      "id": "3.3",
+      "title": {
+        "fr": "Un rectangle est-il aussi un parallélogramme ?",
+        "en": "Is a rectangle also a parallelogram?",
+        "ar": "هل المستطيل متوازي أضلاع أيضا؟"
+      },
+      "introduction": {
+        "fr": "Deux droites parallèles gardent le même écart et ne se croisent pas. Un parallélogramme a 2 paires de côtés opposés parallèles. Un losange a 4 côtés égaux. Un carré est aussi un losange et un parallélogramme.",
+        "en": "Parallel lines stay equally far apart and never meet. A parallelogram has 2 pairs of opposite parallel sides. A rhombus has 4 equal sides. A square is also a rhombus and parallelogram.",
+        "ar": "المستقيمان المتوازيان لهما المسافة نفسها ولا يتقاطعان. لمتوازي الأضلاع زوجان من الأضلاع المتقابلة المتوازية. للمعين 4 أضلاع متساوية. المربع معين ومتوازي أضلاع أيضًا."
+      },
+      "problem": {
+        "fr": "Un rectangle est-il aussi un parallélogramme ?",
+        "en": "Is a rectangle also a parallelogram?",
+        "ar": "هل المستطيل متوازي أضلاع أيضا؟"
+      },
+      "skill_id": "g03_properties",
+      "operation": "shape_property",
+      "variant": "shape_property_para_inclusion",
+      "stages": [
+        {
+          "text": {
+            "fr": "Imagine deux rails droits qui ne se croisent jamais. Repère deux paires de tels côtés pour trouver un parallélogramme.",
+            "en": "Imagine straight rails that never meet. Find two such pairs of sides to recognise a parallelogram.",
+            "ar": "تخيّل سكتين مستقيمتين لا تتقاطعان. ابحث عن زوجين من هذه الأضلاع للتعرف على متوازي الأضلاع."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "para_inclusion"
+              }
+            },
+            "fact_id": "para_inclusion",
+            "shape": "rectangle",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          }
+        },
+        {
+          "text": {
+            "fr": "Compare les longueurs des 4 côtés. S’ils sont tous égaux, tu as un losange, qu’il soit penché ou non.",
+            "en": "Compare all 4 side lengths. If all are equal, it is a rhombus whether tilted or not.",
+            "ar": "قارن أطوال الأضلاع الـ 4. إذا تساوت كلها فهو معين سواء كان مائلًا أم لا."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "para_inclusion"
+              }
+            },
+            "fact_id": "para_inclusion",
+            "shape": "rectangle",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          },
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "text": {
+            "fr": "Vérifions : Un rectangle est-il aussi un parallélogramme ? La réponse est : Oui, ses côtés opposés sont parallèles.",
+            "en": "Check: Is a rectangle also a parallelogram? The answer is: Yes, its opposite sides are parallel.",
+            "ar": "لنتحقق: هل المستطيل متوازي أضلاع أيضا؟ الإجابة: نعم، أضلاعه المتقابلة متوازية."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "fact_id": "para_inclusion"
+              }
+            },
+            "fact_id": "para_inclusion",
+            "shape": "rectangle",
+            "property": null,
+            "count": 1,
+            "angle": 0
+          }
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Un rectangle est-il aussi un parallélogramme ?",
+          "en": "Is a rectangle also a parallelogram?",
+          "ar": "هل المستطيل متوازي أضلاع أيضا؟"
+        },
+        "answer_type": "choice",
+        "choices": [
+          {
+            "id": "a",
+            "label": {
+              "fr": "Oui, ses côtés opposés sont parallèles",
+              "en": "Yes, its opposite sides are parallel",
+              "ar": "نعم، أضلاعه المتقابلة متوازية"
+            }
+          },
+          {
+            "id": "b",
+            "label": {
+              "fr": "Non, les angles droits l’interdisent",
+              "en": "No, right angles prevent it",
+              "ar": "لا، الزوايا القائمة تمنع ذلك"
+            }
+          }
+        ],
+        "interaction": {
+          "kind": "none"
+        },
+        "review_mode": "finite_fact_recall"
+      },
+      "recap": {
+        "fr": "Compare les côtés puis les angles en gardant les inclusions correctes.",
+        "en": "Compare sides then angles while keeping shape inclusions correct.",
+        "ar": "قارن الأضلاع ثم الزوايا مع مراعاة العلاقات بين الأشكال."
+      },
+      "learning_outcome": {
+        "fr": "Losange et parallélogramme",
+        "en": "Rhombus and parallelogram",
+        "ar": "المعين ومتوازي الأضلاع"
+      },
+      "review_status": "draft",
+      "variant_label": "shape_property_para_inclusion"
+    },
+    {
+      "id": "3.4",
+      "title": {
+        "fr": "Observer : losange, sommets",
+        "en": "Explore: rhombus, vertices",
+        "ar": "لاحظ: معين، رؤوس"
+      },
+      "introduction": {
+        "fr": "Deux droites parallèles gardent le même écart et ne se croisent pas. Un parallélogramme a 2 paires de côtés opposés parallèles. Un losange a 4 côtés égaux. Un carré est aussi un losange et un parallélogramme.",
+        "en": "Parallel lines stay equally far apart and never meet. A parallelogram has 2 pairs of opposite parallel sides. A rhombus has 4 equal sides. A square is also a rhombus and parallelogram.",
+        "ar": "المستقيمان المتوازيان لهما المسافة نفسها ولا يتقاطعان. لمتوازي الأضلاع زوجان من الأضلاع المتقابلة المتوازية. للمعين 4 أضلاع متساوية. المربع معين ومتوازي أضلاع أيضًا."
+      },
+      "problem": {
+        "fr": "Combien de sommets sur 1 modèle(s) séparé(s) de type losange ?",
+        "en": "How many vertices on 1 separate rhombus model(s)?",
+        "ar": "كم عدد رؤوس في 1 نموذج من نوع معين؟"
+      },
+      "skill_id": "g03_properties",
+      "operation": "shape_property",
+      "variant": "shape_property_rhombus_vertices",
+      "stages": [
+        {
+          "text": {
+            "fr": "Imagine deux rails droits qui ne se croisent jamais. Repère deux paires de tels côtés pour trouver un parallélogramme.",
+            "en": "Imagine straight rails that never meet. Find two such pairs of sides to recognise a parallelogram.",
+            "ar": "تخيّل سكتين مستقيمتين لا تتقاطعان. ابحث عن زوجين من هذه الأضلاع للتعرف على متوازي الأضلاع."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "rhombus",
+                "property": "vertices",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "rhombus",
+            "property": "vertices",
+            "count": 1,
+            "angle": 0
+          }
+        },
+        {
+          "text": {
+            "fr": "Compare les longueurs des 4 côtés. S’ils sont tous égaux, tu as un losange, qu’il soit penché ou non.",
+            "en": "Compare all 4 side lengths. If all are equal, it is a rhombus whether tilted or not.",
+            "ar": "قارن أطوال الأضلاع الـ 4. إذا تساوت كلها فهو معين سواء كان مائلًا أم لا."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "rhombus",
+                "property": "vertices",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "rhombus",
+            "property": "vertices",
+            "count": 1,
+            "angle": 0
+          },
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "text": {
+            "fr": "Compte les éléments demandés sur un seul modèle : 4. Pour 1 modèle(s) séparé(s), on obtient 4.",
+            "en": "Count requested elements on one model: 4. For 1 separate model(s), we get 4.",
+            "ar": "عدّ العناصر المطلوبة في نموذج واحد: 4. لعدد 1 من النماذج المنفصلة نحصل على 4."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "rhombus",
+                "property": "vertices",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "rhombus",
+            "property": "vertices",
+            "count": 1,
+            "angle": 0
+          }
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Combien de sommets sur 1 modèle(s) séparé(s) de type losange ?",
+          "en": "How many vertices on 1 separate rhombus model(s)?",
+          "ar": "كم عدد رؤوس في 1 نموذج من نوع معين؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "shape_compare",
+          "shape": "rhombus",
+          "count": 1,
+          "property": "vertices"
+        },
+        "review_mode": "finite_fact_recall"
+      },
+      "recap": {
+        "fr": "Compare les côtés puis les angles en gardant les inclusions correctes.",
+        "en": "Compare sides then angles while keeping shape inclusions correct.",
+        "ar": "قارن الأضلاع ثم الزوايا مع مراعاة العلاقات بين الأشكال."
+      },
+      "learning_outcome": {
+        "fr": "Losange et parallélogramme",
+        "en": "Rhombus and parallelogram",
+        "ar": "المعين ومتوازي الأضلاع"
+      },
+      "review_status": "draft",
+      "variant_label": "shape_property_rhombus_vertices"
+    },
+    {
+      "id": "3.5",
+      "title": {
+        "fr": "Observer : losange, côtés",
+        "en": "Explore: rhombus, sides",
+        "ar": "لاحظ: معين، أضلاع"
+      },
+      "introduction": {
+        "fr": "Deux droites parallèles gardent le même écart et ne se croisent pas. Un parallélogramme a 2 paires de côtés opposés parallèles. Un losange a 4 côtés égaux. Un carré est aussi un losange et un parallélogramme.",
+        "en": "Parallel lines stay equally far apart and never meet. A parallelogram has 2 pairs of opposite parallel sides. A rhombus has 4 equal sides. A square is also a rhombus and parallelogram.",
+        "ar": "المستقيمان المتوازيان لهما المسافة نفسها ولا يتقاطعان. لمتوازي الأضلاع زوجان من الأضلاع المتقابلة المتوازية. للمعين 4 أضلاع متساوية. المربع معين ومتوازي أضلاع أيضًا."
+      },
+      "problem": {
+        "fr": "Combien de côtés sur 1 modèle(s) séparé(s) de type losange ?",
+        "en": "How many sides on 1 separate rhombus model(s)?",
+        "ar": "كم عدد أضلاع في 1 نموذج من نوع معين؟"
+      },
+      "skill_id": "g03_properties",
+      "operation": "shape_property",
+      "variant": "shape_property_rhombus_sides",
+      "stages": [
+        {
+          "text": {
+            "fr": "Imagine deux rails droits qui ne se croisent jamais. Repère deux paires de tels côtés pour trouver un parallélogramme.",
+            "en": "Imagine straight rails that never meet. Find two such pairs of sides to recognise a parallelogram.",
+            "ar": "تخيّل سكتين مستقيمتين لا تتقاطعان. ابحث عن زوجين من هذه الأضلاع للتعرف على متوازي الأضلاع."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "rhombus",
+                "property": "sides",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "rhombus",
+            "property": "sides",
+            "count": 1,
+            "angle": 0
+          }
+        },
+        {
+          "text": {
+            "fr": "Compare les longueurs des 4 côtés. S’ils sont tous égaux, tu as un losange, qu’il soit penché ou non.",
+            "en": "Compare all 4 side lengths. If all are equal, it is a rhombus whether tilted or not.",
+            "ar": "قارن أطوال الأضلاع الـ 4. إذا تساوت كلها فهو معين سواء كان مائلًا أم لا."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "rhombus",
+                "property": "sides",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "rhombus",
+            "property": "sides",
+            "count": 1,
+            "angle": 0
+          },
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "text": {
+            "fr": "Compte les éléments demandés sur un seul modèle : 4. Pour 1 modèle(s) séparé(s), on obtient 4.",
+            "en": "Count requested elements on one model: 4. For 1 separate model(s), we get 4.",
+            "ar": "عدّ العناصر المطلوبة في نموذج واحد: 4. لعدد 1 من النماذج المنفصلة نحصل على 4."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "rhombus",
+                "property": "sides",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "rhombus",
+            "property": "sides",
+            "count": 1,
+            "angle": 0
+          }
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Combien de côtés sur 1 modèle(s) séparé(s) de type losange ?",
+          "en": "How many sides on 1 separate rhombus model(s)?",
+          "ar": "كم عدد أضلاع في 1 نموذج من نوع معين؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "shape_compare",
+          "shape": "rhombus",
+          "count": 1,
+          "property": "sides"
+        },
+        "review_mode": "finite_fact_recall"
+      },
+      "recap": {
+        "fr": "Compare les côtés puis les angles en gardant les inclusions correctes.",
+        "en": "Compare sides then angles while keeping shape inclusions correct.",
+        "ar": "قارن الأضلاع ثم الزوايا مع مراعاة العلاقات بين الأشكال."
+      },
+      "learning_outcome": {
+        "fr": "Losange et parallélogramme",
+        "en": "Rhombus and parallelogram",
+        "ar": "المعين ومتوازي الأضلاع"
+      },
+      "review_status": "draft",
+      "variant_label": "shape_property_rhombus_sides"
+    },
+    {
+      "id": "3.6",
+      "title": {
+        "fr": "Observer : losange, paires de côtés opposés parallèles",
+        "en": "Explore: rhombus, pairs of opposite parallel sides",
+        "ar": "لاحظ: معين، أزواج أضلاع متقابلة متوازية"
+      },
+      "introduction": {
+        "fr": "Deux droites parallèles gardent le même écart et ne se croisent pas. Un parallélogramme a 2 paires de côtés opposés parallèles. Un losange a 4 côtés égaux. Un carré est aussi un losange et un parallélogramme.",
+        "en": "Parallel lines stay equally far apart and never meet. A parallelogram has 2 pairs of opposite parallel sides. A rhombus has 4 equal sides. A square is also a rhombus and parallelogram.",
+        "ar": "المستقيمان المتوازيان لهما المسافة نفسها ولا يتقاطعان. لمتوازي الأضلاع زوجان من الأضلاع المتقابلة المتوازية. للمعين 4 أضلاع متساوية. المربع معين ومتوازي أضلاع أيضًا."
+      },
+      "problem": {
+        "fr": "Combien de paires de côtés opposés parallèles sur 1 modèle(s) séparé(s) de type losange ?",
+        "en": "How many pairs of opposite parallel sides on 1 separate rhombus model(s)?",
+        "ar": "كم عدد أزواج أضلاع متقابلة متوازية في 1 نموذج من نوع معين؟"
+      },
+      "skill_id": "g03_properties",
+      "operation": "shape_property",
+      "variant": "shape_property_rhombus_parallel_pairs",
+      "stages": [
+        {
+          "text": {
+            "fr": "Imagine deux rails droits qui ne se croisent jamais. Repère deux paires de tels côtés pour trouver un parallélogramme.",
+            "en": "Imagine straight rails that never meet. Find two such pairs of sides to recognise a parallelogram.",
+            "ar": "تخيّل سكتين مستقيمتين لا تتقاطعان. ابحث عن زوجين من هذه الأضلاع للتعرف على متوازي الأضلاع."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "rhombus",
+                "property": "parallel_pairs",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "rhombus",
+            "property": "parallel_pairs",
+            "count": 1,
+            "angle": 0
+          }
+        },
+        {
+          "text": {
+            "fr": "Compare les longueurs des 4 côtés. S’ils sont tous égaux, tu as un losange, qu’il soit penché ou non.",
+            "en": "Compare all 4 side lengths. If all are equal, it is a rhombus whether tilted or not.",
+            "ar": "قارن أطوال الأضلاع الـ 4. إذا تساوت كلها فهو معين سواء كان مائلًا أم لا."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "rhombus",
+                "property": "parallel_pairs",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "rhombus",
+            "property": "parallel_pairs",
+            "count": 1,
+            "angle": 0
+          },
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "text": {
+            "fr": "Compte les éléments demandés sur un seul modèle : 2. Pour 1 modèle(s) séparé(s), on obtient 2.",
+            "en": "Count requested elements on one model: 2. For 1 separate model(s), we get 2.",
+            "ar": "عدّ العناصر المطلوبة في نموذج واحد: 2. لعدد 1 من النماذج المنفصلة نحصل على 2."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "rhombus",
+                "property": "parallel_pairs",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "rhombus",
+            "property": "parallel_pairs",
+            "count": 1,
+            "angle": 0
+          }
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Combien de paires de côtés opposés parallèles sur 1 modèle(s) séparé(s) de type losange ?",
+          "en": "How many pairs of opposite parallel sides on 1 separate rhombus model(s)?",
+          "ar": "كم عدد أزواج أضلاع متقابلة متوازية في 1 نموذج من نوع معين؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "shape_compare",
+          "shape": "rhombus",
+          "count": 1,
+          "property": "parallel_pairs"
+        },
+        "review_mode": "finite_fact_recall"
+      },
+      "recap": {
+        "fr": "Compare les côtés puis les angles en gardant les inclusions correctes.",
+        "en": "Compare sides then angles while keeping shape inclusions correct.",
+        "ar": "قارن الأضلاع ثم الزوايا مع مراعاة العلاقات بين الأشكال."
+      },
+      "learning_outcome": {
+        "fr": "Losange et parallélogramme",
+        "en": "Rhombus and parallelogram",
+        "ar": "المعين ومتوازي الأضلاع"
+      },
+      "review_status": "draft",
+      "variant_label": "shape_property_rhombus_parallel_pairs"
+    },
+    {
+      "id": "3.7",
+      "title": {
+        "fr": "Observer : parallélogramme, sommets",
+        "en": "Explore: parallelogram, vertices",
+        "ar": "لاحظ: متوازي أضلاع، رؤوس"
+      },
+      "introduction": {
+        "fr": "Deux droites parallèles gardent le même écart et ne se croisent pas. Un parallélogramme a 2 paires de côtés opposés parallèles. Un losange a 4 côtés égaux. Un carré est aussi un losange et un parallélogramme.",
+        "en": "Parallel lines stay equally far apart and never meet. A parallelogram has 2 pairs of opposite parallel sides. A rhombus has 4 equal sides. A square is also a rhombus and parallelogram.",
+        "ar": "المستقيمان المتوازيان لهما المسافة نفسها ولا يتقاطعان. لمتوازي الأضلاع زوجان من الأضلاع المتقابلة المتوازية. للمعين 4 أضلاع متساوية. المربع معين ومتوازي أضلاع أيضًا."
+      },
+      "problem": {
+        "fr": "Combien de sommets sur 1 modèle(s) séparé(s) de type parallélogramme ?",
+        "en": "How many vertices on 1 separate parallelogram model(s)?",
+        "ar": "كم عدد رؤوس في 1 نموذج من نوع متوازي أضلاع؟"
+      },
+      "skill_id": "g03_properties",
+      "operation": "shape_property",
+      "variant": "shape_property_parallelogram_vertices",
+      "stages": [
+        {
+          "text": {
+            "fr": "Imagine deux rails droits qui ne se croisent jamais. Repère deux paires de tels côtés pour trouver un parallélogramme.",
+            "en": "Imagine straight rails that never meet. Find two such pairs of sides to recognise a parallelogram.",
+            "ar": "تخيّل سكتين مستقيمتين لا تتقاطعان. ابحث عن زوجين من هذه الأضلاع للتعرف على متوازي الأضلاع."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "parallelogram",
+                "property": "vertices",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "parallelogram",
+            "property": "vertices",
+            "count": 1,
+            "angle": 0
+          }
+        },
+        {
+          "text": {
+            "fr": "Compare les longueurs des 4 côtés. S’ils sont tous égaux, tu as un losange, qu’il soit penché ou non.",
+            "en": "Compare all 4 side lengths. If all are equal, it is a rhombus whether tilted or not.",
+            "ar": "قارن أطوال الأضلاع الـ 4. إذا تساوت كلها فهو معين سواء كان مائلًا أم لا."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "parallelogram",
+                "property": "vertices",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "parallelogram",
+            "property": "vertices",
+            "count": 1,
+            "angle": 0
+          },
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "text": {
+            "fr": "Compte les éléments demandés sur un seul modèle : 4. Pour 1 modèle(s) séparé(s), on obtient 4.",
+            "en": "Count requested elements on one model: 4. For 1 separate model(s), we get 4.",
+            "ar": "عدّ العناصر المطلوبة في نموذج واحد: 4. لعدد 1 من النماذج المنفصلة نحصل على 4."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "parallelogram",
+                "property": "vertices",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "parallelogram",
+            "property": "vertices",
+            "count": 1,
+            "angle": 0
+          }
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Combien de sommets sur 1 modèle(s) séparé(s) de type parallélogramme ?",
+          "en": "How many vertices on 1 separate parallelogram model(s)?",
+          "ar": "كم عدد رؤوس في 1 نموذج من نوع متوازي أضلاع؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "shape_compare",
+          "shape": "parallelogram",
+          "count": 1,
+          "property": "vertices"
+        },
+        "review_mode": "finite_fact_recall"
+      },
+      "recap": {
+        "fr": "Compare les côtés puis les angles en gardant les inclusions correctes.",
+        "en": "Compare sides then angles while keeping shape inclusions correct.",
+        "ar": "قارن الأضلاع ثم الزوايا مع مراعاة العلاقات بين الأشكال."
+      },
+      "learning_outcome": {
+        "fr": "Losange et parallélogramme",
+        "en": "Rhombus and parallelogram",
+        "ar": "المعين ومتوازي الأضلاع"
+      },
+      "review_status": "draft",
+      "variant_label": "shape_property_parallelogram_vertices"
+    },
+    {
+      "id": "3.8",
+      "title": {
+        "fr": "Observer : parallélogramme, côtés",
+        "en": "Explore: parallelogram, sides",
+        "ar": "لاحظ: متوازي أضلاع، أضلاع"
+      },
+      "introduction": {
+        "fr": "Deux droites parallèles gardent le même écart et ne se croisent pas. Un parallélogramme a 2 paires de côtés opposés parallèles. Un losange a 4 côtés égaux. Un carré est aussi un losange et un parallélogramme.",
+        "en": "Parallel lines stay equally far apart and never meet. A parallelogram has 2 pairs of opposite parallel sides. A rhombus has 4 equal sides. A square is also a rhombus and parallelogram.",
+        "ar": "المستقيمان المتوازيان لهما المسافة نفسها ولا يتقاطعان. لمتوازي الأضلاع زوجان من الأضلاع المتقابلة المتوازية. للمعين 4 أضلاع متساوية. المربع معين ومتوازي أضلاع أيضًا."
+      },
+      "problem": {
+        "fr": "Combien de côtés sur 1 modèle(s) séparé(s) de type parallélogramme ?",
+        "en": "How many sides on 1 separate parallelogram model(s)?",
+        "ar": "كم عدد أضلاع في 1 نموذج من نوع متوازي أضلاع؟"
+      },
+      "skill_id": "g03_properties",
+      "operation": "shape_property",
+      "variant": "shape_property_parallelogram_sides",
+      "stages": [
+        {
+          "text": {
+            "fr": "Imagine deux rails droits qui ne se croisent jamais. Repère deux paires de tels côtés pour trouver un parallélogramme.",
+            "en": "Imagine straight rails that never meet. Find two such pairs of sides to recognise a parallelogram.",
+            "ar": "تخيّل سكتين مستقيمتين لا تتقاطعان. ابحث عن زوجين من هذه الأضلاع للتعرف على متوازي الأضلاع."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "parallelogram",
+                "property": "sides",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "parallelogram",
+            "property": "sides",
+            "count": 1,
+            "angle": 0
+          }
+        },
+        {
+          "text": {
+            "fr": "Compare les longueurs des 4 côtés. S’ils sont tous égaux, tu as un losange, qu’il soit penché ou non.",
+            "en": "Compare all 4 side lengths. If all are equal, it is a rhombus whether tilted or not.",
+            "ar": "قارن أطوال الأضلاع الـ 4. إذا تساوت كلها فهو معين سواء كان مائلًا أم لا."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "parallelogram",
+                "property": "sides",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "parallelogram",
+            "property": "sides",
+            "count": 1,
+            "angle": 0
+          },
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "text": {
+            "fr": "Compte les éléments demandés sur un seul modèle : 4. Pour 1 modèle(s) séparé(s), on obtient 4.",
+            "en": "Count requested elements on one model: 4. For 1 separate model(s), we get 4.",
+            "ar": "عدّ العناصر المطلوبة في نموذج واحد: 4. لعدد 1 من النماذج المنفصلة نحصل على 4."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "parallelogram",
+                "property": "sides",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "parallelogram",
+            "property": "sides",
+            "count": 1,
+            "angle": 0
+          }
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Combien de côtés sur 1 modèle(s) séparé(s) de type parallélogramme ?",
+          "en": "How many sides on 1 separate parallelogram model(s)?",
+          "ar": "كم عدد أضلاع في 1 نموذج من نوع متوازي أضلاع؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "shape_compare",
+          "shape": "parallelogram",
+          "count": 1,
+          "property": "sides"
+        },
+        "review_mode": "finite_fact_recall"
+      },
+      "recap": {
+        "fr": "Compare les côtés puis les angles en gardant les inclusions correctes.",
+        "en": "Compare sides then angles while keeping shape inclusions correct.",
+        "ar": "قارن الأضلاع ثم الزوايا مع مراعاة العلاقات بين الأشكال."
+      },
+      "learning_outcome": {
+        "fr": "Losange et parallélogramme",
+        "en": "Rhombus and parallelogram",
+        "ar": "المعين ومتوازي الأضلاع"
+      },
+      "review_status": "draft",
+      "variant_label": "shape_property_parallelogram_sides"
+    },
+    {
+      "id": "3.9",
+      "title": {
+        "fr": "Observer : parallélogramme, paires de côtés opposés parallèles",
+        "en": "Explore: parallelogram, pairs of opposite parallel sides",
+        "ar": "لاحظ: متوازي أضلاع، أزواج أضلاع متقابلة متوازية"
+      },
+      "introduction": {
+        "fr": "Deux droites parallèles gardent le même écart et ne se croisent pas. Un parallélogramme a 2 paires de côtés opposés parallèles. Un losange a 4 côtés égaux. Un carré est aussi un losange et un parallélogramme.",
+        "en": "Parallel lines stay equally far apart and never meet. A parallelogram has 2 pairs of opposite parallel sides. A rhombus has 4 equal sides. A square is also a rhombus and parallelogram.",
+        "ar": "المستقيمان المتوازيان لهما المسافة نفسها ولا يتقاطعان. لمتوازي الأضلاع زوجان من الأضلاع المتقابلة المتوازية. للمعين 4 أضلاع متساوية. المربع معين ومتوازي أضلاع أيضًا."
+      },
+      "problem": {
+        "fr": "Combien de paires de côtés opposés parallèles sur 1 modèle(s) séparé(s) de type parallélogramme ?",
+        "en": "How many pairs of opposite parallel sides on 1 separate parallelogram model(s)?",
+        "ar": "كم عدد أزواج أضلاع متقابلة متوازية في 1 نموذج من نوع متوازي أضلاع؟"
+      },
+      "skill_id": "g03_properties",
+      "operation": "shape_property",
+      "variant": "shape_property_parallelogram_parallel_pairs",
+      "stages": [
+        {
+          "text": {
+            "fr": "Imagine deux rails droits qui ne se croisent jamais. Repère deux paires de tels côtés pour trouver un parallélogramme.",
+            "en": "Imagine straight rails that never meet. Find two such pairs of sides to recognise a parallelogram.",
+            "ar": "تخيّل سكتين مستقيمتين لا تتقاطعان. ابحث عن زوجين من هذه الأضلاع للتعرف على متوازي الأضلاع."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "parallelogram",
+                "property": "parallel_pairs",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "parallelogram",
+            "property": "parallel_pairs",
+            "count": 1,
+            "angle": 0
+          }
+        },
+        {
+          "text": {
+            "fr": "Compare les longueurs des 4 côtés. S’ils sont tous égaux, tu as un losange, qu’il soit penché ou non.",
+            "en": "Compare all 4 side lengths. If all are equal, it is a rhombus whether tilted or not.",
+            "ar": "قارن أطوال الأضلاع الـ 4. إذا تساوت كلها فهو معين سواء كان مائلًا أم لا."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "parallelogram",
+                "property": "parallel_pairs",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "parallelogram",
+            "property": "parallel_pairs",
+            "count": 1,
+            "angle": 0
+          },
+          "action": {
+            "kind": "inspect_shape"
+          }
+        },
+        {
+          "text": {
+            "fr": "Compte les éléments demandés sur un seul modèle : 2. Pour 1 modèle(s) séparé(s), on obtient 2.",
+            "en": "Count requested elements on one model: 2. For 1 separate model(s), we get 2.",
+            "ar": "عدّ العناصر المطلوبة في نموذج واحد: 2. لعدد 1 من النماذج المنفصلة نحصل على 2."
+          },
+          "visual": {
+            "kind": "shape_compare",
+            "spec": {
+              "skill_id": "g03_properties",
+              "operation": "shape_property",
+              "params": {
+                "shape": "parallelogram",
+                "property": "parallel_pairs",
+                "count": 1
+              }
+            },
+            "fact_id": null,
+            "shape": "parallelogram",
+            "property": "parallel_pairs",
+            "count": 1,
+            "angle": 0
+          }
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Combien de paires de côtés opposés parallèles sur 1 modèle(s) séparé(s) de type parallélogramme ?",
+          "en": "How many pairs of opposite parallel sides on 1 separate parallelogram model(s)?",
+          "ar": "كم عدد أزواج أضلاع متقابلة متوازية في 1 نموذج من نوع متوازي أضلاع؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "shape_compare",
+          "shape": "parallelogram",
+          "count": 1,
+          "property": "parallel_pairs"
+        },
+        "review_mode": "finite_fact_recall"
+      },
+      "recap": {
+        "fr": "Compare les côtés puis les angles en gardant les inclusions correctes.",
+        "en": "Compare sides then angles while keeping shape inclusions correct.",
+        "ar": "قارن الأضلاع ثم الزوايا مع مراعاة العلاقات بين الأشكال."
+      },
+      "learning_outcome": {
+        "fr": "Losange et parallélogramme",
+        "en": "Rhombus and parallelogram",
+        "ar": "المعين ومتوازي الأضلاع"
+      },
+      "review_status": "draft",
+      "variant_label": "shape_property_parallelogram_parallel_pairs"
+    },
+    {
+      "id": "3.10",
+      "title": {
+        "fr": "Le tour du parallélogramme",
+        "en": "Around a parallelogram",
+        "ar": "محيط متوازي الأضلاع"
+      },
+      "introduction": {
+        "fr": "Le périmètre est la longueur du tour d’une figure, comme le ruban nécessaire pour entourer un cadre. Ce n’est pas la surface à l’intérieur.",
+        "en": "Perimeter is the distance around a shape, like the ribbon needed to surround a frame. It is not the surface inside.",
+        "ar": "المحيط طول المسار حول الشكل مثل شريط يحيط بإطار. ليس المساحة داخله."
+      },
+      "problem": {
+        "fr": "Un parallélogramme a deux côtés voisins de 24 cm et 13 cm. Quel est son périmètre ?",
+        "en": "A parallelogram has adjacent sides 24 cm and 13 cm. What is its perimeter?",
+        "ar": "شكل متوازي أضلاع له ضلعان متجاوران 24 cm و13 cm. ما محيطه؟"
+      },
+      "skill_id": "g03_perimeter",
+      "operation": "add",
+      "variant": "add",
+      "stages": [
+        {
+          "text": {
+            "fr": "Le périmètre est la longueur du tour d’une figure, comme le ruban nécessaire pour entourer un cadre. Ce n’est pas la surface à l’intérieur.",
+            "en": "Perimeter is the distance around a shape, like the ribbon needed to surround a frame. It is not the surface inside.",
+            "ar": "المحيط طول المسار حول الشكل مثل شريط يحيط بإطار. ليس المساحة داخله."
+          },
+          "visual": {
+            "kind": "polygon_lengths",
+            "spec": {
+              "skill_id": "g03_perimeter",
+              "operation": "add",
+              "params": {
+                "a": 48,
+                "b": 26,
+                "length": 24,
+                "width": 13,
+                "unit": "cm",
+                "context": "parallelogram_perimeter"
+              }
+            },
+            "shape": "parallelogram",
+            "lengths": [
+              24,
+              13,
+              24,
+              13
+            ],
+            "unit": "cm"
+          }
+        },
+        {
+          "text": {
+            "fr": "Suis le contour et additionne les longueurs des 4 côtés, une seule fois chacune.",
+            "en": "Trace the boundary and add all 4 side lengths once each.",
+            "ar": "تتبّع الحدود واجمع أطوال الأضلاع الـ 4 مرة واحدة لكل ضلع."
+          },
+          "visual": {
+            "kind": "polygon_lengths",
+            "spec": {
+              "skill_id": "g03_perimeter",
+              "operation": "add",
+              "params": {
+                "a": 48,
+                "b": 26,
+                "length": 24,
+                "width": 13,
+                "unit": "cm",
+                "context": "parallelogram_perimeter"
+              }
+            },
+            "shape": "parallelogram",
+            "lengths": [
+              24,
+              13,
+              24,
+              13
+            ],
+            "unit": "cm"
+          },
+          "equation": "24 + 13 + 24 + 13 = 74 cm",
+          "action": {
+            "kind": "trace_sides"
+          }
+        },
+        {
+          "text": {
+            "fr": "Repère les côtés de même longueur. Pour 4 côtés égaux, utilise 4 fois la longueur. Pour 2 paires égales, additionne les 2 longueurs différentes puis double.",
+            "en": "Find equal sides. For 4 equal sides use 4 times one length. For 2 equal pairs add the two different side lengths then double.",
+            "ar": "حدّد الأضلاع المتساوية. إذا تساوت الأضلاع الـ 4 فاضرب طول ضلع في 4. إذا وجدت زوجين متساويين فاجمع الطولين ثم ضاعف."
+          },
+          "visual": {
+            "kind": "polygon_lengths",
+            "spec": {
+              "skill_id": "g03_perimeter",
+              "operation": "add",
+              "params": {
+                "a": 48,
+                "b": 26,
+                "length": 24,
+                "width": 13,
+                "unit": "cm",
+                "context": "parallelogram_perimeter"
+              }
+            },
+            "shape": "parallelogram",
+            "lengths": [
+              24,
+              13,
+              24,
+              13
+            ],
+            "unit": "cm"
+          },
+          "equation": "2 × (24 + 13) = 74 cm"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Un parallélogramme a deux côtés voisins de 32 cm et 16 cm. Quel est son périmètre ?",
+          "en": "A parallelogram has adjacent sides 32 cm and 16 cm. What is its perimeter?",
+          "ar": "شكل متوازي أضلاع له ضلعان متجاوران 32 cm و16 cm. ما محيطه؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "polygon_lengths",
+          "shape": "parallelogram",
+          "lengths": [
+            32,
+            16,
+            32,
+            16
+          ]
+        }
+      },
+      "recap": {
+        "fr": "Suis seulement le contour et note chaque côté en cm.",
+        "en": "Trace only the boundary and label each side in cm.",
+        "ar": "تتبّع المحيط فقط وسجّل طول كل ضلع بـ cm."
+      },
+      "learning_outcome": {
+        "fr": "Mesurer le tour",
+        "en": "Measure around",
+        "ar": "قياس المحيط"
+      },
+      "review_status": "draft"
+    },
+    {
+      "id": "3.11",
+      "title": {
+        "fr": "Le tour du losange",
+        "en": "Around a rhombus",
+        "ar": "محيط المعين"
+      },
+      "introduction": {
+        "fr": "Le périmètre est la longueur du tour d’une figure, comme le ruban nécessaire pour entourer un cadre. Ce n’est pas la surface à l’intérieur.",
+        "en": "Perimeter is the distance around a shape, like the ribbon needed to surround a frame. It is not the surface inside.",
+        "ar": "المحيط طول المسار حول الشكل مثل شريط يحيط بإطار. ليس المساحة داخله."
+      },
+      "problem": {
+        "fr": "Un losange a un côté de 23 cm. Quel est son périmètre ?",
+        "en": "A rhombus has side 23 cm. What is its perimeter?",
+        "ar": "معين ضلعه 23 cm. ما محيطه؟"
+      },
+      "skill_id": "g03_perimeter",
+      "operation": "multiply",
+      "variant": "multiply",
+      "stages": [
+        {
+          "text": {
+            "fr": "Le périmètre est la longueur du tour d’une figure, comme le ruban nécessaire pour entourer un cadre. Ce n’est pas la surface à l’intérieur.",
+            "en": "Perimeter is the distance around a shape, like the ribbon needed to surround a frame. It is not the surface inside.",
+            "ar": "المحيط طول المسار حول الشكل مثل شريط يحيط بإطار. ليس المساحة داخله."
+          },
+          "visual": {
+            "kind": "polygon_lengths",
+            "spec": {
+              "skill_id": "g03_perimeter",
+              "operation": "multiply",
+              "params": {
+                "a": 4,
+                "b": 23,
+                "context": "rhombus_perimeter",
+                "unit": "cm"
+              }
+            },
+            "shape": "rhombus",
+            "lengths": [
+              23,
+              23,
+              23,
+              23
+            ],
+            "unit": "cm"
+          }
+        },
+        {
+          "text": {
+            "fr": "Suis le contour et additionne les longueurs des 4 côtés, une seule fois chacune.",
+            "en": "Trace the boundary and add all 4 side lengths once each.",
+            "ar": "تتبّع الحدود واجمع أطوال الأضلاع الـ 4 مرة واحدة لكل ضلع."
+          },
+          "visual": {
+            "kind": "polygon_lengths",
+            "spec": {
+              "skill_id": "g03_perimeter",
+              "operation": "multiply",
+              "params": {
+                "a": 4,
+                "b": 23,
+                "context": "rhombus_perimeter",
+                "unit": "cm"
+              }
+            },
+            "shape": "rhombus",
+            "lengths": [
+              23,
+              23,
+              23,
+              23
+            ],
+            "unit": "cm"
+          },
+          "equation": "23 + 23 + 23 + 23 = 92 cm",
+          "action": {
+            "kind": "trace_sides"
+          }
+        },
+        {
+          "text": {
+            "fr": "Repère les côtés de même longueur. Pour 4 côtés égaux, utilise 4 fois la longueur. Pour 2 paires égales, additionne les 2 longueurs différentes puis double.",
+            "en": "Find equal sides. For 4 equal sides use 4 times one length. For 2 equal pairs add the two different side lengths then double.",
+            "ar": "حدّد الأضلاع المتساوية. إذا تساوت الأضلاع الـ 4 فاضرب طول ضلع في 4. إذا وجدت زوجين متساويين فاجمع الطولين ثم ضاعف."
+          },
+          "visual": {
+            "kind": "polygon_lengths",
+            "spec": {
+              "skill_id": "g03_perimeter",
+              "operation": "multiply",
+              "params": {
+                "a": 4,
+                "b": 23,
+                "context": "rhombus_perimeter",
+                "unit": "cm"
+              }
+            },
+            "shape": "rhombus",
+            "lengths": [
+              23,
+              23,
+              23,
+              23
+            ],
+            "unit": "cm"
+          },
+          "equation": "4 × 23 = 92 cm"
+        }
+      ],
+      "practice": {
+        "question": {
+          "fr": "Un losange a un côté de 25 cm. Quel est son périmètre ?",
+          "en": "A rhombus has side 25 cm. What is its perimeter?",
+          "ar": "معين ضلعه 25 cm. ما محيطه؟"
+        },
+        "answer_type": "integer",
+        "choices": [],
+        "interaction": {
+          "kind": "polygon_lengths",
+          "shape": "rhombus",
+          "lengths": [
+            25,
+            25,
+            25,
+            25
+          ]
+        }
+      },
+      "recap": {
+        "fr": "Suis seulement le contour et note chaque côté en cm.",
+        "en": "Trace only the boundary and label each side in cm.",
+        "ar": "تتبّع المحيط فقط وسجّل طول كل ضلع بـ cm."
+      },
+      "learning_outcome": {
+        "fr": "Mesurer le tour",
+        "en": "Measure around",
+        "ar": "قياس المحيط"
+      },
+      "review_status": "draft"
+    }
+  ],
+  "units": {},
+  "review_status": "draft"
+}
