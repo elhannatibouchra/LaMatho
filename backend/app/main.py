@@ -156,7 +156,7 @@ def error(status, code):
 async def protect(request: Request, call_next):
     api = request.url.path.startswith("/api/")
     member = None
-    if settings.CLOUD and not (request.url.path == "/healthz" and request.method in {"GET", "HEAD"}):
+    if settings.CLOUD and settings.TEAM_AUTH_REQUIRED and not (request.url.path == "/healthz" and request.method in {"GET", "HEAD"}):
         member = team.authenticate(request.headers.get("authorization", ""), settings.TEAM_ACCESS)
         if not member:
             denied = error(401, "team_access_required")
@@ -169,9 +169,11 @@ async def protect(request: Request, call_next):
         length = request.headers.get("content-length")
         if request.headers.get("transfer-encoding") or (length and (not length.isascii() or not length.isdigit() or len(length) > 6 or int(length) > 8192)):
             return error(413, "body_too_large")
-    if api and member:
+    if api and settings.CLOUD:
+        address = request.client.host if request.client else "unknown"
+        scope = f"team/{member}" if member else f"ip/{address}"
         try:
-            allowed = await run_in_threadpool(consume_limit, f"team/{member}", team.API_LIMIT)
+            allowed = await run_in_threadpool(consume_limit, scope, team.API_LIMIT)
         except DatabaseUnavailable:
             return error(503, "database_unavailable")
         if not allowed:

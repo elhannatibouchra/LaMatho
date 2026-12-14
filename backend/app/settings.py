@@ -59,7 +59,13 @@ if CLOUD:
             raise ValueError
     except ValueError:
         raise RuntimeError("Cloud mode requires an HTTPS origin in LAMATHO_ORIGINS or RENDER_EXTERNAL_URL") from None
-TEAM_ACCESS = load_access(os.getenv("LAMATHO_TEAM_ACCESS", "")) if CLOUD else {}
+TEAM_AUTH_REQUIRED = os.getenv("LAMATHO_TEAM_AUTH", "1") == "1"
+
+TEAM_ACCESS = (
+    load_access(os.getenv("LAMATHO_TEAM_ACCESS", ""))
+    if CLOUD and TEAM_AUTH_REQUIRED
+    else {}
+)
 SECURE = CLOUD or os.getenv("LAMATHO_SECURE_COOKIE") == "1"
 GROQ_KEY = os.getenv("GROQ_API_KEY", "").strip()
 GROQ_MODEL = os.getenv("GROQ_MODEL", "").strip()
